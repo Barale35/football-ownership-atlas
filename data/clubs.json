@@ -897,7 +897,7 @@
   "city": "Vitoria-Gasteiz",
   "stadium": "alaves-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "celta",
@@ -907,7 +907,7 @@
   "city": "Vigo",
   "stadium": "celta-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "levante",
@@ -917,7 +917,7 @@
   "city": "Valencia",
   "stadium": "levante-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "deportivo",
@@ -927,7 +927,7 @@
   "city": "A Coruna",
   "stadium": "deportivo-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "racing-santander",
@@ -937,7 +937,7 @@
   "city": "Santander",
   "stadium": "racing-santander-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "malaga",
@@ -947,7 +947,7 @@
   "city": "Malaga",
   "stadium": "malaga-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "psg",

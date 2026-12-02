@@ -1316,23 +1316,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "elche-fundacion-elche-cf-2011-02",
-  "owner": "fundacion-elche-cf",
-  "target_type": "club",
-  "target": "elche",
-  "pct": 63.45,
-  "control": true,
-  "start": "2011-02",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
-  ],
-  "confidence": "A",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "atalanta-percassi-2010-06",
   "owner": "percassi",
   "target_type": "club",
@@ -4853,6 +4836,278 @@
    "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/",
    "https://www.newyorkcityfc.com/news/city-football-group-signals-china-growth-cmc-holdings-led-consortium-acquires-13",
    "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "alaves-ortiz-de-zarate-family-None",
+  "owner": "ortiz-de-zarate-family",
+  "target_type": "club",
+  "target": "alaves",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2011-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "alaves-grupo-baskonia-alaves-saski-baskonia-avtibask-sh-2011-04",
+  "owner": "grupo-baskonia-alaves-saski-baskonia-avtibask-sh",
+  "target_type": "club",
+  "target": "alaves",
+  "pct": null,
+  "control": true,
+  "start": "2011-04",
+  "end": null,
+  "vehicle": "Saski Baskonia SAD / AVTIBASK group",
+  "sources": [
+   "https://www.gasteizhoy.com/los-vinculos-historicos-entre-baskonia-y-deportivo-alaves/",
+   "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/",
+   "https://www.sportcal.com/newsletters/ondare-how-alaves-are-crafting-a-legacy-while-competing-in-a-crowded-market"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "celta-horacio-gomez-None",
+  "owner": "horacio-gomez",
+  "target_type": "club",
+  "target": "celta",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": "2006-05",
+  "vehicle": null,
+  "sources": [
+   "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "celta-carlos-mourino-mourino-family-2006-05",
+  "owner": "carlos-mourino-mourino-family",
+  "target_type": "club",
+  "target": "celta",
+  "pct": null,
+  "control": true,
+  "start": "2006-05",
+  "end": null,
+  "vehicle": "Grupo Corporativo GES",
+  "sources": [
+   "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club",
+   "https://www.nacion.com/puro-deporte/como-es-el-celta-de-vigo-el-club-de-la-liga/MOEC6E4LGZELVDKHVZXWE5DR24/story/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "levante-fundacion-levante-ud-None",
+  "owner": "fundacion-levante-ud",
+  "target_type": "club",
+  "target": "levante",
+  "pct": 35,
+  "control": true,
+  "start": null,
+  "end": "2025-10",
+  "vehicle": null,
+  "sources": [
+   "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "levante-fundacion-levante-ud-2025-10",
+  "owner": "fundacion-levante-ud",
+  "target_type": "club",
+  "target": "levante",
+  "pct": 15,
+  "control": false,
+  "start": "2025-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "levante-jose-danvila-2025-10",
+  "owner": "jose-danvila",
+  "target_type": "club",
+  "target": "levante",
+  "pct": 70,
+  "control": true,
+  "start": "2025-10",
+  "end": null,
+  "vehicle": "BIZAS (Bizas Sports)",
+  "sources": [
+   "https://officialpress.es/jose-danvila-se-convierte-en-el-nuevo-maximo-accionista-del-levante-ud/",
+   "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/",
+   "https://www.que.es/2026/07/25/danvila-compra-deuda-levante/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "deportivo-abanca-juan-carlos-escotet-2020",
+  "owner": "abanca-juan-carlos-escotet",
+  "target_type": "club",
+  "target": "deportivo",
+  "pct": null,
+  "control": true,
+  "start": "2020",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://eldiario.com/2026/05/26/juan-carlos-escotet-deportivo-la-coruna/",
+   "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/deportivo-primera-deuda-cero-ampliacion-capital-fichajes/",
+   "https://www.publico.es/economia/abanca-depor-venezolano-escotet-amaso-poder-galicia-comprando-precio-saldo.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "racing-santander-grupo-pitma-alfredo-perez-pedro-ortiz-2017",
+  "owner": "grupo-pitma-alfredo-perez-pedro-ortiz",
+  "target_type": "club",
+  "target": "racing-santander",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": "2023-07",
+  "vehicle": null,
+  "sources": [
+   "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+   "https://iberianlawyer.com/?p=184999"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "racing-santander-sebman-sports-international-sebastian-ceria-and--2023-07",
+  "owner": "sebman-sports-international-sebastian-ceria-and-",
+  "target_type": "club",
+  "target": "racing-santander",
+  "pct": null,
+  "control": true,
+  "start": "2023-07",
+  "end": null,
+  "vehicle": "Sebman Sports International",
+  "sources": [
+   "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+   "https://iberianlawyer.com/?p=184999"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "malaga-abdullah-bin-nasser-al-thani-2010-06",
+  "owner": "abdullah-bin-nasser-al-thani",
+  "target_type": "club",
+  "target": "malaga",
+  "pct": null,
+  "control": true,
+  "start": "2010-06",
+  "end": null,
+  "vehicle": "NAS Spain (holds 96.8% of the club)",
+  "sources": [
+   "https://www.economistjurist.es/actualidad-juridica/el-juzgado-de-instruccion-14-de-malaga-acuerda-que-el-malaga-club-de-futbol-sea-administrado-judicialmente/",
+   "https://www.elgoldigital.com/futbol/malaga-cf/nuevos-compradores-del-malaga-cf-llegan-con-fichaje-ilusionante/",
+   "https://www.flashscore.es/noticias/futbol-laliga-administracion-judicial-del-malaga-cf-proxima-a-finalizar/U5XybV33/",
+   "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "malaga-bluebay-hotel-group-None",
+  "owner": "bluebay-hotel-group",
+  "target_type": "club",
+  "target": "malaga",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "49% of NAS Spain",
+  "sources": [
+   "https://www.flashscore.es/noticias/futbol-laliga-administracion-judicial-del-malaga-cf-proxima-a-finalizar/U5XybV33/",
+   "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elche-fundacion-elche-cf-2011-02",
+  "owner": "fundacion-elche-cf",
+  "target_type": "club",
+  "target": "elche",
+  "pct": 54,
+  "control": true,
+  "start": "2011-02",
+  "end": "2019-02",
+  "vehicle": null,
+  "sources": [
+   "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elche-jose-sepulcre-2019-02",
+  "owner": "jose-sepulcre",
+  "target_type": "club",
+  "target": "elche",
+  "pct": null,
+  "control": true,
+  "start": "2019-02",
+  "end": "2019-12",
+  "vehicle": "Tenama Inversiones",
+  "sources": [
+   "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre",
+   "https://alicanteplaza.es/los-numeros-de-la-venta-del-elche"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elche-christian-bragarnik-2019-12",
+  "owner": "christian-bragarnik",
+  "target_type": "club",
+  "target": "elche",
+  "pct": null,
+  "control": true,
+  "start": "2019-12",
+  "end": null,
+  "vehicle": "Score Club 2019 SL",
+  "sources": [
+   "https://alicanteplaza.es/bragarnik-comparte-la-propiedad-del-elche-con-el-politico-y-empresario-mexicano-jorge-hank",
+   "https://alicanteplaza.es/bragarnik-con-mas-acciones-que-nunca",
+   "https://alicanteplaza.es/bragarnik-roza-el-93-del-capital-social-del-elche-al-suscribir-integramente-la-ultima-ampliacion",
+   "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
   ],
   "confidence": "B",
   "verification": "to_verify",

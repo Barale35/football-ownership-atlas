@@ -2854,5 +2854,161 @@
    "en": "ENIC stake 89.06% (from 88.30%) after Sept 2026 share allotment per club IR page quoted by LiveScore/Football365; Lewis family discretionary trust 75% of ENIC, Levy 25% (29.8% Oct 2025, 27.38% June 2026). Levy left as chairman Sept 2025. LBC (6 June 2026): Eight Sports Capital claims to have bought the Levy trust's 24.99% of ENIC; ENIC said it was unaware of any sale - unresolved. ENIC domicile and UBO country left empty: not sourced in this pass.",
    "it": ""
   }
+ },
+ {
+  "id": "ortiz-de-zarate-family",
+  "name": "Ortiz de Zarate family",
+  "type": "family",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Gasteiz Hoy (29 Jul 2013) says the family took majority control after Dmitry Piterman left the club and held 29% when it sold in 2013. Start year and stake while in control are not stated; end date set to the April 2011 entry of Saski Baskonia, which the 2013 article says was already majority holder before July 2013. Exact handover date not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-baskonia-alaves-saski-baskonia-avtibask-sh",
+  "name": "Grupo Baskonia-Alaves (Saski Baskonia / AVTIBASK shareholder group, led by Josean Querejeta)",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Saski Baskonia entered the shareholding in April 2011 (Gasteiz Hoy, Jan 2020) when the club faced insolvency with EUR 21.4m of debt (Sportcal, May 2025, which calls Grupo Baskonia-Alaves the owner). Already majority holder by July 2013, when the Baskonia-led AVTIBASK group bought the Ortiz de Zarate family's 29%. No current percentage found in opened sources; Sportcal (May 2025) is the latest confirmation of control. Owner type 'corporate' chosen because the group also owns the Baskonia basketball club (not a US sports group).",
+   "it": ""
+  }
+ },
+ {
+  "id": "horacio-gomez",
+  "name": "Horacio Gomez",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Then-president; sold 39.84% to Carlos Mourino in May 2006 (VigoE, Sep 2016). Whether he held control, his full stake and his start date are not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "carlos-mourino-mourino-family",
+  "name": "Carlos Mourino / Mourino family",
+  "type": "family",
+  "hq_country": "ESP",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "Stake reported at 52.26% via Grupo Corporativo GES (VigoE, 13 Sep 2016) and at 75% held by the family's GES group (La Nacion, Costa Rica, 21 Oct 2026). pct left null because the two differ and neither is official; the later figure may reflect later share purchases. Marian Mourino (daughter) is president. ubo_country MEX is inferred from Carlos Mourino's background and is NOT stated in the opened sources; verify (he may hold Spanish nationality).",
+   "it": ""
+  }
+ },
+ {
+  "id": "fundacion-levante-ud",
+  "name": "Fundacion Levante UD",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Officialpress (14 Oct 2025): the Fundacion held 35% and would lose its majority in decision-making as its stake fell to 15% under the restructuring plan. Start of its control not stated. Owner type 'other' (club foundation), same as Fundacion Elche in laliga.json.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jose-danvila",
+  "name": "Jose Danvila",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Officialpress (22 Oct 2025) says he holds 70% after capitalising EUR 13.8m of loans; 14 Oct article says 'around 70%'. Que.es (25 Jul 2026) calls him the largest shareholder and says Bizas Sports was negotiating to buy about EUR 33m of privileged debt from main creditor EDR. Needs an official (club/BORME) confirmation of the post-capitalisation share register.",
+   "it": ""
+  }
+ },
+ {
+  "id": "abanca-juan-carlos-escotet",
+  "name": "Abanca (Juan Carlos Escotet)",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "VEN",
+  "state_link": null,
+  "note": {
+   "en": "Abanca became the largest shareholder in 2020 through a debt-to-equity conversion (eldiario.com, May 2026) and now holds over 99% (El Gol Digital: 'propietaria del 99%'; eldiario.com: 'supero el 99%'). pct null because only '99%'/'over 99%' is given. Escotet personally chairs the board (Publico, May 2026); start of his presidency conflicts: July 2024 (eldiario.com) vs October 2024 (El Gol Digital). Escotet described as Venezuelan (eldiario.com headline). Later capital moves: July 2020 EUR 35m capital increase; 2024 recapitalisation of almost EUR 70m (El Gol Digital) / ~EUR 70m debt waived plus EUR 35m capital increase (eldiario.com) - descriptions differ; EUR 30m preventive capital increase in early 2026 (5 Jan per El Gol Digital, Feb 2026 per eldiario.com). Owners before 2020 not sourced (no controlling shareholder known).",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-pitma-alfredo-perez-pedro-ortiz",
+  "name": "Grupo Pitma (Alfredo Perez, Pedro Ortiz)",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Forbes Espana (11 Jul 2023) says Pitma became majority shareholder 'six years' earlier; start year is derived from that, not stated exactly. Perez and Ortiz were president and vice-president from June 2018.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sebman-sports-international-sebastian-ceria-and-",
+  "name": "Sebman Sports International (Sebastian Ceria and Manuel Higuera)",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ARG",
+  "state_link": null,
+  "note": {
+   "en": "Binding agreement announced 11 Jul 2023 to buy Pitma's entire stake, making Sebman majority shareholder; subject to CSD authorisation (Iberian Lawyer). Iberian Lawyer says Higuera agreed to buy 75% of the shares. Ceria described as Argentine businessman. ubo_country ARG assumes Ceria is the lead owner - split with Higuera not disclosed. No 2025-26 confirmation of the stake found in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "abdullah-bin-nasser-al-thani",
+  "name": "Abdullah Bin Nasser Al-Thani",
+  "type": "individual",
+  "hq_country": "QAT",
+  "ubo_country": "QAT",
+  "state_link": null,
+  "note": {
+   "en": "Bought the club in 2010 for EUR 36m (Vozpopuli, Oct 2025). NAS Spain holds 96.8% of the club; NAS Spain is 51% Al-Thani (shares under embargo) and 49% BlueBay (Flashscore, undated). Since Feb 2020 the club (and Nas Football SLU) is under court-ordered judicial administration by Jose Maria Munoz (Juzgado de Instruccion 14 de Malaga), and the Al-Thani family was removed from management; still in place as of Oct 2025 (Vozpopuli). Legal ownership retained but control is exercised by the court administrator - control=true reflects title only. Status in 2026 (end of administration, any sale) not confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bluebay-hotel-group",
+  "name": "BlueBay (hotel group)",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Indirect minority holder via 49% of NAS Spain (implied look-through about 47% of the club - not computed in pct). Flashscore reports BlueBay's Jamal Satli and Javier Garcia Recio set to become joint administrators of NAS Spain. HQ/UBO country not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jose-sepulcre",
+  "name": "Jose Sepulcre",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Former president; Tenama held more than 50% of the club in 2019 (Alicante Plaza, Nov 2023). After the sale Tenama keeps a pledge over the shares until the price is paid.",
+   "it": ""
+  }
+ },
+ {
+  "id": "christian-bragarnik",
+  "name": "Christian Bragarnik",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ARG",
+  "state_link": null,
+  "note": {
+   "en": "Argentine agent; sole administrator of Score Club 2019, which holds 'just over 97%' of Elche (Alicante Plaza, Apr 2022 and Nov 2023; May 2021 article said 99%, Dec 2020 'more than 98%', Jun 2020 'almost 93%'). pct null because only approximate figures exist. Score Club partners include Jorge Hank (MEX), Dario Benedetto, Gustavo Bou and lawyer Ricardo Pini (May 2021); their stakes are not disclosed. Shares pledged to Tenama until the price is paid. Latest opened source Nov 2023: 2024-26 continuity not confirmed in this session.",
+   "it": ""
+  }
  }
 ]

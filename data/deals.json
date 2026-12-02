@@ -4243,5 +4243,285 @@
    "en": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. 'No value has been put on the acquisition'.",
    "it": ""
   }
+ },
+ {
+  "id": "alaves-2011-04-0",
+  "date": "2011-04",
+  "club": "alaves",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "entry into shareholding during insolvency (terms not stated)",
+  "sources": [
+   "https://www.gasteizhoy.com/los-vinculos-historicos-entre-baskonia-y-deportivo-alaves/",
+   "https://www.sportcal.com/newsletters/ondare-how-alaves-are-crafting-a-legacy-while-competing-in-a-crowded-market"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Stake and price not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alaves-2013-07-1",
+  "date": "2013-07",
+  "club": "alaves",
+  "buyer": [],
+  "seller": [
+   "Ortiz de Zarate family"
+  ],
+  "stake_pct": 29,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. Single local source (Gasteiz Hoy, 29 Jul 2013).",
+   "it": ""
+  }
+ },
+ {
+  "id": "celta-2006-05-0",
+  "date": "2006-05",
+  "club": "celta",
+  "buyer": [],
+  "seller": [
+   "Horacio Gomez"
+  ],
+  "stake_pct": 39.84,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "celta-2014-1",
+  "date": "2014",
+  "club": "celta",
+  "buyer": [],
+  "seller": [
+   "Abanca"
+  ],
+  "stake_pct": null,
+  "price_eur": 5500000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "VigoE (2016) lists EUR 5.5m paid to Abanca for its shares in 2014; stake size not stated. Single source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "levante-2025-10-0",
+  "date": "2025-10",
+  "club": "levante",
+  "buyer": [
+   "jose-danvila"
+  ],
+  "seller": [
+   "Levante UD (new shares, debt-for-equity)"
+  ],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "capitalisation of shareholder loans under a court-backed restructuring plan",
+  "sources": [
+   "https://officialpress.es/jose-danvila-se-convierte-en-el-nuevo-maximo-accionista-del-levante-ud/",
+   "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Amount capitalised reported as EUR 13.8m (22 Oct 2025), 'EUR 14m' (14 Oct 2025), while the plan lists EUR 15m from BIZAS to be capitalised; price fields left null because of the conflict. Plan approved by 96.27% of votes. Stake ~70% (approximate in one source).",
+   "it": ""
+  }
+ },
+ {
+  "id": "deportivo-2020-0",
+  "date": "2020",
+  "club": "deportivo",
+  "buyer": [
+   "abanca-juan-carlos-escotet"
+  ],
+  "seller": [
+   "RC Deportivo (new shares)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "conversion of Abanca debt into shares; July 2020 capital increase of EUR 35m",
+  "sources": [
+   "https://eldiario.com/2026/05/26/juan-carlos-escotet-deportivo-la-coruna/",
+   "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/deportivo-primera-deuda-cero-ampliacion-capital-fichajes/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Amount of debt converted not stated; EUR 35m July 2020 capital increase per El Gol Digital. Not treated as a price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "racing-santander-2023-07-0",
+  "date": "2023-07",
+  "club": "racing-santander",
+  "buyer": [
+   "sebman-sports-international-sebastian-ceria-and-"
+  ],
+  "seller": [
+   "Grupo Pitma"
+  ],
+  "stake_pct": 75,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+   "https://iberianlawyer.com/?p=184999"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed (Forbes Espana). Stake 75% per Iberian Lawyer only; Forbes says Pitma sold all its shares without giving a %. Advisers: Santander CIB, Cuatrecasas, Osborne Clarke.",
+   "it": ""
+  }
+ },
+ {
+  "id": "malaga-2010-06-0",
+  "date": "2010-06",
+  "club": "malaga",
+  "buyer": [
+   "abdullah-bin-nasser-al-thani"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": 36000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 36000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Single source (Vozpopuli, 17 Oct 2025); stake and seller not stated; whether debt included unknown. A June 2025 report (El Gol Digital) of a possible QSI purchase near EUR 100m was not confirmed as completed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "elche-2019-02-0",
+  "date": "2019-02",
+  "club": "elche",
+  "buyer": [],
+  "seller": [
+   "Elche CF (new shares)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "debt-for-shares capital increase giving majority control",
+  "sources": [
+   "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Amount not stated. Opposed by the IVF; its legal challenges were dismissed by the Supreme Court on 4 Apr 2022.",
+   "it": ""
+  }
+ },
+ {
+  "id": "elche-2019-12-1",
+  "date": "2019-12",
+  "club": "elche",
+  "buyer": [],
+  "seller": [
+   "Tenama Inversiones (Jose Sepulcre)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "share sale with deferred payment over eight years, shares pledged to the seller until paid; plus variable amounts tied to objectives",
+  "sources": [
+   "https://alicanteplaza.es/bragarnik-comparte-la-propiedad-del-elche-con-el-politico-y-empresario-mexicano-jorge-hank",
+   "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre",
+   "https://alicanteplaza.es/los-numeros-de-la-venta-del-elche"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Signed 3 Dec 2019. Price conflict within the same outlet: fixed EUR 20m over eight years (May 2021, Apr 2022; total 'above EUR 30m' with variables) vs a minimum fixed EUR 32m over eight years plus EUR 8m triggered by the 2020 promotion, total EUR 40m (Nov 2023, which says early reports cited EUR 16-18m plus variables). Price fields left null. Stake transferred: Tenama's >50% block (exact % not stated).",
+   "it": ""
+  }
  }
 ]

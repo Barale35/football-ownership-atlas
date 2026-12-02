@@ -1200,21 +1200,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "gladbach-stadium",
-  "name": "ista-Borussia-Park",
-  "city": "Mönchengladbach",
-  "capacity": 54042,
-  "opened": 2004,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
   "id": "frankfurt-stadium",
   "name": "Deutsche Bank Park",
   "city": "Frankfurt am Main",
@@ -1230,176 +1215,11 @@
   "verification": "to_verify"
  },
  {
-  "id": "augsburg-stadium",
-  "name": "WWK Arena",
-  "city": "Augsburg",
-  "capacity": 30660,
-  "opened": 2009,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "koln-stadium",
-  "name": "RheinEnergieStadion",
-  "city": "Cologne",
-  "capacity": 50000,
-  "opened": 1923,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "mainz-stadium",
-  "name": "MEWA Arena",
-  "city": "Mainz",
-  "capacity": 33305,
-  "opened": 2011,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "hamburg-stadium",
-  "name": "Volksparkstadion",
-  "city": "Hamburg",
-  "capacity": 57000,
-  "opened": 1953,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "freiburg-stadium",
-  "name": "Europa-Park Stadion",
-  "city": "Freiburg im Breisgau",
-  "capacity": 34700,
-  "opened": 2021,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "paderborn-stadium",
-  "name": "Home Deluxe Arena",
-  "city": "Paderborn",
-  "capacity": 15000,
-  "opened": 2008,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "schalke-stadium",
-  "name": "Veltins-Arena",
-  "city": "Gelsenkirchen",
-  "capacity": 62271,
-  "opened": 2001,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "elversberg-stadium",
-  "name": "Ursapharm-Arena an der Kaiserlinde",
-  "city": "Spiesen-Elversberg",
-  "capacity": 10000,
-  "opened": 1983,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
   "id": "hoffenheim-stadium",
   "name": "SNP Arena",
   "city": "Sinsheim",
   "capacity": 30150,
   "opened": 2009,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "union-berlin-stadium",
-  "name": "Stadion An der Alten Försterei",
-  "city": "Berlin",
-  "capacity": 22012,
-  "opened": 1920,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "stuttgart-stadium",
-  "name": "MHPArena",
-  "city": "Stuttgart",
-  "capacity": 60058,
-  "opened": 1933,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "werder-stadium",
-  "name": "Weserstadion",
-  "city": "Bremen",
-  "capacity": 42100,
-  "opened": 1947,
   "club_owned": null,
   "owner_type": null,
   "note": {
@@ -1857,6 +1677,186 @@
    "it": ""
   },
   "capacity_source": "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+  "verification": "to_verify"
+ },
+ {
+  "id": "augsburg-stadium",
+  "name": "WWK Arena",
+  "city": "Augsburg",
+  "capacity": 30660,
+  "opened": 2009,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hamburg-stadium",
+  "name": "Volksparkstadion",
+  "city": "Hamburg",
+  "capacity": 57000,
+  "opened": 1953,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "stuttgart-stadium",
+  "name": "MHPArena",
+  "city": "Stuttgart",
+  "capacity": 60058,
+  "opened": 1933,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "werder-stadium",
+  "name": "Weserstadion",
+  "city": "Bremen",
+  "capacity": 42100,
+  "opened": 1947,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "koln-stadium",
+  "name": "RheinEnergieStadion",
+  "city": "Cologne",
+  "capacity": 50000,
+  "opened": 1923,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "paderborn-stadium",
+  "name": "Home Deluxe Arena",
+  "city": "Paderborn",
+  "capacity": 15000,
+  "opened": 2008,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "gladbach-stadium",
+  "name": "ista-Borussia-Park",
+  "city": "Mönchengladbach",
+  "capacity": 54042,
+  "opened": 2004,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "freiburg-stadium",
+  "name": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau",
+  "capacity": 34700,
+  "opened": 2021,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "mainz-stadium",
+  "name": "MEWA Arena",
+  "city": "Mainz",
+  "capacity": 33305,
+  "opened": 2011,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "union-berlin-stadium",
+  "name": "Stadion An der Alten Försterei",
+  "city": "Berlin",
+  "capacity": 22012,
+  "opened": 1920,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "schalke-stadium",
+  "name": "Veltins-Arena",
+  "city": "Gelsenkirchen",
+  "capacity": 62271,
+  "opened": 2001,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "elversberg-stadium",
+  "name": "Ursapharm-Arena an der Kaiserlinde",
+  "city": "Spiesen-Elversberg",
+  "capacity": 10000,
+  "opened": 1983,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
   "verification": "to_verify"
  }
 ]

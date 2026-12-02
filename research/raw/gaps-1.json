@@ -1,0 +1,842 @@
+{
+  "scope": "Gap fill: LaLiga 2026-27 (7 clubs), Ligue 1 2026-27 (4), MLS 2026 (8)",
+  "researched_on": "2026-12-02",
+  "clubs": [
+    {
+      "id": "alaves",
+      "name": "Deportivo Alaves",
+      "city": "Vitoria-Gasteiz",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Mendizorrotza",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Ortiz de Zarate family",
+          "owner_type": "family",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2011-04",
+          "vehicle": null,
+          "sources": [
+            "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/"
+          ],
+          "confidence": "C",
+          "note": "Gasteiz Hoy (29 Jul 2013) says the family took majority control after Dmitry Piterman left the club and held 29% when it sold in 2013. Start year and stake while in control are not stated; end date set to the April 2011 entry of Saski Baskonia, which the 2013 article says was already majority holder before July 2013. Exact handover date not stated."
+        },
+        {
+          "owner_name": "Grupo Baskonia-Alaves (Saski Baskonia / AVTIBASK shareholder group, led by Josean Querejeta)",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2011-04",
+          "end": null,
+          "vehicle": "Saski Baskonia SAD / AVTIBASK group",
+          "sources": [
+            "https://www.gasteizhoy.com/los-vinculos-historicos-entre-baskonia-y-deportivo-alaves/",
+            "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/",
+            "https://www.sportcal.com/newsletters/ondare-how-alaves-are-crafting-a-legacy-while-competing-in-a-crowded-market"
+          ],
+          "confidence": "B",
+          "note": "Saski Baskonia entered the shareholding in April 2011 (Gasteiz Hoy, Jan 2020) when the club faced insolvency with EUR 21.4m of debt (Sportcal, May 2025, which calls Grupo Baskonia-Alaves the owner). Already majority holder by July 2013, when the Baskonia-led AVTIBASK group bought the Ortiz de Zarate family's 29%. No current percentage found in opened sources; Sportcal (May 2025) is the latest confirmation of control. Owner type 'corporate' chosen because the group also owns the Baskonia basketball club (not a US sports group)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2011-04",
+          "buyer": "Saski Baskonia",
+          "seller": null,
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "entry into shareholding during insolvency (terms not stated)",
+          "sources": [
+            "https://www.gasteizhoy.com/los-vinculos-historicos-entre-baskonia-y-deportivo-alaves/",
+            "https://www.sportcal.com/newsletters/ondare-how-alaves-are-crafting-a-legacy-while-competing-in-a-crowded-market"
+          ],
+          "confidence": "B",
+          "note": "Stake and price not stated in opened sources."
+        },
+        {
+          "date": "2013-07",
+          "buyer": "AVTIBASK shareholder group (led by Baskonia / Josean Querejeta)",
+          "seller": "Ortiz de Zarate family",
+          "stake_pct": 29,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.gasteizhoy.com/querejeta-se-hace-con-las-acciones-de-la-familia-ortiz-de-zarate/"
+          ],
+          "confidence": "C",
+          "note": "Price not disclosed. Single local source (Gasteiz Hoy, 29 Jul 2013)."
+        }
+      ]
+    },
+    {
+      "id": "celta",
+      "name": "RC Celta de Vigo",
+      "city": "Vigo",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Abanca Balaidos",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Horacio Gomez",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": null,
+          "start": null,
+          "end": "2006-05",
+          "vehicle": null,
+          "sources": [
+            "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+          ],
+          "confidence": "C",
+          "note": "Then-president; sold 39.84% to Carlos Mourino in May 2006 (VigoE, Sep 2016). Whether he held control, his full stake and his start date are not stated."
+        },
+        {
+          "owner_name": "Carlos Mourino / Mourino family",
+          "owner_type": "family",
+          "hq_country": "ESP",
+          "ubo_country": "MEX",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2006-05",
+          "end": null,
+          "vehicle": "Grupo Corporativo GES",
+          "sources": [
+            "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club",
+            "https://www.nacion.com/puro-deporte/como-es-el-celta-de-vigo-el-club-de-la-liga/MOEC6E4LGZELVDKHVZXWE5DR24/story/"
+          ],
+          "confidence": "B",
+          "note": "Stake reported at 52.26% via Grupo Corporativo GES (VigoE, 13 Sep 2016) and at 75% held by the family's GES group (La Nacion, Costa Rica, 21 Oct 2026). pct left null because the two differ and neither is official; the later figure may reflect later share purchases. Marian Mourino (daughter) is president. ubo_country MEX is inferred from Carlos Mourino's background and is NOT stated in the opened sources; verify (he may hold Spanish nationality)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2006-05",
+          "buyer": "Carlos Mourino",
+          "seller": "Horacio Gomez",
+          "stake_pct": 39.84,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+          ],
+          "confidence": "C",
+          "note": "Price not stated."
+        },
+        {
+          "date": "2014",
+          "buyer": "Carlos Mourino (Grupo Corporativo GES)",
+          "seller": "Abanca",
+          "stake_pct": null,
+          "price_eur": 5500000,
+          "price_original": {
+            "amount": 5500000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://vigoe.es/deportes/celta/mourino-puede-multiplicar-con-la-venta-del-celta-los-20-millones-que-ha-invertido-en-el-club"
+          ],
+          "confidence": "C",
+          "note": "VigoE (2016) lists EUR 5.5m paid to Abanca for its shares in 2014; stake size not stated. Single source."
+        }
+      ]
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "city": "Valencia",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Ciutat de Valencia",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Fundacion Levante UD",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 35,
+          "control": true,
+          "start": null,
+          "end": "2025-10",
+          "vehicle": null,
+          "sources": [
+            "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+          ],
+          "confidence": "C",
+          "note": "Officialpress (14 Oct 2025): the Fundacion held 35% and would lose its majority in decision-making as its stake fell to 15% under the restructuring plan. Start of its control not stated. Owner type 'other' (club foundation), same as Fundacion Elche in laliga.json."
+        },
+        {
+          "owner_name": "Fundacion Levante UD",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 15,
+          "control": false,
+          "start": "2025-10",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+          ],
+          "confidence": "C",
+          "note": "Planned post-restructuring stake; completion not confirmed by an official source."
+        },
+        {
+          "owner_name": "Jose Danvila",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 70,
+          "control": true,
+          "start": "2025-10",
+          "end": null,
+          "vehicle": "BIZAS (Bizas Sports)",
+          "sources": [
+            "https://officialpress.es/jose-danvila-se-convierte-en-el-nuevo-maximo-accionista-del-levante-ud/",
+            "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/",
+            "https://www.que.es/2026/07/25/danvila-compra-deuda-levante/"
+          ],
+          "confidence": "C",
+          "note": "Officialpress (22 Oct 2025) says he holds 70% after capitalising EUR 13.8m of loans; 14 Oct article says 'around 70%'. Que.es (25 Jul 2026) calls him the largest shareholder and says Bizas Sports was negotiating to buy about EUR 33m of privileged debt from main creditor EDR. Needs an official (club/BORME) confirmation of the post-capitalisation share register."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2025-10",
+          "buyer": "Jose Danvila (BIZAS)",
+          "seller": "Levante UD (new shares, debt-for-equity)",
+          "stake_pct": 70,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "capitalisation of shareholder loans under a court-backed restructuring plan",
+          "sources": [
+            "https://officialpress.es/jose-danvila-se-convierte-en-el-nuevo-maximo-accionista-del-levante-ud/",
+            "https://officialpress.es/la-fundacion-del-levante-decide-su-voto-ante-el-plan-de-reestructuracion/"
+          ],
+          "confidence": "C",
+          "note": "Amount capitalised reported as EUR 13.8m (22 Oct 2025), 'EUR 14m' (14 Oct 2025), while the plan lists EUR 15m from BIZAS to be capitalised; price fields left null because of the conflict. Plan approved by 96.27% of votes. Stake ~70% (approximate in one source)."
+        }
+      ]
+    },
+    {
+      "id": "deportivo",
+      "name": "RC Deportivo de La Coruna",
+      "city": "A Coruna",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Abanca Riazor",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Abanca (Juan Carlos Escotet)",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": "VEN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2020",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/deportivo-primera-deuda-cero-ampliacion-capital-fichajes/",
+            "https://eldiario.com/2026/05/26/juan-carlos-escotet-deportivo-la-coruna/",
+            "https://www.publico.es/economia/abanca-depor-venezolano-escotet-amaso-poder-galicia-comprando-precio-saldo.html"
+          ],
+          "confidence": "B",
+          "note": "Abanca became the largest shareholder in 2020 through a debt-to-equity conversion (eldiario.com, May 2026) and now holds over 99% (El Gol Digital: 'propietaria del 99%'; eldiario.com: 'supero el 99%'). pct null because only '99%'/'over 99%' is given. Escotet personally chairs the board (Publico, May 2026); start of his presidency conflicts: July 2024 (eldiario.com) vs October 2024 (El Gol Digital). Escotet described as Venezuelan (eldiario.com headline). Later capital moves: July 2020 EUR 35m capital increase; 2024 recapitalisation of almost EUR 70m (El Gol Digital) / ~EUR 70m debt waived plus EUR 35m capital increase (eldiario.com) - descriptions differ; EUR 30m preventive capital increase in early 2026 (5 Jan per El Gol Digital, Feb 2026 per eldiario.com). Owners before 2020 not sourced (no controlling shareholder known)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2020",
+          "buyer": "Abanca",
+          "seller": "RC Deportivo (new shares)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "conversion of Abanca debt into shares; July 2020 capital increase of EUR 35m",
+          "sources": [
+            "https://eldiario.com/2026/05/26/juan-carlos-escotet-deportivo-la-coruna/",
+            "https://www.elgoldigital.com/futbol/rc-deportivo-coruna/deportivo-primera-deuda-cero-ampliacion-capital-fichajes/"
+          ],
+          "confidence": "B",
+          "note": "Amount of debt converted not stated; EUR 35m July 2020 capital increase per El Gol Digital. Not treated as a price."
+        }
+      ]
+    },
+    {
+      "id": "racing-santander",
+      "name": "Real Racing Club de Santander",
+      "city": "Santander",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "El Sardinero",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Grupo Pitma (Alfredo Perez, Pedro Ortiz)",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2017",
+          "end": "2023-07",
+          "vehicle": null,
+          "sources": [
+            "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+            "https://iberianlawyer.com/?p=184999"
+          ],
+          "confidence": "C",
+          "note": "Forbes Espana (11 Jul 2023) says Pitma became majority shareholder 'six years' earlier; start year is derived from that, not stated exactly. Perez and Ortiz were president and vice-president from June 2018."
+        },
+        {
+          "owner_name": "Sebman Sports International (Sebastian Ceria and Manuel Higuera)",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ARG",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2023-07",
+          "end": null,
+          "vehicle": "Sebman Sports International",
+          "sources": [
+            "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+            "https://iberianlawyer.com/?p=184999"
+          ],
+          "confidence": "B",
+          "note": "Binding agreement announced 11 Jul 2023 to buy Pitma's entire stake, making Sebman majority shareholder; subject to CSD authorisation (Iberian Lawyer). Iberian Lawyer says Higuera agreed to buy 75% of the shares. Ceria described as Argentine businessman. ubo_country ARG assumes Ceria is the lead owner - split with Higuera not disclosed. No 2025-26 confirmation of the stake found in opened sources."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2023-07",
+          "buyer": "Sebman Sports International (Sebastian Ceria, Manuel Higuera)",
+          "seller": "Grupo Pitma",
+          "stake_pct": 75,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://forbes.es/ultima-hora/310149/pitma-vende-su-participacion-en-el-real-racing-club-a-la-entidad-cantabra-sebman-sports-international/",
+            "https://iberianlawyer.com/?p=184999"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed (Forbes Espana). Stake 75% per Iberian Lawyer only; Forbes says Pitma sold all its shares without giving a %. Advisers: Santander CIB, Cuatrecasas, Osborne Clarke."
+        }
+      ]
+    },
+    {
+      "id": "malaga",
+      "name": "Malaga CF",
+      "city": "Malaga",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "La Rosaleda",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Abdullah Bin Nasser Al-Thani",
+          "owner_type": "individual",
+          "hq_country": "QAT",
+          "ubo_country": "QAT",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2010-06",
+          "end": null,
+          "vehicle": "NAS Spain (holds 96.8% of the club)",
+          "sources": [
+            "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html",
+            "https://www.flashscore.es/noticias/futbol-laliga-administracion-judicial-del-malaga-cf-proxima-a-finalizar/U5XybV33/",
+            "https://www.economistjurist.es/actualidad-juridica/el-juzgado-de-instruccion-14-de-malaga-acuerda-que-el-malaga-club-de-futbol-sea-administrado-judicialmente/",
+            "https://www.elgoldigital.com/futbol/malaga-cf/nuevos-compradores-del-malaga-cf-llegan-con-fichaje-ilusionante/"
+          ],
+          "confidence": "B",
+          "note": "Bought the club in 2010 for EUR 36m (Vozpopuli, Oct 2025). NAS Spain holds 96.8% of the club; NAS Spain is 51% Al-Thani (shares under embargo) and 49% BlueBay (Flashscore, undated). Since Feb 2020 the club (and Nas Football SLU) is under court-ordered judicial administration by Jose Maria Munoz (Juzgado de Instruccion 14 de Malaga), and the Al-Thani family was removed from management; still in place as of Oct 2025 (Vozpopuli). Legal ownership retained but control is exercised by the court administrator - control=true reflects title only. Status in 2026 (end of administration, any sale) not confirmed."
+        },
+        {
+          "owner_name": "BlueBay (hotel group)",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": "49% of NAS Spain",
+          "sources": [
+            "https://www.flashscore.es/noticias/futbol-laliga-administracion-judicial-del-malaga-cf-proxima-a-finalizar/U5XybV33/",
+            "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html"
+          ],
+          "confidence": "C",
+          "note": "Indirect minority holder via 49% of NAS Spain (implied look-through about 47% of the club - not computed in pct). Flashscore reports BlueBay's Jamal Satli and Javier Garcia Recio set to become joint administrators of NAS Spain. HQ/UBO country not stated in opened sources."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2010-06",
+          "buyer": "Abdullah Bin Nasser Al-Thani",
+          "seller": null,
+          "stake_pct": null,
+          "price_eur": 36000000,
+          "price_original": {
+            "amount": 36000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.vozpopuli.com/espana/andalucia/el-caso-al-thani-en-el-malaga-cf-anos-de-espera-bloqueo-y-una-orden-de-busqueda-y-captura-internacional.html"
+          ],
+          "confidence": "C",
+          "note": "Single source (Vozpopuli, 17 Oct 2025); stake and seller not stated; whether debt included unknown. A June 2025 report (El Gol Digital) of a possible QSI purchase near EUR 100m was not confirmed as completed."
+        }
+      ]
+    },
+    {
+      "id": "elche",
+      "name": "Elche CF",
+      "city": "Elche",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio Manuel Martinez Valero",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Fundacion Elche CF",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 54,
+          "control": true,
+          "start": "2011-02",
+          "end": "2019-02",
+          "vehicle": null,
+          "sources": [
+            "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
+          ],
+          "confidence": "B",
+          "note": "Alicante Plaza (Apr 2022): the Fundacion held 54% (pledged to the IVF) when the Feb 2019 debt-for-shares capital increase gave control to Jose Sepulcre's Tenama Inversiones. Start 2011-02 carried over from laliga.json (EU Commission decision, not re-opened in this session)."
+        },
+        {
+          "owner_name": "Jose Sepulcre",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019-02",
+          "end": "2019-12",
+          "vehicle": "Tenama Inversiones",
+          "sources": [
+            "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre",
+            "https://alicanteplaza.es/los-numeros-de-la-venta-del-elche"
+          ],
+          "confidence": "B",
+          "note": "Former president; Tenama held more than 50% of the club in 2019 (Alicante Plaza, Nov 2023). After the sale Tenama keeps a pledge over the shares until the price is paid."
+        },
+        {
+          "owner_name": "Christian Bragarnik",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ARG",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019-12",
+          "end": null,
+          "vehicle": "Score Club 2019 SL",
+          "sources": [
+            "https://alicanteplaza.es/los-numeros-de-la-venta-del-elche",
+            "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre",
+            "https://alicanteplaza.es/bragarnik-comparte-la-propiedad-del-elche-con-el-politico-y-empresario-mexicano-jorge-hank",
+            "https://alicanteplaza.es/bragarnik-con-mas-acciones-que-nunca",
+            "https://alicanteplaza.es/bragarnik-roza-el-93-del-capital-social-del-elche-al-suscribir-integramente-la-ultima-ampliacion"
+          ],
+          "confidence": "B",
+          "note": "Argentine agent; sole administrator of Score Club 2019, which holds 'just over 97%' of Elche (Alicante Plaza, Apr 2022 and Nov 2023; May 2021 article said 99%, Dec 2020 'more than 98%', Jun 2020 'almost 93%'). pct null because only approximate figures exist. Score Club partners include Jorge Hank (MEX), Dario Benedetto, Gustavo Bou and lawyer Ricardo Pini (May 2021); their stakes are not disclosed. Shares pledged to Tenama until the price is paid. Latest opened source Nov 2023: 2024-26 continuity not confirmed in this session."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2019-02",
+          "buyer": "Tenama Inversiones (Jose Sepulcre)",
+          "seller": "Elche CF (new shares)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "debt-for-shares capital increase giving majority control",
+          "sources": [
+            "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
+          ],
+          "confidence": "B",
+          "note": "Amount not stated. Opposed by the IVF; its legal challenges were dismissed by the Supreme Court on 4 Apr 2022."
+        },
+        {
+          "date": "2019-12",
+          "buyer": "Score Club 2019 (Christian Bragarnik)",
+          "seller": "Tenama Inversiones (Jose Sepulcre)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share sale with deferred payment over eight years, shares pledged to the seller until paid; plus variable amounts tied to objectives",
+          "sources": [
+            "https://alicanteplaza.es/los-numeros-de-la-venta-del-elche",
+            "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre",
+            "https://alicanteplaza.es/bragarnik-comparte-la-propiedad-del-elche-con-el-politico-y-empresario-mexicano-jorge-hank"
+          ],
+          "confidence": "B",
+          "note": "Signed 3 Dec 2019. Price conflict within the same outlet: fixed EUR 20m over eight years (May 2021, Apr 2022; total 'above EUR 30m' with variables) vs a minimum fixed EUR 32m over eight years plus EUR 8m triggered by the 2020 promotion, total EUR 40m (Nov 2023, which says early reports cited EUR 16-18m plus variables). Price fields left null. Stake transferred: Tenama's >50% block (exact % not stated)."
+        }
+      ]
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre AC",
+      "city": "Le Havre",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "paris-fc",
+      "name": "Paris FC",
+      "city": "Paris",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "angers",
+      "name": "Angers SCO",
+      "city": "Angers",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "auxerre",
+      "name": "AJ Auxerre",
+      "city": "Auxerre",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "new-york-red-bulls",
+      "name": "New York Red Bulls",
+      "city": "Harrison",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "philadelphia-union",
+      "name": "Philadelphia Union",
+      "city": "Chester",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "portland-timbers",
+      "name": "Portland Timbers",
+      "city": "Portland",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "real-salt-lake",
+      "name": "Real Salt Lake",
+      "city": "Sandy",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "san-diego-fc",
+      "name": "San Diego FC",
+      "city": "San Diego",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "seattle-sounders",
+      "name": "Seattle Sounders FC",
+      "city": "Seattle",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "st-louis-city",
+      "name": "St. Louis City SC",
+      "city": "St. Louis",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "toronto-fc",
+      "name": "Toronto FC",
+      "city": "Toronto",
+      "country": "CAN",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "TOOL LIMIT: WebFetch hit its usage cap at 11:39 CET on 2026-12-02 (resets 15:10 CET); WebSearch returns links only, with no page text, so nothing more could be opened. About 16 web searches were used out of the ~95 budget. NOT RESEARCHED (records empty, nothing sourced): Ligue 1 le-havre, paris-fc, angers, auxerre; MLS new-york-red-bulls, philadelphia-union, portland-timbers, real-salt-lake, san-diego-fc, seattle-sounders, st-louis-city, toronto-fc. The leads in ligue1.json and mls.json open_questions still stand, unverified.",
+    "Stadiums: no stadium field was sourced for any club in this file (Mendizorrotza, Balaidos, Ciutat de Valencia, Riazor, El Sardinero, La Rosaleda, Martinez Valero). Leads not opened: stadiumdb.com pages; Racing's El Sardinero expansion proposal refused by Santander city council (stadiumdb news Oct 2025), which points to municipal ownership - verify.",
+    "Alaves: current % held by Grupo Baskonia-Alaves / Querejeta; Piterman's ownership period (lead: 2004-07) and the date the Ortiz de Zarate family took control.",
+    "Celta: current GES stake (52.26% in 2016 vs 75% in Oct 2026 foreign press); Carlos Mourino's nationality for ubo_country; Horacio Gomez's stake and whether he controlled the club 2000-06.",
+    "Deportivo: exact Abanca % and registry date of the 2020 conversion; whether Abanca's stake is held by the bank or an Escotet vehicle; owners 2000-2020 (no controlling holder known).",
+    "Racing: owners 2000-2017 (leads: Piterman, Pernia, Ali Syed / Harry Ghosh) and from whom Pitma bought; CSD approval/closing date for Sebman (2023); Ceria vs Higuera split.",
+    "Malaga: whether the judicial administration ended in 2025-26 and whether NAS Spain/BlueBay or a buyer (QSI reported near EUR 100m, Jun 2025) took control; seller in 2010 (lead: Fernando Sanz) and the 2000-10 owners.",
+    "Levante: registry confirmation of the Danvila capitalisation (BORME); start of the Fundacion's control; whether the EDR debt purchase (Jul 2026) closed.",
+    "Elche: confirm Bragarnik / Score Club still controlling in 2024-26 and whether the Tenama pledge was released; reconcile the 2019 price (EUR 20m fixed vs EUR 32m min fixed + EUR 8m)."
+  ]
+}

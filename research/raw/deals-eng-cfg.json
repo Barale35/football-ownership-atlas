@@ -1,0 +1,659 @@
+{
+ "scope": "Premier League 2026-27 (12 clubs) and City Football Group network: changes of control since 2000 - PARTIAL PASS",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "manutd",
+   "name": "Manchester United",
+   "city": "Manchester",
+   "country": "ENG",
+   "ownership_model": "listed",
+   "ownership": [
+    {
+     "owner_name": "Glazer family (Red Football)",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2005-06",
+     "end": null,
+     "vehicle": "Red Football Ltd; since 2012 Class B shares of Manchester United plc (NYSE: MANU)",
+     "sources": [
+      "https://www.skysports.com/football/story-telling/11661/12987531/the-glazers-at-manchester-united-the-story-of-their-turbulent-tenure-so-far",
+      "https://www.rte.ie/sport/soccer/2005/0628/193942-glazer",
+      "https://sports.yahoo.com/sir-jim-ratcliffe-finally-completes-212257153.html"
+     ],
+     "confidence": "B",
+     "note": "Almost 57% by 12 May 2005 after buying the Magnier/McManus block; 98% by 27 June 2005 and the plc delisted from the London Stock Exchange; full control June 2005 (Sky). Still the largest shareholders after the 2024 Ratcliffe deal (Yahoo/Telegraph); current Glazer percentage not sourced in this pass (data/stakes.json has 51.75%, not re-verified)."
+    },
+    {
+     "owner_name": "Sir Jim Ratcliffe (Trawlers Ltd / INEOS)",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 27.7,
+     "control": false,
+     "start": "2024-02",
+     "end": null,
+     "vehicle": "Trawlers Limited",
+     "sources": [
+      "https://www.manutd.com/en/news/detail/Man-Utd-and-Trawlers-Ltd-announce-successful-completion-of-Sir-Jim-Ratcliffe-minority-investment",
+      "https://sports.yahoo.com/sir-jim-ratcliffe-finally-completes-212257153.html"
+     ],
+     "confidence": "A",
+     "note": "Bought 25% of Class A and 25% of Class B shares, c.27.7% of each class after a $200m primary issuance; a further $100m was due by 31 Dec 2024 (club statement). Yahoo/Telegraph says the $300m takes him to 29%; post-December-2024 percentage not verified. Holds management of football operations; not a controlling shareholder."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2005-05",
+     "buyer": "Malcolm Glazer (Red Football)",
+     "seller": "Manchester United plc shareholders incl. J.P. McManus and John Magnier (Cubic Expression)",
+     "stake_pct": 98,
+     "price_eur": null,
+     "price_original": {
+      "amount": 790000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Leveraged buyout of the listed plc; acquisition debt of £525m pushed onto the club; compulsory purchase of remaining shares; LSE delisting June 2005",
+     "sources": [
+      "https://www.skysports.com/football/story-telling/11661/12987531/the-glazers-at-manchester-united-the-story-of-their-turbulent-tenure-so-far",
+      "https://www.rte.ie/sport/soccer/2005/0628/193942-glazer"
+     ],
+     "confidence": "B",
+     "note": "Sky: takeover price £790m, LBO loaded United with £525m debt; ~57% after McManus/Magnier block (12 May 2005), 98% at 27 June 2005 offer deadline (RTÉ). Whether £790m is equity value only is not stated explicitly."
+    },
+    {
+     "date": "2024-02",
+     "buyer": "Sir Jim Ratcliffe (Trawlers Ltd)",
+     "seller": "Glazer family and Class A shareholders (tender offer)",
+     "stake_pct": 27.7,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1300000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Purchase of 25% of Class A and Class B shares at $33/share plus $200m primary issuance (27.7%); further $100m by end-2024",
+     "sources": [
+      "https://www.manutd.com/en/news/detail/Man-Utd-and-Trawlers-Ltd-announce-successful-completion-of-Sir-Jim-Ratcliffe-minority-investment",
+      "https://sports.yahoo.com/sir-jim-ratcliffe-finally-completes-212257153.html"
+     ],
+     "confidence": "B",
+     "note": "£1.3bn and $33/share per Yahoo/Telegraph; club statement gives stakes and the $300m investment but no total price. Minority stake: not a change of control. Sky reports 'more than £1.25bn'."
+    }
+   ]
+  },
+  {
+   "id": "liverpool",
+   "name": "Liverpool",
+   "city": "Liverpool",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "David Moores",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": "2007-02",
+     "vehicle": null,
+     "sources": [
+      "https://bootroom.liverpoolfc.com/history/timeline/1996-present/hicks-and-gillett-arrive-at-anfield"
+     ],
+     "confidence": "B",
+     "note": "Moores family held a stake for half a century; David Moores sold to Hicks and Gillett (LFC official history). Percentage not sourced; 'controlling' status before 2007 assumed from his role as seller of control - verify."
+    },
+    {
+     "owner_name": "Tom Hicks and George Gillett",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2007-02",
+     "end": "2010-10",
+     "vehicle": "Kop Football (Holdings) Ltd",
+     "sources": [
+      "https://bootroom.liverpoolfc.com/history/timeline/1996-present/hicks-and-gillett-arrive-at-anfield",
+      "https://nzherald.co.nz/sport/football/english-premier-league/soccer-american-duos-anfield-of-dreams/XJ6VYWHLIXHMGYRKO4JZX3OMW4",
+      "https://www.skysports.com/football/news/11669/6446330/nesv-complete-reds-takeover"
+     ],
+     "confidence": "B",
+     "note": "Deal announced/agreed 5-6 Feb 2007 (LFC Bootroom); FourFourTwo marks completion around 27 March 2007 (date inferred from publication date). Club sold over their objection in Oct 2010. Vehicle name not verified in this pass."
+    },
+    {
+     "owner_name": "Fenway Sports Group (formerly New England Sports Ventures)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2010-10",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.skysports.com/football/news/11669/6446330/nesv-complete-reds-takeover"
+     ],
+     "confidence": "B",
+     "note": "Completed 15 Oct 2010. Later minority investors (RedBird 2021, Dynasty Equity 2023) not researched in this pass."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2007-02",
+     "buyer": "Tom Hicks and George Gillett",
+     "seller": "David Moores and other shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 174000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Offer of £5,000 per share; buyers committed £218.9m including £44.8m towards the club's £80m debt, rest of debt refinanced",
+     "sources": [
+      "https://nzherald.co.nz/sport/football/english-premier-league/soccer-american-duos-anfield-of-dreams/XJ6VYWHLIXHMGYRKO4JZX3OMW4",
+      "https://bootroom.liverpoolfc.com/history/timeline/1996-present/hicks-and-gillett-arrive-at-anfield"
+     ],
+     "confidence": "C",
+     "note": "NZ Herald: '£174 million for a 62.2% stake' plus formal £5,000/share offer to remaining holders; other reporting usually treats £174m as value of the whole club - stake/price relationship unclear, so stake_pct left null. Completion month uncertain (Feb vs Mar 2007)."
+    },
+    {
+     "date": "2010-10",
+     "buyer": "New England Sports Ventures (John W. Henry)",
+     "seller": "Tom Hicks and George Gillett (sale forced by board/RBS)",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 300000000,
+      "currency": "GBP"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Sale by board chaired by Martin Broughton over owners' objection; proceeds repaid £237m RBS debt",
+     "sources": [
+      "https://www.skysports.com/football/news/11669/6446330/nesv-complete-reds-takeover"
+     ],
+     "confidence": "B",
+     "note": "Club statement: transaction values Liverpool at £300m; RBS paid the £237m it was owed. includes_debt=true because the £300m was used to clear acquisition debt (value, not cash to sellers). Stake 100% assumed from 'purchase of Liverpool Football Club' - percentage not stated."
+    }
+   ]
+  },
+  {
+   "id": "newcastle",
+   "name": "Newcastle United",
+   "city": "Newcastle",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Sir John Hall family / Freddy Shepherd (Newcastle United plc)",
+     "owner_type": "family",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": "2007-05",
+     "vehicle": null,
+     "sources": [
+      "https://www.rte.ie/sport/soccer/2007/0523/218181-newcastle/"
+     ],
+     "confidence": "C",
+     "note": "RTÉ: club 'had been controlled by Sir John Hall and his family'; Hall family held c.41.6%. Shepherd holding not sourced; listed plc before 2007."
+    },
+    {
+     "owner_name": "Mike Ashley (St James Holdings)",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2007-05",
+     "end": "2021-10",
+     "vehicle": "St James Holdings Ltd",
+     "sources": [
+      "https://www.rte.ie/sport/soccer/2007/0523/218181-newcastle/",
+      "https://www.newcastleunited.com/en/news/pif-pcp-capital-partners-and-rb-sports-media-acquire-newcastle-united-football-club"
+     ],
+     "confidence": "B",
+     "note": "Seller in 2021 was St. James Holdings Limited (club statement)."
+    },
+    {
+     "owner_name": "Public Investment Fund (PIF)",
+     "owner_type": "state_linked",
+     "hq_country": "SAU",
+     "ubo_country": "SAU",
+     "state_link": "Saudi Arabia sovereign wealth fund",
+     "pct": 85,
+     "control": true,
+     "start": "2021-10",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.newcastleunited.com/en/news/pif-pcp-capital-partners-and-rb-sports-media-acquire-newcastle-united-football-club",
+      "https://www.cityam.com/?p=2082918",
+      "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure"
+     ],
+     "confidence": "A",
+     "note": "80% at 2021 completion (City AM), c.85% after buying part of PCP's stake (July 2024 club statement)."
+    },
+    {
+     "owner_name": "RB Sports & Media (Reuben family)",
+     "owner_type": "family",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 15,
+     "control": false,
+     "start": "2021-10",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.cityam.com/?p=2082918",
+      "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure"
+     ],
+     "confidence": "A",
+     "note": "10% in 2021 (City AM), 15% after July 2024 (club). City AM names Jamie Reuben as UBO of the vehicle."
+    },
+    {
+     "owner_name": "PCP Capital Partners (Amanda Staveley / Mehrdad Ghodoussi; Cantervale Ltd)",
+     "owner_type": "private_equity",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": "2021-10",
+     "end": "2024-07",
+     "vehicle": null,
+     "sources": [
+      "https://www.cityam.com/?p=2082918",
+      "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure"
+     ],
+     "confidence": "B",
+     "note": "Stake acquired by PIF and RB Sports & Media, changes expected to complete during July 2024."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2007-05",
+     "buyer": "Mike Ashley",
+     "seller": "Sir John Hall family, Freddy Shepherd and plc shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 133100000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Takeover bid for listed Newcastle United plc; c.41.6% Hall family block bought first for >£55m",
+     "sources": [
+      "https://www.rte.ie/sport/soccer/2007/0523/218181-newcastle/"
+     ],
+     "confidence": "C",
+     "note": "RTÉ: bid worth £133.1m; club servicing c.£80m debt (not included). Commonly cited as £134m elsewhere - not verified. Final stake/date of 100% not verified."
+    },
+    {
+     "date": "2021-10",
+     "buyer": "PIF (80%), PCP Capital Partners (10%), RB Sports & Media (10%)",
+     "seller": "St. James Holdings Ltd (Mike Ashley)",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 305000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Consortium purchase of 100% of Newcastle United Ltd and Newcastle United Football Club Ltd",
+     "sources": [
+      "https://www.newcastleunited.com/en/news/pif-pcp-capital-partners-and-rb-sports-media-acquire-newcastle-united-football-club",
+      "https://www.cityam.com/?p=2082918"
+     ],
+     "confidence": "B",
+     "note": "Club statement (7 Oct 2021) gives 100% and no price; £305m per City AM; other outlets report ~£300m."
+    },
+    {
+     "date": "2024-07",
+     "buyer": "PIF and RB Sports & Media",
+     "seller": "PCP Capital Partners (Staveley/Ghodoussi)",
+     "stake_pct": 10,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority buyout; PIF to c.85%, RB Sports & Media to 15%",
+     "sources": [
+      "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed. Not a change of control. City AM headline (not verified) says PIF later hired JPMorgan to sell 25% of the club - open."
+    }
+   ]
+  },
+  {
+   "id": "tottenham",
+   "name": "Tottenham Hotspur",
+   "city": "London",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Sir Alan Sugar",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 26.9,
+     "control": true,
+     "start": null,
+     "end": "2001",
+     "vehicle": null,
+     "sources": [
+      "https://sportbusiness.com/news/sugars-reign-over-as-enic-takes-control-of-tottenham"
+     ],
+     "confidence": "B",
+     "note": "Held 26.9% of listed Tottenham Hotspur plc when sold to ENIC; effective control as chairman/largest holder rather than majority."
+    },
+    {
+     "owner_name": "ENIC (Lewis family trust 75%, Daniel Levy family trust 25%)",
+     "owner_type": "family",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 89.06,
+     "control": true,
+     "start": "2001",
+     "end": null,
+     "vehicle": "ENIC Sports, Inc. / ENIC International Ltd",
+     "sources": [
+      "https://sportbusiness.com/news/sugars-reign-over-as-enic-takes-control-of-tottenham",
+      "https://www.livescore.com/en/news/football/premier-league/tottenham-lewis-family-increase-stake-in-club-as-levy-slowly-being-squeezed-out-football365/",
+      "https://www.lbc.co.uk/article/daniel-levy-sold-stake-tottenham-without-owners-knowledge-5HjdbCb_2/"
+     ],
+     "confidence": "B",
+     "note": "ENIC stake 89.06% (from 88.30%) after Sept 2026 share allotment per club IR page quoted by LiveScore/Football365; Lewis family discretionary trust 75% of ENIC, Levy 25% (29.8% Oct 2025, 27.38% June 2026). Levy left as chairman Sept 2025. LBC (6 June 2026): Eight Sports Capital claims to have bought the Levy trust's 24.99% of ENIC; ENIC said it was unaware of any sale - unresolved. ENIC domicile and UBO country left empty: not sourced in this pass."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2001",
+     "buyer": "ENIC",
+     "seller": "Sir Alan Sugar",
+     "stake_pct": 26.9,
+     "price_eur": null,
+     "price_original": {
+      "amount": 22000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Purchase of Sugar's 26.9% block in listed Tottenham Hotspur plc",
+     "sources": [
+      "https://sportbusiness.com/news/sugars-reign-over-as-enic-takes-control-of-tottenham"
+     ],
+     "confidence": "B",
+     "note": "SportBusiness: 'around £22 million ($31.84m)' - an approximate figure. Month not given on the page (deal completed early 2001 per dataset; not verified). Later increases (2007 and the 2012 buyout of minorities) not researched."
+    },
+    {
+     "date": "2026-09",
+     "buyer": "ENIC",
+     "seller": "Tottenham Hotspur (new shares)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 120000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Share allotment for working capital; ENIC stake 88.30% -> 89.06%",
+     "sources": [
+      "https://www.livescore.com/en/news/football/premier-league/tottenham-lewis-family-increase-stake-in-club-as-levy-slowly-being-squeezed-out-football365/"
+     ],
+     "confidence": "C",
+     "note": "Capital injection, not a change of control; £120m latest injection, £320m over 12 months per Football365 via LiveScore. Recorded because it changes the minority/Levy look-through."
+    }
+   ]
+  },
+  {
+   "id": "mancity",
+   "name": "Manchester City",
+   "city": "Manchester",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Thaksin Shinawatra (UK Sports Investments Ltd)",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "THA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2007-07",
+     "end": "2008-09",
+     "vehicle": "UK Sports Investments Ltd",
+     "sources": [
+      "https://thehimalayantimes.com/sports/thaksin-takes-control-of-manchester-city",
+      "https://itv.com/news/2017-06-19/remembering-the-thaksin-shinawatra-era-at-man-city-ten-years-on",
+      "https://www.skysports.com/football/news/4188033/city-takeover-completed"
+     ],
+     "confidence": "B",
+     "note": "Gained effective control early July 2007 (Himalayan Times/AFP, 6-7 July 2007)."
+    },
+    {
+     "owner_name": "Abu Dhabi United Group (Sheikh Mansour bin Zayed Al Nahyan), via City Football Group",
+     "owner_type": "state_linked",
+     "hq_country": "ARE",
+     "ubo_country": "ARE",
+     "state_link": "Sheikh Mansour, UAE Vice-President and member of the Abu Dhabi ruling family",
+     "pct": 81.84,
+     "control": true,
+     "start": "2008-09",
+     "end": null,
+     "vehicle": "City Football Group Ltd (since 2013)",
+     "sources": [
+      "https://www.skysports.com/football/news/4188033/city-takeover-completed",
+      "https://www.cityam.com/?p=2082791",
+      "https://www.silverlake.com/city-football-group-announces-us500-million-strategic-investment-by-silver-lake/"
+     ],
+     "confidence": "B",
+     "note": "Completed 24 Sept 2008. ADUG c.87% of CFG after CMC 2015 (implied), c.77% after Silver Lake 2019 (Silver Lake release), 81.84% currently per City AM (after Newton vehicle bought half of CMC's Nov 2022 block). Man City itself is 100% owned by CFG (dataset)."
+    },
+    {
+     "owner_name": "Silver Lake (in City Football Group)",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 18.16,
+     "control": false,
+     "start": "2019-11",
+     "end": null,
+     "vehicle": "City Football Group Ltd",
+     "sources": [
+      "https://www.silverlake.com/city-football-group-announces-us500-million-strategic-investment-by-silver-lake/",
+      "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/",
+      "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/",
+      "https://www.cityam.com/?p=2082791"
+     ],
+     "confidence": "B",
+     "note": "Look-through holding in Man City via CFG: just over 10% (2019), 14.5% (Sept 2022), more than 18% (Nov 2022), 18.16% per City AM."
+    },
+    {
+     "owner_name": "China Media Capital / CITIC Capital (in City Football Group)",
+     "owner_type": "private_equity",
+     "hq_country": "CHN",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2015-12",
+     "end": "2022-11",
+     "vehicle": "City Football Group Ltd",
+     "sources": [
+      "https://www.newyorkcityfc.com/news/city-football-group-signals-china-growth-cmc-holdings-led-consortium-acquires-13",
+      "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/",
+      "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/",
+      "https://www.cityam.com/?p=2082791"
+     ],
+     "confidence": "B",
+     "note": "Just over 13% in 2015; 8.2% after Sept 2022; c.1% after Nov 2022 (Inside World Football); City AM says CMC no longer holds shares - date of full exit not sourced, end date set to last sourced sale."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2007-07",
+     "buyer": "Thaksin Shinawatra (UK Sports Investments Ltd)",
+     "seller": "Manchester City plc shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 81000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Takeover offer for listed Manchester City plc, recommended by the board June 2007",
+     "sources": [
+      "https://itv.com/news/2017-06-19/remembering-the-thaksin-shinawatra-era-at-man-city-ten-years-on",
+      "https://thehimalayantimes.com/sports/thaksin-takes-control-of-manchester-city"
+     ],
+     "confidence": "C",
+     "note": "ITV: 'a £81 million takeover'; whether this is equity only and the final stake are not stated. Commonly cited £81.6m not verified."
+    },
+    {
+     "date": "2008-09",
+     "buyer": "Abu Dhabi United Group (Sheikh Mansour)",
+     "seller": "Thaksin Shinawatra",
+     "stake_pct": 90,
+     "price_eur": null,
+     "price_original": {
+      "amount": 200000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Purchase of 90%; remaining 10% bought a year later",
+     "sources": [
+      "https://www.skysports.com/football/news/4188033/city-takeover-completed",
+      "https://www.irishtimes.com/sport/soccer/man-city-takeover-now-complete-1.1223755",
+      "https://www.cityam.com/?p=2082791"
+     ],
+     "confidence": "C",
+     "note": "City AM (citing The Telegraph): sale value 'reported to be more than £200m' - a 'more than' figure, not exact; 90% then 10% a year later per City AM. Completion 24 Sept 2008 (Sky, Irish Times); neither gives a price."
+    },
+    {
+     "date": "2015-12",
+     "buyer": "China Media Capital-led consortium with CITIC Capital",
+     "seller": "City Football Group (new shares)",
+     "stake_pct": 13,
+     "price_eur": null,
+     "price_original": {
+      "amount": 400000000,
+      "currency": "USD"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Primary issue of new CFG shares; group valued at US$3bn",
+     "sources": [
+      "https://www.newyorkcityfc.com/news/city-football-group-signals-china-growth-cmc-holdings-led-consortium-acquires-13"
+     ],
+     "confidence": "A",
+     "note": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. Stake 'just over 13%'. Sportcal (2022) gives the 2015 price as $485m - disagreement; official release figure ($400m) kept."
+    },
+    {
+     "date": "2019-11",
+     "buyer": "Silver Lake",
+     "seller": "City Football Group (new shares)",
+     "stake_pct": 10,
+     "price_eur": 454000000,
+     "price_original": {
+      "amount": 500000000,
+      "currency": "USD"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Primary equity investment, US$4.8bn post-money valuation; ADUG c.87% -> c.77%",
+     "sources": [
+      "https://www.silverlake.com/city-football-group-announces-us500-million-strategic-investment-by-silver-lake/",
+      "https://www.irishtimes.com/sport/soccer/english-soccer/man-city-owner-sells-10-share-to-us-private-equity-firm-for-454m-1.4096659"
+     ],
+     "confidence": "A",
+     "note": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. 'Just over 10%'. Irish Times gives €454m and valuation $4.8bn (€4.35bn) but says almost all shares came from Sheikh Mansour; Silver Lake release (A) says primary, no existing shareholder sold - release kept."
+    },
+    {
+     "date": "2022-09",
+     "buyer": "Silver Lake",
+     "seller": "China Media Capital",
+     "stake_pct": 4.1,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Secondary purchase; Silver Lake to 14.5%, CMC to 8.2%",
+     "sources": [
+      "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/"
+     ],
+     "confidence": "B",
+     "note": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. Price not disclosed."
+    },
+    {
+     "date": "2022-11",
+     "buyer": "Silver Lake (c.3.6%) and Sheikh Mansour's Newton vehicle (c.3.6%)",
+     "seller": "China Media Capital",
+     "stake_pct": 7.24,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Secondary purchase split equally; Silver Lake to more than 18%, CMC to c.1%",
+     "sources": [
+      "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/"
+     ],
+     "confidence": "B",
+     "note": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. 'No value has been put on the acquisition'."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "PASS INCOMPLETE: page fetching (WebFetch) hit a usage limit (resets 15:10 Europe/Rome, 2 Dec 2026) after about 22 searches; curl has no egress. Only clubs with opened sources are included. Clubs below are NOT in this file and existing records for them should stay unchanged until researched.",
+  "NOT RESEARCHED - Premier League: everton (Moshiri 2016 49.9% then increases; Friedkin/Roundhouse Capital Holdings completion 19 Dec 2024 - candidate sources found but not opened: premierleague.com/news/4199784, proskauer.com release on Roundhouse Capital Holdings, cityam.com 'Who owns Everton? How much did Moshiri pay in 2016?'), fulham (Al-Fayed 1997 -> Khan 2013), hull (Allam 2010 -> Ilicali 2022), leeds (Ridsdale/Krasner/Bates/GFH/Cellino/Radrizzani/49ers 2023, Red Bull minority), forest (Doughty/Al-Hasawi 2012/Marinakis 2017), sunderland (Drumaville 2006/Short 2008-09/Donald 2018/Louis-Dreyfus 2021), palace (Jordan/CPFC 2010/Textor 2021/Woody Johnson 2025).",
+  "NOT RESEARCHED - CFG clubs: nycfc, melbourne, torque, girona, shenzhen, lommel, troyes, palermo, bahia, mumbai, yokohama (incl. 2026 Nissan buyback - stake yokohama-nissan-2026-06 remains to_verify - and Dec 2025 Mumbai City exit).",
+  "Man Utd: current Glazer economic stake and Ratcliffe stake after the extra $100m (Dec 2024) not verified; dataset values 51.75% / 27.7% unconfirmed.",
+  "Liverpool 2007: whether £174m was for 62.2% (NZ Herald) or 100% of the club; completion month Feb vs Mar 2007; holding vehicle name. FSG minority investors (RedBird 2021, Dynasty Equity 2023) not researched.",
+  "Man City 2007/2008: exact Thaksin price (£81m vs commonly cited £81.6m) and exact ADUG price (>£200m reported); whether ADUG paid off club debt.",
+  "CFG: CMC 2015 price $400m (CFG release) vs $485m (Sportcal 2022). Silver Lake 2019 primary (Silver Lake release) vs mostly secondary from Mansour (Irish Times). Date CMC fully exited not sourced.",
+  "Newcastle: City AM headline mentions PIF hiring JPMorgan to sell 25% of the club - status unknown. Ashley 2007 price £133.1m bid value (RTÉ) vs commonly cited £134m.",
+  "Tottenham: Eight Sports Capital claim (June 2026) to have bought Levy family trust's 24.99% of ENIC disputed by ENIC; Levy look-through later reported at 25% after dilution. ENIC domicile and 2007/2012 ENIC stake increases not verified."
+ ]
+}

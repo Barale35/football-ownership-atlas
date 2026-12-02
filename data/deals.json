@@ -3696,5 +3696,148 @@
    "en": "FOX/AP (May 2010): '$35 million each for Portland and Vancouver'.",
    "it": ""
   }
+ },
+ {
+  "id": "augsburg-2021-0",
+  "date": "2021",
+  "club": "augsburg",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Indirect: 45% of Hofmann Investoren GmbH",
+  "sources": [
+   "https://news.bloomberglaw.com/private-equity/blackstones-blitzer-taps-lazard-for-potential-fc-augsburg-sale",
+   "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Spring 2021 (Börsen-Zeitung). Seller, price and the stake at club level not disclosed in opened sources. Bloomberg calls it an unusual deal for German football (detail paywalled).",
+   "it": ""
+  }
+ },
+ {
+  "id": "hamburg-2021-10-0",
+  "date": "2021-10",
+  "club": "hamburg",
+  "buyer": [
+   "calejo-gmbh"
+  ],
+  "seller": [
+   "Kühne Holding AG"
+  ],
+  "stake_pct": 5.11,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Secondary share sale",
+  "sources": [
+   "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "About 230,000 of Kühne's just over 945,000 HSV Fußball AG shares; Kühne 20.44% before. Price not stated. Needed AGM approval.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hamburg-2025-06-1",
+  "date": "2025-06",
+  "club": "hamburg",
+  "buyer": [
+   "sparda-bank-hamburg-eg"
+  ],
+  "seller": [
+   "Kühne Holding AG"
+  ],
+  "stake_pct": 7.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Secondary share sale (about 7.5%)",
+  "sources": [
+   "https://www.hsv.de/en/sparda-bank-hamburg-becomes-hsv-shareholder"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hamburg-2026-09-2",
+  "date": "2026-09",
+  "club": "hamburg",
+  "buyer": [
+   "hanse-raute-gmbh"
+  ],
+  "seller": [
+   "Kühne Holding AG"
+  ],
+  "stake_pct": 4.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Secondary share sale",
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Agreed before Kühne's death (Aug 2026); reported 9 Sep 2026 by dpa-AFX citing Bild/Abendblatt. Price not disclosed. Kühne 13.5% to about 9%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stuttgart-2024-06-1",
+  "date": "2024-06",
+  "club": "stuttgart",
+  "buyer": [
+   "dr-ing-h-c-f-porsche-ag"
+  ],
+  "seller": [
+   "not specified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Second tranche, taking Porsche to 10.41% (Porsche) / 10.4% (club)",
+  "sources": [
+   "https://newsroom.porsche.com/en/2024/company/porsche-investor-vfb-stuttgart-35099.html",
+   "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Tranche given as 5.2% by the club, but 10.41-5.49=4.92; stake_pct left null because the sources conflict. Completion of the June 2024 tranche not separately confirmed. Price not disclosed.",
+   "it": ""
+  }
  }
 ]

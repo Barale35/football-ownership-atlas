@@ -2638,5 +2638,125 @@
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Owners put the club up for sale in Dec 2024 (Goldman Sachs advising). As of 23 Sep 2026 no sale completed (TSN/CP); a Las Vegas-relocation group (Grant Gustavson) came forward Apr 2026 (AP) and an Arthur Griffiths-led group made an offer Jul 2026 (Sportsnet via Daily Hive). Luczo is US-based - nationalities of individual owners not verified; hq/ubo CAN is an approximation. Club leases BC Place (lease ending end-2025 per AP); start year = 2009 MLS award (not verified by an opened source).",
    "it": ""
   }
+ },
+ {
+  "id": "hofmann-investoren-gmbh",
+  "name": "Hofmann Investoren GmbH",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Börsen-Zeitung: holds the majority (of the club's capital, per the article); sole managing director is former club president Klaus Hofmann. Exact % not stated. Investor pooling vehicle; owner_type 'corporate' pending a decision on investor pools. Voting control stays with the e.V. under 50+1 (assumed, not sourced).",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-blitzer-bolt-football-holdings",
+  "name": "David Blitzer (Bolt Football Holdings)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Börsen-Zeitung citing Kicker: Blitzer (Blackstone) entered in spring 2021 through Bolt Football Holdings and holds 45% of Hofmann Investoren GmbH, its largest shareholder; his indirect % of the club is therefore not computable. Bloomberg (Jun 2024): consortium led by Blitzer is the key investor and hired Lazard to explore a sale that could value the club at more than EUR 150m (early talks). Outcome of that process not found. owner_type could arguably be us_sports_group; left 'individual' because opened sources only describe him as a Blackstone executive.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kuhne-holding-ag",
+  "name": "Kühne Holding AG",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Klaus-Michael Kühne (died 23 Aug 2026, aged 89, per club). Sep 2026 press (dpa-AFX citing Bild/Abendblatt): Kühne Holding cut its stake from 13.5% to about 9% (pct 9.0 is approximate: 13.5-4.5) by selling 4.5% to Hanse & Raute GmbH. It remains the second-largest shareholder with a supervisory board seat. Oct 2021 the holding had 20.44% before selling 5.11% (t-online). 20.44-5.11-7.5 (Sparda 2025) does not give 13.5, so there were capital changes in between (possibly bond conversion), not verified. hq_country/ubo_country left null: not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sparda-bank-hamburg-eg",
+  "name": "Sparda-Bank Hamburg eG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Bought about 7.5% of HSV Fußball AG & Co. KGaA from Kühne Holding AG (club, 26 Jun 2025); third-largest shareholder at the time.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hanse-raute-gmbh",
+  "name": "Hanse & Raute GmbH",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Investor group whose managing director is HSV supervisory board member Hans-Walter Peters; bought 4.5% from Kühne Holding (Sep 2026, single dpa-AFX report citing Bild/Abendblatt). Backers not identified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hansemerkur",
+  "name": "HanseMerkur",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Named as a shareholder in Sep 2026 press, one of four outside holders of similar size after the e.V.; stake not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "calejo-gmbh",
+  "name": "Calejo GmbH",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Hamburg company; bought 5.11% (about 230,000 shares) from Kühne Holding in Oct 2021 (subject to AGM approval). Not named in the Sep 2026 list of main holders, so its current holding is unconfirmed; pct is as of 2021.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mercedes-benz-group-ag",
+  "name": "Mercedes-Benz Group AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Stake per club statement of 26 Jan 2024 (post-June-2024 structure). Entry date (reported 2017) and price not verified in an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dr-ing-h-c-f-porsche-ag",
+  "name": "Dr. Ing. h.c. F. Porsche AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Closing 26 Jan 2024: 5.49% first tranche; second tranche from June 2024. Porsche gives the total as 10.41%; the club says 10.4% but also gives the second tranche as 5.2% (5.49+5.2=10.69), which does not add up. Two supervisory board seats (Lutz Meschke, Albrecht Reimold). Approved by Bundeskartellamt and DFL. ubo_country left null (listed company).",
+   "it": ""
+  }
+ },
+ {
+  "id": "jako-ag",
+  "name": "Jako AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Stake per club statement of 26 Jan 2024. Entry date and price not verified.",
+   "it": ""
+  }
  }
 ]

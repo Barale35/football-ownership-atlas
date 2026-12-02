@@ -1,0 +1,782 @@
+{
+  "scope": "Bundesliga 2026-27 (part 2: remaining 12 clubs)",
+  "researched_on": "2026-12-02",
+  "clubs": [
+    {
+      "id": "augsburg",
+      "name": "FC Augsburg",
+      "city": "Augsburg",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "WWK Arena",
+        "capacity": 30660,
+        "opened": 2009,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "FC Augsburg 1907 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+          ],
+          "confidence": "C",
+          "note": "Professional football is in FC Augsburg 1907 GmbH & Co. KGaA (blog Oct 2025; law-firm overview); Börsen-Zeitung: opened to investors via a 2005 spin-off. In a KGaA, 50+1 is normally met via the e.V. owning the general partner, not verified for Augsburg. e.V. % of KGaA capital unknown."
+        },
+        {
+          "owner_name": "Hofmann Investoren GmbH",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball"
+          ],
+          "confidence": "B",
+          "note": "Börsen-Zeitung: holds the majority (of the club's capital, per the article); sole managing director is former club president Klaus Hofmann. Exact % not stated. Investor pooling vehicle; owner_type 'corporate' pending a decision on investor pools. Voting control stays with the e.V. under 50+1 (assumed, not sourced)."
+        },
+        {
+          "owner_name": "David Blitzer (Bolt Football Holdings)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2021",
+          "end": null,
+          "vehicle": "Bolt Football Holdings; 45% of Hofmann Investoren GmbH",
+          "sources": [
+            "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball",
+            "https://news.bloomberglaw.com/private-equity/blackstones-blitzer-taps-lazard-for-potential-fc-augsburg-sale"
+          ],
+          "confidence": "B",
+          "note": "Börsen-Zeitung citing Kicker: Blitzer (Blackstone) entered in spring 2021 through Bolt Football Holdings and holds 45% of Hofmann Investoren GmbH, its largest shareholder; his indirect % of the club is therefore not computable. Bloomberg (Jun 2024): consortium led by Blitzer is the key investor and hired Lazard to explore a sale that could value the club at more than EUR 150m (early talks). Outcome of that process not found. owner_type could arguably be us_sports_group; left 'individual' because opened sources only describe him as a Blackstone executive."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2021",
+          "buyer": "Bolt Football Holdings (David Blitzer)",
+          "seller": null,
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "Indirect: 45% of Hofmann Investoren GmbH",
+          "sources": [
+            "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball",
+            "https://news.bloomberglaw.com/private-equity/blackstones-blitzer-taps-lazard-for-potential-fc-augsburg-sale"
+          ],
+          "confidence": "B",
+          "note": "Spring 2021 (Börsen-Zeitung). Seller, price and the stake at club level not disclosed in opened sources. Bloomberg calls it an unusual deal for German football (detail paywalled)."
+        }
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburger SV",
+      "city": "Hamburg",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Volksparkstadion",
+        "capacity": 57000,
+        "opened": 1953,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Hamburger Sport-Verein e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 75.1,
+          "control": true,
+          "start": "2014",
+          "end": null,
+          "vehicle": "HSV Fußball Management AG (general partner, 100% owned by the e.V.) of HSV Fußball AG & Co. KGaA",
+          "sources": [
+            "https://www.hsv.de/fileadmin/user_upload/Bilder_HSV.de/Bundesliga/Saison_2025_26/Allgemeines/HSV_Jahresabschluss_2024-25.pdf",
+            "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html",
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html",
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "A",
+          "note": "Annual accounts 2024-25: e.V. holds 75.1% of voting rights and capital; the remaining shares are held mostly by strategic investors and small shareholders. Converted from HSV Fußball AG to HSV Fußball AG & Co. KGaA by AGM resolution of 17 Feb 2025, effective on commercial-register entry 1 Apr 2025; general partner HSV Fußball Management AG (no capital share) is wholly owned by the e.V. Oct 2021 the e.V. held 75.67% (t-online). Sep 2026 press: about 75%. Share capital EUR 4,660,452; a EUR 30m convertible bond (2023) must convert into shares by 29 Jun 2030, which may dilute holdings. Professional football spun off 2014."
+        },
+        {
+          "owner_name": "Kühne Holding AG",
+          "owner_type": "individual",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 9.0,
+          "control": false,
+          "start": "2014",
+          "end": null,
+          "vehicle": "Kühne Holding AG",
+          "sources": [
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html",
+            "https://www.hsv.de/en/news/hsv-mourns-the-passing-of-klaus-michael-kuehne",
+            "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+          ],
+          "confidence": "B",
+          "note": "Klaus-Michael Kühne (died 23 Aug 2026, aged 89, per club). Sep 2026 press (dpa-AFX citing Bild/Abendblatt): Kühne Holding cut its stake from 13.5% to about 9% (pct 9.0 is approximate: 13.5-4.5) by selling 4.5% to Hanse & Raute GmbH. It remains the second-largest shareholder with a supervisory board seat. Oct 2021 the holding had 20.44% before selling 5.11% (t-online). 20.44-5.11-7.5 (Sparda 2025) does not give 13.5, so there were capital changes in between (possibly bond conversion), not verified. hq_country/ubo_country left null: not stated in opened sources."
+        },
+        {
+          "owner_name": "Sparda-Bank Hamburg eG",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 7.5,
+          "control": false,
+          "start": "2025-06",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.hsv.de/en/sparda-bank-hamburg-becomes-hsv-shareholder",
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+          ],
+          "confidence": "A",
+          "note": "Bought about 7.5% of HSV Fußball AG & Co. KGaA from Kühne Holding AG (club, 26 Jun 2025); third-largest shareholder at the time."
+        },
+        {
+          "owner_name": "Hanse & Raute GmbH",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 4.5,
+          "control": false,
+          "start": "2026-09",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+          ],
+          "confidence": "C",
+          "note": "Investor group whose managing director is HSV supervisory board member Hans-Walter Peters; bought 4.5% from Kühne Holding (Sep 2026, single dpa-AFX report citing Bild/Abendblatt). Backers not identified."
+        },
+        {
+          "owner_name": "HanseMerkur",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+          ],
+          "confidence": "C",
+          "note": "Named as a shareholder in Sep 2026 press, one of four outside holders of similar size after the e.V.; stake not stated."
+        },
+        {
+          "owner_name": "Calejo GmbH",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 5.11,
+          "control": false,
+          "start": "2021-10",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+          ],
+          "confidence": "B",
+          "note": "Hamburg company; bought 5.11% (about 230,000 shares) from Kühne Holding in Oct 2021 (subject to AGM approval). Not named in the Sep 2026 list of main holders, so its current holding is unconfirmed; pct is as of 2021."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2021-10",
+          "buyer": "Calejo GmbH",
+          "seller": "Kühne Holding AG",
+          "stake_pct": 5.11,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "Secondary share sale",
+          "sources": [
+            "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+          ],
+          "confidence": "B",
+          "note": "About 230,000 of Kühne's just over 945,000 HSV Fußball AG shares; Kühne 20.44% before. Price not stated. Needed AGM approval."
+        },
+        {
+          "date": "2025-06",
+          "buyer": "Sparda-Bank Hamburg eG",
+          "seller": "Kühne Holding AG",
+          "stake_pct": 7.5,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "Secondary share sale (about 7.5%)",
+          "sources": [
+            "https://www.hsv.de/en/sparda-bank-hamburg-becomes-hsv-shareholder"
+          ],
+          "confidence": "A",
+          "note": "Price not disclosed."
+        },
+        {
+          "date": "2026-09",
+          "buyer": "Hanse & Raute GmbH",
+          "seller": "Kühne Holding AG",
+          "stake_pct": 4.5,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "Secondary share sale",
+          "sources": [
+            "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+          ],
+          "confidence": "C",
+          "note": "Agreed before Kühne's death (Aug 2026); reported 9 Sep 2026 by dpa-AFX citing Bild/Abendblatt. Price not disclosed. Kühne 13.5% to about 9%."
+        }
+      ]
+    },
+    {
+      "id": "stuttgart",
+      "name": "VfB Stuttgart",
+      "city": "Stuttgart",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "MHPArena",
+        "capacity": 60058,
+        "opened": 1933,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "VfB Stuttgart 1893 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 78.2,
+          "control": true,
+          "start": "2017",
+          "end": null,
+          "vehicle": "VfB Stuttgart 1893 AG",
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/",
+            "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf",
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "A",
+          "note": "Professional football spun off into VfB Stuttgart 1893 AG in 2017 (blog). Club (Jan 2024): after Porsche's second tranche (June 2024) the e.V. holds 78.2%, Mercedes-Benz 10.4%, Porsche 10.4%, Jako 1%. The club also says a further 3.9% is to be placed later via a capital increase that dilutes existing holders; the listed percentages already total 100%, so this 3.9% is not reconciled. Consistent with 'more than three quarters' (Scheuch/Fischer, Bonner Rechtsjournal 2024). Post-2024 changes not checked."
+        },
+        {
+          "owner_name": "Mercedes-Benz Group AG",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 10.4,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+          ],
+          "confidence": "A",
+          "note": "Stake per club statement of 26 Jan 2024 (post-June-2024 structure). Entry date (reported 2017) and price not verified in an opened source."
+        },
+        {
+          "owner_name": "Dr. Ing. h.c. F. Porsche AG",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 10.4,
+          "control": false,
+          "start": "2024-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/",
+            "https://newsroom.porsche.com/en/2024/company/porsche-investor-vfb-stuttgart-35099.html"
+          ],
+          "confidence": "A",
+          "note": "Closing 26 Jan 2024: 5.49% first tranche; second tranche from June 2024. Porsche gives the total as 10.41%; the club says 10.4% but also gives the second tranche as 5.2% (5.49+5.2=10.69), which does not add up. Two supervisory board seats (Lutz Meschke, Albrecht Reimold). Approved by Bundeskartellamt and DFL. ubo_country left null (listed company)."
+        },
+        {
+          "owner_name": "Jako AG",
+          "owner_type": "corporate",
+          "hq_country": "DEU",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 1.0,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+          ],
+          "confidence": "A",
+          "note": "Stake per club statement of 26 Jan 2024. Entry date and price not verified."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2024-01",
+          "buyer": "Dr. Ing. h.c. F. Porsche AG",
+          "seller": "VfB Stuttgart 1893 AG / existing shareholders (not specified)",
+          "stake_pct": 5.49,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "First tranche of a two-step share acquisition",
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/",
+            "https://newsroom.porsche.com/en/2024/company/porsche-investor-vfb-stuttgart-35099.html"
+          ],
+          "confidence": "A",
+          "note": "Closing 26 Jan 2024. Price not disclosed in either the club or the Porsche release. Whether shares were new (capital increase) or bought from the e.V. is not stated in the opened sources."
+        },
+        {
+          "date": "2024-06",
+          "buyer": "Dr. Ing. h.c. F. Porsche AG",
+          "seller": "not specified",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "Second tranche, taking Porsche to 10.41% (Porsche) / 10.4% (club)",
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/",
+            "https://newsroom.porsche.com/en/2024/company/porsche-investor-vfb-stuttgart-35099.html"
+          ],
+          "confidence": "A",
+          "note": "Tranche given as 5.2% by the club, but 10.41-5.49=4.92; stake_pct left null because the sources conflict. Completion of the June 2024 tranche not separately confirmed. Price not disclosed."
+        }
+      ]
+    },
+    {
+      "id": "werder",
+      "name": "SV Werder Bremen",
+      "city": "Bremen",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Weserstadion",
+        "capacity": 42100,
+        "opened": 1947,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "SV Werder Bremen von 1899 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
+          "sources": [
+            "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf",
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "B",
+          "note": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; the KGaA supervisory board lapses if the e.V. holds less than 50% plus one share of KGaA capital. Current e.V. % and outside shareholders (reported regional investor group) could NOT be sourced in this session - see open_questions."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "koln",
+      "name": "1. FC Köln",
+      "city": "Cologne",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "RheinEnergieStadion",
+        "capacity": 50000,
+        "opened": 1923,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "1. FC Köln e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
+          "sources": [
+            "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf",
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "B",
+          "note": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; selling more than 25% of KGaA shares needs a simple members' majority, 50% or more needs 3/4. No outside shareholder found; e.V.'s % of KGaA capital not confirmed."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "paderborn",
+      "name": "SC Paderborn 07",
+      "city": "Paderborn",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Home Deluxe Arena",
+        "capacity": 15000,
+        "opened": 2008,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "SC Paderborn 07 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "C",
+          "note": "Professional football in a GmbH & Co. KGaA (blog Oct 2025). Shareholders and e.V. % not sourced. Promoted via play-off win over VfL Wolfsburg (May 2026)."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "gladbach",
+      "name": "Borussia Mönchengladbach",
+      "city": "Mönchengladbach",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "ista-Borussia-Park",
+        "capacity": 54042,
+        "opened": 2004,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+          "https://www.sport1.de/news/fussball/bundesliga/2025/11/gladbach-verkauft-erstmals-namensrechte-am-stadion"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Borussia VfL 1900 Mönchengladbach e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia"
+          ],
+          "confidence": "C",
+          "note": "Professional football is run by Borussia VfL 1900 Mönchengladbach GmbH (blog source, Oct 2025). No outside investor found; the e.V.'s percentage of the GmbH was not confirmed in an opened source, so pct is null. June 2026: MD Stefan Stegemann said the club is considering options, citing cooperative (Genossenschaft) models, which would need a members' meeting vote."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "freiburg",
+      "name": "SC Freiburg",
+      "city": "Freiburg im Breisgau",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Europa-Park Stadion",
+        "capacity": 34700,
+        "opened": 2021,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Sport-Club Freiburg e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+          ],
+          "confidence": "C",
+          "note": "Professional football not spun off; no investors (blog Oct 2025). pct=100 denotes no separate company."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "mainz",
+      "name": "1. FSV Mainz 05",
+      "city": "Mainz",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "MEWA Arena",
+        "capacity": 33305,
+        "opened": 2011,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "1. FSV Mainz 05 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+          ],
+          "confidence": "C",
+          "note": "Professional football not spun off; run within the registered association (blog Oct 2025; KSC 2018 slides show e.V. governance). pct=100 denotes no separate company/no investors."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "union-berlin",
+      "name": "1. FC Union Berlin",
+      "city": "Berlin",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Stadion An der Alten Försterei",
+        "capacity": 22012,
+        "opened": 1920,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "1. FC Union Berlin e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+          ],
+          "confidence": "C",
+          "note": "Professional football not spun off; no investors (blog Oct 2025; law-firm overview). Stadium ownership structure (stadium operating AG with fan shareholders) not verified. Expansion to over 34,000 planned."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "schalke",
+      "name": "FC Schalke 04",
+      "city": "Gelsenkirchen",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Veltins-Arena",
+        "capacity": 62271,
+        "opened": 2001,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "FC Gelsenkirchen-Schalke 04 e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+            "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html",
+            "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+          ],
+          "confidence": "C",
+          "note": "Professional football not spun off as of Oct 2025 (blog; law-firm overview). A June 2026 remark by Gladbach's MD cites a Schalke cooperative (Genossenschaft) model - details and any change since Oct 2025 not verified. pct=100 denotes no separate company."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "elversberg",
+      "name": "SV 07 Elversberg",
+      "city": "Spiesen-Elversberg",
+      "country": "DEU",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Ursapharm-Arena an der Kaiserlinde",
+        "capacity": 10000,
+        "opened": 1983,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "SV 07 Elversberg e.V.",
+          "owner_type": "members",
+          "hq_country": "DEU",
+          "ubo_country": "DEU",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+          ],
+          "confidence": "C",
+          "note": "Listed as not spun off (e.V.) in Oct 2025 blog; status after 2026 promotion not verified. Stadium capacity being expanded to 15,500 during 2026-27; 'opened' = year club has played there per bundesliga.com."
+        }
+      ],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "FETCH CAPACITY EXHAUSTED: after ~10 page fetches the WebFetch tool returned a usage limit ('5-hour limit, resets 15:10 Europe/Rome'); direct curl is blocked by the proxy (403). Web search still ran but gives titles only, which cannot be cited. Only Stuttgart, HSV and Augsburg got new data. Werder, Köln, Paderborn, Gladbach, Freiburg, Mainz, Union Berlin, Schalke and Elversberg are copied UNCHANGED from bundesliga.json and need a follow-up pass.",
+    "Leads (search-result titles only, NOT opened, NOT sources): Werder - werder.de 'strategic-partner-25012024' (Jan 2024 regional alliance), flashscore 'Investoren um Baumann kaufen Werder-Anteile für 38 Millionen', sport1 'werder verkauft weitere klubanteile' (Mar 2026), boerse-online EQS 'regionales Bündnis langfristig als strategischen Partner', Werder_KGaA_Konzernabschluss_30.06.2024 (werder.de PDF, shareholder list likely). Stuttgart - schwaebische.de '100-Millionen-Euro-Deal' (Porsche price lead), stuttgarter-zeitung 'jetzt fliessen die Porsche-Millionen', sportcal 'Porsche given green light to take 10.4% stake'. HSV - hsv.de 20240130_Praesentation_Rechtsformwechsel and eV-aoMV_20240323 PDFs (KGaA shareholder detail), 90min 'HSV droht Machtkampf wegen der Anteilsverkäufe'. Augsburg - fcaugsburg.de/media/download/120596 (fetch failed).",
+    "Augsburg: Hofmann Investoren GmbH % of the KGaA, the e.V.'s %, Blitzer 2021 price and the result of the 2024 Lazard sale process are still unsourced.",
+    "HSV: Kühne Holding stake path 20.44% (2021) to 13.5% (before Sep 2026) does not reconcile with the 5.11% and 7.5% sales; probably capital changes (EUR 30m convertible bond 2023, KGaA conversion 2025), not verified. HanseMerkur % and Calejo's current holding unknown. Effect of Kühne's death (23 Aug 2026) on the holding not checked.",
+    "Stuttgart: Mercedes-Benz entry (reported 2017) and price, Porsche price, and whether the 3.9% capital increase happened after Jan 2024 are not verified. The club's percentages are internally inconsistent (5.49% + 5.2% vs 10.4%).",
+    "Frankfurt post-May-2025 shareholder split: NOT researched (no fetch capacity). Still as in bundesliga.json (April 2021 percentages).",
+    "Stadium ownership (club_owned/owner_type) not researched for any of the 12 clubs; all left null. HSV 2024-25 accounts show land and buildings of about EUR 53.6m but do not say the Volksparkstadion is owned by the club.",
+    "Convention: investor-pooling vehicles (Hofmann Investoren GmbH, Hanse & Raute GmbH) and Kühne Holding typed 'corporate'/'individual'; the atlas may want a consistent rule."
+  ]
+}

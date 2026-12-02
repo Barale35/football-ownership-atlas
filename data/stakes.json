@@ -3277,24 +3277,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "gladbach-borussia-vfl-1900-monchengladbach-e-v-None",
-  "owner": "borussia-vfl-1900-monchengladbach-e-v",
-  "target_type": "club",
-  "target": "gladbach",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
-  "sources": [
-   "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia",
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "frankfurt-eintracht-frankfurt-e-v-2000-07",
   "owner": "eintracht-frankfurt-e-v",
   "target_type": "club",
@@ -3403,148 +3385,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "augsburg-fc-augsburg-1907-e-v-None",
-  "owner": "fc-augsburg-1907-e-v",
-  "target_type": "club",
-  "target": "augsburg",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "koln-1-fc-koln-e-v-None",
-  "owner": "1-fc-koln-e-v",
-  "target_type": "club",
-  "target": "koln",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "mainz-1-fsv-mainz-05-e-v-None",
-  "owner": "1-fsv-mainz-05-e-v",
-  "target_type": "club",
-  "target": "mainz",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "hamburg-hamburger-sport-verein-e-v-2014",
-  "owner": "hamburger-sport-verein-e-v",
-  "target_type": "club",
-  "target": "hamburg",
-  "pct": null,
-  "control": true,
-  "start": "2014",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "freiburg-sport-club-freiburg-e-v-None",
-  "owner": "sport-club-freiburg-e-v",
-  "target_type": "club",
-  "target": "freiburg",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "paderborn-sc-paderborn-07-e-v-None",
-  "owner": "sc-paderborn-07-e-v",
-  "target_type": "club",
-  "target": "paderborn",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "schalke-fc-gelsenkirchen-schalke-04-e-v-None",
-  "owner": "fc-gelsenkirchen-schalke-04-e-v",
-  "target_type": "club",
-  "target": "schalke",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf",
-   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "elversberg-sv-07-elversberg-e-v-None",
-  "owner": "sv-07-elversberg-e-v",
-  "target_type": "club",
-  "target": "elversberg",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "hoffenheim-tsg-1899-hoffenheim-e-v-2023",
   "owner": "tsg-1899-hoffenheim-e-v",
   "target_type": "club",
@@ -3595,60 +3435,6 @@
   "sources": [
    "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
    "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "union-berlin-1-fc-union-berlin-e-v-None",
-  "owner": "1-fc-union-berlin-e-v",
-  "target_type": "club",
-  "target": "union-berlin",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "stuttgart-vfb-stuttgart-1893-e-v-2017",
-  "owner": "vfb-stuttgart-1893-e-v",
-  "target_type": "club",
-  "target": "stuttgart",
-  "pct": null,
-  "control": true,
-  "start": "2017",
-  "end": null,
-  "vehicle": "VfB Stuttgart 1893 AG",
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "werder-sv-werder-bremen-von-1899-e-v-None",
-  "owner": "sv-werder-bremen-von-1899-e-v",
-  "target_type": "club",
-  "target": "werder",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
   ],
   "confidence": "B",
   "verification": "to_verify",
@@ -4529,6 +4315,399 @@
    "https://www.whitecapsfc.com/news/ownership-statement"
   ],
   "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "augsburg-fc-augsburg-1907-e-v-None",
+  "owner": "fc-augsburg-1907-e-v",
+  "target_type": "club",
+  "target": "augsburg",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "augsburg-hofmann-investoren-gmbh-None",
+  "owner": "hofmann-investoren-gmbh",
+  "target_type": "club",
+  "target": "augsburg",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "augsburg-david-blitzer-bolt-football-holdings-2021",
+  "owner": "david-blitzer-bolt-football-holdings",
+  "target_type": "club",
+  "target": "augsburg",
+  "pct": null,
+  "control": false,
+  "start": "2021",
+  "end": null,
+  "vehicle": "Bolt Football Holdings; 45% of Hofmann Investoren GmbH",
+  "sources": [
+   "https://news.bloomberglaw.com/private-equity/blackstones-blitzer-taps-lazard-for-potential-fc-augsburg-sale",
+   "https://www.boersen-zeitung.de/personen/david-blitzer-mag-den-deutschen-fussball"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-hamburger-sport-verein-e-v-2014",
+  "owner": "hamburger-sport-verein-e-v",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": 75.1,
+  "control": true,
+  "start": "2014",
+  "end": null,
+  "vehicle": "HSV Fußball Management AG (general partner, 100% owned by the e.V.) of HSV Fußball AG & Co. KGaA",
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html",
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.hsv.de/fileadmin/user_upload/Bilder_HSV.de/Bundesliga/Saison_2025_26/Allgemeines/HSV_Jahresabschluss_2024-25.pdf",
+   "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-kuhne-holding-ag-2014",
+  "owner": "kuhne-holding-ag",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": 9.0,
+  "control": false,
+  "start": "2014",
+  "end": null,
+  "vehicle": "Kühne Holding AG",
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html",
+   "https://www.hsv.de/en/news/hsv-mourns-the-passing-of-klaus-michael-kuehne",
+   "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-sparda-bank-hamburg-eg-2025-06",
+  "owner": "sparda-bank-hamburg-eg",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": 7.5,
+  "control": false,
+  "start": "2025-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html",
+   "https://www.hsv.de/en/sparda-bank-hamburg-becomes-hsv-shareholder"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-hanse-raute-gmbh-2026-09",
+  "owner": "hanse-raute-gmbh",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": 4.5,
+  "control": false,
+  "start": "2026-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-hansemerkur-None",
+  "owner": "hansemerkur",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/neue-struktur-teil-der-kuehne-anteile-am-hsv-verkauft-550343.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-calejo-gmbh-2021-10",
+  "owner": "calejo-gmbh",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": 5.11,
+  "control": false,
+  "start": "2021-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.t-online.de/sport/fussball/2-bundesliga/id_91059016/hsv-investor-klaus-michael-kuehne-verkauft-ein-viertel-seiner-anteile.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stuttgart-vfb-stuttgart-1893-e-v-2017",
+  "owner": "vfb-stuttgart-1893-e-v",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": 78.2,
+  "control": true,
+  "start": "2017",
+  "end": null,
+  "vehicle": "VfB Stuttgart 1893 AG",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf",
+   "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stuttgart-mercedes-benz-group-ag-None",
+  "owner": "mercedes-benz-group-ag",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": 10.4,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stuttgart-dr-ing-h-c-f-porsche-ag-2024-01",
+  "owner": "dr-ing-h-c-f-porsche-ag",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": 10.4,
+  "control": false,
+  "start": "2024-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://newsroom.porsche.com/en/2024/company/porsche-investor-vfb-stuttgart-35099.html",
+   "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stuttgart-jako-ag-None",
+  "owner": "jako-ag",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": 1.0,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.vfb.de/en/vfb/latest/news/club/2024/einstieg-porsche-finalisiert-/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "werder-sv-werder-bremen-von-1899-e-v-None",
+  "owner": "sv-werder-bremen-von-1899-e-v",
+  "target_type": "club",
+  "target": "werder",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "koln-1-fc-koln-e-v-None",
+  "owner": "1-fc-koln-e-v",
+  "target_type": "club",
+  "target": "koln",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paderborn-sc-paderborn-07-e-v-None",
+  "owner": "sc-paderborn-07-e-v",
+  "target_type": "club",
+  "target": "paderborn",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gladbach-borussia-vfl-1900-monchengladbach-e-v-None",
+  "owner": "borussia-vfl-1900-monchengladbach-e-v",
+  "target_type": "club",
+  "target": "gladbach",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+  "sources": [
+   "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia",
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "freiburg-sport-club-freiburg-e-v-None",
+  "owner": "sport-club-freiburg-e-v",
+  "target_type": "club",
+  "target": "freiburg",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mainz-1-fsv-mainz-05-e-v-None",
+  "owner": "1-fsv-mainz-05-e-v",
+  "target_type": "club",
+  "target": "mainz",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "union-berlin-1-fc-union-berlin-e-v-None",
+  "owner": "1-fc-union-berlin-e-v",
+  "target_type": "club",
+  "target": "union-berlin",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "schalke-fc-gelsenkirchen-schalke-04-e-v-None",
+  "owner": "fc-gelsenkirchen-schalke-04-e-v",
+  "target_type": "club",
+  "target": "schalke",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elversberg-sv-07-elversberg-e-v-None",
+  "owner": "sv-07-elversberg-e-v",
+  "target_type": "club",
+  "target": "elversberg",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
  }

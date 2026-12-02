@@ -8390,5 +8390,292 @@
    "en": "Stake size and price not disclosed.",
    "it": ""
   }
+ },
+ {
+  "id": "as-saint-etienne-2024-06-03-0",
+  "date": "2024-06-03",
+  "club": "as-saint-etienne",
+  "buyer": [
+   "kilmer-sports-ventures-larry-tanenbaum"
+  ],
+  "seller": [
+   "Roland Romeyer and Bernard Caïazzo"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 100% of the club's shares",
+  "sources": [
+   "https://www.asse.fr/fr/actualites/kilmer-sports-devient-l-unique-actionnaire-de-l-as-saint-etienne-ivan-gazidis-prend-la-presidence-du-club-ac36775",
+   "https://www.tl7.fr/actualites-loire/actualite/actualite_1/officiel-l-as-saint-etienne-est-la-propriete-de-kilmer-sport_9270.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "red-star-fc-2022-05-0",
+  "date": "2022-05",
+  "club": "red-star-fc",
+  "buyer": [
+   "777"
+  ],
+  "seller": [
+   "Patrice Haddad"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Red_Star_FC",
+   "https://www.thepitch.report/en/reports/red-star"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "red-star-fc-2024-07-1",
+  "date": "2024-07",
+  "club": "red-star-fc",
+  "buyer": [
+   "advantage-capital-holdings-a-cap"
+  ],
+  "seller": [
+   "777 Partners (creditor takeover after bankruptcy)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Creditor assumed control of 777's football assets; collateral owned via credit bid of June 2025",
+  "sources": [
+   "https://theesk.org/2026/11/18/the-analysis-series-a-cap-777-partners-the-former-777-football-portfolio-the-position-at-november-2026/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Not an arm's-length sale; no consideration disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-annecy-2026-06-02-0",
+  "date": "2026-06-02",
+  "club": "fc-annecy",
+  "buyer": [
+   "vsports"
+  ],
+  "seller": [],
+  "stake_pct": 30,
+  "price_eur": 4500000,
+  "implied_value_eur": 15000000,
+  "price_original": {
+   "amount": 4500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Minority stake via capital increase",
+  "sources": [
+   "https://www.fc-annecy.fr/news/fiche-actualite/communique-officiel-du-fc-annecy-6a1e9b302b452",
+   "https://www.sport365.fr/annecy-nouvel-actionnaire-entre-capital-10825671.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "~30% and €4.5m figures are press estimates (Le Dauphiné Libéré) cited by Sport365; the club communiqué does not state them, so implied value is indicative only.",
+   "it": ""
+  }
+ },
+ {
+  "id": "usl-dunkerque-2023-07-04-0",
+  "date": "2023-07-04",
+  "club": "usl-dunkerque",
+  "buyer": [
+   "amissos-group-yuksel-yldrm"
+  ],
+  "seller": [],
+  "stake_pct": 85,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stade-lavallois-2004-0",
+  "date": "2004",
+  "club": "stade-lavallois",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": 1,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Symbolic-euro purchase of loss-making club, followed by €1m injection",
+  "sources": [
+   "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Exact year given as 'about twenty years ago' (2024 article); treat start date as approximate.",
+   "it": ""
+  }
+ },
+ {
+  "id": "clermont-foot-63-2026-06-21-0",
+  "date": "2026-06-21",
+  "club": "clermont-foot-63",
+  "buyer": [
+   "stephane-tessier-abl-finance"
+  ],
+  "seller": [
+   "Ahmet Schaefer (Coresports Alliance)"
+  ],
+  "stake_pct": 94.33,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Sale of 94.33% of SASP Clermont Foot 63",
+  "sources": [
+   "https://www.clermontfoot.com/le-clermont-foot-63-ouvre-un-nouveau-chapitre",
+   "https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-sochaux-montbeliard-2015-07-06-0",
+  "date": "2015-07-06",
+  "club": "fc-sochaux-montbeliard",
+  "buyer": [
+   "tech-pro-technology"
+  ],
+  "seller": [
+   "PSA Peugeot Citroën"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.fcsochaux.fr/organisation"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-sochaux-montbeliard-2020-04-27-1",
+  "date": "2020-04-27",
+  "club": "fc-sochaux-montbeliard",
+  "buyer": [
+   "nenking-group"
+  ],
+  "seller": [
+   "Tech Pro Technology"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.fcsochaux.fr/organisation"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-sochaux-montbeliard-2023-08-25-2",
+  "date": "2023-08-25",
+  "club": "fc-sochaux-montbeliard",
+  "buyer": [
+   "fcsm-2028-consortium-local-investors-sociochaux-"
+  ],
+  "seller": [
+   "Nenking Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer to ~40 local investors to save the near-bankrupt club",
+  "sources": [
+   "https://www.fcsochaux.fr/organisation",
+   "https://www.ici.fr/sports/football/fc-sochaux-la-vente-actee-nenking-passe-officiellement-la-main-au-consortium-fcsm-2028-2635068"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
  }
 ]

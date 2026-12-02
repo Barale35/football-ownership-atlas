@@ -6550,5 +6550,377 @@
    "en": "Club statement (8 Feb 2024): majority shareholder Jöggi Rihs; his son Stefan Rihs took a substantial stake in 2022 as succession planning, and board delegate for sport Christoph Spycher acquired a minority stake from the Rihs family in Feb 2024. Forbes lists Rihs & family as owners of BSC Young Boys. Exact percentages not published in sources opened. In Nov 2026 Rihs transferred 66.7% of Swiss Casinos Holding (separate company) to a charitable foundation — no indication this affects YB.",
    "it": ""
   }
+ },
+ {
+  "id": "kilmer-sports-ventures-larry-tanenbaum",
+  "name": "Kilmer Sports Ventures (Larry Tanenbaum)",
+  "type": "us_sports_group",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": null,
+  "note": {
+   "en": "Club statement: Kilmer Sports became sole shareholder of ASSE on 3 June 2024, acquiring the shares of Roland Romeyer and Bernard Caïazzo; Ivan Gazidis appointed president. Tanenbaum's Nov 2026 sale of his MLSE stake to Rogers (C$4.35bn) concerns MLSE, not ASSE.",
+   "it": ""
+  }
+ },
+ {
+  "id": "larry-tanenbaum",
+  "name": "Larry Tanenbaum",
+  "type": "us_sports_group",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bernard-caiazzo-and-roland-romeyer",
+  "name": "Bernard Caïazzo and Roland Romeyer",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "krishen-sud",
+  "name": "Krishen Sud",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Main shareholder and executive president; with Chien Lee owns almost 100% since July 2023. Split not verified (one aggregator: 59%).",
+   "it": ""
+  }
+ },
+ {
+  "id": "chien-lee",
+  "name": "Chien Lee",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Co-owner and board chairman since the July 2023 consolidation; also linked to Pacific Media Group and other clubs.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sino-american-investment-fund-2020-takeover",
+  "name": "Sino-American investment fund (2020 takeover)",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nicollin-family-laurent-nicollin",
+  "name": "Nicollin family (Laurent Nicollin)",
+  "type": "family",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Family ownership since 1974 (Louis Nicollin, now son Laurent). June 2026: family confirmed the club (Montpellier Hérault) is no longer for sale and remains Nicollin property. A June 2026 FFF article says the club was 'taken over in October 2025 by Crux Football' (a company created for women's football) — this appears to concern the women's section; the disagreement is unresolved and the men's club is kept as Nicollin-owned per the better-aligned local press report.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jean-pierre-caillot",
+  "name": "Jean-Pierre Caillot",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Caillot is owner/president per Wikipedia and aggregator sources; exact stake and acquisition date not sourced from Grade A/B material this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bernard-serin",
+  "name": "Bernard Serin",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Serin invested from 2006 and became majority shareholder in June 2009 when Carlo Molinari stepped back. September 2026: Serin confirmed he will leave the presidency and is seeking a credible buyer for the club; sale process ongoing as of Nov 2026, no transaction completed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "carlo-molinari-era",
+  "name": "Carlo Molinari era",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bernard-laporte-fray",
+  "name": "Bernard Laporte-Fray",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Laporte-Fray holds 100% of the SASP and is majority shareholder per the club's own history page; acquisition date not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "patrice-haddad",
+  "name": "Patrice Haddad",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "philippe-rey-gorrez",
+  "name": "Philippe Rey-Gorrez",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "70% per Wikipedia; not verified from a club filing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "pierre-henri-deballon",
+  "name": "Pierre-Henri Deballon",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Only aggregator sources name Deballon as president & owner; stake, start date and any chain not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "amissos-group-yuksel-yldrm",
+  "name": "Amissos Group (Yüksel Yıldırım)",
+  "type": "corporate",
+  "hq_country": "TUR",
+  "ubo_country": "TUR",
+  "state_link": null,
+  "note": {
+   "en": "Turkish group Amissos, owned by Yüksel Yıldırım (also owner of Samsunspor), acquired 85% of the club on 4 July 2023. Remaining 15% not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "yuksel-yldrm",
+  "name": "Yüksel Yıldırım",
+  "type": "individual",
+  "hq_country": "TUR",
+  "ubo_country": "TUR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pierre-olivier-murat",
+  "name": "Pierre-Olivier Murat",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Only an aggregator source names Murat as owner; stake, start date and structure not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "waldemar-kita",
+  "name": "Waldemar Kita",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "POL",
+  "state_link": null,
+  "note": {
+   "en": "Kita (Polish-born businessman) has owned the club since summer 2007. A sale agreement in principle with Phenix Sports Invest (Paulo Tavares, for French/Portuguese/Luxembourg investors) was signed 30 September 2026 at a reported €125m, but Kita ended the talks on 22 October 2026 after the buyers failed to provide DNCG-required financial guarantees; Kita remains owner with no identified successor.",
+   "it": ""
+  }
+ },
+ {
+  "id": "collective-of-144-local-shareholders-no-controll",
+  "name": "Collective of ~144 local shareholders (no controlling owner)",
+  "type": "members",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Club has 144 shareholders, mostly businesses from Côtes-d'Armor, and no single investor; it is actively seeking a new shareholder. Talks with TV host Cyril Hanouna (Nov 2026) were abandoned on 24 November 2026. Exact capital split not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stade-lavallois-entrepreneur-collective-lactalis",
+  "name": "Stade Lavallois entrepreneur collective (Lactalis, Lucas, Actual, Procogest, Séché, Gruau, SEPAL, V and B)",
+  "type": "corporate",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Run for ~20 years by a collective of Mayenne entrepreneurs who bought the loss-making club for a symbolic €1 and injected €1m (Le Figaro, 2024). Structure per France Bleu (Jan 2026): 8 shareholders hold 88% (incl. Lactalis), SAS Tango (70 regional shareholders) 10%, association 2%. Individual stakes within the 88% not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sas-tango",
+  "name": "SAS Tango",
+  "type": "corporate",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Vehicle of about 70 regional shareholders.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stephane-tessier-abl-finance",
+  "name": "Stéphane Tessier (ABL Finance)",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Club statement (21 June 2026): Coresports Alliance (Ahmet Schaefer, Switzerland) agreed to sell 94.33% of the SASP to ABL Finance, represented by Stéphane Tessier (former OM deputy DG); Tessier officially took over per the club. DNCG audition scheduled 23 June 2026. Remaining 5.67% not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ahmet-schaefer-coresports-alliance",
+  "name": "Ahmet Schaefer (Coresports Alliance)",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fcsm-2028-consortium-local-investors-sociochaux-",
+  "name": "FCSM 2028 consortium (local investors + Sociochaux supporters' association)",
+  "type": "corporate",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Club's own organisation page: PSA Peugeot Citroën sold 100% to Tech Pro Technology on 6 July 2015; Nenking Group (China) became owner on 27 April 2020; Nenking officially transferred the club to the local 'FCSM 2028' consortium on 25 August 2023. Capital split (~93.4% investors / ~6.6% Sociochaux) per French Wikipedia citing local reporting.",
+   "it": ""
+  }
+ },
+ {
+  "id": "48-local-entrepreneurs-investors-93-4-and-socioc",
+  "name": "~48 local entrepreneurs/investors (~93.4%) and Sociochaux supporters' association (~6.6%, ~11,000 members)",
+  "type": "members",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "psa-peugeot-citroen",
+  "name": "PSA Peugeot Citroën",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tech-pro-technology",
+  "name": "Tech Pro Technology",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nenking-group",
+  "name": "Nenking Group",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stephane-rosnoblet",
+  "name": "Stéphane Rosnoblet",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Rosnoblet acquired the club in 2015 from the municipality (which had owned it since the 2011 liquidation of the professional club under Japanese owner Index). Stake percentage and price not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "index-corporation-japan",
+  "name": "Index Corporation (Japan)",
+  "type": "individual",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "city-of-grenoble",
+  "name": "City of Grenoble",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

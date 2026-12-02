@@ -10978,5 +10978,626 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-saint-etienne-kilmer-sports-ventures-larry-tanenbaum-2024-06-03",
+  "owner": "kilmer-sports-ventures-larry-tanenbaum",
+  "target_type": "club",
+  "target": "as-saint-etienne",
+  "pct": 100,
+  "control": true,
+  "start": "2024-06-03",
+  "end": null,
+  "vehicle": "Kilmer Sports Ventures",
+  "sources": [
+   "https://www.asse.fr/actualites/-we-remain-fully-committed-to-this-club--ac40697",
+   "https://www.asse.fr/fr/actualites/kilmer-sports-devient-l-unique-actionnaire-de-l-as-saint-etienne-ivan-gazidis-prend-la-presidence-du-club-ac36775",
+   "https://www.football-ecology.org/en/football-news/ligue-2/tanenbaum-sale-kilmer-sports-as-saint-etienne-owner",
+   "https://www.journal-verts.fr/article/644-kilmer-sports-gazidis-asse"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kilmer-sports-ventures-larry-tanenbaum-larry-tanenbaum",
+  "owner": "larry-tanenbaum",
+  "target_type": "owner",
+  "target": "kilmer-sports-ventures-larry-tanenbaum",
+  "pct": 80,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.football-ecology.org/en/football-news/ligue-2/tanenbaum-sale-kilmer-sports-as-saint-etienne-owner"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-saint-etienne-bernard-caiazzo-and-roland-romeyer-2004",
+  "owner": "bernard-caiazzo-and-roland-romeyer",
+  "target_type": "club",
+  "target": "as-saint-etienne",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2024-06-03",
+  "vehicle": null,
+  "sources": [
+   "https://www.sudouest.fr/sport/football/ligue1/ligue-1-saint-etienne-rachete-par-un-fonds-d-investissement-americain-3048819.php",
+   "https://www.tl7.fr/actualites-loire/actualite/actualite_1/officiel-l-as-saint-etienne-est-la-propriete-de-kilmer-sport_9270.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-nancy-lorraine-krishen-sud-2023-07",
+  "owner": "krishen-sud",
+  "target_type": "club",
+  "target": "as-nancy-lorraine",
+  "pct": null,
+  "control": true,
+  "start": "2023-07",
+  "end": null,
+  "vehicle": "Sivik Football Investments LLC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine",
+   "https://it.wikipedia.org/wiki/Association_Sportive_Nancy-Lorraine",
+   "https://www.estrepublicain.fr/sport/2026/11/19/krishen-sud-on-n-est-pas-deuxieme-par-hasard-estime-l-actionnaire-principal-de-l-as-nancy-lorraine",
+   "https://www.estrepublicain.fr/sport/asnl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-nancy-lorraine-chien-lee-2023-07",
+  "owner": "chien-lee",
+  "target_type": "club",
+  "target": "as-nancy-lorraine",
+  "pct": null,
+  "control": false,
+  "start": "2023-07",
+  "end": null,
+  "vehicle": "ASNL Holdings LLC",
+  "sources": [
+   "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine",
+   "https://it.wikipedia.org/wiki/Association_Sportive_Nancy-Lorraine",
+   "https://www.estrepublicain.fr/sport/2026/11/19/krishen-sud-on-n-est-pas-deuxieme-par-hasard-estime-l-actionnaire-principal-de-l-as-nancy-lorraine",
+   "https://www.estrepublicain.fr/sport/asnl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-nancy-lorraine-sino-american-investment-fund-2020-takeover-2020",
+  "owner": "sino-american-investment-fund-2020-takeover",
+  "target_type": "club",
+  "target": "as-nancy-lorraine",
+  "pct": null,
+  "control": true,
+  "start": "2020",
+  "end": "2023-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.estrepublicain.fr/sport/asnl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "montpellier-hsc-nicollin-family-laurent-nicollin-1974",
+  "owner": "nicollin-family-laurent-nicollin",
+  "target_type": "club",
+  "target": "montpellier-hsc",
+  "pct": null,
+  "control": true,
+  "start": "1974",
+  "end": null,
+  "vehicle": "Groupe Nicollin",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Montpellier_HSC",
+   "https://www.midilibre.fr/2026/06/29/notre-histoire-nest-pas-terminee-le-montpellier-herault-nest-plus-a-vendre-et-reste-propriete-de-la-famille-nicollin-13443547.php"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "stade-reims-jean-pierre-caillot-None",
+  "owner": "jean-pierre-caillot",
+  "target_type": "club",
+  "target": "stade-reims",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Stade_de_Reims",
+   "https://sportune.20minutes.fr/football/equipe/stade-de-reims"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-metz-bernard-serin-2009-06-09",
+  "owner": "bernard-serin",
+  "target_type": "club",
+  "target": "fc-metz",
+  "pct": null,
+  "control": true,
+  "start": "2009-06-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Metz",
+   "https://financialfootball.de/en/club/fc-metz/",
+   "https://topupsportnews.co.uk/2026/09/18/fin-dune-ere-bernard-serin-confirme-son-depart-surprise-de-la-presidence-du/",
+   "https://www.edgepedia.org/fc-metz"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-metz-carlo-molinari-era-na",
+  "owner": "carlo-molinari-era",
+  "target_type": "club",
+  "target": "fc-metz",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-06-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.edgepedia.org/fc-metz"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pau-fc-bernard-laporte-fray-None",
+  "owner": "bernard-laporte-fray",
+  "target_type": "club",
+  "target": "pau-fc",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "S.A.S. Pau Football Club",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Pau_FC",
+   "https://www.paufc.fr/club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "red-star-fc-advantage-capital-holdings-a-cap-2024-07",
+  "owner": "advantage-capital-holdings-a-cap",
+  "target_type": "club",
+  "target": "red-star-fc",
+  "pct": null,
+  "control": true,
+  "start": "2024-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Red_Star_FC",
+   "https://seinesaintdenis.fr/actualite/sport-loisirs/Sport/football/Patrice-Haddad-president-du-Red-Star-%C2%AB-Un-jour-nous-aurons-une-equipe-avec-100-de-joueurs-de-Seine-Saint-Denis-%C2%BB",
+   "https://theesk.org/2026/11/18/the-analysis-series-a-cap-777-partners-the-former-777-football-portfolio-the-position-at-november-2026/",
+   "https://theesk.org/2026/11/18/tracker-am-best-a-cap-insurers-downgrade-oaktree/comment-page-1/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "red-star-fc-patrice-haddad-na",
+  "owner": "patrice-haddad",
+  "target_type": "club",
+  "target": "red-star-fc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.thepitch.report/en/reports/red-star"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "red-star-fc-777-2022-05",
+  "owner": "777",
+  "target_type": "club",
+  "target": "red-star-fc",
+  "pct": null,
+  "control": true,
+  "start": "2022-05",
+  "end": "2024-07",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Red_Star_FC",
+   "https://seinesaintdenis.fr/actualite/sport-loisirs/Sport/football/Patrice-Haddad-president-du-Red-Star-%C2%AB-Un-jour-nous-aurons-une-equipe-avec-100-de-joueurs-de-Seine-Saint-Denis-%C2%BB"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-annecy-philippe-rey-gorrez-None",
+  "owner": "philippe-rey-gorrez",
+  "target_type": "club",
+  "target": "fc-annecy",
+  "pct": 70,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Annecy",
+   "https://supersport.com/football/news/d21b3e12-5d75-46b6-a066-3550fe12dda1/aston-villa-owners-buy-minority-share-in-second-tier-annecy",
+   "https://www.fc-annecy.fr/news/fiche-actualite/communique-officiel-du-fc-annecy-6a1e9b302b452",
+   "https://www.sport365.fr/annecy-nouvel-actionnaire-entre-capital-10825671.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-annecy-vsports-2026-06-02",
+  "owner": "vsports",
+  "target_type": "club",
+  "target": "fc-annecy",
+  "pct": 30,
+  "control": false,
+  "start": "2026-06-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Annecy",
+   "https://supersport.com/football/news/d21b3e12-5d75-46b6-a066-3550fe12dda1/aston-villa-owners-buy-minority-share-in-second-tier-annecy",
+   "https://www.fc-annecy.fr/news/fiche-actualite/communique-officiel-du-fc-annecy-6a1e9b302b452",
+   "https://www.sport365.fr/annecy-nouvel-actionnaire-entre-capital-10825671.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dijon-fco-pierre-henri-deballon-None",
+  "owner": "pierre-henri-deballon",
+  "target_type": "club",
+  "target": "dijon-fco",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://contactout.com/company/Dijon-FCO-DFCO-69645",
+   "https://leagueday.app/football/ligue-2/2027/team/DIJO"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "usl-dunkerque-amissos-group-yuksel-yldrm-2023-07-04",
+  "owner": "amissos-group-yuksel-yldrm",
+  "target_type": "club",
+  "target": "usl-dunkerque",
+  "pct": 85,
+  "control": true,
+  "start": "2023-07-04",
+  "end": null,
+  "vehicle": "Groupe Amissos",
+  "sources": [
+   "https://en.wikipedia.org/wiki/USL_Dunkerque",
+   "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque",
+   "https://www.usldunkerque.com/communique-officiel-7/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "amissos-group-yuksel-yldrm-yuksel-yldrm",
+  "owner": "yuksel-yldrm",
+  "target_type": "owner",
+  "target": "amissos-group-yuksel-yldrm",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rodez-af-pierre-olivier-murat-None",
+  "owner": "pierre-olivier-murat",
+  "target_type": "club",
+  "target": "rodez-af",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://leagueday.app/football/ligue-2/2027/team/ROD"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-nantes-waldemar-kita-2007",
+  "owner": "waldemar-kita",
+  "target_type": "club",
+  "target": "fc-nantes",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Nantes",
+   "https://www.football-ecology.org/en/football-news/ligue-2/fc-nantes-kita-ends-phenix-capital-talks-no-buyer",
+   "https://www.franceinfo.fr/sports/foot/accord-de-principe-pour-la-vente-du-club-de-football-fc-nantes_8216080.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ea-guingamp-collective-of-144-local-shareholders-no-controll-None",
+  "owner": "collective-of-144-local-shareholders-no-controll",
+  "target_type": "club",
+  "target": "ea-guingamp",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sportish.co/ea-guingamp-scraps-meeting-with-tv-host-cyril-hanouna/",
+   "https://www.ouest-france.fr/sport/football/ea-guingamp/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "stade-lavallois-stade-lavallois-entrepreneur-collective-lactalis-2004",
+  "owner": "stade-lavallois-entrepreneur-collective-lactalis",
+  "target_type": "club",
+  "target": "stade-lavallois",
+  "pct": 88,
+  "control": true,
+  "start": "2004",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220",
+   "https://www.ouest-france.fr/sport/football/stade-lavallois/une-equipe-emblematique-entre-les-mains-dun-collectif-dentrepreneurs-888b2b38-34f7-11f1-ae75-c5ed14121965",
+   "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-mayenne/football-comment-le-stade-lavallois-compte-t-il-retrouver-la-ligue-1-dans-les-cinq-ans-a-venir-4636210"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "stade-lavallois-sas-tango-2004",
+  "owner": "sas-tango",
+  "target_type": "club",
+  "target": "stade-lavallois",
+  "pct": 10,
+  "control": false,
+  "start": "2004",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220",
+   "https://www.ouest-france.fr/sport/football/stade-lavallois/une-equipe-emblematique-entre-les-mains-dun-collectif-dentrepreneurs-888b2b38-34f7-11f1-ae75-c5ed14121965",
+   "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-mayenne/football-comment-le-stade-lavallois-compte-t-il-retrouver-la-ligue-1-dans-les-cinq-ans-a-venir-4636210"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "clermont-foot-63-stephane-tessier-abl-finance-2026-06-21",
+  "owner": "stephane-tessier-abl-finance",
+  "target_type": "club",
+  "target": "clermont-foot-63",
+  "pct": 94.33,
+  "control": true,
+  "start": "2026-06-21",
+  "end": null,
+  "vehicle": "ABL Finance (acquiring 94.33% of SASP Clermont Foot 63)",
+  "sources": [
+   "https://www.clermontfoot.com/le-clermont-foot-63-ouvre-un-nouveau-chapitre",
+   "https://www.foot-national.com/actus/ligue-2-ahmet-schaefer-cede-ses-parts-a-stephane-tessier-le-clermont-foot-officiellement-vendu-948895",
+   "https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "clermont-foot-63-ahmet-schaefer-coresports-alliance-2019",
+  "owner": "ahmet-schaefer-coresports-alliance",
+  "target_type": "club",
+  "target": "clermont-foot-63",
+  "pct": null,
+  "control": true,
+  "start": "2019",
+  "end": "2026-06-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.footmercato.net/a6980972663340359684-clermont-annonce-la-cession-du-club-a-stephane-tessier"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sochaux-montbeliard-fcsm-2028-consortium-local-investors-sociochaux--2023-08-25",
+  "owner": "fcsm-2028-consortium-local-investors-sociochaux-",
+  "target_type": "club",
+  "target": "fc-sochaux-montbeliard",
+  "pct": null,
+  "control": true,
+  "start": "2023-08-25",
+  "end": null,
+  "vehicle": "FCSM 2028",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Football_Club_Sochaux-Montb%C3%A9liard",
+   "https://www.fcsochaux.fr/organisation",
+   "https://www.ici.fr/sports/football/fc-sochaux-la-vente-actee-nenking-passe-officiellement-la-main-au-consortium-fcsm-2028-2635068"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fcsm-2028-consortium-local-investors-sociochaux--48-local-entrepreneurs-investors-93-4-and-socioc",
+  "owner": "48-local-entrepreneurs-investors-93-4-and-socioc",
+  "target_type": "owner",
+  "target": "fcsm-2028-consortium-local-investors-sociochaux-",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Football_Club_Sochaux-Montb%C3%A9liard",
+   "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/doubs/sochaux/pourquoi-des-actions-du-fc-sochaux-sont-elles-vendues-sur-le-bon-coin-pour-260-000-3296310.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sochaux-montbeliard-psa-peugeot-citroen-na",
+  "owner": "psa-peugeot-citroen",
+  "target_type": "club",
+  "target": "fc-sochaux-montbeliard",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015-07-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.fcsochaux.fr/organisation"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sochaux-montbeliard-tech-pro-technology-2015-07-06",
+  "owner": "tech-pro-technology",
+  "target_type": "club",
+  "target": "fc-sochaux-montbeliard",
+  "pct": null,
+  "control": true,
+  "start": "2015-07-06",
+  "end": "2020-04-27",
+  "vehicle": null,
+  "sources": [
+   "https://www.fcsochaux.fr/organisation",
+   "https://fr.wikipedia.org/wiki/Football_Club_Sochaux-Montb%C3%A9liard"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sochaux-montbeliard-nenking-group-2020-04-27",
+  "owner": "nenking-group",
+  "target_type": "club",
+  "target": "fc-sochaux-montbeliard",
+  "pct": null,
+  "control": true,
+  "start": "2020-04-27",
+  "end": "2023-08-25",
+  "vehicle": null,
+  "sources": [
+   "https://www.fcsochaux.fr/organisation",
+   "https://www.ici.fr/sports/football/fc-sochaux-la-vente-actee-nenking-passe-officiellement-la-main-au-consortium-fcsm-2028-2635068"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grenoble-foot-38-stephane-rosnoblet-2015",
+  "owner": "stephane-rosnoblet",
+  "target_type": "club",
+  "target": "grenoble-foot-38",
+  "pct": null,
+  "control": true,
+  "start": "2015",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grenoble-foot-38-index-corporation-japan-na",
+  "owner": "index-corporation-japan",
+  "target_type": "club",
+  "target": "grenoble-foot-38",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2011-07",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grenoble-foot-38-city-of-grenoble-2011-07",
+  "owner": "city-of-grenoble",
+  "target_type": "club",
+  "target": "grenoble-foot-38",
+  "pct": null,
+  "control": true,
+  "start": "2011-07",
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

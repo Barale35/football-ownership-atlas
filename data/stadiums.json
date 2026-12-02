@@ -2968,5 +2968,50 @@
   },
   "capacity_source": "https://alchetron.com/FC-Vaduz",
   "verification": "to_verify"
+ },
+ {
+  "id": "stade-reims-stadium",
+  "name": "Stade Auguste-Delaune",
+  "city": "Reims",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.transfermarkt.co.za/stadion/stadion/verein/1421/saison_id/2026",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-metz-stadium",
+  "name": "Stade Saint-Symphorien",
+  "city": "Metz",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://financialfootball.de/en/club/fc-metz/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "stade-lavallois-stadium",
+  "name": "Stade Francis Le Basser",
+  "city": "Laval",
+  "capacity": null,
+  "opened": 1969,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.transfermarkt.us/stade-laval/stadion/verein/1080",
+  "verification": "to_verify"
  }
 ]

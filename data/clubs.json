@@ -2668,5 +2668,185 @@
   "stadium": null,
   "ownership_model": null,
   "coverage": "pending"
+ },
+ {
+  "id": "as-saint-etienne",
+  "name": "AS Saint-Étienne",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Saint-Étienne",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "as-nancy-lorraine",
+  "name": "AS Nancy-Lorraine",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Nancy",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "montpellier-hsc",
+  "name": "Montpellier HSC",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Montpellier",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "stade-reims",
+  "name": "Stade de Reims",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Reims",
+  "stadium": "stade-reims-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-metz",
+  "name": "FC Metz",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Metz",
+  "stadium": "fc-metz-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "pau-fc",
+  "name": "Pau FC",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Pau",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "red-star-fc",
+  "name": "Red Star FC",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Saint-Ouen (Paris)",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-annecy",
+  "name": "FC Annecy",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Annecy",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "dijon-fco",
+  "name": "Dijon FCO",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Dijon",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "usl-dunkerque",
+  "name": "USL Dunkerque",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Dunkerque",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "rodez-af",
+  "name": "Rodez AF",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Rodez",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-nantes",
+  "name": "FC Nantes",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Nantes",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "ea-guingamp",
+  "name": "En Avant Guingamp",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Guingamp",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "us-boulogne",
+  "name": "US Boulogne",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Boulogne-sur-Mer",
+  "stadium": null,
+  "ownership_model": null,
+  "coverage": "pending"
+ },
+ {
+  "id": "stade-lavallois",
+  "name": "Stade Lavallois",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Laval",
+  "stadium": "stade-lavallois-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "clermont-foot-63",
+  "name": "Clermont Foot 63",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Clermont-Ferrand",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-sochaux-montbeliard",
+  "name": "FC Sochaux-Montbéliard",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Sochaux/Montbéliard",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "grenoble-foot-38",
+  "name": "Grenoble Foot 38",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Grenoble",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
  }
 ]

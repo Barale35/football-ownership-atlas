@@ -2758,5 +2758,101 @@
    "en": "Stake per club statement of 26 Jan 2024. Entry date and price not verified.",
    "it": ""
   }
+ },
+ {
+  "id": "sir-jim-ratcliffe-trawlers-ltd-ineos",
+  "name": "Sir Jim Ratcliffe (Trawlers Ltd / INEOS)",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Bought 25% of Class A and 25% of Class B shares, c.27.7% of each class after a $200m primary issuance; a further $100m was due by 31 Dec 2024 (club statement). Yahoo/Telegraph says the $300m takes him to 29%; post-December-2024 percentage not verified. Holds management of football operations; not a controlling shareholder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-moores",
+  "name": "David Moores",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Moores family held a stake for half a century; David Moores sold to Hicks and Gillett (LFC official history). Percentage not sourced; 'controlling' status before 2007 assumed from his role as seller of control - verify.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tom-hicks-and-george-gillett",
+  "name": "Tom Hicks and George Gillett",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Deal announced/agreed 5-6 Feb 2007 (LFC Bootroom); FourFourTwo marks completion around 27 March 2007 (date inferred from publication date). Club sold over their objection in Oct 2010. Vehicle name not verified in this pass.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sir-john-hall-family-freddy-shepherd-newcastle-u",
+  "name": "Sir John Hall family / Freddy Shepherd (Newcastle United plc)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "RTÉ: club 'had been controlled by Sir John Hall and his family'; Hall family held c.41.6%. Shepherd holding not sourced; listed plc before 2007.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rb-sports-media-reuben-family",
+  "name": "RB Sports & Media (Reuben family)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "10% in 2021 (City AM), 15% after July 2024 (club). City AM names Jamie Reuben as UBO of the vehicle.",
+   "it": ""
+  }
+ },
+ {
+  "id": "pcp-capital-partners-amanda-staveley-mehrdad-gho",
+  "name": "PCP Capital Partners (Amanda Staveley / Mehrdad Ghodoussi; Cantervale Ltd)",
+  "type": "private_equity",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Stake acquired by PIF and RB Sports & Media, changes expected to complete during July 2024.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sir-alan-sugar",
+  "name": "Sir Alan Sugar",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Held 26.9% of listed Tottenham Hotspur plc when sold to ENIC; effective control as chairman/largest holder rather than majority.",
+   "it": ""
+  }
+ },
+ {
+  "id": "enic-lewis-family-trust-75-daniel-levy-family-tr",
+  "name": "ENIC (Lewis family trust 75%, Daniel Levy family trust 25%)",
+  "type": "family",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "ENIC stake 89.06% (from 88.30%) after Sept 2026 share allotment per club IR page quoted by LiveScore/Football365; Lewis family discretionary trust 75% of ENIC, Levy 25% (29.8% Oct 2025, 27.38% June 2026). Levy left as chairman Sept 2025. LBC (6 June 2026): Eight Sports Capital claims to have bought the Levy trust's 24.99% of ENIC; ENIC said it was unaware of any sale - unresolved. ENIC domicile and UBO country left empty: not sourced in this pass.",
+   "it": ""
+  }
  }
 ]

@@ -68,23 +68,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "mancity-cfg-2008",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "mancity",
-  "pct": 100,
-  "control": true,
-  "start": "2008",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "melbourne-cfg-2014",
   "owner": "cfg",
   "target_type": "club",
@@ -374,74 +357,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "liverpool-fsg-2010-10",
-  "owner": "fsg",
-  "target_type": "club",
-  "target": "liverpool",
-  "pct": null,
-  "control": true,
-  "start": "2010-10",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "manutd-glazer-2005-05",
-  "owner": "glazer",
-  "target_type": "club",
-  "target": "manutd",
-  "pct": 51.75,
-  "control": true,
-  "start": "2005-05",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "manutd-ineos-2024-02",
-  "owner": "ineos",
-  "target_type": "club",
-  "target": "manutd",
-  "pct": 27.7,
-  "control": false,
-  "start": "2024-02",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "newcastle-pif-2021-10",
-  "owner": "pif",
-  "target_type": "club",
-  "target": "newcastle",
-  "pct": 85,
-  "control": true,
-  "start": "2021-10",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "forest-marinakis-2017-05",
   "owner": "marinakis",
   "target_type": "club",
@@ -476,23 +391,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "tottenham-lewis-2001",
-  "owner": "lewis",
-  "target_type": "club",
-  "target": "tottenham",
-  "pct": 60,
-  "control": true,
-  "start": "2001",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "everton-moshiri-2016",
   "owner": "moshiri",
   "target_type": "club",
@@ -501,51 +399,6 @@
   "control": true,
   "start": "2016",
   "end": "2024-12",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "newcastle-ashley-2007",
-  "owner": "ashley",
-  "target_type": "club",
-  "target": "newcastle",
-  "pct": null,
-  "control": true,
-  "start": "2007",
-  "end": "2021-10",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "mancity-thaksin-2007",
-  "owner": "thaksin",
-  "target_type": "club",
-  "target": "mancity",
-  "pct": null,
-  "control": true,
-  "start": "2007",
-  "end": "2008",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "liverpool-hicks-2007",
-  "owner": "hicks",
-  "target_type": "club",
-  "target": "liverpool",
-  "pct": null,
-  "control": true,
-  "start": "2007",
-  "end": "2010-10",
   "vehicle": null,
   "sources": [],
   "confidence": "B",
@@ -4708,6 +4561,300 @@
    "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
   ],
   "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "manutd-glazer-2005-06",
+  "owner": "glazer",
+  "target_type": "club",
+  "target": "manutd",
+  "pct": null,
+  "control": true,
+  "start": "2005-06",
+  "end": null,
+  "vehicle": "Red Football Ltd; since 2012 Class B shares of Manchester United plc (NYSE: MANU)",
+  "sources": [
+   "https://sports.yahoo.com/sir-jim-ratcliffe-finally-completes-212257153.html",
+   "https://www.rte.ie/sport/soccer/2005/0628/193942-glazer",
+   "https://www.skysports.com/football/story-telling/11661/12987531/the-glazers-at-manchester-united-the-story-of-their-turbulent-tenure-so-far"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "manutd-sir-jim-ratcliffe-trawlers-ltd-ineos-2024-02",
+  "owner": "sir-jim-ratcliffe-trawlers-ltd-ineos",
+  "target_type": "club",
+  "target": "manutd",
+  "pct": 27.7,
+  "control": false,
+  "start": "2024-02",
+  "end": null,
+  "vehicle": "Trawlers Limited",
+  "sources": [
+   "https://sports.yahoo.com/sir-jim-ratcliffe-finally-completes-212257153.html",
+   "https://www.manutd.com/en/news/detail/Man-Utd-and-Trawlers-Ltd-announce-successful-completion-of-Sir-Jim-Ratcliffe-minority-investment"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "liverpool-david-moores-None",
+  "owner": "david-moores",
+  "target_type": "club",
+  "target": "liverpool",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-02",
+  "vehicle": null,
+  "sources": [
+   "https://bootroom.liverpoolfc.com/history/timeline/1996-present/hicks-and-gillett-arrive-at-anfield"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "liverpool-tom-hicks-and-george-gillett-2007-02",
+  "owner": "tom-hicks-and-george-gillett",
+  "target_type": "club",
+  "target": "liverpool",
+  "pct": null,
+  "control": true,
+  "start": "2007-02",
+  "end": "2010-10",
+  "vehicle": "Kop Football (Holdings) Ltd",
+  "sources": [
+   "https://bootroom.liverpoolfc.com/history/timeline/1996-present/hicks-and-gillett-arrive-at-anfield",
+   "https://nzherald.co.nz/sport/football/english-premier-league/soccer-american-duos-anfield-of-dreams/XJ6VYWHLIXHMGYRKO4JZX3OMW4",
+   "https://www.skysports.com/football/news/11669/6446330/nesv-complete-reds-takeover"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "liverpool-fsg-2010-10",
+  "owner": "fsg",
+  "target_type": "club",
+  "target": "liverpool",
+  "pct": null,
+  "control": true,
+  "start": "2010-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.skysports.com/football/news/11669/6446330/nesv-complete-reds-takeover"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-sir-john-hall-family-freddy-shepherd-newcastle-u-None",
+  "owner": "sir-john-hall-family-freddy-shepherd-newcastle-u",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.rte.ie/sport/soccer/2007/0523/218181-newcastle/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-ashley-2007-05",
+  "owner": "ashley",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": null,
+  "control": true,
+  "start": "2007-05",
+  "end": "2021-10",
+  "vehicle": "St James Holdings Ltd",
+  "sources": [
+   "https://www.newcastleunited.com/en/news/pif-pcp-capital-partners-and-rb-sports-media-acquire-newcastle-united-football-club",
+   "https://www.rte.ie/sport/soccer/2007/0523/218181-newcastle/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-pif-2021-10",
+  "owner": "pif",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": 85,
+  "control": true,
+  "start": "2021-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure",
+   "https://www.cityam.com/?p=2082918",
+   "https://www.newcastleunited.com/en/news/pif-pcp-capital-partners-and-rb-sports-media-acquire-newcastle-united-football-club"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-rb-sports-media-reuben-family-2021-10",
+  "owner": "rb-sports-media-reuben-family",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": 15,
+  "control": false,
+  "start": "2021-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure",
+   "https://www.cityam.com/?p=2082918"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-pcp-capital-partners-amanda-staveley-mehrdad-gho-2021-10",
+  "owner": "pcp-capital-partners-amanda-staveley-mehrdad-gho",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": 10,
+  "control": false,
+  "start": "2021-10",
+  "end": "2024-07",
+  "vehicle": null,
+  "sources": [
+   "https://newcastleunited.com/en/news/newcastle-united-announces-agreement-to-change-its-ownership-structure",
+   "https://www.cityam.com/?p=2082918"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "tottenham-sir-alan-sugar-None",
+  "owner": "sir-alan-sugar",
+  "target_type": "club",
+  "target": "tottenham",
+  "pct": 26.9,
+  "control": true,
+  "start": null,
+  "end": "2001",
+  "vehicle": null,
+  "sources": [
+   "https://sportbusiness.com/news/sugars-reign-over-as-enic-takes-control-of-tottenham"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "tottenham-enic-lewis-family-trust-75-daniel-levy-family-tr-2001",
+  "owner": "enic-lewis-family-trust-75-daniel-levy-family-tr",
+  "target_type": "club",
+  "target": "tottenham",
+  "pct": 89.06,
+  "control": true,
+  "start": "2001",
+  "end": null,
+  "vehicle": "ENIC Sports, Inc. / ENIC International Ltd",
+  "sources": [
+   "https://sportbusiness.com/news/sugars-reign-over-as-enic-takes-control-of-tottenham",
+   "https://www.lbc.co.uk/article/daniel-levy-sold-stake-tottenham-without-owners-knowledge-5HjdbCb_2/",
+   "https://www.livescore.com/en/news/football/premier-league/tottenham-lewis-family-increase-stake-in-club-as-levy-slowly-being-squeezed-out-football365/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mancity-thaksin-2007-07",
+  "owner": "thaksin",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": null,
+  "control": true,
+  "start": "2007-07",
+  "end": "2008-09",
+  "vehicle": "UK Sports Investments Ltd",
+  "sources": [
+   "https://itv.com/news/2017-06-19/remembering-the-thaksin-shinawatra-era-at-man-city-ten-years-on",
+   "https://thehimalayantimes.com/sports/thaksin-takes-control-of-manchester-city",
+   "https://www.skysports.com/football/news/4188033/city-takeover-completed"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mancity-adug-2008-09",
+  "owner": "adug",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": 81.84,
+  "control": true,
+  "start": "2008-09",
+  "end": null,
+  "vehicle": "City Football Group Ltd (since 2013)",
+  "sources": [
+   "https://www.cityam.com/?p=2082791",
+   "https://www.silverlake.com/city-football-group-announces-us500-million-strategic-investment-by-silver-lake/",
+   "https://www.skysports.com/football/news/4188033/city-takeover-completed"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mancity-silverlake-2019-11",
+  "owner": "silverlake",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": 18.16,
+  "control": false,
+  "start": "2019-11",
+  "end": null,
+  "vehicle": "City Football Group Ltd",
+  "sources": [
+   "https://www.cityam.com/?p=2082791",
+   "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/",
+   "https://www.silverlake.com/city-football-group-announces-us500-million-strategic-investment-by-silver-lake/",
+   "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mancity-cmc-2015-12",
+  "owner": "cmc",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": null,
+  "control": false,
+  "start": "2015-12",
+  "end": "2022-11",
+  "vehicle": "City Football Group Ltd",
+  "sources": [
+   "https://www.cityam.com/?p=2082791",
+   "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/",
+   "https://www.newyorkcityfc.com/news/city-football-group-signals-china-growth-cmc-holdings-led-consortium-acquires-13",
+   "https://www.sportcal.com/news/silver-lake-increases-city-football-group-stake-to-14-5/"
+  ],
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
  }

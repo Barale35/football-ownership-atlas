@@ -6700,5 +6700,560 @@
    "en": "Futebol & Negócios: the €20.5 million was phased and also paid debt, wages and other liabilities, so it is not only a payment for the shares. Implied equity value left null.",
    "it": ""
   }
+ },
+ {
+  "id": "ac-horsens-2023-11-02-0",
+  "date": "2023-11-02",
+  "club": "ac-horsens",
+  "buyer": [
+   "lighthouse-sports-inc"
+  ],
+  "seller": [
+   "Previous shareholders not identified in the announcement"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Investment and acquisition of a controlling shareholding, approved by an extraordinary general meeting. The ownership register records Lighthouse Sports Inc. from 2023-11-30.",
+  "sources": [
+   "https://achorsens.dk/nyheder/2023/11nov/binnie-family-secure-investment-shareholding-in-ac-horsens",
+   "https://cvrdb.dk/virksomhed/dk/fodboldalliancen-ac-horsens-as/89943728"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The announcement identifies the Binnie family as investors and owners of Lighthouse Sports. Neither the purchase price nor the exact percentage acquired was disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "agf-2026-04-14-0",
+  "date": "2026-04-14",
+  "club": "agf",
+  "buyer": [],
+  "seller": [
+   "HV Aarhus ApS / Hans Vestergaard family ownership structure"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Family succession involving the transfer of 99% of the non-voting ownership of HV Aarhus ApS. The holding company had represented approximately 26% of AGF share capital. The four successors each held approximately 5.74% of AGF share capital after the transfer.",
+  "sources": [
+   "https://cde-agf-cms-prod.azureedge.net/media/w3yfmkhg/selskabsmeddelelse-nr-3-2026-storaktion%C3%A6rmeddelelse.pdf#page=2"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "This was a family succession rather than a publicly priced market transaction. The 99% figure refers to HV Aarhus ApS, not to AGF shares. Voting rights and economic ownership are materially different.",
+   "it": ""
+  }
+ },
+ {
+  "id": "brondby-if-2023-01-04-0",
+  "date": "2023-01-04",
+  "club": "brondby-if",
+  "buyer": [
+   "global-football-holdings-lp"
+  ],
+  "seller": [
+   "Shareholders accepting the voluntary public offer"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 0.55,
+   "currency": "DKK per share"
+  },
+  "includes_debt": null,
+  "structure": "Voluntary public tender offer for Brøndby IF shares. GFH became a 50% shareholder; Jan Bech Andersen remained a significant shareholder and acted in concert with GFH.",
+  "sources": [
+   "https://brondby.com/klubben/investor/aktionaerbogen",
+   "https://brondby.com/nyheder/herrer/2022/oktober/brondby-if-og-jan-bech-andersen-indgar-aftale-med-global-football-holdings"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The disclosed DKK 0.55 is an offer price per share, not the aggregate consideration for the acquisition. The total price paid and debt treatment were not disclosed in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-kobenhavn-2019-03-04-0",
+  "date": "2019-03-04",
+  "club": "fc-kobenhavn",
+  "buyer": [],
+  "seller": [
+   "Previous PARKEN Sport & Entertainment shareholders not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "CVR shareholder records show both entities as significant shareholders of PARKEN Sport & Entertainment A/S from this date.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/es-parken-aps/33753187",
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/seier-capital-as/28098782"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "The registry mirror records shareholder entry dates and ownership bands, not the transaction closing price or precise acquired percentages. A change of control of F.C. København itself is not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-kobenhavn-2024-08-15-1",
+  "date": "2024-08-15",
+  "club": "fc-kobenhavn",
+  "buyer": [
+   "sds-invest-2024-aps"
+  ],
+  "seller": [
+   "Previous PARKEN Sport & Entertainment shareholders not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry of SDS Invest 2024 ApS as a significant shareholder in PARKEN Sport & Entertainment A/S.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/sds-invest-2024-aps/45014703"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "The CVR mirror records a 10-14.99% ownership band. The actual share purchase date, exact percentage and consideration are not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-kobenhavn-2024-08-15-2",
+  "date": "2024-08-15",
+  "club": "fc-kobenhavn",
+  "buyer": [
+   "kps-invest-a-s"
+  ],
+  "seller": [
+   "Previous PARKEN Sport & Entertainment shareholders not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry of KPS Invest A/S as a significant shareholder in PARKEN Sport & Entertainment A/S.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/kps-invest-as/88550714",
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "The CVR mirror records a 10-14.99% ownership band. The ultimate beneficial owner of KPS Kapital ApS was not identified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-midtjylland-2014-0",
+  "date": "2014",
+  "club": "fc-midtjylland",
+  "buyer": [
+   "benham"
+  ],
+  "seller": [
+   "Previous FC Midtjylland shareholders not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a majority stake in FC Midtjylland.",
+  "sources": [
+   "https://www.fcm.dk/klubben/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club history identifies Benham as majority owner from 2014. The precise closing date, stake and price were not disclosed in the opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-midtjylland-2021-06-04-1",
+  "date": "2021-06-04",
+  "club": "fc-midtjylland",
+  "buyer": [
+   "heartland-a-s"
+  ],
+  "seller": [
+   "FC Midtjylland through a new share issue"
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 125000000,
+   "currency": "DKK"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase. Heartland became a 25% shareholder through the subscription of newly issued shares.",
+  "sources": [
+   "https://www.fcm.dk/klubben/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club reports a DKK 125 million investment for the 25% stake. This was an equity subscription, not a purchase of existing shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-midtjylland-2023-08-15-2",
+  "date": "2023-08-15",
+  "club": "fc-midtjylland",
+  "buyer": [
+   "heartland-a-s"
+  ],
+  "seller": [
+   "Matthew Benham"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Purchase of Matthew Benham's shares. Heartland became the 95.5% majority owner.",
+  "sources": [
+   "https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The final Heartland stake is disclosed as 95.5%, but the exact percentage acquired from Benham and the transaction price are not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-nordsjaelland-2021-01-20-0",
+  "date": "2021-01-20",
+  "club": "fc-nordsjaelland",
+  "buyer": [
+   "right-to-dream-limited"
+  ],
+  "seller": [
+   "Previous Right to Dream shareholders not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Majority investment in Right to Dream, the organization controlling FC Nordsjælland. The announcement also described a multi-year investment programme for facilities in Denmark, Ghana and Egypt.",
+  "sources": [
+   "https://fcn.dk/nyheder/2021/januar-2021/nye-investorer-og-ny-bestyrelsesformand-i-fc-nordsjaelland"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The announced approximately EUR 100 million referred to multi-year investment commitments across the Right to Dream organization, not the purchase price of FC Nordsjælland or a disclosed acquisition consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lyngby-boldklub-2018-02-0",
+  "date": "2018-02",
+  "club": "lyngby-boldklub",
+  "buyer": [
+   "a-s-friends-of-lyngby"
+  ],
+  "seller": [
+   "Previous ownership structure and insolvency process"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Rescue investment and restructuring following the club's financial crisis. A/S Friends of Lyngby became the controlling shareholder.",
+  "sources": [
+   "https://lyngby-boldklub.dk/kapitaludvidelse/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms that 28 local investors rescued the club in February 2018. Purchase price and individual stakes were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lyngby-boldklub-2024-05-28-1",
+  "date": "2024-05-28",
+  "club": "lyngby-boldklub",
+  "buyer": [
+   "lbk-investor-llc"
+  ],
+  "seller": [
+   "Existing Lyngby shareholders; seller not identified"
+  ],
+  "stake_pct": 10,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a minority, non-controlling stake in Lyngby Boldklub. The announcement also referred to an option to acquire a further 10%.",
+  "sources": [
+   "https://www.inquirer.com/soccer/philadelphia-union-lyngby-denmark-20240528.html",
+   "https://www.philadelphiaunion.com/news/union-sports-entertainment-announce-strategic-investment-in-lyngby-boldklub-of-the-danish-superliga"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The initial 10% figure is reported by The Philadelphia Inquirer. The additional 10% was an option; exercise of that option has not been verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ob-2014-12-18-0",
+  "date": "2014-12-18",
+  "club": "ob",
+  "buyer": [],
+  "seller": [
+   "Previous Odense Sport & Event A/S shareholder not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry as a significant shareholder in Odense Sport & Event A/S, according to the CVR shareholder record.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/3c-finans-aps/34074178",
+   "https://cvrdb.dk/virksomhed/dk/odense-sport-event-as/71172112"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "The register mirror records a 25-33.32% ownership band. The underlying transaction date, exact stake and consideration were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ob-2019-04-01-1",
+  "date": "2019-04-01",
+  "club": "ob",
+  "buyer": [
+   "3c-sport-event-a-s"
+  ],
+  "seller": [
+   "Previous Odense Sport & Event A/S shareholder not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry as a significant shareholder in Odense Sport & Event A/S, according to the CVR shareholder record.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/3c-sport-event-as/17693786",
+   "https://cvrdb.dk/virksomhed/dk/odense-sport-event-as/71172112"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "The register mirror records a 66.67-89.99% ownership band. The exact transaction consideration and share percentage are not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "randers-fc-2026-08-28-0",
+  "date": "2026-08-28",
+  "club": "randers-fc",
+  "buyer": [
+   "suzuyo-co-ltd"
+  ],
+  "seller": [
+   "Randers FC Holding A/S / previous local shareholders"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of an 80% controlling shareholding. Randers FC Holding A/S retained 20%.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/randers-fc-as/83940816",
+   "https://randersfc.dk/nyheder-superliga/2026/august/suzuyo-bliver-ny-hovedaktionaer-i-randers-fc",
+   "https://randersfc.dk/nyheder-superliga/2026/november/bestyrelsens-beretning-pa-generalforsamlingen-2026"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club states that a fair market price was paid, but the amount was not published. The additional three-digit-million-DKK funding mentioned by the board relates to future investment commitments, not the purchase price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "silkeborg-if-2024-12-18-0",
+  "date": "2024-12-18",
+  "club": "silkeborg-if",
+  "buyer": [
+   "trivela-group-v-aps"
+  ],
+  "seller": [
+   "Papirfabrikken Invest A/S"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 80% of the professional football business by Trivela Group V ApS. Papirfabrikken Invest A/S retained 20%.",
+  "sources": [
+   "https://www.silkeborgif.com/wp-content/uploads/2025/06/Aarsrapport-2024-SIF.pdf#page=24",
+   "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/11495_Arbitral_Award__for_publ._.pdf#page=3"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The completion date and 80% stake are confirmed in the annual report and CAS award. The purchase price was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sonderjyske-2020-09-22-0",
+  "date": "2020-09-22",
+  "club": "sonderjyske",
+  "buyer": [
+   "robert-platek"
+  ],
+  "seller": [
+   "Previous local shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of control by US investor Robert Platek.",
+  "sources": [
+   "https://soenderjyskefodbold.dk/historien/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club history records the change of ownership in September 2020. The precise stake and transaction price were not disclosed in the opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sonderjyske-2022-08-1",
+  "date": "2022-08",
+  "club": "sonderjyske",
+  "buyer": [],
+  "seller": [
+   "Robert Platek"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Return to local ownership through a group of Danish investors, including the Davidsen family and investors associated with EURO STEEL.",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/soenderjyske-ejendomme-as/21804908",
+   "https://soenderjyskefodbold.dk/historien/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club history identifies the change in ownership in summer 2022. Exact percentages and consideration were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "viborg-ff-2025-06-17-0",
+  "date": "2025-06-17",
+  "club": "viborg-ff",
+  "buyer": [],
+  "seller": [
+   "Viborg FF Prof. Fodbold A/S through a proposed new share issue"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "Extraordinary general meeting approval of a capital increase of up to DKK 35 million to finance an elite training centre. Existing majority shareholders and local investors were invited to subscribe.",
+  "sources": [
+   "https://www.vff.dk/nyhed/ovrigt/15033-viborg-ff-annoncerer-kapitalforhoejelse-pa-35-millioner-kroner",
+   "https://www.vff.dk/nyhed/ovrigt/15078-bliv-medejer-af-vores-klub"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "DKK 35 million is the maximum capital increase approved, not a confirmed completed subscription amount or a price paid for a controlling stake. Final allocations and post-issue ownership percentages were not established.",
+   "it": ""
+  }
  }
 ]

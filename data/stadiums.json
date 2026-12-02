@@ -2383,5 +2383,170 @@
   },
   "capacity_source": "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883",
   "verification": "to_verify"
+ },
+ {
+  "id": "ac-horsens-stadium",
+  "name": "Hybel Arena",
+  "city": "Horsens",
+  "capacity": 10495,
+  "opened": 2009,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://achorsens.dk/stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "agf-stadium",
+  "name": "Ceres Park Vejlby",
+  "city": "Aarhus",
+  "capacity": 11500,
+  "opened": 2025,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.agf.dk/klubben/ceres-park-vejlby",
+  "verification": "to_verify"
+ },
+ {
+  "id": "brondby-if-stadium",
+  "name": "Brøndby Stadion",
+  "city": "Brøndby",
+  "capacity": 28000,
+  "opened": 1965,
+  "club_owned": "yes",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://brondby.com/fans/stadion/stadionoverblik/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-kobenhavn-stadium",
+  "name": "Parken Stadium",
+  "city": "Copenhagen",
+  "capacity": 38065,
+  "opened": null,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.parkenstadion.dk/om-parken-stadion/om-parken",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-midtjylland-stadium",
+  "name": "MCH Arena",
+  "city": "Herning",
+  "capacity": 12055,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fcm.dk/nyheder/fc-midtjylland-bygger-ny-eksklusiv-fanshop/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-nordsjaelland-stadium",
+  "name": "Right to Dream Park",
+  "city": "Farum",
+  "capacity": 9200,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fcn.dk/nyheder/2025/juni/aendret-kapacitet-pa-right-to-dream-park",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lyngby-boldklub-stadium",
+  "name": "Lyngby Stadion",
+  "city": "Kongens Lyngby",
+  "capacity": 10100,
+  "opened": 1949,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lyngby-boldklub.dk/lyngby-stadion/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "ob-stadium",
+  "name": "Nature Energy Park",
+  "city": "Odense",
+  "capacity": 15300,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://ob.dk/nyheder/2023/juli/faciliteterne-forbedres-pa-nature-energy-park",
+  "verification": "to_verify"
+ },
+ {
+  "id": "silkeborg-if-stadium",
+  "name": "JYSK Park",
+  "city": "Silkeborg",
+  "capacity": 10000,
+  "opened": 2017,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.silkeborgif.com/jysk-park-gammel/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sonderjyske-stadium",
+  "name": "AL Sydbank Park",
+  "city": "Haderslev",
+  "capacity": null,
+  "opened": 2001,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://soenderjyskefodbold.dk/historien/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "viborg-ff-stadium",
+  "name": "Energi Viborg Arena",
+  "city": "Viborg",
+  "capacity": 10000,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.vff.dk/stadionmobil",
+  "verification": "to_verify"
  }
 ]

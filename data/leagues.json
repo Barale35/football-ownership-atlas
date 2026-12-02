@@ -56,6 +56,13 @@
   "coverage": "partial"
  },
  {
+  "id": "dnk-1",
+  "name": "Danish Superliga",
+  "country": "DNK",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
   "id": "usa-1",
   "name": "MLS",
   "country": "USA",

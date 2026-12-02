@@ -8468,5 +8468,869 @@
   "confidence": "A",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ac-horsens-lighthouse-sports-inc-2023-11-30",
+  "owner": "lighthouse-sports-inc",
+  "target_type": "club",
+  "target": "ac-horsens",
+  "pct": null,
+  "control": true,
+  "start": "2023-11-30",
+  "end": null,
+  "vehicle": "Lighthouse Sports Inc.",
+  "sources": [
+   "https://achorsens.dk/nyheder/2023/11nov/binnie-family-secure-investment-shareholding-in-ac-horsens",
+   "https://cde-ach-cms-prod.azureedge.net/media/affnermv/ach-%C3%A5rsrapport-2025-dated-23-march-2026.pdf#page=3",
+   "https://cvrdb.dk/virksomhed/dk/fodboldalliancen-ac-horsens-as/89943728"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lighthouse-sports-inc-binnie-family",
+  "owner": "binnie-family",
+  "target_type": "owner",
+  "target": "lighthouse-sports-inc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://achorsens.dk/nyheder/2023/11nov/binnie-family-secure-investment-shareholding-in-ac-horsens",
+   "https://cde-ach-cms-prod.azureedge.net/media/affnermv/ach-%C3%A5rsrapport-2025-dated-23-march-2026.pdf#page=3"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "agf-hans-vestergaard-",
+  "owner": "hans-vestergaard",
+  "target_type": "club",
+  "target": "agf",
+  "pct": null,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": "HV Aarhus ApS",
+  "sources": [
+   "https://cde-agf-cms-prod.azureedge.net/media/w3yfmkhg/selskabsmeddelelse-nr-3-2026-storaktion%C3%A6rmeddelelse.pdf#page=2"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "brondby-if-global-football-holdings-lp-2023-01-04",
+  "owner": "global-football-holdings-lp",
+  "target_type": "club",
+  "target": "brondby-if",
+  "pct": 50,
+  "control": true,
+  "start": "2023-01-04",
+  "end": null,
+  "vehicle": "Global Football Holdings LP",
+  "sources": [
+   "https://brondby.com/klubben/investor/aktionaerbogen",
+   "https://cvrdb.dk/virksomhed/dk/broendbyernes-if-fodbold-as/83933410",
+   "https://directoroffootball.com/who-owns-danish-football-superliga-1-division-2026/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "global-football-holdings-lp-david-blitzer-bolt-football-holdings",
+  "owner": "david-blitzer-bolt-football-holdings",
+  "target_type": "owner",
+  "target": "global-football-holdings-lp",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://directoroffootball.com/who-owns-danish-football-superliga-1-division-2026/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "brondby-if-jan-bech-andersen-2023-01-04",
+  "owner": "jan-bech-andersen",
+  "target_type": "club",
+  "target": "brondby-if",
+  "pct": 11.1,
+  "control": true,
+  "start": "2023-01-04",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://brondby.com/klubben/investor/aktionaerbogen",
+   "https://cvrdb.dk/virksomhed/dk/broendbyernes-if-fodbold-as/83933410",
+   "https://directoroffootball.com/who-owns-danish-football-superliga-1-division-2026/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-kobenhavn-parken-sport-entertainment-a-s-2000",
+  "owner": "parken-sport-entertainment-a-s",
+  "target_type": "club",
+  "target": "fc-kobenhavn",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/fc-koebenhavn-ps/43952161",
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://www.parkenstadion.dk/om-parken-stadion/om-parken"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parken-sport-entertainment-a-s-es-parken-aps",
+  "owner": "es-parken-aps",
+  "target_type": "owner",
+  "target": "parken-sport-entertainment-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/es-parken-aps/33753187"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "es-parken-aps-erik-jensen-skjrbk",
+  "owner": "erik-jensen-skjrbk",
+  "target_type": "owner",
+  "target": "es-parken-aps",
+  "pct": 100,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/es-parken-aps/33753187"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parken-sport-entertainment-a-s-seier-capital-a-s",
+  "owner": "seier-capital-a-s",
+  "target_type": "owner",
+  "target": "parken-sport-entertainment-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/seier-capital-as/28098782"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "seier-capital-a-s-lars-seier-christensen",
+  "owner": "lars-seier-christensen",
+  "target_type": "owner",
+  "target": "seier-capital-a-s",
+  "pct": 100,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/seier-capital-as/28098782"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parken-sport-entertainment-a-s-sds-invest-2024-aps",
+  "owner": "sds-invest-2024-aps",
+  "target_type": "owner",
+  "target": "parken-sport-entertainment-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/sds-invest-2024-aps/45014703"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sds-invest-2024-aps-stella-dalgaard-srensen",
+  "owner": "stella-dalgaard-srensen",
+  "target_type": "owner",
+  "target": "sds-invest-2024-aps",
+  "pct": 100,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/sds-invest-2024-aps/45014703"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parken-sport-entertainment-a-s-kps-invest-a-s",
+  "owner": "kps-invest-a-s",
+  "target_type": "owner",
+  "target": "parken-sport-entertainment-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/parken-sport-entertainment-as/15107707",
+   "https://cvrdb.dk/virksomhed/dk/kps-invest-as/88550714"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kps-invest-a-s-kps-kapital-aps",
+  "owner": "kps-kapital-aps",
+  "target_type": "owner",
+  "target": "kps-invest-a-s",
+  "pct": 100,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/kps-invest-as/88550714"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-midtjylland-heartland-a-s-2023-08-15",
+  "owner": "heartland-a-s",
+  "target_type": "club",
+  "target": "fc-midtjylland",
+  "pct": 95.5,
+  "control": true,
+  "start": "2023-08-15",
+  "end": null,
+  "vehicle": "Heartland A/S",
+  "sources": [
+   "https://www.fcm.dk/klubben/",
+   "https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "heartland-a-s-anders-holch-povlsen",
+  "owner": "anders-holch-povlsen",
+  "target_type": "owner",
+  "target": "heartland-a-s",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.fcm.dk/klubben/",
+   "https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-midtjylland-benham-2014",
+  "owner": "benham",
+  "target_type": "club",
+  "target": "fc-midtjylland",
+  "pct": null,
+  "control": true,
+  "start": "2014",
+  "end": "2023-08-15",
+  "vehicle": null,
+  "sources": [
+   "https://www.fcm.dk/klubben/",
+   "https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-nordsjaelland-pathways-holding-dk-aps-2015-12-18",
+  "owner": "pathways-holding-dk-aps",
+  "target_type": "club",
+  "target": "fc-nordsjaelland",
+  "pct": null,
+  "control": true,
+  "start": "2015-12-18",
+  "end": null,
+  "vehicle": "Pathways Holding DK ApS",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/fc-nordsjaelland-as/24257703",
+   "https://cvrdb.dk/virksomhed/dk/pathways-holding-dk-aps/37298859",
+   "https://directoroffootball.com/who-owns-danish-football-superliga-1-division-2026/",
+   "https://fcn.dk/nyheder/2021/januar-2021/nye-investorer-og-ny-bestyrelsesformand-i-fc-nordsjaelland"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pathways-holding-dk-aps-right-to-dream-limited",
+  "owner": "right-to-dream-limited",
+  "target_type": "owner",
+  "target": "pathways-holding-dk-aps",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/pathways-holding-dk-aps/37298859"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "right-to-dream-limited-sir-mohamed-mansour",
+  "owner": "sir-mohamed-mansour",
+  "target_type": "owner",
+  "target": "right-to-dream-limited",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fcn.dk/nyheder/2021/januar-2021/nye-investorer-og-ny-bestyrelsesformand-i-fc-nordsjaelland"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lyngby-boldklub-a-s-friends-of-lyngby-2018-02",
+  "owner": "a-s-friends-of-lyngby",
+  "target_type": "club",
+  "target": "lyngby-boldklub",
+  "pct": 88.57,
+  "control": true,
+  "start": "2018-02",
+  "end": null,
+  "vehicle": "A/S Friends of Lyngby",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/lyngby-boldklub-as/30616065",
+   "https://lyngby-boldklub.dk/kapitaludvidelse/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lyngby-boldklub-lbk-investor-llc-2024-05-08",
+  "owner": "lbk-investor-llc",
+  "target_type": "club",
+  "target": "lyngby-boldklub",
+  "pct": 10,
+  "control": false,
+  "start": "2024-05-08",
+  "end": null,
+  "vehicle": "LBK Investor LLC",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/lyngby-boldklub-as/30616065",
+   "https://www.inquirer.com/soccer/philadelphia-union-lyngby-denmark-20240528.html",
+   "https://www.philadelphiaunion.com/news/union-sports-entertainment-announce-strategic-investment-in-lyngby-boldklub-of-the-danish-superliga"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lbk-investor-llc-union-sports-entertainment",
+  "owner": "union-sports-entertainment",
+  "target_type": "owner",
+  "target": "lbk-investor-llc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.philadelphiaunion.com/news/union-sports-entertainment-announce-strategic-investment-in-lyngby-boldklub-of-the-danish-superliga"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ob-odense-sport-event-a-s-2006",
+  "owner": "odense-sport-event-a-s",
+  "target_type": "club",
+  "target": "ob",
+  "pct": null,
+  "control": true,
+  "start": "2006",
+  "end": null,
+  "vehicle": "Odense Sport & Event A/S",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/odense-sport-event-as/71172112",
+   "https://datapublica.dk/en/companies/71172112-odense-sport-event-a-s",
+   "https://ob.dk/om-odense-boldklub/identitet"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "odense-sport-event-a-s-3c-sport-event-a-s",
+  "owner": "3c-sport-event-a-s",
+  "target_type": "owner",
+  "target": "odense-sport-event-a-s",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/odense-sport-event-as/71172112",
+   "https://cvrdb.dk/virksomhed/dk/3c-sport-event-as/17693786"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "3c-sport-event-a-s-3c-retail-holding-a-s",
+  "owner": "3c-retail-holding-a-s",
+  "target_type": "owner",
+  "target": "3c-sport-event-a-s",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/3c-sport-event-as/17693786",
+   "https://cvrdb.dk/virksomhed/dk/3c-retail-holding-as/25247191"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "3c-retail-holding-a-s-3c-groups-a-s",
+  "owner": "3c-groups-a-s",
+  "target_type": "owner",
+  "target": "3c-retail-holding-a-s",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/3c-retail-holding-as/25247191",
+   "https://cvrdb.dk/virksomhed/dk/3c-groups-as/30696808"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "3c-groups-a-s-3c-holding-aps",
+  "owner": "3c-holding-aps",
+  "target_type": "owner",
+  "target": "3c-groups-a-s",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/3c-groups-as/30696808",
+   "https://cvrdb.dk/virksomhed/dk/3c-holding-aps/42429872"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "3c-holding-aps-niels-thorborg",
+  "owner": "niels-thorborg",
+  "target_type": "owner",
+  "target": "3c-holding-aps",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://datapublica.dk/en/companies/71172112-odense-sport-event-a-s",
+   "https://cvrdb.dk/virksomhed/dk/3c-holding-aps/42429872"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "randers-fc-suzuyo-co-ltd-2026-08-28",
+  "owner": "suzuyo-co-ltd",
+  "target_type": "club",
+  "target": "randers-fc",
+  "pct": 80,
+  "control": true,
+  "start": "2026-08-28",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/randers-fc-as/83940816",
+   "https://randersfc.dk/nyheder-superliga/2026/august/suzuyo-bliver-ny-hovedaktionaer-i-randers-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "randers-fc-randers-fc-holding-a-s-2026-08-28",
+  "owner": "randers-fc-holding-a-s",
+  "target_type": "club",
+  "target": "randers-fc",
+  "pct": 20,
+  "control": false,
+  "start": "2026-08-28",
+  "end": null,
+  "vehicle": "Randers FC Holding A/S",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/randers-fc-as/83940816",
+   "https://randersfc.dk/nyheder-superliga/2026/august/suzuyo-bliver-ny-hovedaktionaer-i-randers-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "randers-fc-randers-fc-holding-a-s-local-shareholders-2003",
+  "owner": "randers-fc-holding-a-s-local-shareholders",
+  "target_type": "club",
+  "target": "randers-fc",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": "2026-08-28",
+  "vehicle": null,
+  "sources": [
+   "https://www.randersfc.dk/klubben/historien",
+   "https://campo.dk/2024/12/13/hvem-ejer-de-danske-superligaklubber/",
+   "https://randersfc.dk/nyheder-superliga/2026/august/suzuyo-bliver-ny-hovedaktionaer-i-randers-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "silkeborg-if-trivela-group-v-aps-2024-12-18",
+  "owner": "trivela-group-v-aps",
+  "target_type": "club",
+  "target": "silkeborg-if",
+  "pct": 80,
+  "control": true,
+  "start": "2024-12-18",
+  "end": null,
+  "vehicle": "Trivela Group V ApS",
+  "sources": [
+   "https://www.silkeborgif.com/investor-relations/",
+   "https://www.silkeborgif.com/wp-content/uploads/2025/06/Aarsrapport-2024-SIF.pdf#page=24",
+   "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/11495_Arbitral_Award__for_publ._.pdf#page=2"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "trivela-group-v-aps-trivela-group-llc",
+  "owner": "trivela-group-llc",
+  "target_type": "owner",
+  "target": "trivela-group-v-aps",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/11495_Arbitral_Award__for_publ._.pdf#page=2",
+   "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/11495_Arbitral_Award__for_publ._.pdf#page=3"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "silkeborg-if-papirfabrikken-invest-a-s-2024-12-18",
+  "owner": "papirfabrikken-invest-a-s",
+  "target_type": "club",
+  "target": "silkeborg-if",
+  "pct": 20,
+  "control": false,
+  "start": "2024-12-18",
+  "end": null,
+  "vehicle": "Papirfabrikken Invest A/S",
+  "sources": [
+   "https://www.silkeborgif.com/wp-content/uploads/2025/06/Aarsrapport-2024-SIF.pdf#page=24"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sonderjyske-snderjyske-ejendomme-a-s-2020-09-18",
+  "owner": "snderjyske-ejendomme-a-s",
+  "target_type": "club",
+  "target": "sonderjyske",
+  "pct": 100,
+  "control": true,
+  "start": "2020-09-18",
+  "end": null,
+  "vehicle": "Sønderjyske Ejendomme A/S",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/soenderjyske-ejendomme-as/21804908",
+   "https://cvrdb.dk/virksomhed/dk/soenderjyske-fodbold-as/21804908",
+   "https://soenderjyskefodbold.dk/historien/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "snderjyske-ejendomme-a-s-mkh-fodbold-a-s",
+  "owner": "mkh-fodbold-a-s",
+  "target_type": "owner",
+  "target": "snderjyske-ejendomme-a-s",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/soenderjyske-ejendomme-as/21804908",
+   "https://cvrdb.dk/virksomhed/dk/mkh-fodbold-as/43395874"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "mkh-fodbold-a-s-euro-steel-1988-aps",
+  "owner": "euro-steel-1988-aps",
+  "target_type": "owner",
+  "target": "mkh-fodbold-a-s",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/mkh-fodbold-as/43395874"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "snderjyske-ejendomme-a-s-pdh-aps",
+  "owner": "pdh-aps",
+  "target_type": "owner",
+  "target": "snderjyske-ejendomme-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/soenderjyske-ejendomme-as/21804908"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "snderjyske-ejendomme-a-s-davidsen-family-davidsen-holding-i-aps",
+  "owner": "davidsen-family-davidsen-holding-i-aps",
+  "target_type": "owner",
+  "target": "snderjyske-ejendomme-a-s",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/davidsen-holding-i-aps/39491133",
+   "https://soenderjyskefodbold.dk/historien/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sonderjyske-robert-platek-2020-09-22",
+  "owner": "robert-platek",
+  "target_type": "club",
+  "target": "sonderjyske",
+  "pct": null,
+  "control": true,
+  "start": "2020-09-22",
+  "end": "2022-08",
+  "vehicle": null,
+  "sources": [
+   "https://soenderjyskefodbold.dk/historien/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "viborg-ff-better-holding-2012-a-s-2021-06-30",
+  "owner": "better-holding-2012-a-s",
+  "target_type": "club",
+  "target": "viborg-ff",
+  "pct": null,
+  "control": true,
+  "start": "2021-06-30",
+  "end": null,
+  "vehicle": "Better Holding 2012 A/S",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/better-holding-2012-as/34721211",
+   "https://cvrdb.dk/virksomhed/dk/viborg-ff-prof-fodbold-as/83073713",
+   "https://datapublica.dk/en/companies/83073713-viborg-f-f-prof-fodbold-a-s",
+   "https://www.vff.dk/nyhed/ovrigt/15078-bliv-medejer-af-vores-klub"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "better-holding-2012-a-s-chr-dam-holding-aps",
+  "owner": "chr-dam-holding-aps",
+  "target_type": "owner",
+  "target": "better-holding-2012-a-s",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/better-holding-2012-as/34721211",
+   "https://datapublica.dk/en/companies/83073713-viborg-f-f-prof-fodbold-a-s"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "chr-dam-holding-aps-christian-kirk-rasmussen",
+  "owner": "christian-kirk-rasmussen",
+  "target_type": "owner",
+  "target": "chr-dam-holding-aps",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://datapublica.dk/en/companies/83073713-viborg-f-f-prof-fodbold-a-s"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "viborg-ff-reedtz-fodbold-aps-2025-08-20",
+  "owner": "reedtz-fodbold-aps",
+  "target_type": "club",
+  "target": "viborg-ff",
+  "pct": null,
+  "control": true,
+  "start": "2025-08-20",
+  "end": null,
+  "vehicle": "Reedtz Fodbold ApS",
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/reedtz-fodbold-aps/42482048",
+   "https://cvrdb.dk/virksomhed/dk/viborg-ff-prof-fodbold-as/83073713",
+   "https://datapublica.dk/en/companies/83073713-viborg-f-f-prof-fodbold-a-s",
+   "https://www.vff.dk/nyhed/ovrigt/15078-bliv-medejer-af-vores-klub"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "reedtz-fodbold-aps-christoffer-reedtz",
+  "owner": "christoffer-reedtz",
+  "target_type": "owner",
+  "target": "reedtz-fodbold-aps",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/reedtz-fodbold-aps/42482048",
+   "https://datapublica.dk/en/companies/83073713-viborg-f-f-prof-fodbold-a-s"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "reedtz-fodbold-aps-alexander-damgaard-reedtz",
+  "owner": "alexander-damgaard-reedtz",
+  "target_type": "owner",
+  "target": "reedtz-fodbold-aps",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cvrdb.dk/virksomhed/dk/reedtz-fodbold-aps/42482048"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

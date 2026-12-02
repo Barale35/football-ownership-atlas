@@ -105,7 +105,7 @@ def main(path, league, replace):
                                "sources": (layer.get("sources") or [])[:4], "confidence": grade(layer), "verification": ver(layer),
                                "last_checked": checked_on})
                 stats["chain"] = stats.get("chain", 0) + 1
-                if not layer.get("of"): prev = lid
+                prev = lid
         # Closed history entries -> closed controlling stakes (history rule: never edit, only close).
         for h in c.get("history", []):
             if not h.get("end") or not ok(h): continue

@@ -5038,5 +5038,545 @@
    "en": "Club FAQ, pre-vote: club 67.84%, V Sports 29.00%, others 3.16%. A sale of a further 17% to V Sports, for €2 million payable to the club and to be injected into the SAD, plus €1.8 million from V Sports (total €3.8 million), would leave the club at 50.84% and V Sports at 46%. FAQ says completion depends on further corporate and regulatory approvals. Not treated as closed. The FAQ says the club would remain in control.",
    "it": ""
   }
+ },
+ {
+  "id": "lighthouse-sports-inc",
+  "name": "Lighthouse Sports Inc.",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The CVR mirror lists Lighthouse Sports Inc. in the 66.67-89.99% ownership band from 2023-11-30. An exact percentage is not disclosed. The Binnie family controls Lighthouse Sports; the individual ownership percentages within the family have not been established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "binnie-family",
+  "name": "Binnie family",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hans-vestergaard",
+  "name": "Hans Vestergaard",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The April 2026 shareholder notification reports 25.45% of voting rights but only 2.73% of share capital for Hans Vestergaard. The figure is therefore not a 25.45% economic ownership stake. No single controlling shareholder is established by the disclosure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "global-football-holdings-lp",
+  "name": "Global Football Holdings LP",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club's shareholder page reports 50.0%. The exact ultimate beneficial ownership of the LP has not been established from the opened sources. GFH and Jan Bech Andersen act together in the ownership structure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jan-bech-andersen",
+  "name": "Jan Bech Andersen",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The club shareholder page reports approximately 11.0-11.1%. GFH and Jan Bech Andersen are reported to act in concert. The CVR mirror records a 10-14.99% band.",
+   "it": ""
+  }
+ },
+ {
+  "id": "parken-sport-entertainment-a-s",
+  "name": "PARKEN Sport & Entertainment A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "PARKEN Sport & Entertainment A/S owns 100% of F.C. København P/S. PSE is listed; no single controlling shareholder has been established. The CVR mirror reports shareholder bands rather than exact percentages: ES-PARKEN 25-33.32%, SEIER CAPITAL 20-24.99%, SDS Invest 10-14.99%, and KPS Invest 10-14.99%. These are parallel shareholder branches, not a single linear chain. The UBO of KPS Kapital ApS was not identified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "es-parken-aps",
+  "name": "ES-PARKEN ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "erik-jensen-skjrbk",
+  "name": "Erik Jensen Skjærbæk",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "seier-capital-a-s",
+  "name": "SEIER CAPITAL A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lars-seier-christensen",
+  "name": "Lars Seier Christensen",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sds-invest-2024-aps",
+  "name": "SDS Invest 2024 ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stella-dalgaard-srensen",
+  "name": "Stella Dalgaard Sørensen",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kps-invest-a-s",
+  "name": "KPS Invest A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kps-kapital-aps",
+  "name": "KPS Kapital ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "heartland-a-s",
+  "name": "Heartland A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "Heartland acquired Matthew Benham's shares in August 2023 and became the 95.5% majority owner. The club identifies Anders Holch Povlsen as the person behind Heartland. Heartland also acquired a majority stake in Portuguese club C.D. Mafra.",
+   "it": ""
+  }
+ },
+ {
+  "id": "anders-holch-povlsen",
+  "name": "Anders Holch Povlsen",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pathways-holding-dk-aps",
+  "name": "Pathways Holding DK ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "EGY",
+  "state_link": false,
+  "note": {
+   "en": "The CVR mirror records Pathways Holding DK ApS in the 90-99.99% ownership band of FC Nordsjælland A/S. It records Right to Dream Limited as 100% owner of Pathways. The Mansour family invested through ManSports and took majority ownership of Right to Dream. Exact ultimate family-level percentages are not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "right-to-dream-limited",
+  "name": "Right to Dream Limited",
+  "type": "mco_holding",
+  "hq_country": "GBR",
+  "ubo_country": "EGY",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "a-s-friends-of-lyngby",
+  "name": "A/S Friends of Lyngby",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The club reports that A/S Friends of Lyngby owns 88.57%. The holding group was formed by 28 local investors following the club's financial crisis in 2018. Individual beneficial ownership percentages have not been fully mapped.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lbk-investor-llc",
+  "name": "LBK Investor LLC",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club and Philadelphia Union announced a minority investment by Union Sports & Entertainment. Reputable local reporting identifies the initial stake as 10%, with an option for a further 10%. The CVR mirror lists LBK Investor LLC in the 10-14.99% band. The precise legal link between LBK Investor LLC and Union Sports & Entertainment is not fully evidenced by the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "union-sports-entertainment",
+  "name": "Union Sports & Entertainment",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "odense-sport-event-a-s",
+  "name": "Odense Sport & Event A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The club states that professional football is operated by Odense Sport & Event A/S, founded in 2006. The CVR mirror identifies 3C Sport & Event A/S and 3C Finans ApS as shareholders of Odense Sport & Event; the chain above follows the 3C Sport & Event branch to Niels Thorborg. The parallel 3C Finans branch and the amateur club's interest are not fully represented in this linear chain.",
+   "it": ""
+  }
+ },
+ {
+  "id": "3c-sport-event-a-s",
+  "name": "3C Sport & Event A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "3c-retail-holding-a-s",
+  "name": "3C Retail Holding A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "3c-groups-a-s",
+  "name": "3C Groups A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "3c-holding-aps",
+  "name": "3C Holding ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "niels-thorborg",
+  "name": "Niels Thorborg",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "suzuyo-co-ltd",
+  "name": "Suzuyo & Co., Ltd.",
+  "type": "corporate",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": false,
+  "note": {
+   "en": "The club confirms that Suzuyo completed the acquisition of 80% on 28 August 2026. The opened sources establish the Japanese corporate owner but do not identify its ultimate individual beneficial owner.",
+   "it": ""
+  }
+ },
+ {
+  "id": "randers-fc-holding-a-s",
+  "name": "Randers FC Holding A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "Randers FC Holding A/S retained 20% after the Suzuyo transaction. The individual beneficial ownership of the local holding company was not mapped.",
+   "it": ""
+  }
+ },
+ {
+  "id": "randers-fc-holding-a-s-local-shareholders",
+  "name": "Randers FC Holding A/S / local shareholders",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "trivela-group-v-aps",
+  "name": "Trivela Group V ApS",
+  "type": "mco_holding",
+  "hq_country": "DNK",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The 2024 annual report confirms that Trivela Group V ApS acquired 80% of the football business on 18 December 2024. CAS identifies the US-based Trivela Group and its wider football holdings. The exact legal shareholding link between the Danish ApS and the US group, and the ultimate individual UBO, were not fully established from the opened documents.",
+   "it": ""
+  }
+ },
+ {
+  "id": "trivela-group-llc",
+  "name": "Trivela Group LLC",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "papirfabrikken-invest-a-s",
+  "name": "Papirfabrikken Invest A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The annual report identifies Papirfabrikken Invest A/S as the holder of the remaining 20% after the Trivela transaction. Its ultimate beneficial owners were not traced in this research.",
+   "it": ""
+  }
+ },
+ {
+  "id": "snderjyske-ejendomme-a-s",
+  "name": "Sønderjyske Ejendomme A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The CVR mirror records Sønderjyske Ejendomme A/S as the 100% direct owner of the football company. MKH Fodbold A/S and PDH ApS are significant shareholders of Sønderjyske Ejendomme. The registry reports percentage bands rather than exact percentages. The chain is shown as two parallel branches; the full individual UBO breakdown of the EURO STEEL branch is not completed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mkh-fodbold-a-s",
+  "name": "MKH Fodbold A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "euro-steel-1988-aps",
+  "name": "EURO STEEL 1988 ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pdh-aps",
+  "name": "PDH ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "davidsen-family-davidsen-holding-i-aps",
+  "name": "Davidsen family / Davidsen Holding I ApS",
+  "type": "family",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "robert-platek",
+  "name": "Robert Platek",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "better-holding-2012-a-s",
+  "name": "Better Holding 2012 A/S",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The CVR mirror lists Better Holding 2012 A/S in a 33.33-49.99% band. The parent company has multiple holding-company shareholders. DataPublica identifies Christian Kirk Rasmussen as an ultimate owner through CHR. DAM HOLDING ApS. Exact economic and voting percentages are not available.",
+   "it": ""
+  }
+ },
+ {
+  "id": "chr-dam-holding-aps",
+  "name": "CHR. DAM HOLDING ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "christian-kirk-rasmussen",
+  "name": "Christian Kirk Rasmussen",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "reedtz-fodbold-aps",
+  "name": "Reedtz Fodbold ApS",
+  "type": "corporate",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": false,
+  "note": {
+   "en": "The CVR mirror lists Reedtz Fodbold ApS in a 25-33.32% ownership band. Its shareholders are recorded in bands: Christoffer Reedtz 66.67-89.99% and Alexander Damgaard Reedtz 10-14.99%. Better Holding and Reedtz Fodbold are described by the club as the majority shareholders together.",
+   "it": ""
+  }
+ },
+ {
+  "id": "christoffer-reedtz",
+  "name": "Christoffer Reedtz",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "alexander-damgaard-reedtz",
+  "name": "Alexander Damgaard Reedtz",
+  "type": "individual",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

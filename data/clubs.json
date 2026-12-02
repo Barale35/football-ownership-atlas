@@ -2078,5 +2078,125 @@
   "stadium": null,
   "ownership_model": "members",
   "coverage": "full"
+ },
+ {
+  "id": "ac-horsens",
+  "name": "AC Horsens",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Horsens",
+  "stadium": "ac-horsens-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "agf",
+  "name": "AGF",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Aarhus",
+  "stadium": "agf-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "brondby-if",
+  "name": "Brøndby IF",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Brøndby",
+  "stadium": "brondby-if-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-kobenhavn",
+  "name": "F.C. København",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Copenhagen",
+  "stadium": "fc-kobenhavn-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-midtjylland",
+  "name": "FC Midtjylland",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Herning",
+  "stadium": "fc-midtjylland-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-nordsjaelland",
+  "name": "FC Nordsjælland",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Farum",
+  "stadium": "fc-nordsjaelland-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "lyngby-boldklub",
+  "name": "Lyngby Boldklub",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Kongens Lyngby",
+  "stadium": "lyngby-boldklub-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "ob",
+  "name": "Odense Boldklub (OB)",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Odense",
+  "stadium": "ob-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "randers-fc",
+  "name": "Randers FC",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Randers",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "silkeborg-if",
+  "name": "Silkeborg IF",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Silkeborg",
+  "stadium": "silkeborg-if-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "sonderjyske",
+  "name": "Sønderjyske Fodbold",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Haderslev",
+  "stadium": "sonderjyske-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "viborg-ff",
+  "name": "Viborg FF",
+  "league": "dnk-1",
+  "country": "DNK",
+  "city": "Viborg",
+  "stadium": "viborg-ff-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
  }
 ]

@@ -6149,5 +6149,324 @@
    "en": "The FIGC decision establishes the date and stake but does not identify the seller or consideration.",
    "it": ""
   }
+ },
+ {
+  "id": "dundee-united-2018-12-19-0",
+  "date": "2018-12-19",
+  "club": "dundee-united",
+  "buyer": [
+   "mark-ogren"
+  ],
+  "seller": [
+   "Mike Martin and James Fyffe"
+  ],
+  "stake_pct": 85.61,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 85.61% of the issued share capital.",
+  "sources": [
+   "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html",
+   "https://www.skysports.com/football/news/11794/11585766/dundee-united-announce-us-businessman-mark-ogren-as-clubs-new-owner"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Sky Sports reported a price of around £1 million. This is an approximate press figure, not a disclosed contractual purchase price. The club's official statement confirms the stake but does not publish consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hearts-2014-0",
+  "date": "2014",
+  "club": "hearts",
+  "buyer": [
+   "bidco-1874-limited"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of the controlling interest following the club's administration.",
+  "sources": [
+   "https://www.foundationofhearts.org/pages/we-are"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The Foundation's history confirms the acquisition by Ann Budge through Bidco. The seller, precise stake and consideration were not stated on the opened page.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hearts-2021-08-1",
+  "date": "2021-08",
+  "club": "hearts",
+  "buyer": [
+   "foundation-of-hearts-limited"
+  ],
+  "seller": [
+   "Bidco (1874) Limited"
+  ],
+  "stake_pct": 75.1,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of the controlling shareholding to the supporters' foundation.",
+  "sources": [
+   "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs",
+   "https://www.foundationofhearts.org/pages/we-are"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The Foundation's history identifies the transfer of 75.1%. The £2.5 million mentioned in the Foundation material relates to repayment of a loan and is not recorded as the purchase price of the shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hearts-2025-06-25-2",
+  "date": "2025-06-25",
+  "club": "hearts",
+  "buyer": [
+   "bloom"
+  ],
+  "seller": [
+   "Heart of Midlothian FC (newly issued shares)"
+  ],
+  "stake_pct": 29,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 9860000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Capital investment in exchange for newly issued non-voting shares and a board nomination right.",
+  "sources": [
+   "https://www.heartsfc.co.uk/blogs/news/tony-bloom-investment-complete"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms a £9.86 million investment for a 29% non-voting economic interest. This is a capital subscription, not a purchase of the Foundation's voting shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hibernian-2019-07-01-0",
+  "date": "2019-07-01",
+  "club": "hibernian",
+  "buyer": [
+   "bydand-sports-llc"
+  ],
+  "seller": [
+   "HFC Holdings Limited"
+  ],
+  "stake_pct": 60,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of HFC Holdings Limited's 60% shareholding, followed by capital investment and conversion of an outstanding mortgage into share capital.",
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The accounts disclose a £2,262,006 mortgage conversion and a separate £1.25 million cash investment after the acquisition. These amounts are not identified as the purchase consideration for the 60% shareholding.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kilmarnock-2019-03-15-0",
+  "date": "2019-03-15",
+  "club": "kilmarnock",
+  "buyer": [
+   "william-davidson-bowie"
+  ],
+  "seller": [
+   "Michael Johnston"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of 1,961,699 shares to an existing shareholder/director.",
+  "sources": [
+   "https://kilmarnockfc.co.uk/news/club-statement-michael-johnston-share-transfer/",
+   "https://kilmarnockfc.co.uk/wp-content/uploads/2020/05/Kilmarnock-FC-Financial-Statements-Year-ended-30-May-2019-min.pdf#page=4"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The accounts also record a £76,502 shareholder loan conversion into equity. That amount is not stated as the consideration paid to Johnston for the shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "motherwell-2015-01-0",
+  "date": "2015-01",
+  "club": "motherwell",
+  "buyer": [
+   "les-hutchison"
+  ],
+  "seller": [
+   "John Boyle"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Transfer of the majority shareholding for nominal consideration.",
+  "sources": [
+   "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club's 2016 statement retrospectively reports the 2015 transfer for £1. The precise stake transferred in 2015 is not stated in the opened announcement.",
+   "it": ""
+  }
+ },
+ {
+  "id": "motherwell-2016-10-28-1",
+  "date": "2016-10-28",
+  "club": "motherwell",
+  "buyer": [
+   "the-well-society"
+  ],
+  "seller": [
+   "Les Hutchison"
+  ],
+  "stake_pct": 76,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Transfer of 76% of the club's shares to the supporters' society for nominal consideration.",
+  "sources": [
+   "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms the £1 transfer and separately states that the club remained responsible for repaying outstanding sums. The outstanding liabilities are not included in the £1 share consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rangers-2025-05-30-0",
+  "date": "2025-05-30",
+  "club": "rangers",
+  "buyer": [
+   "andrew-cavenagh"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a majority shareholding. A separate £20 million investment commitment was announced, subject to shareholder approval.",
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
+   "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The official club announcement confirms the change of majority ownership but does not state the purchase consideration or exact percentage. The £20 million commitment is a separate investment commitment, not a disclosed acquisition price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "st-johnstone-2024-07-0",
+  "date": "2024-07",
+  "club": "st-johnstone",
+  "buyer": [
+   "saints-in-america-llc"
+  ],
+  "seller": [
+   "Geoff Brown"
+  ],
+  "stake_pct": 76,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of a controlling 76% shareholding to the Adam Webb-led ownership vehicle.",
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control",
+   "https://www.perthstjohnstonefc.co.uk/member/adam-webb/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms completion in July 2024. No purchase price or debt treatment was disclosed in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "st-mirren-2020-03-0",
+  "date": "2020-03",
+  "club": "st-mirren",
+  "buyer": [
+   "kibble"
+  ],
+  "seller": [],
+  "stake_pct": 27,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a minority shareholding.",
+  "sources": [
+   "https://smisa.net/fan-ownership/buythebuds-summary",
+   "https://www.stmirren.com/club/about"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club and supporters' association describe Kibble as holding approximately 27% (27.5% in the SMiSA historical summary). Seller and consideration were not established in the opened sources.",
+   "it": ""
+  }
  }
 ]

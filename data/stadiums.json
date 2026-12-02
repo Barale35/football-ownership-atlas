@@ -2173,5 +2173,155 @@
   },
   "capacity_source": "https://www.comune.pisa.it/ocmultibinary/download/19773/473859/20/1e68db62b725294dd4fdb190d24e46c0.pdf/file/Verifica%2Bpreventiva%2Bdi%2Binteresse%2Barcheologico.pdf#page=4",
   "verification": "to_verify"
+ },
+ {
+  "id": "aberdeen-stadium",
+  "name": "Pittodrie Stadium",
+  "city": "Aberdeen",
+  "capacity": 20866,
+  "opened": 1899,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30",
+  "verification": "to_verify"
+ },
+ {
+  "id": "celtic-stadium",
+  "name": "Celtic Park",
+  "city": "Glasgow",
+  "capacity": 60000,
+  "opened": 1892,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.celticfc.com/history/celtic-park-stadium/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "dundee-stadium",
+  "name": "Dens Park",
+  "city": "Dundee",
+  "capacity": 11850,
+  "opened": 1899,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://dundeefc.co.uk/club/dens-park/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "falkirk-stadium",
+  "name": "The Falkirk Stadium",
+  "city": "Falkirk",
+  "capacity": null,
+  "opened": 2004,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.falkirkherald.co.uk/news/politics/council/falkirk-stadium-transfer-to-council-ownership-3483361",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hearts-stadium",
+  "name": "Tynecastle Park",
+  "city": "Edinburgh",
+  "capacity": null,
+  "opened": 1886,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.heartsfc.co.uk/pages/club-history",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hibernian-stadium",
+  "name": "Easter Road",
+  "city": "Edinburgh",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5",
+  "verification": "to_verify"
+ },
+ {
+  "id": "kilmarnock-stadium",
+  "name": "Rugby Park",
+  "city": "Kilmarnock",
+  "capacity": null,
+  "opened": 1899,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://kilmarnockfc.co.uk/club/history/through-the-years/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "motherwell-stadium",
+  "name": "Fir Park",
+  "city": "Motherwell",
+  "capacity": 13750,
+  "opened": 1895,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.motherwellfc.co.uk/club/fir-park/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "st-johnstone-stadium",
+  "name": "McDiarmid Park",
+  "city": "Perth",
+  "capacity": 10700,
+  "opened": 1989,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://mcdiarmidpark.co.uk/about-us/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "st-mirren-stadium",
+  "name": "The SMiSA Stadium",
+  "city": "Paisley",
+  "capacity": 8000,
+  "opened": 2009,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://smisa.net/smisa-stadium",
+  "verification": "to_verify"
  }
 ]

@@ -1778,5 +1778,125 @@
   "stadium": null,
   "ownership_model": "private",
   "coverage": "full"
+ },
+ {
+  "id": "aberdeen",
+  "name": "Aberdeen FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Aberdeen",
+  "stadium": "aberdeen-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "celtic",
+  "name": "Celtic FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Glasgow",
+  "stadium": "celtic-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "dundee",
+  "name": "Dundee FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Dundee",
+  "stadium": "dundee-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "dundee-united",
+  "name": "Dundee United FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Dundee",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "falkirk",
+  "name": "Falkirk FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Falkirk",
+  "stadium": "falkirk-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "hearts",
+  "name": "Heart of Midlothian FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Edinburgh",
+  "stadium": "hearts-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "hibernian",
+  "name": "Hibernian FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Edinburgh",
+  "stadium": "hibernian-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "kilmarnock",
+  "name": "Kilmarnock FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Kilmarnock",
+  "stadium": "kilmarnock-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "motherwell",
+  "name": "Motherwell FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Motherwell",
+  "stadium": "motherwell-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "rangers",
+  "name": "Rangers FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Glasgow",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "st-johnstone",
+  "name": "St Johnstone FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Perth",
+  "stadium": "st-johnstone-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "st-mirren",
+  "name": "St Mirren FC",
+  "league": "sco-1",
+  "country": "SCO",
+  "city": "Paisley",
+  "stadium": "st-mirren-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
  }
 ]

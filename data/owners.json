@@ -4138,5 +4138,377 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "deeside-2008-family-trust",
+  "name": "Deeside 2008 Family Trust",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The 2026 annual report identifies the Deeside 2008 Family Trust, for the benefit of David A. Cormack, as holder of 50.37% of ordinary shares. Companies House records Cormack as the person exercising control through the trustees. The identity of the legal trustees and any further trust beneficiaries is not established by the sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-alexander-cormack",
+  "name": "David Alexander Cormack",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stewart-milne",
+  "name": "Stewart Milne",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bank-of-new-york-nominees-limited",
+  "name": "Bank of New York (Nominees) Limited",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Registered holder of 16.14% of ordinary shares in the shareholder schedule dated 8 September 2026. The nominee designation does not establish the underlying beneficial owner.",
+   "it": ""
+  }
+ },
+ {
+  "id": "christopher-d-trainer",
+  "name": "Christopher D. Trainer",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Registered holder of 10.98% of ordinary shares in the 8 September 2026 shareholder schedule. No controlling interest is established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "telstar-holdings-sa-depfyffer-and-associates",
+  "name": "Telstar Holdings SA / Depfyffer and Associates",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "The 12.67% holding is in Convertible Preferred Ordinary shares, not the same class as ordinary shares. The filing does not establish the ultimate beneficial owner.",
+   "it": ""
+  }
+ },
+ {
+  "id": "football-partners-scotland-l-p",
+  "name": "Football Partners Scotland L.P.",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The accounts for the year ended 31 May 2025 identify Football Partners Scotland L.P. as the controlling shareholder with 74% of the club. The accounts identify T. Keyes as the person controlling the partnership. The 74% figure is the latest shareholding figure verified in the opened accounts; a December 2026 register was not available.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tim-keyes",
+  "name": "Tim Keyes",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "mark-ogren",
+  "name": "Mark Ogren",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club announced on 19 December 2018 that Ogren acquired 85.61% of issued share capital. The 2025 accounts continue to identify him as ultimate controlling party, but do not independently reconfirm the exact current percentage.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mike-martin-and-james-fyffe",
+  "name": "Mike Martin and James Fyffe",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "falkirk-supporters-society-limited",
+  "name": "Falkirk Supporters Society Limited",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The club identifies the supporters society as its largest shareholder, holding just over 25%. The society has rights to nominate two directors and veto certain special resolutions, but the available evidence does not establish majority ownership or full control of the club. No exact percentage was published in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "foundation-of-hearts-limited",
+  "name": "Foundation of Hearts Limited",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The Foundation's current FAQ identifies 75.5% of voting equity. Following Tony Bloom's non-voting investment, the Foundation's economic interest is reported as 53.6%. The voting percentage is used here for control.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bidco-1874-limited",
+  "name": "Bidco (1874) Limited",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The Foundation's FAQ identifies Bidco as holding 17.4% of voting equity. The economic interest is lower following the issue of Tony Bloom's non-voting shares. Ann Budge was the person behind Bidco's 2014 acquisition; a current beneficial ownership filing for Bidco was not independently reconciled.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ann-budge",
+  "name": "Ann Budge",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bydand-sports-llc",
+  "name": "Bydand Sports LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The latest shareholder schedule opened, for the year ended 30 June 2025, shows Bydand Sports LLC at 62.57%. Companies House identifies Katherine Campbell Gordon as the current person exercising significant control. The accounts identify the intermediate Bydand Enterprises LLC holding. The 2026 share register was not available.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bydand-enterprises-llc",
+  "name": "Bydand Enterprises LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "katherine-campbell-gordon",
+  "name": "Katherine Campbell Gordon",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hfc-holdings-limited-sir-tom-farmer",
+  "name": "HFC Holdings Limited / Sir Tom Farmer",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ronald-gordon",
+  "name": "Ronald Gordon",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bowie-ventures-limited",
+  "name": "Bowie Ventures Limited",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "Companies House records Bowie Ventures Limited as a current person with significant control of Kilmarnock FC, holding more than 50% but not more than 75%. Bowie Football Limited controls Bowie Ventures, and William Davidson Bowie controls Bowie Football. The exact percentage at each level is not disclosed in the PSC bands.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bowie-football-limited",
+  "name": "Bowie Football Limited",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "william-davidson-bowie",
+  "name": "William Davidson Bowie",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "the-well-society",
+  "name": "The Well Society",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The 2025 accounts identify The Well Society as the club's ultimate controlling party by virtue of its majority shareholding. The 2016 transfer announcement records acquisition of 76% of the shares. A current exact percentage was not established from the latest opened accounts.",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-boyle",
+  "name": "John Boyle",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "les-hutchison",
+  "name": "Les Hutchison",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "andrew-cavenagh",
+  "name": "Andrew Cavenagh",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "Leads the consortium that took majority control in May 2025; recorded by Companies House as a person with significant control. Exact stake not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "saints-in-america-llc",
+  "name": "Saints in America LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club confirms Adam Webb completed the acquisition of a controlling interest in July 2024. Companies House identifies Webb as holding 75% or more of the club's shares and voting rights. The 76% figure and Saints in America LLC holding vehicle are reported in the club's 2024 accounts; an updated 2026 share register was not available.",
+   "it": ""
+  }
+ },
+ {
+  "id": "edward-adam-webb",
+  "name": "Edward Adam Webb",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "geoff-brown",
+  "name": "Geoff Brown",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "st-mirren-independent-supporters-association-smi",
+  "name": "St Mirren Independent Supporters Association (SMiSA)",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "SMiSA is the supporters' association holding the controlling 51% interest. Its members collectively constitute the ultimate ownership base.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kibble",
+  "name": "Kibble",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "The club's November 2026 announcement describes Kibble's current holding as 27% and states that Kibble intends to sell it, with SMiSA first in line to buy. The SMiSA historical summary gives 27.5%; the more recent club announcement rounds the holding to 27%. No sale had been completed in the announcement.",
+   "it": ""
+  }
  }
 ]

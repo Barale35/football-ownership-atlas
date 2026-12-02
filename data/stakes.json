@@ -6885,5 +6885,610 @@
   "confidence": "A",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "aberdeen-deeside-2008-family-trust-2019",
+  "owner": "deeside-2008-family-trust",
+  "target_type": "club",
+  "target": "aberdeen",
+  "pct": 50.37,
+  "control": true,
+  "start": "2019",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "deeside-2008-family-trust-david-alexander-cormack",
+  "owner": "david-alexander-cormack",
+  "target_type": "owner",
+  "target": "deeside-2008-family-trust",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control",
+   "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "aberdeen-stewart-milne-na",
+  "owner": "stewart-milne",
+  "target_type": "club",
+  "target": "aberdeen",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celtic-bank-of-new-york-nominees-limited-",
+  "owner": "bank-of-new-york-nominees-limited",
+  "target_type": "club",
+  "target": "celtic",
+  "pct": 16.14,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celtic-christopher-d-trainer-",
+  "owner": "christopher-d-trainer",
+  "target_type": "club",
+  "target": "celtic",
+  "pct": 10.98,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celtic-telstar-holdings-sa-depfyffer-and-associates-",
+  "owner": "telstar-holdings-sa-depfyffer-and-associates",
+  "target_type": "club",
+  "target": "celtic",
+  "pct": 12.67,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dundee-football-partners-scotland-l-p-",
+  "owner": "football-partners-scotland-l-p",
+  "target_type": "club",
+  "target": "dundee",
+  "pct": 74,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "football-partners-scotland-l-p-tim-keyes",
+  "owner": "tim-keyes",
+  "target_type": "owner",
+  "target": "football-partners-scotland-l-p",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dundee-united-mark-ogren-2018-12-19",
+  "owner": "mark-ogren",
+  "target_type": "club",
+  "target": "dundee-united",
+  "pct": 85.61,
+  "control": true,
+  "start": "2018-12-19",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.dundeeunitedfc.co.uk/uploads/tinymce/Signed%20DUFC%20Accounts%20for%20the%20year%20ended%2030%20June%202025.pdf#page=31",
+   "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dundee-united-mike-martin-and-james-fyffe-na",
+  "owner": "mike-martin-and-james-fyffe",
+  "target_type": "club",
+  "target": "dundee-united",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2018-12-19",
+  "vehicle": null,
+  "sources": [
+   "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "falkirk-falkirk-supporters-society-limited-2021",
+  "owner": "falkirk-supporters-society-limited",
+  "target_type": "club",
+  "target": "falkirk",
+  "pct": null,
+  "control": false,
+  "start": "2021",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://falkirkfc.co.uk/board-message-to-fans-annual-general-meeting/",
+   "https://falkirksupporters.org/about/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hearts-foundation-of-hearts-limited-2021-08",
+  "owner": "foundation-of-hearts-limited",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": 75.5,
+  "control": true,
+  "start": "2021-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005863/persons-with-significant-control",
+   "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs",
+   "https://www.foundationofhearts.org/pages/we-are"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hearts-bidco-1874-limited-2014",
+  "owner": "bidco-1874-limited",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": 17.4,
+  "control": false,
+  "start": "2014",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs",
+   "https://www.foundationofhearts.org/pages/we-are"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bidco-1874-limited-ann-budge",
+  "owner": "ann-budge",
+  "target_type": "owner",
+  "target": "bidco-1874-limited",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foundationofhearts.org/pages/we-are"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hearts-bloom-2025-06-25",
+  "owner": "bloom",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": 29,
+  "control": false,
+  "start": "2025-06-25",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005863/persons-with-significant-control",
+   "https://www.heartsfc.co.uk/blogs/news/tony-bloom-investment-complete"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hibernian-bydand-sports-llc-2019-07-01",
+  "owner": "bydand-sports-llc",
+  "target_type": "club",
+  "target": "hibernian",
+  "pct": 62.57,
+  "control": true,
+  "start": "2019-07-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bydand-sports-llc-bydand-enterprises-llc",
+  "owner": "bydand-enterprises-llc",
+  "target_type": "owner",
+  "target": "bydand-sports-llc",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bydand-enterprises-llc-katherine-campbell-gordon",
+  "owner": "katherine-campbell-gordon",
+  "target_type": "owner",
+  "target": "bydand-enterprises-llc",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hibernian-foley-",
+  "owner": "foley",
+  "target_type": "club",
+  "target": "hibernian",
+  "pct": 22.96,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hibernian-hfc-holdings-limited-sir-tom-farmer-na",
+  "owner": "hfc-holdings-limited-sir-tom-farmer",
+  "target_type": "club",
+  "target": "hibernian",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-07-01",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hibernian-ronald-gordon-2019-07-01",
+  "owner": "ronald-gordon",
+  "target_type": "club",
+  "target": "hibernian",
+  "pct": null,
+  "control": true,
+  "start": "2019-07-01",
+  "end": "2023",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kilmarnock-bowie-ventures-limited-2021-05-21",
+  "owner": "bowie-ventures-limited",
+  "target_type": "club",
+  "target": "kilmarnock",
+  "pct": null,
+  "control": true,
+  "start": "2021-05-21",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC547141/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bowie-ventures-limited-bowie-football-limited",
+  "owner": "bowie-football-limited",
+  "target_type": "owner",
+  "target": "bowie-ventures-limited",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC547141/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bowie-football-limited-william-davidson-bowie",
+  "owner": "william-davidson-bowie",
+  "target_type": "owner",
+  "target": "bowie-football-limited",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "motherwell-the-well-society-2016-10-28",
+  "owner": "the-well-society",
+  "target_type": "club",
+  "target": "motherwell",
+  "pct": null,
+  "control": true,
+  "start": "2016-10-28",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC005702/persons-with-significant-control",
+   "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/",
+   "https://www.motherwellfc.co.uk/wp-content/uploads/2026/03/Motherwell-FC-31-May-2025-Accounts.pdf#page=32"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "motherwell-john-boyle-na",
+  "owner": "john-boyle",
+  "target_type": "club",
+  "target": "motherwell",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "motherwell-les-hutchison-2015-01",
+  "owner": "les-hutchison",
+  "target_type": "club",
+  "target": "motherwell",
+  "pct": null,
+  "control": true,
+  "start": "2015-01",
+  "end": "2016-10-28",
+  "vehicle": null,
+  "sources": [
+   "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rangers-andrew-cavenagh-2025-05-30",
+  "owner": "andrew-cavenagh",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": null,
+  "control": true,
+  "start": "2025-05-30",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC425159/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
+   "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rangers-49ers-2025-05-30",
+  "owner": "49ers",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": null,
+  "control": false,
+  "start": "2025-05-30",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC425159/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
+   "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "st-johnstone-saints-in-america-llc-2024-07",
+  "owner": "saints-in-america-llc",
+  "target_type": "club",
+  "target": "st-johnstone",
+  "pct": 76,
+  "control": true,
+  "start": "2024-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control",
+   "https://www.perthstjohnstonefc.co.uk/member/adam-webb/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "saints-in-america-llc-edward-adam-webb",
+  "owner": "edward-adam-webb",
+  "target_type": "owner",
+  "target": "saints-in-america-llc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+   "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "st-johnstone-geoff-brown-na",
+  "owner": "geoff-brown",
+  "target_type": "club",
+  "target": "st-johnstone",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2024-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+   "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "st-mirren-st-mirren-independent-supporters-association-smi-2021",
+  "owner": "st-mirren-independent-supporters-association-smi",
+  "target_type": "club",
+  "target": "st-mirren",
+  "pct": 51,
+  "control": true,
+  "start": "2021",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://smisa.net/fan-ownership/buythebuds-summary",
+   "https://www.stmirren.com/club/about"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "st-mirren-kibble-2020-03",
+  "owner": "kibble",
+  "target_type": "club",
+  "target": "st-mirren",
+  "pct": 27,
+  "control": false,
+  "start": "2020-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://smisa.net/fan-ownership/buythebuds-summary",
+   "https://www.stmirren.com/club/about",
+   "https://www.stmirren.com/news/kibble-to-sell-its-27-st-mirren-stake-with-smisa-first-in-line-to-buy"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

@@ -1,0 +1,1259 @@
+{
+ "scope": "All 12 clubs competing in the Scottish Premiership as of 2026-12-03. Current ownership reflects the latest shareholder registers, Companies House filings, annual accounts and official club disclosures opened during this research. Where a current shareholding could not be independently reconfirmed, the limitation is stated explicitly.",
+ "researched_on": "2026-12-03",
+ "researched_by": "GPT-6",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "aberdeen",
+   "name": "Aberdeen FC",
+   "city": "Aberdeen",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Pittodrie Stadium",
+    "capacity": 20866,
+    "opened": 1899,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30",
+     "https://www.afcheritage.org//"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Deeside 2008 Family Trust",
+     "owner_type": "family",
+     "hq_country": "",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 50.37,
+     "control": true,
+     "start": "2019",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "David Alexander Cormack",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "USA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control",
+        "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control",
+      "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30"
+     ],
+     "confidence": "A",
+     "note": "The 2026 annual report identifies the Deeside 2008 Family Trust, for the benefit of David A. Cormack, as holder of 50.37% of ordinary shares. Companies House records Cormack as the person exercising control through the trustees. The identity of the legal trustees and any further trust beneficiaries is not established by the sources opened."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Stewart Milne",
+     "ubo_country": "GBR",
+     "start": "",
+     "end": "2019",
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Deeside 2008 Family Trust / David Alexander Cormack",
+     "ubo_country": "USA",
+     "start": "2019",
+     "end": null,
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005364/persons-with-significant-control",
+      "https://assets.ctfassets.net/wcwq3jd9sqqn/2ntGVoSwXmFeeLv96V0fH8/7463ee04f185805d2e4436d04cf39351/Annual_Report_2026.pdf#page=30"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [],
+   "open_questions": [
+    "The exact closing date, seller-side structure and consideration for the change from Stewart Milne to the Deeside 2008 Family Trust were not established.",
+    "The identities of the trust's legal trustees and any further beneficial interests remain unresolved."
+   ]
+  },
+  {
+   "id": "celtic",
+   "name": "Celtic FC",
+   "city": "Glasgow",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "Celtic Park",
+    "capacity": 60000,
+    "opened": 1892,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.celticfc.com/history/celtic-park-stadium/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bank of New York (Nominees) Limited",
+     "owner_type": "corporate",
+     "hq_country": "",
+     "ubo_country": "",
+     "state_link": null,
+     "pct": 16.14,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+     ],
+     "confidence": "A",
+     "note": "Registered holder of 16.14% of ordinary shares in the shareholder schedule dated 8 September 2026. The nominee designation does not establish the underlying beneficial owner."
+    },
+    {
+     "owner_name": "Christopher D. Trainer",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "",
+     "state_link": null,
+     "pct": 10.98,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+     ],
+     "confidence": "A",
+     "note": "Registered holder of 10.98% of ordinary shares in the 8 September 2026 shareholder schedule. No controlling interest is established."
+    },
+    {
+     "owner_name": "Telstar Holdings SA / Depfyffer and Associates",
+     "owner_type": "corporate",
+     "hq_country": "",
+     "ubo_country": "",
+     "state_link": null,
+     "pct": 12.67,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC003487/filing-history/MzU1NDYyNDMwNWFkaXF6a2N4/document#page=35"
+     ],
+     "confidence": "A",
+     "note": "The 12.67% holding is in Convertible Preferred Ordinary shares, not the same class as ordinary shares. The filing does not establish the ultimate beneficial owner."
+    }
+   ],
+   "history": [],
+   "deals": [],
+   "open_questions": [
+    "The company is listed and the opened filings do not establish a controlling shareholder.",
+    "Nominee shareholdings have not been attributed to beneficial owners without evidence.",
+    "The annual report shareholder schedule dated 8 September 2026 does not reconcile with the club's online share-capital page dated 28 August 2026, which showed a separate Line Nominees holding. A current, reconciled register is required.",
+    "The ordinary and convertible preferred share classes should not be combined when calculating voting control.",
+    "Stadium ownership was not established by the opened stadium-history page."
+   ]
+  },
+  {
+   "id": "dundee",
+   "name": "Dundee FC",
+   "city": "Dundee",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Dens Park",
+    "capacity": 11850,
+    "opened": 1899,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://dundeefc.co.uk/club/dens-park/",
+     "https://dundeefc.co.uk/news/dens-park-opening-115-years-ago-today/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Football Partners Scotland L.P.",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 74,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Tim Keyes",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf"
+     ],
+     "confidence": "A",
+     "note": "The accounts for the year ended 31 May 2025 identify Football Partners Scotland L.P. as the controlling shareholder with 74% of the club. The accounts identify T. Keyes as the person controlling the partnership. The 74% figure is the latest shareholding figure verified in the opened accounts; a December 2026 register was not available."
+    }
+   ],
+   "history": [],
+   "deals": [],
+   "open_questions": [
+    "The full ownership chain above Tim Keyes, including his country of ultimate control, was not established.",
+    "The current interests of other shareholders, including the Dundee FC Supporters Society, were not reconciled against a post-2025 share register.",
+    "The date and terms of the original acquisition by Football Partners Scotland L.P. were not established.",
+    "Ownership of Dens Park was not verified."
+   ]
+  },
+  {
+   "id": "dundee-united",
+   "name": "Dundee United FC",
+   "city": "Dundee",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Tannadice Park",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Mark Ogren",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 85.61,
+     "control": true,
+     "start": "2018-12-19",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html",
+      "https://www.dundeeunitedfc.co.uk/uploads/tinymce/Signed%20DUFC%20Accounts%20for%20the%20year%20ended%2030%20June%202025.pdf#page=31"
+     ],
+     "confidence": "A",
+     "note": "The club announced on 19 December 2018 that Ogren acquired 85.61% of issued share capital. The 2025 accounts continue to identify him as ultimate controlling party, but do not independently reconfirm the exact current percentage."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Mike Martin and James Fyffe",
+     "ubo_country": "GBR",
+     "start": "",
+     "end": "2018-12-19",
+     "sources": [
+      "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Mark Ogren",
+     "ubo_country": "USA",
+     "start": "2018-12-19",
+     "end": null,
+     "sources": [
+      "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html",
+      "https://www.dundeeunitedfc.co.uk/uploads/tinymce/Signed%20DUFC%20Accounts%20for%20the%20year%20ended%2030%20June%202025.pdf#page=31"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-12-19",
+     "buyer": "Mark Ogren",
+     "seller": "Mike Martin and James Fyffe",
+     "stake_pct": 85.61,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of 85.61% of the issued share capital.",
+     "sources": [
+      "https://www.dundeeunitedfcsite.mtcserver.com/news/5882/CLUB-STATEMENT.html",
+      "https://www.skysports.com/football/news/11794/11585766/dundee-united-announce-us-businessman-mark-ogren-as-clubs-new-owner"
+     ],
+     "confidence": "B",
+     "note": "Sky Sports reported a price of around £1 million. This is an approximate press figure, not a disclosed contractual purchase price. The club's official statement confirms the stake but does not publish consideration."
+    }
+   ],
+   "open_questions": [
+    "The precise current percentage held by Ogren has not been reconfirmed since the 2018 acquisition announcement.",
+    "The direct holding vehicle, if any, above Ogren has not been identified.",
+    "Stadium capacity, opening year and legal ownership were not established from opened sources."
+   ]
+  },
+  {
+   "id": "falkirk",
+   "name": "Falkirk FC",
+   "city": "Falkirk",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "The Falkirk Stadium",
+    "capacity": null,
+    "opened": 2004,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.falkirkherald.co.uk/news/politics/council/falkirk-stadium-transfer-to-council-ownership-3483361"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Falkirk Supporters Society Limited",
+     "owner_type": "members",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2021",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://falkirkfc.co.uk/board-message-to-fans-annual-general-meeting/",
+      "https://falkirksupporters.org/about/"
+     ],
+     "confidence": "A",
+     "note": "The club identifies the supporters society as its largest shareholder, holding just over 25%. The society has rights to nominate two directors and veto certain special resolutions, but the available evidence does not establish majority ownership or full control of the club. No exact percentage was published in the opened sources."
+    }
+   ],
+   "history": [],
+   "deals": [],
+   "open_questions": [
+    "A current full share register is required to identify any other shareholder with 10% or more.",
+    "The history of controlling ownership since 2000 was not reconstructed from the sources opened.",
+    "The stadium transfer to Falkirk Council is reported by the local press; the final legal land-title record was not opened."
+   ]
+  },
+  {
+   "id": "hearts",
+   "name": "Heart of Midlothian FC",
+   "city": "Edinburgh",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Tynecastle Park",
+    "capacity": null,
+    "opened": 1886,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.heartsfc.co.uk/pages/club-history"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Foundation of Hearts Limited",
+     "owner_type": "members",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": 75.5,
+     "control": true,
+     "start": "2021-08",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005863/persons-with-significant-control",
+      "https://www.foundationofhearts.org/pages/we-are"
+     ],
+     "confidence": "A",
+     "note": "The Foundation's current FAQ identifies 75.5% of voting equity. Following Tony Bloom's non-voting investment, the Foundation's economic interest is reported as 53.6%. The voting percentage is used here for control."
+    },
+    {
+     "owner_name": "Bidco (1874) Limited",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": 17.4,
+     "control": false,
+     "start": "2014",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Ann Budge",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "GBR",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.foundationofhearts.org/pages/we-are"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs",
+      "https://www.foundationofhearts.org/pages/we-are"
+     ],
+     "confidence": "A",
+     "note": "The Foundation's FAQ identifies Bidco as holding 17.4% of voting equity. The economic interest is lower following the issue of Tony Bloom's non-voting shares. Ann Budge was the person behind Bidco's 2014 acquisition; a current beneficial ownership filing for Bidco was not independently reconciled."
+    },
+    {
+     "owner_name": "Tony Bloom",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": 29,
+     "control": false,
+     "start": "2025-06-25",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Brighton & Hove Albion FC",
+      "Royale Union Saint-Gilloise"
+     ],
+     "sources": [
+      "https://www.heartsfc.co.uk/blogs/news/tony-bloom-investment-complete",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005863/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "Bloom invested £9.86 million in exchange for 29% of the club's economic share capital. These shares are non-voting; the transaction did not transfer voting control from the Foundation."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Bidco (1874) Limited",
+     "ubo_country": "GBR",
+     "start": "2014",
+     "end": "2021-08",
+     "sources": [
+      "https://www.foundationofhearts.org/pages/we-are"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Foundation of Hearts Limited",
+     "ubo_country": "GBR",
+     "start": "2021-08",
+     "end": null,
+     "sources": [
+      "https://www.foundationofhearts.org/pages/we-are",
+      "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014",
+     "buyer": "Bidco (1874) Limited",
+     "seller": "",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of the controlling interest following the club's administration.",
+     "sources": [
+      "https://www.foundationofhearts.org/pages/we-are"
+     ],
+     "confidence": "A",
+     "note": "The Foundation's history confirms the acquisition by Ann Budge through Bidco. The seller, precise stake and consideration were not stated on the opened page."
+    },
+    {
+     "date": "2021-08",
+     "buyer": "Foundation of Hearts Limited",
+     "seller": "Bidco (1874) Limited",
+     "stake_pct": 75.1,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of the controlling shareholding to the supporters' foundation.",
+     "sources": [
+      "https://www.foundationofhearts.org/pages/we-are",
+      "https://www.foundationofhearts.org/blogs/blog/investment-proposal-faqs"
+     ],
+     "confidence": "A",
+     "note": "The Foundation's history identifies the transfer of 75.1%. The £2.5 million mentioned in the Foundation material relates to repayment of a loan and is not recorded as the purchase price of the shares."
+    },
+    {
+     "date": "2025-06-25",
+     "buyer": "Tony Bloom",
+     "seller": "Heart of Midlothian FC (newly issued shares)",
+     "stake_pct": 29,
+     "price_eur": null,
+     "price_original": {
+      "amount": 9860000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Capital investment in exchange for newly issued non-voting shares and a board nomination right.",
+     "sources": [
+      "https://www.heartsfc.co.uk/blogs/news/tony-bloom-investment-complete"
+     ],
+     "confidence": "A",
+     "note": "The club confirms a £9.86 million investment for a 29% non-voting economic interest. This is a capital subscription, not a purchase of the Foundation's voting shares."
+    }
+   ],
+   "open_questions": [
+    "The club's ownership before the 2014 Bidco acquisition, including the Romanov period, has not been fully reconstructed.",
+    "The current legal beneficial ownership of Bidco (1874) Limited was not confirmed through an up-to-date company filing.",
+    "Tony Bloom's shares are non-voting; economic ownership and voting control should be stored separately."
+   ]
+  },
+  {
+   "id": "hibernian",
+   "name": "Hibernian FC",
+   "city": "Edinburgh",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Easter Road",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bydand Sports LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 62.57,
+     "control": true,
+     "start": "2019-07-01",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Bydand Enterprises LLC",
+       "owner_type": "corporate",
+       "hq_country": "USA",
+       "ubo_country": "USA",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Katherine Campbell Gordon",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "USA",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The latest shareholder schedule opened, for the year ended 30 June 2025, shows Bydand Sports LLC at 62.57%. Companies House identifies Katherine Campbell Gordon as the current person exercising significant control. The accounts identify the intermediate Bydand Enterprises LLC holding. The 2026 share register was not available."
+    },
+    {
+     "owner_name": "Black Knight Football (Bill Foley)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 22.96,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The 22.96% holding is the amount disclosed in the year ended 30 June 2025 accounts. Black Knight Football Club UK Ltd ceased to be recorded as a person with significant control on 13 November 2025; that cessation does not, by itself, prove that its shares were sold. The percentage must therefore be treated as the last disclosed holding, not a freshly confirmed December 2026 balance."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "HFC Holdings Limited / Sir Tom Farmer",
+     "ubo_country": "GBR",
+     "start": "",
+     "end": "2019-07-01",
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Ronald Gordon",
+     "ubo_country": "USA",
+     "start": "2019-07-01",
+     "end": "2023",
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Bydand Sports LLC / Katherine Campbell Gordon",
+     "ubo_country": "USA",
+     "start": "2023",
+     "end": null,
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-07-01",
+     "buyer": "Bydand Sports LLC",
+     "seller": "HFC Holdings Limited",
+     "stake_pct": 60,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of HFC Holdings Limited's 60% shareholding, followed by capital investment and conversion of an outstanding mortgage into share capital.",
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
+     ],
+     "confidence": "A",
+     "note": "The accounts disclose a £2,262,006 mortgage conversion and a separate £1.25 million cash investment after the acquisition. These amounts are not identified as the purchase consideration for the 60% shareholding."
+    }
+   ],
+   "open_questions": [
+    "The most recent available detailed shareholder schedule is dated 30 June 2025. A December 2026 register is required to confirm whether Black Knight still holds 22.96%.",
+    "The ultimate owner and exact chain of Black Knight Group's Hibernian interest were not established.",
+    "The stadium capacity and opening year were not verified in the opened primary source."
+   ]
+  },
+  {
+   "id": "kilmarnock",
+   "name": "Kilmarnock FC",
+   "city": "Kilmarnock",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Rugby Park",
+    "capacity": null,
+    "opened": 1899,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://kilmarnockfc.co.uk/club/history/through-the-years/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bowie Ventures Limited",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2021-05-21",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Bowie Football Limited",
+       "owner_type": "corporate",
+       "hq_country": "GBR",
+       "ubo_country": "GBR",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/SC547141/persons-with-significant-control",
+        "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "William Davidson Bowie",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "GBR",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC547141/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "Companies House records Bowie Ventures Limited as a current person with significant control of Kilmarnock FC, holding more than 50% but not more than 75%. Bowie Football Limited controls Bowie Ventures, and William Davidson Bowie controls Bowie Football. The exact percentage at each level is not disclosed in the PSC bands."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "William Davidson Bowie / Bowie-controlled companies",
+     "ubo_country": "GBR",
+     "start": "2016",
+     "end": null,
+     "sources": [
+      "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC547141/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC700226/persons-with-significant-control"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-03-15",
+     "buyer": "William Davidson Bowie",
+     "seller": "Michael Johnston",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of 1,961,699 shares to an existing shareholder/director.",
+     "sources": [
+      "https://kilmarnockfc.co.uk/news/club-statement-michael-johnston-share-transfer/",
+      "https://kilmarnockfc.co.uk/wp-content/uploads/2020/05/Kilmarnock-FC-Financial-Statements-Year-ended-30-May-2019-min.pdf#page=4"
+     ],
+     "confidence": "A",
+     "note": "The accounts also record a £76,502 shareholder loan conversion into equity. That amount is not stated as the consideration paid to Johnston for the shares."
+    }
+   ],
+   "open_questions": [
+    "The exact percentage held by Bowie Ventures Limited is not stated in Companies House PSC filings.",
+    "The 2021 change from Billy Bowie Special Projects Limited to Bowie Ventures Limited appears in the PSC history, but the underlying share transfer or reorganisation terms were not established.",
+    "The club's full ownership history before the Bowie period has not been reconstructed.",
+    "Rugby Park's current capacity and legal owner were not established from the opened source."
+   ]
+  },
+  {
+   "id": "motherwell",
+   "name": "Motherwell FC",
+   "city": "Motherwell",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Fir Park",
+    "capacity": 13750,
+    "opened": 1895,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.motherwellfc.co.uk/club/fir-park/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "The Well Society",
+     "owner_type": "members",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2016-10-28",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.motherwellfc.co.uk/wp-content/uploads/2026/03/Motherwell-FC-31-May-2025-Accounts.pdf#page=32",
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/",
+      "https://find-and-update.company-information.service.gov.uk/company/SC005702/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The 2025 accounts identify The Well Society as the club's ultimate controlling party by virtue of its majority shareholding. The 2016 transfer announcement records acquisition of 76% of the shares. A current exact percentage was not established from the latest opened accounts."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "John Boyle",
+     "ubo_country": "GBR",
+     "start": "",
+     "end": "2015-01",
+     "sources": [
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Les Hutchison",
+     "ubo_country": "GBR",
+     "start": "2015-01",
+     "end": "2016-10-28",
+     "sources": [
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "The Well Society",
+     "ubo_country": "GBR",
+     "start": "2016-10-28",
+     "end": null,
+     "sources": [
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/",
+      "https://www.motherwellfc.co.uk/wp-content/uploads/2026/03/Motherwell-FC-31-May-2025-Accounts.pdf#page=32"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-01",
+     "buyer": "Les Hutchison",
+     "seller": "John Boyle",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of the majority shareholding for nominal consideration.",
+     "sources": [
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+     ],
+     "confidence": "A",
+     "note": "The club's 2016 statement retrospectively reports the 2015 transfer for £1. The precise stake transferred in 2015 is not stated in the opened announcement."
+    },
+    {
+     "date": "2016-10-28",
+     "buyer": "The Well Society",
+     "seller": "Les Hutchison",
+     "stake_pct": 76,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of 76% of the club's shares to the supporters' society for nominal consideration.",
+     "sources": [
+      "https://www.motherwellfc.co.uk/2016/10/28/club-statement-a-new-era/"
+     ],
+     "confidence": "A",
+     "note": "The club confirms the £1 transfer and separately states that the club remained responsible for repaying outstanding sums. The outstanding liabilities are not included in the £1 share consideration."
+    }
+   ],
+   "open_questions": [
+    "A current register is required to establish the exact percentage held by The Well Society in December 2026.",
+    "The club's ownership history before John Boyle's period has not been reconstructed.",
+    "The legal owner of Fir Park was not established in the opened stadium information."
+   ]
+  },
+  {
+   "id": "rangers",
+   "name": "Rangers FC",
+   "city": "Glasgow",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Ibrox Stadium",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Andrew Cavenagh",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2025-05-30",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531",
+      "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC425159/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "Leads the consortium that took majority control in May 2025; recorded by Companies House as a person with significant control. Exact stake not disclosed."
+    },
+    {
+     "owner_name": "49ers Enterprises",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2025-05-30",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Leeds United FC"
+     ],
+     "sources": [
+      "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531",
+      "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
+      "https://find-and-update.company-information.service.gov.uk/company/SC425159/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "Co-leads the May 2025 consortium; stake not disclosed. Also owns part of Leeds United."
+    }
+   ],
+   "history": [],
+   "deals": [
+    {
+     "date": "2025-05-30",
+     "buyer": "Andrew Cavenagh",
+     "seller": "",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a majority shareholding. A separate £20 million investment commitment was announced, subject to shareholder approval.",
+     "sources": [
+      "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531",
+      "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The official club announcement confirms the change of majority ownership but does not state the purchase consideration or exact percentage. The £20 million commitment is a separate investment commitment, not a disclosed acquisition price."
+    }
+   ],
+   "open_questions": [
+    "The legal identity of the direct acquiring shareholder and each consortium member's percentage remain unresolved.",
+    "The full ownership chain above 49ers Enterprises and Andrew Cavenagh has not been established.",
+    "The prior controlling owners and every control change since 2000 require separate historical reconstruction.",
+    "Ibrox Stadium's capacity, opening year and legal owner were not verified in the opened sources."
+   ]
+  },
+  {
+   "id": "st-johnstone",
+   "name": "St Johnstone FC",
+   "city": "Perth",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "McDiarmid Park",
+    "capacity": 10700,
+    "opened": 1989,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://mcdiarmidpark.co.uk/about-us/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Saints in America LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 76,
+     "control": true,
+     "start": "2024-07",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Edward Adam Webb",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "USA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+        "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+      "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The club confirms Adam Webb completed the acquisition of a controlling interest in July 2024. Companies House identifies Webb as holding 75% or more of the club's shares and voting rights. The 76% figure and Saints in America LLC holding vehicle are reported in the club's 2024 accounts; an updated 2026 share register was not available."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Geoff Brown",
+     "ubo_country": "GBR",
+     "start": "",
+     "end": "2024-07",
+     "sources": [
+      "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+      "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Saints in America LLC",
+     "ubo_country": "USA",
+     "start": "2024-07",
+     "end": null,
+     "sources": [
+      "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+      "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-07",
+     "buyer": "Saints in America LLC",
+     "seller": "Geoff Brown",
+     "stake_pct": 76,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of a controlling 76% shareholding to the Adam Webb-led ownership vehicle.",
+     "sources": [
+      "https://www.perthstjohnstonefc.co.uk/member/adam-webb/",
+      "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control"
+     ],
+     "confidence": "A",
+     "note": "The club confirms completion in July 2024. No purchase price or debt treatment was disclosed in the opened sources."
+    }
+   ],
+   "open_questions": [
+    "The exact company-register chain above Saints in America LLC beyond Adam Webb's control has not been established.",
+    "The full control history before Geoff Brown's ownership was not reconstructed.",
+    "Legal title to McDiarmid Park was not established; the fact that land was donated for the stadium does not, by itself, establish its current registered owner."
+   ]
+  },
+  {
+   "id": "st-mirren",
+   "name": "St Mirren FC",
+   "city": "Paisley",
+   "country": "SCO",
+   "league": "Scottish Premiership",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "The SMiSA Stadium",
+    "capacity": 8000,
+    "opened": 2009,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://smisa.net/smisa-stadium"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "St Mirren Independent Supporters Association (SMiSA)",
+     "owner_type": "members",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": 51,
+     "control": true,
+     "start": "2021",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.stmirren.com/club/about",
+      "https://smisa.net/fan-ownership/buythebuds-summary"
+     ],
+     "confidence": "A",
+     "note": "SMiSA is the supporters' association holding the controlling 51% interest. Its members collectively constitute the ultimate ownership base."
+    },
+    {
+     "owner_name": "Kibble",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": false,
+     "pct": 27,
+     "control": false,
+     "start": "2020-03",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.stmirren.com/club/about",
+      "https://smisa.net/fan-ownership/buythebuds-summary",
+      "https://www.stmirren.com/news/kibble-to-sell-its-27-st-mirren-stake-with-smisa-first-in-line-to-buy"
+     ],
+     "confidence": "A",
+     "note": "The club's November 2026 announcement describes Kibble's current holding as 27% and states that Kibble intends to sell it, with SMiSA first in line to buy. The SMiSA historical summary gives 27.5%; the more recent club announcement rounds the holding to 27%. No sale had been completed in the announcement."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "SMiSA / supporters' ownership",
+     "ubo_country": "GBR",
+     "start": "2021",
+     "end": null,
+     "sources": [
+      "https://www.stmirren.com/club/about",
+      "https://smisa.net/fan-ownership/buythebuds-summary"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-03",
+     "buyer": "Kibble",
+     "seller": "",
+     "stake_pct": 27,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a minority shareholding.",
+     "sources": [
+      "https://smisa.net/fan-ownership/buythebuds-summary",
+      "https://www.stmirren.com/club/about"
+     ],
+     "confidence": "A",
+     "note": "The club and supporters' association describe Kibble as holding approximately 27% (27.5% in the SMiSA historical summary). Seller and consideration were not established in the opened sources."
+    }
+   ],
+   "open_questions": [
+    "The precise stake acquired by SMiSA from Gordon Scott when it obtained control, and the consideration and closing date, require further verification.",
+    "Kibble announced an intention to sell its stake on 20 November 2026. This is not a completed transaction; a closing announcement or updated share register is required before recording a change of ownership.",
+    "The historical controlling owners before the supporters' takeover have not been fully reconstructed.",
+    "The legal owner of the stadium was not established by the opened stadium page."
+   ]
+  }
+ ],
+ "open_questions": [
+  "The 12-club scope is based on the Scottish Premiership standings current at the research date. The SPFL table page did not expose a fully retrievable page body during this session; the list should be cross-checked against the league's current official table before database ingestion.",
+  "Aberdeen: the Deeside 2008 Family Trust is the disclosed direct holder, but the legal trustees and the trust's full beneficial chain remain unknown.",
+  "Celtic: nominee shareholders have not been attributed to UBOs. The annual report and the club share-capital page show a discrepancy concerning Line Nominees; a reconciled current register is required.",
+  "Dundee: Football Partners Scotland L.P. is identified as the 74% controlling holder in the 2025 accounts. The partnership's full chain, the ultimate owner's country and the current minority register remain unresolved.",
+  "Dundee United: Mark Ogren's 85.61% is the percentage disclosed at the 2018 acquisition. The 2025 accounts confirm continued control but do not reconfirm the current exact percentage.",
+  "Falkirk: the FSS is the largest shareholder, with just over 25% and certain governance rights, but no majority controller was established. The other shareholders and ownership history require a full share register.",
+  "Hearts: the Foundation controls voting equity, while Tony Bloom holds a large non-voting economic interest. The previous Romanov-era ownership history and the current beneficial chain of Bidco (1874) Limited remain incomplete.",
+  "Hibernian: the latest detailed shareholder schedule opened is for 30 June 2025. Black Knight's 22.96% is therefore a last-disclosed holding, not a confirmed December 2026 position. A later cap table is needed.",
+  "Kilmarnock: Companies House records establish the Bowie chain but only give percentage bands. The exact stake and the legal terms of the 2021 holding-company reorganisation remain unresolved.",
+  "Motherwell: The Well Society is confirmed as the ultimate controlling party, but the exact current percentage has not been re-established from the 2025 accounts.",
+  "Rangers: the 2025 acquisition is confirmed as a majority purchase by a Cavenagh and 49ers Enterprises-led consortium. Direct shareholder identity, consortium allocation, purchase price and the complete control chain remain unresolved.",
+  "St Johnstone: Adam Webb is confirmed as the person with significant control and Saints in America LLC is the reported acquisition vehicle. The full chain above the LLC and an updated December 2026 cap table remain outstanding.",
+  "St Mirren: the latest announcement says Kibble intends to sell its holding; no completed transaction should be recorded until closing is confirmed. The exact consideration in the original minority investment and the full earlier control history remain unknown.",
+  "Stadium ownership remains unresolved for several clubs. Capacity and opening-year fields have deliberately been left null where an opened source did not support a reliable figure.",
+  "This research does not establish a complete list of every minority share transfer since 2000 for all 12 clubs. Deals are included only where the opened sources identify a transaction or capital subscription."
+ ]
+}

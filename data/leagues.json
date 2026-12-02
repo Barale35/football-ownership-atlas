@@ -42,6 +42,13 @@
   "coverage": "partial"
  },
  {
+  "id": "sco-1",
+  "name": "Scottish Premiership",
+  "country": "SCO",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
   "id": "usa-1",
   "name": "MLS",
   "country": "USA",

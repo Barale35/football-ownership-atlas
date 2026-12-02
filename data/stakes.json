@@ -1852,13 +1852,15 @@
   "target": "ipswich",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2021-04",
   "end": null,
   "vehicle": "Gamechanger 20 Ltd",
   "sources": [
-   "https://www.twtd.co.uk/ipswich-town-news/52292/"
+   "https://uk.sports.yahoo.com/news/ipswich-enter-era-40m-takeover-113605310.html",
+   "https://www.twtd.co.uk/ipswich-town-news/50869/town-announce-change-to-ownership-structure",
+   "https://www.sidley.com/ja/newslanding/newsannouncements/2025/12/sidley-represents-clara-vista-partners-and-portman-holdings-in-its-majority-investment"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
  },
@@ -6063,6 +6065,113 @@
    "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897"
   ],
   "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gamechanger-org-psprs-2021-04",
+  "owner": "org-psprs",
+  "target_type": "owner",
+  "target": "gamechanger",
+  "pct": 90,
+  "control": true,
+  "start": "2021-04",
+  "end": "2025-12",
+  "vehicle": null,
+  "sources": [
+   "https://uk.sports.yahoo.com/news/ipswich-enter-era-40m-takeover-113605310.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gamechanger-portman-holdings-2025-12",
+  "owner": "portman-holdings",
+  "target_type": "owner",
+  "target": "gamechanger",
+  "pct": 45,
+  "control": true,
+  "start": "2025-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/50869/town-announce-change-to-ownership-structure",
+   "https://www.sidley.com/ja/newslanding/newsannouncements/2025/12/sidley-represents-clara-vista-partners-and-portman-holdings-in-its-majority-investment",
+   "https://www.twtd.co.uk/ipswich-town-news/50981/ball-town-ownership-changes-reshuffling-the-pack"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gamechanger-bright-path-2024-03",
+  "owner": "bright-path",
+  "target_type": "owner",
+  "target": "gamechanger",
+  "pct": 43,
+  "control": false,
+  "start": "2024-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/50981/ball-town-ownership-changes-reshuffling-the-pack"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "portman-holdings-clara-vista-investment-partners-2025-12",
+  "owner": "clara-vista-investment-partners",
+  "target_type": "owner",
+  "target": "portman-holdings",
+  "pct": null,
+  "control": false,
+  "start": "2025-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/50869/town-announce-change-to-ownership-structure",
+   "https://www.sidley.com/ja/newslanding/newsannouncements/2025/12/sidley-represents-clara-vista-partners-and-portman-holdings-in-its-majority-investment"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "portman-holdings-org-psprs-2025-12",
+  "owner": "org-psprs",
+  "target_type": "owner",
+  "target": "portman-holdings",
+  "pct": null,
+  "control": false,
+  "start": "2025-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/50869/town-announce-change-to-ownership-structure",
+   "https://www.sidley.com/ja/newslanding/newsannouncements/2025/12/sidley-represents-clara-vista-partners-and-portman-holdings-in-its-majority-investment"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "portman-holdings-three-lions-fund-2025-12",
+  "owner": "three-lions-fund",
+  "target_type": "owner",
+  "target": "portman-holdings",
+  "pct": null,
+  "control": false,
+  "start": "2025-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/50869/town-announce-change-to-ownership-structure",
+   "https://www.sidley.com/ja/newslanding/newsannouncements/2025/12/sidley-represents-clara-vista-partners-and-portman-holdings-in-its-majority-investment"
+  ],
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
  }

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, fmtPct, type Owner } from '@/lib/atlas'
+import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, indirectClubs, fmtPct, type Owner } from '@/lib/atlas'
 import { useLang, country, TYPE, TYPE_COLOR } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
 import { priceText } from '@/pages/Overview'
@@ -55,21 +55,23 @@ function OwnershipMix() {
 function Network({ root }: { root: Owner }) {
   const { lang } = useLang()
   const it = lang === 'it'
-  const links = portfolio(root.id).filter((s) => s.target_type === 'club' && clubById[s.target])
+  const direct = portfolio(root.id).filter((s) => s.target_type === 'club' && clubById[s.target]).map((s) => ({ s, via: [] as string[] }))
+  const ind = indirectClubs(root.id).filter((x) => clubById[x.club] && !direct.some((d) => d.s.target === x.club)).map((x) => ({ s: x.stake, via: x.via }))
+  const links = [...direct, ...ind]
   const W = 640, H = 360, cx = W / 2, cy = H / 2, R = 140
   if (!links.length) return <p className="px-5 py-6 text-sm text-muted">{it ? 'Nessun club collegato.' : 'No linked clubs.'}</p>
   return (
     <div className="px-5 py-4">
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full [&_text]:[paint-order:stroke] [&_text]:[stroke:#fff] [&_text]:[stroke-width:4px] [&_text]:[stroke-linejoin:round]" role="img" aria-label={`${root.name} network`}>
-        {links.map((s, i) => {
-          const a = (i / links.length) * Math.PI * 2 - Math.PI / 2
+        {links.map(({ s, via }, i) => {
+          const a = (i / links.length) * Math.PI * 2 - Math.PI / 2 + (links.length === 2 ? Math.PI / 2 : 0)
           const x = cx + Math.cos(a) * R * 1.45, y = cy + Math.sin(a) * R
           const w = s.pct != null ? 1 + (s.pct / 100) * 3 : 1
           const c = clubById[s.target]
           return (
             <g key={s.id}>
-              <line x1={cx} y1={cy} x2={x} y2={y} stroke={s.end ? '#BDBDBD' : TYPE_COLOR[root.type] ?? '#0A0A0A'} strokeWidth={w} strokeDasharray={s.end ? '4 4' : undefined} />
-              <text x={(cx + x) / 2} y={(cy + y) / 2 - 4} textAnchor="middle" className="num" fontSize="10" fill="#6B6B6B">{s.pct != null ? fmtPct(s.pct) : (it ? 'n.d.' : 'n/d')}</text>
+              <line x1={cx} y1={cy} x2={x} y2={y} stroke={s.end ? '#BDBDBD' : TYPE_COLOR[root.type] ?? '#0A0A0A'} strokeWidth={via.length ? 1.2 : w} strokeDasharray={s.end ? '4 4' : via.length ? '1 4' : undefined} strokeLinecap="round" />
+              <text x={(cx + x) / 2} y={(cy + y) / 2 - 4} textAnchor="middle" className="num" fontSize="10" fill="#6B6B6B">{via.length ? `via ${via.map((v) => ownerById[v]?.name.split(' (')[0]).join(' → ')}` : s.pct != null ? fmtPct(s.pct) : (it ? 'n.d.' : 'n/d')}</text>
               <a href={`#/club/${c.id}`}>
                 <circle cx={x} cy={y} r="6" fill="#fff" stroke={s.end ? '#BDBDBD' : '#0A0A0A'} strokeWidth="1.5" />
                 <text x={x} y={y + 20} textAnchor="middle" fontSize="11" fill={s.end ? '#8A8A8A' : '#0A0A0A'}>{c.name}</text>
@@ -81,7 +83,7 @@ function Network({ root }: { root: Owner }) {
         <circle cx={cx} cy={cy} r="22" fill={TYPE_COLOR[root.type] ?? '#0A0A0A'} />
         <text x={cx} y={cy + 40} textAnchor="middle" fontSize="12" fontWeight="500" fill="#0A0A0A">{root.name.split(' (')[0]}</text>
       </svg>
-      <div className="mt-2 flex gap-5 text-[11px] text-muted"><span>━ {it ? 'quota attuale' : 'current stake'}</span><span>┅ {it ? 'quota passata' : 'former stake'}</span><span>{it ? 'spessore = quota, se nota' : 'thickness = stake, when known'}</span></div>
+      <div className="mt-2 flex gap-5 text-[11px] text-muted"><span>━ {it ? 'quota attuale' : 'current stake'}</span><span>┅ {it ? 'quota passata' : 'former stake'}</span><span>··· {it ? 'tramite altre società' : 'through other companies'}</span><span>{it ? 'spessore = quota, se nota' : 'thickness = stake, when known'}</span></div>
     </div>
   )
 }
@@ -93,7 +95,8 @@ export function InvestorsPage() {
   const [sort, setSort] = useState<{ k: 'name' | 'cur' | 'past'; dir: 1 | -1 }>({ k: 'cur', dir: -1 })
   const rows = useMemo(() => owners.map((o) => {
     const pf = portfolio(o.id).filter((s) => s.target_type === 'club')
-    const cur = pf.filter((s) => !s.end), past = pf.filter((s) => s.end)
+    const ind = indirectClubs(o.id).filter((x) => clubById[x.club]).map((x) => x.stake)
+    const cur = [...pf.filter((s) => !s.end), ...ind.filter((x) => !pf.some((p) => p.target === x.target))], past = pf.filter((s) => s.end)
     return { o, cur, past, leagues: [...new Set(cur.map((s) => clubById[s.target]?.league).filter(Boolean))] }
   }).filter((r) => r.cur.length || r.past.length), [])
   const shown = rows.filter((r) => (!q || r.o.name.toLowerCase().includes(q.toLowerCase())) && (!type || r.o.type === type) && (!ubo || r.o.ubo_country === ubo))
@@ -187,8 +190,21 @@ export function InvestorPage({ id }: { id: string }) {
       <div className="grid grid-cols-12 gap-6">
         <div className="col-span-12 space-y-6 xl:col-span-8">
           <Table rows={cur} title={it ? 'Portafoglio attuale' : 'Current portfolio'} />
+          {indirectClubs(o.id).length > 0 && (
+            <Panel title={`${it ? 'Partecipazioni indirette' : 'Indirect holdings'} (${indirectClubs(o.id).length})`}>
+              <table className="w-full whitespace-nowrap text-[13px]"><tbody>
+                {indirectClubs(o.id).map((x) => (
+                  <tr key={x.club + x.via.join()} className="border-b border-line last:border-0">
+                    <td className="px-4 py-2.5"><EntityLink href={`#/club/${x.club}`}>{clubById[x.club]?.name}</EntityLink><span className="ml-2 text-[12px] text-muted">{leagueById[clubById[x.club]?.league]?.name}</span></td>
+                    <td className="px-4 py-2.5 text-[12px] text-muted">via {x.via.map((v) => ownerById[v]?.name.split(' (')[0]).join(' → ')}</td>
+                    <td className="px-4 py-2.5 text-right"><Provenance title={clubById[x.club]?.name ?? ''} sources={x.stake.sources} confidence={x.stake.confidence} verification={x.stake.verification} /></td>
+                  </tr>
+                ))}
+              </tbody></table>
+            </Panel>
+          )}
           <Table rows={past} title={it ? 'Portafoglio passato' : 'Former portfolio'} />
-          {cur.filter((s) => s.target_type === 'club').length + past.filter((s) => s.target_type === 'club').length > 1 && <Panel title={it ? 'Rete' : 'Network'}><Network root={o} /></Panel>}
+          {cur.filter((s) => s.target_type === 'club').length + past.filter((s) => s.target_type === 'club').length + indirectClubs(o.id).length > 1 && <Panel title={it ? 'Rete' : 'Network'}><Network root={o} /></Panel>}
           <Panel title={`${it ? 'Operazioni' : 'Deals'} (${od.length})`}>
             {od.length === 0 ? <p className="px-4 py-5 text-sm text-muted">{it ? 'Nessuna operazione registrata.' : 'No deals recorded.'}</p> : (
               <table className="w-full whitespace-nowrap text-[13px]"><tbody>

@@ -92,3 +92,15 @@ export function dealBuyer(d: Deal): string | undefined {
   const y = String(d.date).slice(0, 4)
   return stakes.find((s) => s.target_type === 'club' && s.target === d.club && s.control && s.start?.slice(0, 4) === y)?.owner
 }
+
+/** Clubs an owner reaches through the companies it holds stakes in (e.g. Clara Vista → Portman → Gamechanger 20 → Ipswich). */
+export function indirectClubs(ownerId: string, depth = 0, via: string[] = []): { club: string; via: string[]; stake: Stake }[] {
+  if (depth > 3) return []
+  const out: { club: string; via: string[]; stake: Stake }[] = []
+  stakes.filter((s) => s.owner === ownerId && s.target_type === 'owner' && !s.end).forEach((s) => {
+    const path = [...via, s.target]
+    stakes.filter((c) => c.owner === s.target && c.target_type === 'club' && !c.end).forEach((c) => out.push({ club: c.target, via: path, stake: c }))
+    out.push(...indirectClubs(s.target, depth + 1, path))
+  })
+  return out
+}

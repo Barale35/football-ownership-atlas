@@ -240,18 +240,6 @@
   }
  },
  {
-  "id": "claravista",
-  "name": "Clara Vista",
-  "type": "private_equity",
-  "hq_country": "USA",
-  "ubo_country": "USA",
-  "state_link": null,
-  "note": {
-   "en": "Also majority shareholder of Ipswich Town.",
-   "it": "Socio di maggioranza anche dell'Ipswich Town."
-  }
- },
- {
   "id": "stirpe",
   "name": "Maurizio Stirpe",
   "type": "individual",
@@ -601,14 +589,14 @@
  },
  {
   "id": "gamechanger",
-  "name": "Gamechanger 20 Ltd (US investors)",
+  "name": "Gamechanger 20 Ltd",
   "type": "private_equity",
   "hq_country": "GBR",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
-   "en": "Sources differ on the current lead investor (ORG / Clara Vista).",
-   "it": "Le fonti divergono sull'investitore principale attuale (ORG / Clara Vista)."
+   "en": "Parent company of Ipswich Town. Majority shareholder since December 2025: Portman Holdings (45%); Bright Path holds about 43%.",
+   "it": "Società madre dell’Ipswich Town. Socio di maggioranza da dicembre 2025: Portman Holdings (45%); Bright Path ha circa il 43%."
   }
  },
  {
@@ -1155,8 +1143,8 @@
   "id": "ares-management-funds",
   "name": "Ares Management funds",
   "type": "private_equity",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "USA",
+  "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Entered in 2021 via Atletico HoldCo, taking roughly one third of HoldCo's shares (Football Benchmark). Remains a shareholder after the Apollo closing; look-through % in the club not disclosed.",
@@ -1387,8 +1375,8 @@
   "ubo_country": "USA",
   "state_link": null,
   "note": {
-   "en": "Binding offer accepted 15 June 2026, contract signed 1 July 2026; closing was expected end of July 2026 (Sidley release of 6 July 2026 says the stake was acquired). Also takes 51% of the company managing the stadium and facilities.",
-   "it": ""
+   "en": "New York-based fund led by Bob Gold. Controls Frosinone (80%) and is one of the three equal partners in Portman Holdings, the largest shareholder of Ipswich Town’s parent company.",
+   "it": "Fondo di New York guidato da Bob Gold. Controlla il Frosinone (80%) ed è uno dei tre soci alla pari di Portman Holdings, primo azionista della società madre dell’Ipswich Town."
   }
  },
  {
@@ -1503,8 +1491,8 @@
   "id": "robert-louis-dreyfus",
   "name": "Robert Louis-Dreyfus",
   "type": "individual",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
   "state_link": null,
   "note": {
    "en": "Owner from 1996 until his death in 2009 (AFP).",
@@ -2667,8 +2655,8 @@
   "id": "kuhne-holding-ag",
   "name": "Kühne Holding AG",
   "type": "individual",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
   "state_link": null,
   "note": {
    "en": "Klaus-Michael Kühne (died 23 Aug 2026, aged 89, per club). Sep 2026 press (dpa-AFX citing Bild/Abendblatt): Kühne Holding cut its stake from 13.5% to about 9% (pct 9.0 is approximate: 13.5-4.5) by selling 4.5% to Hanse & Raute GmbH. It remains the second-largest shareholder with a supervisory board seat. Oct 2021 the holding had 20.44% before selling 5.11% (t-online). 20.44-5.11-7.5 (Sparda 2025) does not give 13.5, so there were capital changes in between (possibly bond conversion), not verified. hq_country/ubo_country left null: not stated in opened sources.",
@@ -2847,8 +2835,8 @@
   "id": "enic-lewis-family-trust-75-daniel-levy-family-tr",
   "name": "ENIC (Lewis family trust 75%, Daniel Levy family trust 25%)",
   "type": "family",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
   "state_link": null,
   "note": {
    "en": "ENIC stake 89.06% (from 88.30%) after Sept 2026 share allotment per club IR page quoted by LiveScore/Football365; Lewis family discretionary trust 75% of ENIC, Levy 25% (29.8% Oct 2025, 27.38% June 2026). Levy left as chairman Sept 2025. LBC (6 June 2026): Eight Sports Capital claims to have bought the Levy trust's 24.99% of ENIC; ENIC said it was unaware of any sale - unresolved. ENIC domicile and UBO country left empty: not sourced in this pass.",
@@ -3620,6 +3608,54 @@
   "state_link": null,
   "note": {
    "en": "[external AI research] e.V. senza partecipazione di capitale esterna documentata: i soci hanno il 100% dei voti. Ursapharm/famiglia Holzer sono sponsor e ricoprono cariche elette, non risultano soci di capitale. Nessun cambio di controllo dal 2000. Capienza attuale circa 10.000; ampliamento autorizzato verso circa 15.500, non chiuso a novembre 2026. Il veicolo proprietario dello stadio non è confermato fuori da Wikipedia: non riportato.",
+   "it": ""
+  }
+ },
+ {
+  "id": "portman-holdings",
+  "name": "Portman Holdings LLC (Clara Vista, ORG, Three Lions)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Consortium formed in December 2025; jointly owned in broadly equal stakes by Clara Vista, ORG and the Three Lions fund, with equal board power.",
+   "it": "Consorzio nato a dicembre 2025, posseduto in quote circa uguali da Clara Vista, ORG e Three Lions, con pari poteri nel consiglio."
+  }
+ },
+ {
+  "id": "org-psprs",
+  "name": "ORG Portfolio Management (for Arizona PSPRS pension fund)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Manages funds for the Arizona public-safety pension fund PSPRS.",
+   "it": "Gestisce i fondi della cassa pensione pubblica dell’Arizona (PSPRS)."
+  }
+ },
+ {
+  "id": "three-lions-fund",
+  "name": "Three Lions Fund (Berke Bakay, Brett Johnson)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bright-path",
+  "name": "Bright Path Sports Partners (with Avenue Sports)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
    "it": ""
   }
  }

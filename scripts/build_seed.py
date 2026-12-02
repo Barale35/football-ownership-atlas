@@ -213,6 +213,147 @@ st("cfg", "mumbai", None, True, "2019", "2025-12", src=["wiki_cfg"], **V)
 st("cfg", "yokohama", None, False, "2014", "2026-06", src=["wiki_cfg"], **V)
 st("nissan", "yokohama", 100, True, "2026-06", src=["wiki_cfg"], conf="B", ver="to_verify")
 
+
+# ======================= Premier League 2026-27 + Championship (added 2 Dec 2026) =======================
+S["wiki_en_owners"] = "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+leagues.append({"id": "eng-2", "name": "EFL Championship", "country": "ENG", "tier": 2, "coverage": "partial"})
+for l in leagues:
+    if l["id"] == "eng-1": l["coverage"] = "full"
+E = ["wiki_en_owners"]
+owners += [
+    owner("kroenke", "Kroenke Sports & Entertainment (Stan Kroenke)", "us_sports_group", "USA"),
+    owner("vsports", "V Sports (Nassef Sawiris, Wes Edens)", "family", "GBR", "EGY",
+          note_en="Sawiris (Egypt) is the largest shareholder alongside Wes Edens (USA).", note_it="Sawiris (Egitto) è il primo azionista insieme a Wes Edens (USA)."),
+    owner("foley", "Black Knight Football (Bill Foley)", "mco_holding", "USA",
+          note_en="Multi-club group: also Lorient, Hibernian (minority), Auckland FC.", note_it="Gruppo multi-club: anche Lorient, Hibernian (minoranza), Auckland FC."),
+    owner("benham", "Matthew Benham", "individual", "GBR"),
+    owner("bloom", "Tony Bloom", "individual", "GBR", note_en="Also controls Union Saint-Gilloise (Belgium).", note_it="Controlla anche l'Union Saint-Gilloise (Belgio)."),
+    owner("blueco", "BlueCo (Clearlake Capital, Todd Boehly)", "private_equity", "GBR", "USA",
+          note_en="Multi-club group: also Strasbourg.", note_it="Gruppo multi-club: anche lo Strasburgo."),
+    owner("king", "Doug King", "individual", "GBR"),
+    owner("johnson", "Woody Johnson", "family", "USA"),
+    owner("parish", "Steve Parish", "individual", "GBR"),
+    owner("khan", "Shahid Khan", "us_sports_group", "USA"),
+    owner("ilicali", "Acun Ilıcalı (Acun Medya)", "corporate", "TUR"),
+    owner("gamechanger", "Gamechanger 20 Ltd (US investors)", "private_equity", "GBR", "USA",
+          note_en="Sources differ on the current lead investor (ORG / Clara Vista).", note_it="Le fonti divergono sull'investitore principale attuale (ORG / Clara Vista)."),
+    owner("49ers", "49ers Enterprises", "us_sports_group", "USA"),
+    owner("redbull", "Red Bull", "corporate", "AUT"),
+    owner("fsg", "Fenway Sports Group (John W. Henry, Tom Werner)", "us_sports_group", "USA"),
+    owner("glazer", "Glazer family", "family", "USA"),
+    owner("ineos", "INEOS (Jim Ratcliffe)", "corporate", "GBR", note_en="Also owns OGC Nice.", note_it="Possiede anche l'OGC Nizza."),
+    owner("pif", "Public Investment Fund", "state_linked", "SAU", state_link="sovereign_fund",
+          note_en="Saudi Arabia's sovereign wealth fund, chaired by the Crown Prince.", note_it="Il fondo sovrano dell'Arabia Saudita, presieduto dal principe ereditario."),
+    owner("marinakis", "Evangelos Marinakis", "individual", "GRE", note_en="Also owns Olympiacos and Rio Ave.", note_it="Possiede anche Olympiacos e Rio Ave."),
+    owner("kld", "Kyril Louis-Dreyfus", "individual", "CHE"),
+    owner("lewis", "Lewis family trust (ENIC)", "family", "GBR"),
+    # past PL owners (history)
+    owner("abramovich", "Roman Abramovich", "individual", "RUS"),
+    owner("moshiri", "Farhad Moshiri", "individual", "GBR", "IRN"),
+    owner("ashley", "Mike Ashley", "individual", "GBR"),
+    owner("thaksin", "Thaksin Shinawatra", "individual", "THA"),
+    owner("hicks", "Tom Hicks & George Gillett", "individual", "USA"),
+    owner("xia", "Tony Xia (Recon Group)", "individual", "CHN"),
+    owner("hasawi", "Fawaz Al-Hasawi", "individual", "KWT"),
+    # Championship (base profile)
+    owner("wagner", "Tom Wagner (Knighthead Capital)", "private_equity", "USA"),
+    owner("venkys", "Venky's (Rao family)", "corporate", "IND"),
+    owner("lansdown", "Stephen Lansdown", "individual", "GBR"),
+    owner("pace", "Alan Pace (ALK Capital)", "private_equity", "USA"),
+    owner("charlton", "Charlton consortium (Methven, Brener, Friedman)", "individual", "GBR"),
+    owner("clowes", "David Clowes", "individual", "GBR"),
+    owner("kingpower", "Srivaddhanaprabha family (King Power)", "family", "THA"),
+    owner("gibson", "Steve Gibson", "individual", "GBR"),
+    owner("berylson", "Berylson family", "family", "USA"),
+    owner("attanasio", "Mark Attanasio", "us_sports_group", "USA"),
+    owner("eisner", "Michael Eisner (Tornante)", "individual", "USA"),
+    owner("hemmings", "Hemmings family", "family", "GBR"),
+    owner("qpr", "QPR shareholders (Mittal family et al.)", "family", "GBR", "IND"),
+    owner("arise", "Arise Capital Partners", "private_equity", "USA"),
+    owner("coh", "COH Sports Group", "private_equity", "USA"),
+    owner("sportrepublic", "Sport Republic", "mco_holding", "GBR", note_en="Multi-club group: also Göztepe and Valenciennes.", note_it="Gruppo multi-club: anche Göztepe e Valenciennes."),
+    owner("coates", "Coates family (bet365)", "family", "GBR"),
+    owner("kaplan", "Jason Levien & Steve Kaplan", "us_sports_group", "USA"),
+    owner("patel", "Bilkul Football WBA (Shilen Patel)", "family", "USA"),
+    owner("kretinsky", "Daniel Křetínský", "individual", "CZE"),
+    owner("sullivan", "David Sullivan", "individual", "GBR"),
+    owner("fosun", "Fosun International", "corporate", "CHN"),
+    owner("wrexham", "Ryan Reynolds & Rob McElhenney", "individual", "USA"),
+]
+def pl(id, name, city, owner_id, pct, start, extra=None):
+    club(id, name, "eng-1", "ENG", city, coverage="full")
+    st(owner_id, id, pct, True, start, src=E, **V)
+pl("arsenal", "Arsenal", "London", "kroenke", 100, "2018-08")
+pl("astonvilla", "Aston Villa", "Birmingham", "vsports", None, "2018-07")
+pl("bournemouth", "Bournemouth", "Bournemouth", "foley", None, "2022-12")
+pl("brentford", "Brentford", "London", "benham", None, "2012")
+pl("brighton", "Brighton & Hove Albion", "Brighton", "bloom", 75.61, "2009")
+pl("chelsea", "Chelsea", "London", "blueco", None, "2022-05")
+pl("coventry", "Coventry City", "Coventry", "king", None, "2023")
+club("palace", "Crystal Palace", "eng-1", "ENG", "London", coverage="full")
+st("johnson", "palace", 43, True, "2025", src=E, conf="B", ver="verified")
+st("parish", "palace", 10.74, False, "2010", src=E, **V)
+pl("everton", "Everton", "Liverpool", "friedkin", None, "2024-12")
+pl("fulham", "Fulham", "London", "khan", None, "2013")
+pl("hull", "Hull City", "Hull", "ilicali", None, "2022-01")
+club("ipswich", "Ipswich Town", "eng-1", "ENG", "Ipswich", coverage="full")
+st("gamechanger", "ipswich", None, True, "2021-04", src=E + ["sportcal_frosinone"], conf="C", ver="to_verify")
+pl("leeds", "Leeds United", "Leeds", "49ers", None, "2023-07")
+st("redbull", "leeds", None, False, "2024", src=E)
+pl("liverpool", "Liverpool", "Liverpool", "fsg", None, "2010-10")
+pl("manutd", "Manchester United", "Manchester", "glazer", 51.75, "2005-05")
+st("ineos", "manutd", 27.7, False, "2024-02", src=E, **V)
+pl("newcastle", "Newcastle United", "Newcastle", "pif", 85, "2021-10")
+pl("forest", "Nottingham Forest", "Nottingham", "marinakis", None, "2017-05")
+pl("sunderland", "Sunderland", "Sunderland", "kld", 64, "2021-02")
+pl("tottenham", "Tottenham Hotspur", "London", "lewis", 60, "2001")
+for c in clubs:
+    if c["id"] == "mancity": c["coverage"] = "full"
+# history
+st("abramovich", "chelsea", None, True, "2003-07", "2022-05")
+st("moshiri", "everton", None, True, "2016", "2024-12")
+st("ashley", "newcastle", None, True, "2007", "2021-10")
+st("thaksin", "mancity", None, True, "2007", "2008")
+st("hicks", "liverpool", None, True, "2007", "2010-10")
+st("xia", "astonvilla", None, True, "2016", "2018-07")
+st("hasawi", "forest", None, True, "2012", "2017-05")
+# Championship 2026-27 (base)
+for id, name, city, o, pct in [
+    ("birmingham", "Birmingham City", "Birmingham", "wagner", None), ("blackburn", "Blackburn Rovers", "Blackburn", "venkys", None),
+    ("bristolcity", "Bristol City", "Bristol", "lansdown", None), ("burnley", "Burnley", "Burnley", "pace", 50.38),
+    ("charlton", "Charlton Athletic", "London", "charlton", None), ("derby", "Derby County", "Derby", "clowes", None),
+    ("leicester", "Leicester City", "Leicester", "kingpower", None), ("middlesbrough", "Middlesbrough", "Middlesbrough", "gibson", None),
+    ("millwall", "Millwall", "London", "berylson", None), ("norwich", "Norwich City", "Norwich", "attanasio", None),
+    ("oxford", "Oxford United", "Oxford", "thohir", None), ("portsmouth", "Portsmouth", "Portsmouth", "eisner", None),
+    ("preston", "Preston North End", "Preston", "hemmings", 51.4), ("qpr", "Queens Park Rangers", "London", "qpr", None),
+    ("sheffwed", "Sheffield Wednesday", "Sheffield", "arise", None), ("sheffutd", "Sheffield United", "Sheffield", "coh", None),
+    ("southampton", "Southampton", "Southampton", "sportrepublic", 80), ("stoke", "Stoke City", "Stoke-on-Trent", "coates", None),
+    ("swansea", "Swansea City", "Swansea", "kaplan", 68), ("watford", "Watford", "Watford", "pozzo", None),
+    ("wba", "West Bromwich Albion", "West Bromwich", "patel", None), ("wolves", "Wolverhampton Wanderers", "Wolverhampton", "fosun", None),
+    ("wrexham", "Wrexham", "Wrexham", "wrexham", None)]:
+    club(id, name, "eng-2", "ENG" if id != "wrexham" and id != "swansea" else "WAL", city, coverage="base")
+    st(o, id, pct, True, None, src=E, conf="B", ver="verified")
+club("westham", "West Ham United", "eng-2", "ENG", "London", coverage="base")
+st("kretinsky", "westham", 46, False, None, src=E, **V)
+st("sullivan", "westham", 40, False, None, src=E, **V)
+# PL stadiums (capacity/opened from general knowledge: to verify)
+for cid, sid, name, city, cap, op, own in [
+    ("arsenal", "emirates", "Emirates Stadium", "London", 60704, 2006, "yes"), ("astonvilla", "villapark", "Villa Park", "Birmingham", 42640, 1897, "yes"),
+    ("bournemouth", "vitality", "Vitality Stadium", "Bournemouth", 11307, 1910, "partial"), ("brentford", "gtech", "Gtech Community Stadium", "London", 17250, 2020, "partial"),
+    ("brighton", "amex", "American Express Stadium", "Brighton", 31876, 2011, "yes"), ("chelsea", "stamford", "Stamford Bridge", "London", 40343, 1877, "partial"),
+    ("coventry", "cbsarena", "Coventry Building Society Arena", "Coventry", 32609, 2005, "no"), ("palace", "selhurst", "Selhurst Park", "London", 25486, 1924, "partial"),
+    ("everton", "hilldickinson", "Hill Dickinson Stadium", "Liverpool", 52888, 2025, "yes"), ("fulham", "craven", "Craven Cottage", "London", 29600, 1896, "yes"),
+    ("hull", "mkm", "MKM Stadium", "Hull", 25586, 2002, "no"), ("ipswich", "portman", "Portman Road", "Ipswich", 29673, 1884, "partial"),
+    ("leeds", "elland", "Elland Road", "Leeds", 37645, 1897, "yes"), ("liverpool", "anfield", "Anfield", "Liverpool", 61276, 1884, "yes"),
+    ("mancity", "etihad", "Etihad Stadium", "Manchester", 61000, 2003, "partial"), ("manutd", "oldtrafford", "Old Trafford", "Manchester", 74031, 1910, "yes"),
+    ("newcastle", "stjames", "St James' Park", "Newcastle", 52305, 1892, "partial"), ("forest", "cityground", "City Ground", "Nottingham", 30404, 1898, "no"),
+    ("sunderland", "sol", "Stadium of Light", "Sunderland", 49000, 1997, "yes"), ("tottenham", "thfc", "Tottenham Hotspur Stadium", "London", 62850, 2019, "yes")]:
+    x = stad(sid, name, city, cap, op, own, "club" if own == "yes" else "other")
+    x["capacity_source"] = None
+    stadiums.append(x)
+    for c in clubs:
+        if c["id"] == cid: c["stadium"] = sid
+
 deals = [
     {"id": "frosinone-2026", "date": "2026-07-01", "club": "frosinone", "buyer": ["claravista"], "seller": ["stirpe"],
      "stake_pct": 80, "price_eur": 41_500_000, "implied_value_eur": 51_875_000, "structure": None,

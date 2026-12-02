@@ -18,7 +18,7 @@
   "name": "Premier League",
   "country": "ENG",
   "tier": 1,
-  "coverage": "partial"
+  "coverage": "full"
  },
  {
   "id": "esp-1",
@@ -53,6 +53,13 @@
   "name": "Outside scope (CFG network)",
   "country": null,
   "tier": null,
+  "coverage": "partial"
+ },
+ {
+  "id": "eng-2",
+  "name": "EFL Championship",
+  "country": "ENG",
+  "tier": 2,
   "coverage": "partial"
  }
 ]

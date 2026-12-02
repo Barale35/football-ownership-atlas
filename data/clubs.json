@@ -215,9 +215,9 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "Manchester",
-  "stadium": null,
+  "stadium": "etihad",
   "ownership_model": "private",
-  "coverage": "base"
+  "coverage": "full"
  },
  {
   "id": "girona",
@@ -315,6 +315,436 @@
   "league": "outside",
   "country": "JPN",
   "city": "Yokohama",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "arsenal",
+  "name": "Arsenal",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "emirates",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "astonvilla",
+  "name": "Aston Villa",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Birmingham",
+  "stadium": "villapark",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "bournemouth",
+  "name": "Bournemouth",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Bournemouth",
+  "stadium": "vitality",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "brentford",
+  "name": "Brentford",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "gtech",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "brighton",
+  "name": "Brighton & Hove Albion",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Brighton",
+  "stadium": "amex",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "chelsea",
+  "name": "Chelsea",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "stamford",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "coventry",
+  "name": "Coventry City",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Coventry",
+  "stadium": "cbsarena",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "palace",
+  "name": "Crystal Palace",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "selhurst",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "everton",
+  "name": "Everton",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Liverpool",
+  "stadium": "hilldickinson",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fulham",
+  "name": "Fulham",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "craven",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "hull",
+  "name": "Hull City",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Hull",
+  "stadium": "mkm",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "ipswich",
+  "name": "Ipswich Town",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Ipswich",
+  "stadium": "portman",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "leeds",
+  "name": "Leeds United",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Leeds",
+  "stadium": "elland",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "liverpool",
+  "name": "Liverpool",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Liverpool",
+  "stadium": "anfield",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "manutd",
+  "name": "Manchester United",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Manchester",
+  "stadium": "oldtrafford",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "newcastle",
+  "name": "Newcastle United",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Newcastle",
+  "stadium": "stjames",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "forest",
+  "name": "Nottingham Forest",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Nottingham",
+  "stadium": "cityground",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sunderland",
+  "name": "Sunderland",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Sunderland",
+  "stadium": "sol",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "tottenham",
+  "name": "Tottenham Hotspur",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "London",
+  "stadium": "thfc",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "birmingham",
+  "name": "Birmingham City",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Birmingham",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "blackburn",
+  "name": "Blackburn Rovers",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Blackburn",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "bristolcity",
+  "name": "Bristol City",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Bristol",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "burnley",
+  "name": "Burnley",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Burnley",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "charlton",
+  "name": "Charlton Athletic",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "London",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "derby",
+  "name": "Derby County",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Derby",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "leicester",
+  "name": "Leicester City",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Leicester",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "middlesbrough",
+  "name": "Middlesbrough",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Middlesbrough",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "millwall",
+  "name": "Millwall",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "London",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "norwich",
+  "name": "Norwich City",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Norwich",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "oxford",
+  "name": "Oxford United",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Oxford",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "portsmouth",
+  "name": "Portsmouth",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Portsmouth",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "preston",
+  "name": "Preston North End",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Preston",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "qpr",
+  "name": "Queens Park Rangers",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "London",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "sheffwed",
+  "name": "Sheffield Wednesday",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Sheffield",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "sheffutd",
+  "name": "Sheffield United",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Sheffield",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "southampton",
+  "name": "Southampton",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Southampton",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "stoke",
+  "name": "Stoke City",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Stoke-on-Trent",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "swansea",
+  "name": "Swansea City",
+  "league": "eng-2",
+  "country": "WAL",
+  "city": "Swansea",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "watford",
+  "name": "Watford",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Watford",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "wba",
+  "name": "West Bromwich Albion",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "West Bromwich",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "wolves",
+  "name": "Wolverhampton Wanderers",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "Wolverhampton",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "wrexham",
+  "name": "Wrexham",
+  "league": "eng-2",
+  "country": "WAL",
+  "city": "Wrexham",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "westham",
+  "name": "West Ham United",
+  "league": "eng-2",
+  "country": "ENG",
+  "city": "London",
   "stadium": null,
   "ownership_model": "private",
   "coverage": "base"

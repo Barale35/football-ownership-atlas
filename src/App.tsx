@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip } from '@/components/charts/sankey'
+import WorldMap from '@/WorldMap'
 import {
   clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes,
   portfolio, recentChanges, sourceHost, fmtYear, fmtPct, fmtEur, owners, type Stake, type Club,
@@ -37,7 +37,7 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className="mx-auto max-w-6xl px-5 md:px-8">
       <header className="flex flex-wrap items-baseline justify-between gap-4 border-b border-ink py-5">
-        <a href="#/" className="font-serif text-2xl text-ink">Football Ownership Atlas</a>
+        <a href="#/" className="font-serif text-2xl text-ink">Football Atlas</a>
         <nav className="flex flex-wrap items-center gap-5 text-sm">
           {nav.map(([to, k]) => {
             const active = (to === '/' && route.length === 0) || (to !== '/' && `/${route[0]}`.startsWith(to))
@@ -61,62 +61,47 @@ function Shell({ children }: { children: React.ReactNode }) {
 
 function Home() {
   const { lang } = useLang()
-  const sa = clubs.filter((c) => c.league === 'ita-1').map((c) => ({ c, p: clubProfile(c) }))
-  const foreign = sa.filter((x) => x.p.foreign).length
-  const us = sa.filter((x) => x.p.origin === 'USA').length
-  const funds = sa.filter((x) => x.p.top?.type === 'private_equity').length
-
-  const sankey = useMemo(() => {
-    const counts = new Map<string, number>()
-    clubs.forEach((c) => {
-      const p = clubProfile(c)
-      if (!p.origin) return
-      const k = `${p.origin}|${c.league}`
-      counts.set(k, (counts.get(k) ?? 0) + 1)
-    })
-    const origins = [...new Set([...counts.keys()].map((k) => k.split('|')[0]))]
-    const lgs = [...new Set([...counts.keys()].map((k) => k.split('|')[1]))]
-    const nodes = [...origins.map((o) => ({ name: country(o, lang) })), ...lgs.map((l) => ({ name: leagueById[l].name.replace('Outside scope (CFG network)', lang === 'it' ? 'Fuori perimetro (rete CFG)' : 'Outside scope (CFG)') }))]
-    const links = [...counts.entries()].map(([k, v]) => { const [o, l] = k.split('|'); return { source: origins.indexOf(o), target: origins.length + lgs.indexOf(l), value: v } })
-    return { nodes, links }
-  }, [lang])
-
-  const kpis: [number, Key][] = [[foreign, 'kpi_foreign'], [us, 'kpi_us'], [funds, 'kpi_funds']]
+  const it = lang === 'it'
+  const full = [...new Set(clubs.filter((c) => c.coverage === 'full' && leagueById[c.league].tier === 1).map((c) => c.league))]
+  const stats = full.map((l) => {
+    const xs = clubs.filter((c) => c.league === l).map((c) => clubProfile(c))
+    return { l, n: xs.length, foreign: xs.filter((p) => p.foreign).length, us: xs.filter((p) => p.origin === 'USA').length,
+      funds: xs.filter((p) => p.top?.type === 'private_equity').length, state: xs.filter((p) => p.top?.type === 'state_linked').length }
+  })
+  const cols: [keyof (typeof stats)[number], string][] = [['foreign', it ? 'Controllati dall’estero' : 'Controlled from abroad'], ['us', it ? 'Capitale USA' : 'US capital'], ['funds', it ? 'Fondi d’investimento' : 'Investment funds'], ['state', it ? 'Legati a uno Stato' : 'State-linked']]
   return (
-    <div className="space-y-14">
+    <div className="space-y-16">
       <section className="max-w-3xl">
         <p className="font-serif text-3xl leading-snug text-ink md:text-4xl"><T k="lead" /></p>
-        <p className="mt-4 text-muted"><T k="coverage_note" /></p>
-      </section>
-      <section className="grid gap-px overflow-hidden rounded-sm border border-line bg-line md:grid-cols-3">
-        {kpis.map(([n, k]) => (
-          <div key={k} className="bg-paper p-6">
-            <div className="font-mono text-4xl tabular-nums text-ink">{n}<span className="ml-2 text-base text-muted"><T k="of20" /></span></div>
-            <div className="mt-2 text-sm text-muted"><T k={k} /></div>
-          </div>
-        ))}
       </section>
       <section>
-        <h2 className="font-serif text-2xl text-ink"><T k="flows_title" /></h2>
-        <p className="mt-1 text-sm text-muted"><T k="flows_sub" /></p>
-        <div className="mt-6 rounded-sm border border-line bg-white/50 p-4">
-          <SankeyChart key={lang} data={sankey} aspectRatio="16 / 9" nodePadding={22}>
-            <SankeyLink />
-            <SankeyNode showValueLabels={false} />
-            <SankeyTooltip />
-          </SankeyChart>
-        </div>
+        <h2 className="font-serif text-2xl text-ink">{it ? 'La mappa dei capitali' : 'The map of capital'}</h2>
+        <p className="mt-2 max-w-3xl text-muted">{it
+          ? 'Ogni paese è colorato in base a quanti club controlla fuori dai propri confini, risalendo fino al proprietario finale. Più è scuro, più club possiede all’estero. Clicca un paese per vedere quali club controlla e da dove arriva il capitale dei suoi club.'
+          : 'Each country is shaded by how many clubs it controls beyond its borders, traced back to the ultimate owner. The darker it is, the more clubs it owns abroad. Click a country to see which clubs it controls and where the money behind its own clubs comes from.'}</p>
+        <div className="mt-6"><WorldMap /></div>
+      </section>
+      <section>
+        <h2 className="font-serif text-2xl text-ink">{it ? 'I campionati in sintesi' : 'Leagues at a glance'}</h2>
+        <table className="mt-4 w-full text-left text-sm">
+          <thead className="border-b border-ink text-muted"><tr><th className="py-2 pr-4 font-normal"><T k="league" /></th>{cols.map(([k, l]) => <th key={k} className="py-2 pr-4 text-right font-normal">{l}</th>)}</tr></thead>
+          <tbody className="divide-y divide-line font-mono tabular-nums">
+            {stats.map((x) => (
+              <tr key={x.l}><td className="py-2.5 pr-4 font-sans">{leagueById[x.l].name}</td>{cols.map(([k]) => <td key={k} className="pr-4 text-right">{x[k]}<span className="text-muted"> / {x.n}</span></td>)}</tr>
+            ))}
+          </tbody>
+        </table>
       </section>
       <section>
         <h2 className="font-serif text-2xl text-ink"><T k="recent_title" /></h2>
         <ul className="mt-4 divide-y divide-line border-y border-line">
-          {recentChanges().map((s) => {
+          {recentChanges(8).map((s) => {
             const prev = history(s.target).find((h) => h.end && h.end === s.start) ?? history(s.target).find((h) => h.end)
             return (
-              <li key={s.id} className="grid grid-cols-[5rem_1fr] gap-4 py-3 text-sm md:grid-cols-[6rem_12rem_1fr]">
+              <li key={s.id} className="grid grid-cols-[5rem_1fr] gap-4 py-3 text-sm md:grid-cols-[6rem_14rem_1fr]">
                 <span className="font-mono text-muted">{fmtYear(s.start)}</span>
                 <A to={`/club/${s.target}`}>{clubById[s.target].name}</A>
-                <span className="col-span-2 md:col-span-1 text-ink">
+                <span className="col-span-2 text-ink md:col-span-1">
                   {prev && <><span className="text-muted">{ownerById[prev.owner].name}</span> → </>}
                   <A to={`/owner/${s.owner}`}>{ownerById[s.owner].name}</A>
                   <Grade s={s} />
@@ -203,7 +188,7 @@ function ClubPage({ id }: { id: string }) {
             <Fact k="stadium_owned" v={STADIUM[s.club_owned][lang]} />
             <Fact k="capacity" v={s.capacity.toLocaleString('en')} />
             <Fact k="opened" v={s.opened} />
-            <Fact k="owned_by" v={({ club: { en: 'Club', it: 'Club' }, municipality: { en: 'Municipality', it: 'Comune' }, state: { en: 'State', it: 'Stato' }, corporate: { en: 'Owner’s company', it: 'Società del proprietario' } } as Record<string, { en: string; it: string }>)[s.owner_type]?.[lang] ?? s.owner_type} />
+            <Fact k="owned_by" v={({ club: { en: 'Club', it: 'Club' }, municipality: { en: 'Municipality', it: 'Comune' }, state: { en: 'State', it: 'Stato' }, corporate: { en: 'Owner’s company', it: 'Società del proprietario' }, other: { en: 'Third party', it: 'Terzi' } } as Record<string, { en: string; it: string }>)[s.owner_type]?.[lang] ?? s.owner_type} />
           </dl>
           {s.note[lang] && <p className="mt-2 text-sm text-muted">{s.note[lang]}{s.verification !== 'verified' && ` (${tr('to_verify', lang)})`}</p>}
         </section>
@@ -368,6 +353,9 @@ function Method() {
       </ul>
       <h2 className="mt-8 font-serif text-xl">{it ? 'Come viene aggiornato' : 'How it is updated'}</h2>
       <P>{it ? 'Ogni settimana un agente AI cerca nuove operazioni e propone le modifiche con le fonti. Nessuna modifica entra nel database senza la revisione di una persona. Le etichette come “legato a uno Stato” compaiono solo con una fonte documentata.' : 'Every week an AI agent looks for new transactions and proposes changes with their sources. No change enters the database without human review. Labels such as “state-linked” appear only with a documented source.'}</P>
+      <h2 className="mt-8 font-serif text-xl">{it ? 'Note sulla copertura' : 'Coverage notes'}</h2>
+      <P>{it ? 'Oggi: Serie A e Premier League 2026-27 con profilo completo, Championship con profilo base, più la rete di City Football Group. Le prime due divisioni dei grandi campionati, le prime leghe degli altri paesi europei e la MLS si aggiungono un campionato alla volta.' : 'Today: Serie A and Premier League 2026-27 with full profiles, the Championship with base profiles, plus the City Football Group network. The top two divisions of the big leagues, the other European top flights and MLS are added league by league.'}</P>
+      <P>{it ? 'Profilo completo: proprietario, catena di controllo, storia, stadio. Profilo base: proprietario e origine del capitale.' : 'Full profile: owner, chain of control, history, stadium. Base profile: owner and capital origin.'}</P>
       <h2 className="mt-8 font-serif text-xl">{it ? 'Correzioni' : 'Corrections'}</h2>
       <P>{it ? 'Hai trovato un errore? Apri una segnalazione sul repository GitHub del progetto.' : 'Spotted an error? Open an issue on the project’s GitHub repository.'} <a className="underline underline-offset-4" href="https://github.com/Barale35/football-ownership-atlas/issues" target="_blank" rel="noreferrer">GitHub</a></P>
     </div>

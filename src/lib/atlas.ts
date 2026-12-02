@@ -26,6 +26,9 @@ export const ownerById = byId(owners)
 export const stadiumById = byId(stadiums)
 export const leagueById = byId(leagues)
 
+/** Home nations count as the UK when comparing capital origin. */
+export const nation = (c: string) => (['ENG', 'WAL', 'SCO', 'NIR'].includes(c) ? 'GBR' : c)
+
 export const isCurrent = (s: Stake) => !s.end
 export const stakesOf = (type: 'club' | 'owner', id: string) => stakes.filter((s) => s.target_type === type && s.target === id)
 export const currentStakes = (type: 'club' | 'owner', id: string) => stakesOf(type, id).filter(isCurrent)
@@ -53,7 +56,7 @@ export function clubProfile(c: Club) {
   const s = controller(c.id)
   const direct = s ? ownerById[s.owner] : undefined
   const top = direct ? ultimate(direct.id) : undefined
-  return { stake: s, direct, top, origin: top?.ubo_country ?? null, foreign: top ? top.ubo_country !== c.country : false }
+  return { stake: s, direct, top, origin: top?.ubo_country ?? null, foreign: top ? top.ubo_country !== nation(c.country) : false }
 }
 
 export const history = (clubId: string) =>

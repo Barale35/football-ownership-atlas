@@ -466,5 +466,617 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "kroenke",
+  "name": "Kroenke Sports & Entertainment (Stan Kroenke)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "vsports",
+  "name": "V Sports (Nassef Sawiris, Wes Edens)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "EGY",
+  "state_link": null,
+  "note": {
+   "en": "Sawiris (Egypt) is the largest shareholder alongside Wes Edens (USA).",
+   "it": "Sawiris (Egitto) è il primo azionista insieme a Wes Edens (USA)."
+  }
+ },
+ {
+  "id": "foley",
+  "name": "Black Knight Football (Bill Foley)",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Multi-club group: also Lorient, Hibernian (minority), Auckland FC.",
+   "it": "Gruppo multi-club: anche Lorient, Hibernian (minoranza), Auckland FC."
+  }
+ },
+ {
+  "id": "benham",
+  "name": "Matthew Benham",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bloom",
+  "name": "Tony Bloom",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Also controls Union Saint-Gilloise (Belgium).",
+   "it": "Controlla anche l'Union Saint-Gilloise (Belgio)."
+  }
+ },
+ {
+  "id": "blueco",
+  "name": "BlueCo (Clearlake Capital, Todd Boehly)",
+  "type": "private_equity",
+  "hq_country": "GBR",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Multi-club group: also Strasbourg.",
+   "it": "Gruppo multi-club: anche lo Strasburgo."
+  }
+ },
+ {
+  "id": "king",
+  "name": "Doug King",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "johnson",
+  "name": "Woody Johnson",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "parish",
+  "name": "Steve Parish",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "khan",
+  "name": "Shahid Khan",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ilicali",
+  "name": "Acun Ilıcalı (Acun Medya)",
+  "type": "corporate",
+  "hq_country": "TUR",
+  "ubo_country": "TUR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gamechanger",
+  "name": "Gamechanger 20 Ltd (US investors)",
+  "type": "private_equity",
+  "hq_country": "GBR",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Sources differ on the current lead investor (ORG / Clara Vista).",
+   "it": "Le fonti divergono sull'investitore principale attuale (ORG / Clara Vista)."
+  }
+ },
+ {
+  "id": "49ers",
+  "name": "49ers Enterprises",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "redbull",
+  "name": "Red Bull",
+  "type": "corporate",
+  "hq_country": "AUT",
+  "ubo_country": "AUT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fsg",
+  "name": "Fenway Sports Group (John W. Henry, Tom Werner)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "glazer",
+  "name": "Glazer family",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ineos",
+  "name": "INEOS (Jim Ratcliffe)",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Also owns OGC Nice.",
+   "it": "Possiede anche l'OGC Nizza."
+  }
+ },
+ {
+  "id": "pif",
+  "name": "Public Investment Fund",
+  "type": "state_linked",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": "sovereign_fund",
+  "note": {
+   "en": "Saudi Arabia's sovereign wealth fund, chaired by the Crown Prince.",
+   "it": "Il fondo sovrano dell'Arabia Saudita, presieduto dal principe ereditario."
+  }
+ },
+ {
+  "id": "marinakis",
+  "name": "Evangelos Marinakis",
+  "type": "individual",
+  "hq_country": "GRE",
+  "ubo_country": "GRE",
+  "state_link": null,
+  "note": {
+   "en": "Also owns Olympiacos and Rio Ave.",
+   "it": "Possiede anche Olympiacos e Rio Ave."
+  }
+ },
+ {
+  "id": "kld",
+  "name": "Kyril Louis-Dreyfus",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lewis",
+  "name": "Lewis family trust (ENIC)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "abramovich",
+  "name": "Roman Abramovich",
+  "type": "individual",
+  "hq_country": "RUS",
+  "ubo_country": "RUS",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "moshiri",
+  "name": "Farhad Moshiri",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "IRN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ashley",
+  "name": "Mike Ashley",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "thaksin",
+  "name": "Thaksin Shinawatra",
+  "type": "individual",
+  "hq_country": "THA",
+  "ubo_country": "THA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hicks",
+  "name": "Tom Hicks & George Gillett",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "xia",
+  "name": "Tony Xia (Recon Group)",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hasawi",
+  "name": "Fawaz Al-Hasawi",
+  "type": "individual",
+  "hq_country": "KWT",
+  "ubo_country": "KWT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "wagner",
+  "name": "Tom Wagner (Knighthead Capital)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "venkys",
+  "name": "Venky's (Rao family)",
+  "type": "corporate",
+  "hq_country": "IND",
+  "ubo_country": "IND",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lansdown",
+  "name": "Stephen Lansdown",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pace",
+  "name": "Alan Pace (ALK Capital)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "charlton",
+  "name": "Charlton consortium (Methven, Brener, Friedman)",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "clowes",
+  "name": "David Clowes",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kingpower",
+  "name": "Srivaddhanaprabha family (King Power)",
+  "type": "family",
+  "hq_country": "THA",
+  "ubo_country": "THA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gibson",
+  "name": "Steve Gibson",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "berylson",
+  "name": "Berylson family",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "attanasio",
+  "name": "Mark Attanasio",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "eisner",
+  "name": "Michael Eisner (Tornante)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hemmings",
+  "name": "Hemmings family",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "qpr",
+  "name": "QPR shareholders (Mittal family et al.)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "IND",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "arise",
+  "name": "Arise Capital Partners",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "coh",
+  "name": "COH Sports Group",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sportrepublic",
+  "name": "Sport Republic",
+  "type": "mco_holding",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Multi-club group: also Göztepe and Valenciennes.",
+   "it": "Gruppo multi-club: anche Göztepe e Valenciennes."
+  }
+ },
+ {
+  "id": "coates",
+  "name": "Coates family (bet365)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kaplan",
+  "name": "Jason Levien & Steve Kaplan",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "patel",
+  "name": "Bilkul Football WBA (Shilen Patel)",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kretinsky",
+  "name": "Daniel Křetínský",
+  "type": "individual",
+  "hq_country": "CZE",
+  "ubo_country": "CZE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sullivan",
+  "name": "David Sullivan",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fosun",
+  "name": "Fosun International",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "wrexham",
+  "name": "Ryan Reynolds & Rob McElhenney",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

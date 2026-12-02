@@ -877,5 +877,910 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "arsenal-kroenke-2018-08",
+  "owner": "kroenke",
+  "target_type": "club",
+  "target": "arsenal",
+  "pct": 100,
+  "control": true,
+  "start": "2018-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "astonvilla-vsports-2018-07",
+  "owner": "vsports",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": null,
+  "control": true,
+  "start": "2018-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bournemouth-foley-2022-12",
+  "owner": "foley",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": null,
+  "control": true,
+  "start": "2022-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "brentford-benham-2012",
+  "owner": "benham",
+  "target_type": "club",
+  "target": "brentford",
+  "pct": null,
+  "control": true,
+  "start": "2012",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "brighton-bloom-2009",
+  "owner": "bloom",
+  "target_type": "club",
+  "target": "brighton",
+  "pct": 75.61,
+  "control": true,
+  "start": "2009",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chelsea-blueco-2022-05",
+  "owner": "blueco",
+  "target_type": "club",
+  "target": "chelsea",
+  "pct": null,
+  "control": true,
+  "start": "2022-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "coventry-king-2023",
+  "owner": "king",
+  "target_type": "club",
+  "target": "coventry",
+  "pct": null,
+  "control": true,
+  "start": "2023",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-johnson-2025",
+  "owner": "johnson",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 43,
+  "control": true,
+  "start": "2025",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-parish-2010",
+  "owner": "parish",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 10.74,
+  "control": false,
+  "start": "2010",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "everton-friedkin-2024-12",
+  "owner": "friedkin",
+  "target_type": "club",
+  "target": "everton",
+  "pct": null,
+  "control": true,
+  "start": "2024-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fulham-khan-2013",
+  "owner": "khan",
+  "target_type": "club",
+  "target": "fulham",
+  "pct": null,
+  "control": true,
+  "start": "2013",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hull-ilicali-2022-01",
+  "owner": "ilicali",
+  "target_type": "club",
+  "target": "hull",
+  "pct": null,
+  "control": true,
+  "start": "2022-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "ipswich-gamechanger-2021-04",
+  "owner": "gamechanger",
+  "target_type": "club",
+  "target": "ipswich",
+  "pct": null,
+  "control": true,
+  "start": "2021-04",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs",
+   "https://www.sportcal.com/newsletters/clara-vistas-deal-for-80-of-frosinone-adds-to-serie-as-us-owners-list"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leeds-49ers-2023-07",
+  "owner": "49ers",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": null,
+  "control": true,
+  "start": "2023-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leeds-redbull-2024",
+  "owner": "redbull",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": null,
+  "control": false,
+  "start": "2024",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "liverpool-fsg-2010-10",
+  "owner": "fsg",
+  "target_type": "club",
+  "target": "liverpool",
+  "pct": null,
+  "control": true,
+  "start": "2010-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "manutd-glazer-2005-05",
+  "owner": "glazer",
+  "target_type": "club",
+  "target": "manutd",
+  "pct": 51.75,
+  "control": true,
+  "start": "2005-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "manutd-ineos-2024-02",
+  "owner": "ineos",
+  "target_type": "club",
+  "target": "manutd",
+  "pct": 27.7,
+  "control": false,
+  "start": "2024-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-pif-2021-10",
+  "owner": "pif",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": 85,
+  "control": true,
+  "start": "2021-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "forest-marinakis-2017-05",
+  "owner": "marinakis",
+  "target_type": "club",
+  "target": "forest",
+  "pct": null,
+  "control": true,
+  "start": "2017-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sunderland-kld-2021-02",
+  "owner": "kld",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 64,
+  "control": true,
+  "start": "2021-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "tottenham-lewis-2001",
+  "owner": "lewis",
+  "target_type": "club",
+  "target": "tottenham",
+  "pct": 60,
+  "control": true,
+  "start": "2001",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chelsea-abramovich-2003-07",
+  "owner": "abramovich",
+  "target_type": "club",
+  "target": "chelsea",
+  "pct": null,
+  "control": true,
+  "start": "2003-07",
+  "end": "2022-05",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "everton-moshiri-2016",
+  "owner": "moshiri",
+  "target_type": "club",
+  "target": "everton",
+  "pct": null,
+  "control": true,
+  "start": "2016",
+  "end": "2024-12",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "newcastle-ashley-2007",
+  "owner": "ashley",
+  "target_type": "club",
+  "target": "newcastle",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": "2021-10",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mancity-thaksin-2007",
+  "owner": "thaksin",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": "2008",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "liverpool-hicks-2007",
+  "owner": "hicks",
+  "target_type": "club",
+  "target": "liverpool",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": "2010-10",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "astonvilla-xia-2016",
+  "owner": "xia",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": null,
+  "control": true,
+  "start": "2016",
+  "end": "2018-07",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "forest-hasawi-2012",
+  "owner": "hasawi",
+  "target_type": "club",
+  "target": "forest",
+  "pct": null,
+  "control": true,
+  "start": "2012",
+  "end": "2017-05",
+  "vehicle": null,
+  "sources": [],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "birmingham-wagner-None",
+  "owner": "wagner",
+  "target_type": "club",
+  "target": "birmingham",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "blackburn-venkys-None",
+  "owner": "venkys",
+  "target_type": "club",
+  "target": "blackburn",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bristolcity-lansdown-None",
+  "owner": "lansdown",
+  "target_type": "club",
+  "target": "bristolcity",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "burnley-pace-None",
+  "owner": "pace",
+  "target_type": "club",
+  "target": "burnley",
+  "pct": 50.38,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "charlton-charlton-None",
+  "owner": "charlton",
+  "target_type": "club",
+  "target": "charlton",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "derby-clowes-None",
+  "owner": "clowes",
+  "target_type": "club",
+  "target": "derby",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leicester-kingpower-None",
+  "owner": "kingpower",
+  "target_type": "club",
+  "target": "leicester",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "middlesbrough-gibson-None",
+  "owner": "gibson",
+  "target_type": "club",
+  "target": "middlesbrough",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "millwall-berylson-None",
+  "owner": "berylson",
+  "target_type": "club",
+  "target": "millwall",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "norwich-attanasio-None",
+  "owner": "attanasio",
+  "target_type": "club",
+  "target": "norwich",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "oxford-thohir-None",
+  "owner": "thohir",
+  "target_type": "club",
+  "target": "oxford",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "portsmouth-eisner-None",
+  "owner": "eisner",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "preston-hemmings-None",
+  "owner": "hemmings",
+  "target_type": "club",
+  "target": "preston",
+  "pct": 51.4,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "qpr-qpr-None",
+  "owner": "qpr",
+  "target_type": "club",
+  "target": "qpr",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sheffwed-arise-None",
+  "owner": "arise",
+  "target_type": "club",
+  "target": "sheffwed",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sheffutd-coh-None",
+  "owner": "coh",
+  "target_type": "club",
+  "target": "sheffutd",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "southampton-sportrepublic-None",
+  "owner": "sportrepublic",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": 80,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stoke-coates-None",
+  "owner": "coates",
+  "target_type": "club",
+  "target": "stoke",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "swansea-kaplan-None",
+  "owner": "kaplan",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 68,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "watford-pozzo-None",
+  "owner": "pozzo",
+  "target_type": "club",
+  "target": "watford",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "wba-patel-None",
+  "owner": "patel",
+  "target_type": "club",
+  "target": "wba",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "wolves-fosun-None",
+  "owner": "fosun",
+  "target_type": "club",
+  "target": "wolves",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "wrexham-wrexham-None",
+  "owner": "wrexham",
+  "target_type": "club",
+  "target": "wrexham",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "westham-kretinsky-None",
+  "owner": "kretinsky",
+  "target_type": "club",
+  "target": "westham",
+  "pct": 46,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "westham-sullivan-None",
+  "owner": "sullivan",
+  "target_type": "club",
+  "target": "westham",
+  "pct": 40,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+  ],
+  "confidence": "B",
+  "verification": "verified",
+  "last_checked": "2026-12-02"
  }
 ]

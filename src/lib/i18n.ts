@@ -5,7 +5,7 @@ export const LangCtx = createContext<{ lang: Lang; setLang: (l: Lang) => void }>
 export const useLang = () => useContext(LangCtx)
 
 const D = {
-  brand: { en: 'Football Ownership Atlas', it: 'Football Ownership Atlas' },
+  brand: { en: 'Football Atlas', it: 'Football Atlas' },
   nav_home: { en: 'Overview', it: 'Panoramica' },
   nav_clubs: { en: 'Clubs', it: 'Club' },
   nav_owners: { en: 'Owners', it: 'Proprietari' },
@@ -83,5 +83,11 @@ export const COUNTRY: Record<string, { en: string; it: string }> = {
   ENG: { en: 'England', it: 'Inghilterra' }, ESP: { en: 'Spain', it: 'Spagna' }, FRA: { en: 'France', it: 'Francia' },
   BEL: { en: 'Belgium', it: 'Belgio' }, AUS: { en: 'Australia', it: 'Australia' }, URY: { en: 'Uruguay', it: 'Uruguay' },
   BRA: { en: 'Brazil', it: 'Brasile' }, IND: { en: 'India', it: 'India' }, NLD: { en: 'Netherlands', it: 'Paesi Bassi' },
+  EGY: { en: 'Egypt', it: 'Egitto' }, SAU: { en: 'Saudi Arabia', it: 'Arabia Saudita' }, GRE: { en: 'Greece', it: 'Grecia' },
+  TUR: { en: 'Turkey', it: 'Turchia' }, THA: { en: 'Thailand', it: 'Thailandia' }, SRB: { en: 'Serbia', it: 'Serbia' },
+  CZE: { en: 'Czechia', it: 'Repubblica Ceca' }, AUT: { en: 'Austria', it: 'Austria' }, RUS: { en: 'Russia', it: 'Russia' },
+  IRN: { en: 'Iran', it: 'Iran' }, KWT: { en: 'Kuwait', it: 'Kuwait' }, MEX: { en: 'Mexico', it: 'Messico' },
+  CHE: { en: 'Switzerland', it: 'Svizzera' }, WAL: { en: 'Wales', it: 'Galles' }, DEU: { en: 'Germany', it: 'Germania' },
+  PRT: { en: 'Portugal', it: 'Portogallo' }, QAT: { en: 'Qatar', it: 'Qatar' },
 }
 export const country = (c: string | null, lang: Lang) => (c ? COUNTRY[c]?.[lang] ?? c : '—')

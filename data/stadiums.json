@@ -268,5 +268,305 @@
   },
   "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
   "verification": "to_verify"
+ },
+ {
+  "id": "emirates",
+  "name": "Emirates Stadium",
+  "city": "London",
+  "capacity": 60704,
+  "opened": 2006,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "villapark",
+  "name": "Villa Park",
+  "city": "Birmingham",
+  "capacity": 42640,
+  "opened": 1897,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "vitality",
+  "name": "Vitality Stadium",
+  "city": "Bournemouth",
+  "capacity": 11307,
+  "opened": 1910,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "gtech",
+  "name": "Gtech Community Stadium",
+  "city": "London",
+  "capacity": 17250,
+  "opened": 2020,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "amex",
+  "name": "American Express Stadium",
+  "city": "Brighton",
+  "capacity": 31876,
+  "opened": 2011,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "stamford",
+  "name": "Stamford Bridge",
+  "city": "London",
+  "capacity": 40343,
+  "opened": 1877,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "cbsarena",
+  "name": "Coventry Building Society Arena",
+  "city": "Coventry",
+  "capacity": 32609,
+  "opened": 2005,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "selhurst",
+  "name": "Selhurst Park",
+  "city": "London",
+  "capacity": 25486,
+  "opened": 1924,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "hilldickinson",
+  "name": "Hill Dickinson Stadium",
+  "city": "Liverpool",
+  "capacity": 52888,
+  "opened": 2025,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "craven",
+  "name": "Craven Cottage",
+  "city": "London",
+  "capacity": 29600,
+  "opened": 1896,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "mkm",
+  "name": "MKM Stadium",
+  "city": "Hull",
+  "capacity": 25586,
+  "opened": 2002,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "portman",
+  "name": "Portman Road",
+  "city": "Ipswich",
+  "capacity": 29673,
+  "opened": 1884,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "elland",
+  "name": "Elland Road",
+  "city": "Leeds",
+  "capacity": 37645,
+  "opened": 1897,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "anfield",
+  "name": "Anfield",
+  "city": "Liverpool",
+  "capacity": 61276,
+  "opened": 1884,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "etihad",
+  "name": "Etihad Stadium",
+  "city": "Manchester",
+  "capacity": 61000,
+  "opened": 2003,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "oldtrafford",
+  "name": "Old Trafford",
+  "city": "Manchester",
+  "capacity": 74031,
+  "opened": 1910,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "stjames",
+  "name": "St James' Park",
+  "city": "Newcastle",
+  "capacity": 52305,
+  "opened": 1892,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "cityground",
+  "name": "City Ground",
+  "city": "Nottingham",
+  "capacity": 30404,
+  "opened": 1898,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "sol",
+  "name": "Stadium of Light",
+  "city": "Sunderland",
+  "capacity": 49000,
+  "opened": 1997,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "thfc",
+  "name": "Tottenham Hotspur Stadium",
+  "city": "London",
+  "capacity": 62850,
+  "opened": 2019,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
  }
 ]

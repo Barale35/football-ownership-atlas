@@ -5,25 +5,32 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build", "seed": "python3 scripts/build_seed.py",
+    "build": "vite build",
+    "seed": "python3 scripts/build_seed.py",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
     "@number-flow/react": "^0.6.2",
     "@types/d3-array": "^3.2.2",
+    "@types/d3-geo": "^3.1.1",
     "@types/d3-sankey": "^0.12.5",
     "@types/d3-scale": "^4.0.9",
     "@types/d3-shape": "^3.2.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/topojson-client": "^3.1.5",
     "clsx": "^2.1.1",
     "d3-array": "^3.2.5",
+    "d3-geo": "^3.1.2",
     "d3-sankey": "^0.12.3",
     "d3-scale": "^4.0.3",
     "d3-shape": "^3.2.1",
     "motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwind-merge": "^3.7.3"
+    "tailwind-merge": "^3.7.3",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",

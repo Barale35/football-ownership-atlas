@@ -3226,5 +3226,161 @@
    "en": "[external AI research]",
    "it": ""
   }
+ },
+ {
+  "id": "dave-checketts-scp-worldwide",
+  "name": "Dave Checketts / SCP Worldwide",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Gruppo proprietario originario del club, fondato nel 2004. La quota esatta controllata da Checketts e da SCP Worldwide non è stata verificata.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dell-loy-hansen",
+  "name": "Dell Loy Hansen",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Il club ha dichiarato Hansen unico proprietario dal 24 gennaio 2013. La cessione al gruppo successivo è avvenuta nel 2022; non è stato verificato il giorno esatto del closing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-blitzer-e-smith-entertainment-group-ryan-s",
+  "name": "David Blitzer e Smith Entertainment Group (Ryan Smith)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Gruppo subentrato a Hansen nel 2022. Nel 2025 Ryan Smith è uscito dalla proprietà; David Blitzer ha mantenuto una partecipazione ed è rimasto secondo maggiore azionista. Le percentuali individuali non sono state divulgate.",
+   "it": ""
+  }
+ },
+ {
+  "id": "miller-family-miller-sports-entertainment",
+  "name": "Miller family / Miller Sports + Entertainment",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Acquisizione finalizzata il 18 aprile 2025. Steve Miller è chairman e governor. David Blitzer è rimasto partner e alternate governor.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sir-mohamed-mansour",
+  "name": "Sir Mohamed Mansour",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Fondatore e chairman del club. Il club dichiara che Mansour partecipa alla proprietà attraverso Man Capital, family office con sede nel Regno Unito. La fonte lo descrive come imprenditore britannico-egiziano; non è stata verificata una sola nazionalità da utilizzare come UBO country.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sycuan-band-of-the-kumeyaay-nation",
+  "name": "Sycuan Band of the Kumeyaay Nation",
+  "type": "other",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Nazione tribale sovrana e founding partner del club. La quota azionaria e la distribuzione del controllo tra la Sycuan Band e Mansour non sono state rese pubbliche. Sovereign tribal nation, co-founding partner; not classified as a state investor.",
+   "it": ""
+  }
+ },
+ {
+  "id": "adrian-hanauer",
+  "name": "Adrian Hanauer",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Hanauer divenne majority shareholder dei Seattle Sounders nella USL nel 2002. Con la nascita della franchigia MLS nel 2009, entrò nel nuovo gruppo proprietario come socio di minoranza.",
+   "it": ""
+  }
+ },
+ {
+  "id": "joe-roth",
+  "name": "Joe Roth",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Majority owner della franchigia MLS dalla stagione inaugurale del 2009 fino al passaggio del ruolo ad Adrian Hanauer nel 2015.",
+   "it": ""
+  }
+ },
+ {
+  "id": "taylor-e-kavanaugh-families",
+  "name": "Taylor e Kavanaugh families",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Gruppo proprietario fondatore, formato dalle famiglie Taylor (Enterprise Holdings) e Kavanaugh (World Wide Technology), guidato da Carolyn Kindle. Il club dichiara che la maggioranza della proprietà è femminile; le quote delle singole famiglie non sono pubbliche.",
+   "it": ""
+  }
+ },
+ {
+  "id": "steve-stavro",
+  "name": "Steve Stavro",
+  "type": "individual",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Controllo della società predecessore di MLSE attraverso Maple Leaf Gardens Holdings. La documentazione storica indica che Stavro controllava l'80% di tale holding, che deteneva il 51% di MLSE; l'80% non rappresenta una quota diretta di MLSE. Toronto FC non esisteva ancora.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ontario-teachers-pension-plan",
+  "name": "Ontario Teachers' Pension Plan",
+  "type": "private_equity",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Nel riassetto societario del 2003, Stavro uscì e Teachers raggiunse il 58,4% di MLSE. La quota è quella della holding che successivamente avrebbe incluso Toronto FC, aggiunto al portafoglio MLSE nel 2005.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bce-inc-bell-canada",
+  "name": "BCE Inc. / Bell Canada",
+  "type": "corporate",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Partecipazione del 37,5% detenuta congiuntamente a Rogers nel gruppo di controllo di MLSE. Rogers ha acquisito la quota Bell con efficacia dal 1 luglio 2025.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rogers-communications-inc",
+  "name": "Rogers Communications Inc.",
+  "type": "corporate",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Partecipazione del 37,5% acquisita nella transazione completata il 22 agosto 2012, con controllo congiunto insieme a BCE.",
+   "it": ""
+  }
  }
 ]

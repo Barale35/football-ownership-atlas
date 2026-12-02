@@ -5146,5 +5146,238 @@
    "en": "[external AI research] Reported ~£190m / ~$256m",
    "it": ""
   }
+ },
+ {
+  "id": "real-salt-lake-2013-01-0",
+  "date": "2013-01",
+  "club": "real-salt-lake",
+  "buyer": [
+   "dell-loy-hansen"
+  ],
+  "seller": [
+   "Dave Checketts / SCP Worldwide e altri precedenti soci"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione della proprietà completa del club e delle attività collegate. Il club indicò Hansen come unico proprietario dal 24 gennaio 2013.",
+  "sources": [
+   "https://www.rsl.com/news/historical-perspective-real-salt-lake",
+   "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Prezzo e composizione finanziaria dell'operazione non divulgati.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-salt-lake-2022-1",
+  "date": "2022",
+  "club": "real-salt-lake",
+  "buyer": [
+   "david-blitzer-e-smith-entertainment-group-ryan-s"
+  ],
+  "seller": [
+   "Dell Loy Hansen"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione del controllo del club e delle attività collegate da parte del gruppo guidato da Blitzer e Smith Entertainment Group. La MLS approvò l'operazione nel gennaio 2022.",
+  "sources": [
+   "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake",
+   "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] La data esatta di closing e il prezzo non sono stati verificati. La comunicazione MLS del 2025 conferma che il passaggio di proprietà era stato originariamente annunciato nel gennaio 2022.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-salt-lake-2025-04-2",
+  "date": "2025-04",
+  "club": "real-salt-lake",
+  "buyer": [
+   "miller-family-miller-sports-entertainment"
+  ],
+  "seller": [
+   "Gruppo proprietario precedente, con uscita di Ryan Smith e permanenza di David Blitzer"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione della partecipazione di controllo in RSL Football Holdings. L'operazione comprende Real Salt Lake, Utah Royals FC, Real Monarchs, RSL Academy e immobili sportivi, incluso America First Field.",
+  "sources": [
+   "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake",
+   "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Closing confermato il 18 aprile 2025. David Blitzer è rimasto secondo maggiore azionista; non sono stati pubblicati né la quota acquisita da MSE né il prezzo.",
+   "it": ""
+  }
+ },
+ {
+  "id": "seattle-sounders-2015-0",
+  "date": "2015",
+  "club": "seattle-sounders",
+  "buyer": [
+   "adrian-hanauer"
+  ],
+  "seller": [
+   "Joe Roth"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Passaggio del ruolo di Majority Owner da Joe Roth ad Adrian Hanauer. La comunicazione ufficiale descrive un trasferimento del ruolo di controllo, non documenta una specifica compravendita di azioni.",
+  "sources": [
+   "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Roth dichiarò che le rispettive percentuali erano quasi identiche e che il passaggio era una decisione di governance. Non sono stati pubblicati un prezzo o una quota trasferita.",
+   "it": ""
+  }
+ },
+ {
+  "id": "toronto-fc-2003-0",
+  "date": "2003",
+  "club": "toronto-fc",
+  "buyer": [],
+  "seller": [
+   "Steve Stavro / Maple Leaf Gardens Holdings"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Riorganizzazione societaria di MLSE e uscita di Steve Stavro. La cronologia ufficiale di Teachers indica una quota del 58,4% per l'Ontario Teachers' Pension Plan e l'ingresso di Bell GlobeMedia con una partecipazione del 15,4%.",
+  "sources": [
+   "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Non è stato verificato un prezzo di compravendita per la riorganizzazione. Toronto FC non era ancora stato costituito.",
+   "it": ""
+  }
+ },
+ {
+  "id": "toronto-fc-2012-08-22-1",
+  "date": "2012-08-22",
+  "club": "toronto-fc",
+  "buyer": [],
+  "seller": [
+   "Ontario Teachers' Pension Plan"
+  ],
+  "stake_pct": 79.53,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1320000000,
+   "currency": "CAD"
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione congiunta della partecipazione di controllo di MLSE da parte di Bell e Rogers. Il filing di Rogers indica che la quota risultante per Rogers era del 37,5%, con un investimento cash netto di CAD 540 milioni; la transazione complessiva con Teachers è stata conclusa per CAD 1,32 miliardi.",
+  "sources": [
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+   "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Teachers dichiara la vendita del 79,53% per CAD 1,32 miliardi. Rogers dichiara un investimento netto di CAD 540 milioni per il proprio 37,5%. Le due cifre si riferiscono a perimetri diversi della stessa operazione. Non è stata verificata l'inclusione del debito.",
+   "it": ""
+  }
+ },
+ {
+  "id": "toronto-fc-2025-07-01-2",
+  "date": "2025-07-01",
+  "club": "toronto-fc",
+  "buyer": [
+   "rogers-communications-inc"
+  ],
+  "seller": [
+   "BCE Inc. / Bell Canada"
+  ],
+  "stake_pct": 37.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 4700000000,
+   "currency": "CAD"
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione cash della partecipazione di Bell in MLSE. A closing, Rogers ha portato la propria quota al 75%, assumendo il controllo di MLSE.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Il filing Rogers indica efficacia dal 1 luglio 2025 e un prezzo di CAD 4,7 miliardi. Il documento descrive un corrispettivo per la quota azionaria e non specifica l'assunzione di debito.",
+   "it": ""
+  }
+ },
+ {
+  "id": "toronto-fc-2026-10-01-3",
+  "date": "2026-10-01",
+  "club": "toronto-fc",
+  "buyer": [
+   "rogers-communications-inc"
+  ],
+  "seller": [
+   "Kilmer Sports Inc."
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 4350000000,
+   "currency": "CAD"
+  },
+  "includes_debt": null,
+  "structure": "Acquisizione cash della partecipazione residua del 25% in MLSE. Al completamento dell'operazione Rogers è salita al 100% del capitale e MLSE è diventata una controllata interamente posseduta.",
+  "sources": [
+   "https://about.rogers.com/news/rogers-completes-acquisition-of-maple-leaf-sports-entertainment",
+   "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Operazione completata il 1 ottobre 2026 per CAD 4,35 miliardi. Rogers ha dichiarato che l'intero 25% residuo era detenuto da Kilmer Sports Inc.",
+   "it": ""
+  }
  }
 ]

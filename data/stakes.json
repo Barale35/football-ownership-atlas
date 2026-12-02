@@ -5432,5 +5432,330 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-salt-lake-dave-checketts-scp-worldwide-2004",
+  "owner": "dave-checketts-scp-worldwide",
+  "target_type": "club",
+  "target": "real-salt-lake",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2013-01",
+  "vehicle": "SCP Worldwide",
+  "sources": [
+   "https://www.rsl.com/news/historical-perspective-real-salt-lake",
+   "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-salt-lake-dell-loy-hansen-2013-01",
+  "owner": "dell-loy-hansen",
+  "target_type": "club",
+  "target": "real-salt-lake",
+  "pct": 100,
+  "control": true,
+  "start": "2013-01",
+  "end": "2022",
+  "vehicle": null,
+  "sources": [
+   "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake",
+   "https://www.rsl.com/news/historical-perspective-real-salt-lake",
+   "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-salt-lake-david-blitzer-e-smith-entertainment-group-ryan-s-2022",
+  "owner": "david-blitzer-e-smith-entertainment-group-ryan-s",
+  "target_type": "club",
+  "target": "real-salt-lake",
+  "pct": null,
+  "control": true,
+  "start": "2022",
+  "end": "2025-04",
+  "vehicle": "RSL Football Holdings",
+  "sources": [
+   "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake",
+   "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake",
+   "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-salt-lake-miller-family-miller-sports-entertainment-2025-04",
+  "owner": "miller-family-miller-sports-entertainment",
+  "target_type": "club",
+  "target": "real-salt-lake",
+  "pct": null,
+  "control": true,
+  "start": "2025-04",
+  "end": null,
+  "vehicle": "RSL Football Holdings",
+  "sources": [
+   "https://www.rsl.com/club/front-office",
+   "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "san-diego-fc-sir-mohamed-mansour-2023-05",
+  "owner": "sir-mohamed-mansour",
+  "target_type": "club",
+  "target": "san-diego-fc",
+  "pct": null,
+  "control": true,
+  "start": "2023-05",
+  "end": null,
+  "vehicle": "Man Capital",
+  "sources": [
+   "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-to-san-diego",
+   "https://www.sandiegofc.com/ownership"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "san-diego-fc-sycuan-band-of-the-kumeyaay-nation-2023-05",
+  "owner": "sycuan-band-of-the-kumeyaay-nation",
+  "target_type": "club",
+  "target": "san-diego-fc",
+  "pct": null,
+  "control": false,
+  "start": "2023-05",
+  "end": null,
+  "vehicle": "Sycuan Band of the Kumeyaay Nation",
+  "sources": [
+   "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-to-san-diego",
+   "https://www.sandiegofc.com/ownership"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "seattle-sounders-adrian-hanauer-2002",
+  "owner": "adrian-hanauer",
+  "target_type": "club",
+  "target": "seattle-sounders",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2009",
+  "vehicle": null,
+  "sources": [
+   "https://www.soundersfc.com/club/ownership/adrian-hanauer",
+   "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "seattle-sounders-joe-roth-2009",
+  "owner": "joe-roth",
+  "target_type": "club",
+  "target": "seattle-sounders",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://www.soundersfc.com/news/mls-awards-club-seattle",
+   "https://www.soundersfc.com/news/mls-seattle-facts",
+   "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "seattle-sounders-adrian-hanauer-2015",
+  "owner": "adrian-hanauer",
+  "target_type": "club",
+  "target": "seattle-sounders",
+  "pct": null,
+  "control": true,
+  "start": "2015",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.soundersfc.com/club/ownership/",
+   "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "st-louis-city-taylor-e-kavanaugh-families-2019-08",
+  "owner": "taylor-e-kavanaugh-families",
+  "target_type": "club",
+  "target": "st-louis-city",
+  "pct": null,
+  "control": true,
+  "start": "2019-08",
+  "end": null,
+  "vehicle": "St. Louis CITY SC ownership group",
+  "sources": [
+   "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-st-louis-0",
+   "https://www.stlcitysc.com/about/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-steve-stavro-2000",
+  "owner": "steve-stavro",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2003",
+  "vehicle": "Maple Leaf Gardens Holdings",
+  "sources": [
+   "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-ontario-teachers-pension-plan-2003",
+  "owner": "ontario-teachers-pension-plan",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 58.4,
+  "control": true,
+  "start": "2003",
+  "end": "2009",
+  "vehicle": "Teachers' Private Capital",
+  "sources": [
+   "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf",
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-ontario-teachers-pension-plan-2009",
+  "owner": "ontario-teachers-pension-plan",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 66.07,
+  "control": true,
+  "start": "2009",
+  "end": "2011",
+  "vehicle": "Teachers' Private Capital",
+  "sources": [
+   "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-ontario-teachers-pension-plan-2011",
+  "owner": "ontario-teachers-pension-plan",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 79.53,
+  "control": true,
+  "start": "2011",
+  "end": "2012-08",
+  "vehicle": "Teachers' Private Capital",
+  "sources": [
+   "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf",
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2011/teachers-announces-sale-of-mlse-majority-interest-to-two-leading-canadian-corporations/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-bce-inc-bell-canada-2012-08",
+  "owner": "bce-inc-bell-canada",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 37.5,
+  "control": true,
+  "start": "2012-08",
+  "end": "2025-07",
+  "vehicle": "BCE Inc.",
+  "sources": [
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+   "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm",
+   "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-rogers-communications-inc-2012-08",
+  "owner": "rogers-communications-inc",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 37.5,
+  "control": true,
+  "start": "2012-08",
+  "end": "2025-07",
+  "vehicle": "Rogers Communications Inc.",
+  "sources": [
+   "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+   "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-rogers-communications-inc-2025-07",
+  "owner": "rogers-communications-inc",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 75,
+  "control": true,
+  "start": "2025-07",
+  "end": "2026-10",
+  "vehicle": "Rogers Communications Inc.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toronto-fc-rogers-communications-inc-2026-10",
+  "owner": "rogers-communications-inc",
+  "target_type": "club",
+  "target": "toronto-fc",
+  "pct": 100,
+  "control": true,
+  "start": "2026-10",
+  "end": null,
+  "vehicle": "Rogers Communications Inc.",
+  "sources": [
+   "https://about.rogers.com/news/rogers-completes-acquisition-of-maple-leaf-sports-entertainment",
+   "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
  }
 ]

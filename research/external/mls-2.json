@@ -1,0 +1,630 @@
+{
+ "scope": "Ricerca sulla proprietà e sui passaggi di controllo dei cinque club MLS indicati, aggiornata al 2 dicembre 2026. Per ownership_model è utilizzato single_entity, in riferimento alla struttura giuridica della MLS: le voci ownership identificano gli investitori e i gruppi che controllano i rispettivi operatori locali. Sono incluse soltanto partecipazioni di minoranza superiori al 10% quando la soglia è documentabile. Percentuali, prezzi e date non verificati sono lasciati null o indicati con il solo anno.",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "real-salt-lake",
+   "name": "Real Salt Lake",
+   "city": "Sandy",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "America First Field",
+    "capacity": 20000,
+    "opened": "2008-10",
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.mlssoccer.com/news/real-salt-lake-rename-stadium-america-first-field",
+     "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Dave Checketts / SCP Worldwide",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2004",
+     "end": "2013-01",
+     "vehicle": "SCP Worldwide",
+     "sources": [
+      "https://www.rsl.com/news/historical-perspective-real-salt-lake",
+      "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Gruppo proprietario originario del club, fondato nel 2004. La quota esatta controllata da Checketts e da SCP Worldwide non è stata verificata."
+    },
+    {
+     "owner_name": "Dell Loy Hansen",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2013-01",
+     "end": "2022",
+     "vehicle": null,
+     "sources": [
+      "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake",
+      "https://www.rsl.com/news/historical-perspective-real-salt-lake",
+      "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il club ha dichiarato Hansen unico proprietario dal 24 gennaio 2013. La cessione al gruppo successivo è avvenuta nel 2022; non è stato verificato il giorno esatto del closing."
+    },
+    {
+     "owner_name": "David Blitzer e Smith Entertainment Group (Ryan Smith)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2022",
+     "end": "2025-04",
+     "vehicle": "RSL Football Holdings",
+     "sources": [
+      "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake",
+      "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake",
+      "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Gruppo subentrato a Hansen nel 2022. Nel 2025 Ryan Smith è uscito dalla proprietà; David Blitzer ha mantenuto una partecipazione ed è rimasto secondo maggiore azionista. Le percentuali individuali non sono state divulgate."
+    },
+    {
+     "owner_name": "Miller family / Miller Sports + Entertainment",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2025-04",
+     "end": null,
+     "vehicle": "RSL Football Holdings",
+     "sources": [
+      "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings",
+      "https://www.rsl.com/club/front-office"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Acquisizione finalizzata il 18 aprile 2025. Steve Miller è chairman e governor. David Blitzer è rimasto partner e alternate governor."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-01",
+     "buyer": "Dell Loy Hansen",
+     "seller": "Dave Checketts / SCP Worldwide e altri precedenti soci",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione della proprietà completa del club e delle attività collegate. Il club indicò Hansen come unico proprietario dal 24 gennaio 2013.",
+     "sources": [
+      "https://www.rsl.com/news/utah-entrepreneur-dell-loy-hansen-now-sole-owner-real-salt-lake",
+      "https://www.rsl.com/news/historical-perspective-real-salt-lake"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prezzo e composizione finanziaria dell'operazione non divulgati."
+    },
+    {
+     "date": "2022",
+     "buyer": "David Blitzer e Smith Entertainment Group",
+     "seller": "Dell Loy Hansen",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione del controllo del club e delle attività collegate da parte del gruppo guidato da Blitzer e Smith Entertainment Group. La MLS approvò l'operazione nel gennaio 2022.",
+     "sources": [
+      "https://www.mlssoccer.com/news/david-blitzer-smith-entertainment-group-to-purchase-real-salt-lake",
+      "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La data esatta di closing e il prezzo non sono stati verificati. La comunicazione MLS del 2025 conferma che il passaggio di proprietà era stato originariamente annunciato nel gennaio 2022."
+    },
+    {
+     "date": "2025-04",
+     "buyer": "Miller family / Miller Sports + Entertainment",
+     "seller": "Gruppo proprietario precedente, con uscita di Ryan Smith e permanenza di David Blitzer",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione della partecipazione di controllo in RSL Football Holdings. L'operazione comprende Real Salt Lake, Utah Royals FC, Real Monarchs, RSL Academy e immobili sportivi, incluso America First Field.",
+     "sources": [
+      "https://www.rsl.com/news/miller-sports-entertainment-purchases-controlling-interest-in-rsl-football-holdings",
+      "https://www.mlssoccer.com/news/miller-sports-entertainment-purchases-controlling-interest-in-real-salt-lake"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Closing confermato il 18 aprile 2025. David Blitzer è rimasto secondo maggiore azionista; non sono stati pubblicati né la quota acquisita da MSE né il prezzo."
+    }
+   ]
+  },
+  {
+   "id": "san-diego-fc",
+   "name": "San Diego FC",
+   "city": "San Diego",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Snapdragon Stadium",
+    "capacity": 35000,
+    "opened": "2022-08",
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.snapdragonstadium.com/about/vision",
+     "https://www.sdsu.edu/news/2022/08/snapdragon-stadium-ribbon-cutting-ceremony-ushers-new-era-sdsu"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Sir Mohamed Mansour",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2023-05",
+     "end": null,
+     "vehicle": "Man Capital",
+     "sources": [
+      "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-to-san-diego",
+      "https://www.sandiegofc.com/ownership"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Fondatore e chairman del club. Il club dichiara che Mansour partecipa alla proprietà attraverso Man Capital, family office con sede nel Regno Unito. La fonte lo descrive come imprenditore britannico-egiziano; non è stata verificata una sola nazionalità da utilizzare come UBO country."
+    },
+    {
+     "owner_name": "Sycuan Band of the Kumeyaay Nation",
+     "owner_type": "other",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2023-05",
+     "end": null,
+     "vehicle": "Sycuan Band of the Kumeyaay Nation",
+     "sources": [
+      "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-to-san-diego",
+      "https://www.sandiegofc.com/ownership"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Nazione tribale sovrana e founding partner del club. La quota azionaria e la distribuzione del controllo tra la Sycuan Band e Mansour non sono state rese pubbliche. Sovereign tribal nation, co-founding partner; not classified as a state investor."
+    }
+   ],
+   "deals": [],
+   "open_questions": [
+    "San Diego FC è una nuova franchigia MLS, assegnata nel maggio 2023; non risulta un precedente club oggetto di acquisizione o un passaggio di controllo dal 2000.",
+    "Non sono state divulgate le percentuali di Mansour e Sycuan Band né quelle degli altri founding partner, tra cui Manny Machado e Dan Dickinson. Non è quindi possibile stabilire quali altri soci superino il 10%.",
+    "Non è stato verificato un corrispettivo pubblico per l'assegnazione della franchigia o un prezzo di compravendita di quote.",
+    "Snapdragon Stadium è di proprietà della San Diego State University; la fonte ufficiale documenta una capienza di 35.000 posti e la cerimonia inaugurale nell'agosto 2022."
+   ]
+  },
+  {
+   "id": "seattle-sounders",
+   "name": "Seattle Sounders FC",
+   "city": "Seattle",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Lumen Field",
+    "capacity": 68000,
+    "opened": "2002",
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.lumenfield.com/venue-info/stadium-history-facts",
+     "https://www.lumenfield.com/venue-info-news/a-message-from-the-washington-state-public-stadium-authority"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Adrian Hanauer",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2002",
+     "end": "2009",
+     "vehicle": null,
+     "sources": [
+      "https://www.soundersfc.com/club/ownership/adrian-hanauer",
+      "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Hanauer divenne majority shareholder dei Seattle Sounders nella USL nel 2002. Con la nascita della franchigia MLS nel 2009, entrò nel nuovo gruppo proprietario come socio di minoranza."
+    },
+    {
+     "owner_name": "Joe Roth",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2009",
+     "end": "2015",
+     "vehicle": null,
+     "sources": [
+      "https://www.soundersfc.com/news/mls-awards-club-seattle",
+      "https://www.soundersfc.com/news/mls-seattle-facts",
+      "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Majority owner della franchigia MLS dalla stagione inaugurale del 2009 fino al passaggio del ruolo ad Adrian Hanauer nel 2015."
+    },
+    {
+     "owner_name": "Adrian Hanauer",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2015",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting",
+      "https://www.soundersfc.com/club/ownership/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Majority owner dal 2015. L'elenco proprietari attuale del club conferma Hanauer come Majority Owner; non è pubblicata la sua percentuale."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015",
+     "buyer": "Adrian Hanauer",
+     "seller": "Joe Roth",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Passaggio del ruolo di Majority Owner da Joe Roth ad Adrian Hanauer. La comunicazione ufficiale descrive un trasferimento del ruolo di controllo, non documenta una specifica compravendita di azioni.",
+     "sources": [
+      "https://www.soundersfc.com/news/sounders-fc-ownership-shift-headlines-2015-alliance-annual-business-meeting"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Roth dichiarò che le rispettive percentuali erano quasi identiche e che il passaggio era una decisione di governance. Non sono stati pubblicati un prezzo o una quota trasferita."
+    }
+   ],
+   "open_questions": [
+    "Il controllo storico precedente alla MLS è riferito alla franchigia Seattle Sounders della USL; la franchigia MLS è stata assegnata nel 2007 e ha iniziato a giocare nel 2009. La documentazione consultata identifica Joe Roth come Majority Owner dalla stagione inaugurale del 2009.",
+    "Le quote di Adrian Hanauer, Jody Allen, Drew Carey, Peter Tomozawa, Tod e Tara Leiweke, Ken Griffey Jr. e degli altri partner non sono pubbliche. Non è quindi possibile verificare quali soci di minoranza superino il 10%.",
+    "Nel 2019 sono entrate undici famiglie locali nel gruppo proprietario; la loro partecipazione aggregata e le singole quote non sono state verificate.",
+    "Il passaggio di maggioranza del 2015 è documentato come trasferimento del ruolo di Majority Owner, ma non come compravendita azionaria con prezzo o percentuale pubblici.",
+    "Lumen Field è di proprietà della Washington State Public Stadium Authority, non del club. La capienza di 68.000 si riferisce ai posti fissi indicati dalla struttura."
+   ]
+  },
+  {
+   "id": "st-louis-city",
+   "name": "St. Louis CITY SC",
+   "city": "St. Louis",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Energizer Park",
+    "capacity": 22500,
+    "opened": "2022",
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.hok.com/design-annual/hok-2024-design-annual/st-louis-city-scs-citypark/",
+     "https://www.stlcitysc.com/news/st-louis-city-sc-will-welcome-soccer-fans-to-energizer-park-in-2025"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Taylor e Kavanaugh families",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2019-08",
+     "end": null,
+     "vehicle": "St. Louis CITY SC ownership group",
+     "sources": [
+      "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-st-louis-0",
+      "https://www.stlcitysc.com/about/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Gruppo proprietario fondatore, formato dalle famiglie Taylor (Enterprise Holdings) e Kavanaugh (World Wide Technology), guidato da Carolyn Kindle. Il club dichiara che la maggioranza della proprietà è femminile; le quote delle singole famiglie non sono pubbliche."
+    }
+   ],
+   "deals": [],
+   "open_questions": [
+    "St. Louis CITY SC è una nuova franchigia MLS assegnata nell'agosto 2019; non risulta un precedente club oggetto di acquisizione o un passaggio di controllo dal 2000.",
+    "Non sono state divulgate le percentuali delle famiglie Taylor e Kavanaugh né quelle degli altri eventuali soci. Non è quindi possibile verificare se una partecipazione individuale o familiare di minoranza superi il 10%.",
+    "Non risulta un prezzo di compravendita del club: l'assegnazione della franchigia MLS non è stata trattata come una compravendita di quote.",
+    "La capienza di Energizer Park è indicata dal progettista in 22.500 posti. HOK identifica CITY SC come cliente e proprietario; l'inaugurazione è avvenuta nel 2022."
+   ]
+  },
+  {
+   "id": "toronto-fc",
+   "name": "Toronto FC",
+   "city": "Toronto",
+   "country": "CAN",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "BMO Field",
+    "capacity": 28000,
+    "opened": "2007-04",
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.mlse.com/news/bmo-and-mlse-announce-10-year-naming-rights-renewal-for-bmo-field",
+     "https://www.mlse.com/portfolio",
+     "https://www.toronto.ca/news/city-of-toronto-and-mlse-complete-toronto-stadium-upgrades-for-fifa-world-cup-2026/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Steve Stavro",
+     "owner_type": "individual",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2000",
+     "end": "2003",
+     "vehicle": "Maple Leaf Gardens Holdings",
+     "sources": [
+      "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Controllo della società predecessore di MLSE attraverso Maple Leaf Gardens Holdings. La documentazione storica indica che Stavro controllava l'80% di tale holding, che deteneva il 51% di MLSE; l'80% non rappresenta una quota diretta di MLSE. Toronto FC non esisteva ancora."
+    },
+    {
+     "owner_name": "Ontario Teachers' Pension Plan",
+     "owner_type": "private_equity",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 58.4,
+     "control": true,
+     "start": "2003",
+     "end": "2009",
+     "vehicle": "Teachers' Private Capital",
+     "sources": [
+      "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf",
+      "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Nel riassetto societario del 2003, Stavro uscì e Teachers raggiunse il 58,4% di MLSE. La quota è quella della holding che successivamente avrebbe incluso Toronto FC, aggiunto al portafoglio MLSE nel 2005."
+    },
+    {
+     "owner_name": "Ontario Teachers' Pension Plan",
+     "owner_type": "private_equity",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 66.07,
+     "control": true,
+     "start": "2009",
+     "end": "2011",
+     "vehicle": "Teachers' Private Capital",
+     "sources": [
+      "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La quota riportata dalla cronologia ufficiale di Teachers aumenta al 66,07% nel 2009."
+    },
+    {
+     "owner_name": "Ontario Teachers' Pension Plan",
+     "owner_type": "private_equity",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 79.53,
+     "control": true,
+     "start": "2011",
+     "end": "2012-08",
+     "vehicle": "Teachers' Private Capital",
+     "sources": [
+      "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf",
+      "https://www.otpp.com/en-ca/about-us/news-and-insights/2011/teachers-announces-sale-of-mlse-majority-interest-to-two-leading-canadian-corporations/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Teachers raggiunse il 79,53% dopo l'acquisizione di un'ulteriore partecipazione nel 2011. La cessione venne completata il 22 agosto 2012."
+    },
+    {
+     "owner_name": "BCE Inc. / Bell Canada",
+     "owner_type": "corporate",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 37.5,
+     "control": true,
+     "start": "2012-08",
+     "end": "2025-07",
+     "vehicle": "BCE Inc.",
+     "sources": [
+      "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+      "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm",
+      "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Partecipazione del 37,5% detenuta congiuntamente a Rogers nel gruppo di controllo di MLSE. Rogers ha acquisito la quota Bell con efficacia dal 1 luglio 2025."
+    },
+    {
+     "owner_name": "Rogers Communications Inc.",
+     "owner_type": "corporate",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 37.5,
+     "control": true,
+     "start": "2012-08",
+     "end": "2025-07",
+     "vehicle": "Rogers Communications Inc.",
+     "sources": [
+      "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+      "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Partecipazione del 37,5% acquisita nella transazione completata il 22 agosto 2012, con controllo congiunto insieme a BCE."
+    },
+    {
+     "owner_name": "Rogers Communications Inc.",
+     "owner_type": "corporate",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 75,
+     "control": true,
+     "start": "2025-07",
+     "end": "2026-10",
+     "vehicle": "Rogers Communications Inc.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Dal 1 luglio 2025 Rogers detiene il 75% di MLSE dopo l'acquisizione della quota Bell del 37,5%. Il restante 25% era detenuto da Kilmer Sports Inc."
+    },
+    {
+     "owner_name": "Rogers Communications Inc.",
+     "owner_type": "corporate",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2026-10",
+     "end": null,
+     "vehicle": "Rogers Communications Inc.",
+     "sources": [
+      "https://about.rogers.com/news/rogers-completes-acquisition-of-maple-leaf-sports-entertainment",
+      "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Dal 1 ottobre 2026 Rogers è proprietaria del 100% di MLSE, inclusa la società che gestisce Toronto FC. Non risultano soci di minoranza attuali sopra il 10% a livello MLSE."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2003",
+     "buyer": "Ontario Teachers' Pension Plan e Bell GlobeMedia",
+     "seller": "Steve Stavro / Maple Leaf Gardens Holdings",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Riorganizzazione societaria di MLSE e uscita di Steve Stavro. La cronologia ufficiale di Teachers indica una quota del 58,4% per l'Ontario Teachers' Pension Plan e l'ingresso di Bell GlobeMedia con una partecipazione del 15,4%.",
+     "sources": [
+      "https://www.otpp.com/content/dam/otpp/documents/news/10179.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Non è stato verificato un prezzo di compravendita per la riorganizzazione. Toronto FC non era ancora stato costituito."
+    },
+    {
+     "date": "2012-08-22",
+     "buyer": "BCE Inc. / Bell Canada e Rogers Communications Inc.",
+     "seller": "Ontario Teachers' Pension Plan",
+     "stake_pct": 79.53,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1320000000,
+      "currency": "CAD"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione congiunta della partecipazione di controllo di MLSE da parte di Bell e Rogers. Il filing di Rogers indica che la quota risultante per Rogers era del 37,5%, con un investimento cash netto di CAD 540 milioni; la transazione complessiva con Teachers è stata conclusa per CAD 1,32 miliardi.",
+     "sources": [
+      "https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/",
+      "https://www.sec.gov/Archives/edgar/data/733099/000119312513071107/d492051dex991.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Teachers dichiara la vendita del 79,53% per CAD 1,32 miliardi. Rogers dichiara un investimento netto di CAD 540 milioni per il proprio 37,5%. Le due cifre si riferiscono a perimetri diversi della stessa operazione. Non è stata verificata l'inclusione del debito."
+    },
+    {
+     "date": "2025-07-01",
+     "buyer": "Rogers Communications Inc.",
+     "seller": "BCE Inc. / Bell Canada",
+     "stake_pct": 37.5,
+     "price_eur": null,
+     "price_original": {
+      "amount": 4700000000,
+      "currency": "CAD"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione cash della partecipazione di Bell in MLSE. A closing, Rogers ha portato la propria quota al 75%, assumendo il controllo di MLSE.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/733099/000073309925000014/rci-06302025xexhibit992.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il filing Rogers indica efficacia dal 1 luglio 2025 e un prezzo di CAD 4,7 miliardi. Il documento descrive un corrispettivo per la quota azionaria e non specifica l'assunzione di debito."
+    },
+    {
+     "date": "2026-10-01",
+     "buyer": "Rogers Communications Inc.",
+     "seller": "Kilmer Sports Inc.",
+     "stake_pct": 25,
+     "price_eur": null,
+     "price_original": {
+      "amount": 4350000000,
+      "currency": "CAD"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione cash della partecipazione residua del 25% in MLSE. Al completamento dell'operazione Rogers è salita al 100% del capitale e MLSE è diventata una controllata interamente posseduta.",
+     "sources": [
+      "https://about.rogers.com/news/rogers-completes-acquisition-of-maple-leaf-sports-entertainment",
+      "https://www.sec.gov/Archives/edgar/data/733099/000073309926000019/rci-09302026xexhibit991.htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Operazione completata il 1 ottobre 2026 per CAD 4,35 miliardi. Rogers ha dichiarato che l'intero 25% residuo era detenuto da Kilmer Sports Inc."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "Real Salt Lake: David Blitzer è indicato ufficialmente come secondo maggiore azionista dopo l'operazione del 2025, ma la sua percentuale non è pubblica. Non è quindi possibile confermare che superi il 10%. Non sono pubblici i prezzi e le quote esatte delle operazioni del 2022 e del 2025.",
+  "San Diego FC: non è pubblica la ripartizione delle quote tra Mohamed Mansour, Sycuan Band e gli altri founding partner. Non è possibile identificare ulteriori soci sopra il 10% né ricostruire un prezzo di assegnazione della franchigia.",
+  "Seattle Sounders: le quote individuali dell'attuale gruppo proprietario non sono pubbliche. È quindi impossibile verificare quali soci, oltre ad Adrian Hanauer, abbiano partecipazioni superiori al 10%. Il passaggio del ruolo di Majority Owner nel 2015 non è accompagnato da dati su prezzo o quota trasferita.",
+  "St. Louis CITY SC: il club identifica le famiglie Taylor e Kavanaugh come proprietarie, ma non pubblica le quote individuali o familiari. Non è possibile verificare quali partecipazioni di minoranza superino il 10%.",
+  "Toronto FC: la cronologia proprietaria precedente al lancio del club riguarda MLSE e le società predecessore. Toronto FC è entrato nel portafoglio MLSE nel 2005 e ha iniziato a giocare nel 2007. Per questo motivo i passaggi 2000-2003 descrivono il controllo della società madre, non del club già operativo.",
+  "Toronto FC: la cronologia di MLSE prima del 2012 include partecipazioni di minoranza di Bell GlobeMedia e altri investitori. Non sono state inserite nella lista dei soci attuali, poiché non risultano più azionisti di MLSE al 2 dicembre 2026.",
+  "Per tutti i club: ownership_model single_entity si riferisce alla struttura della MLS, che dichiara di essere organizzata come un'unica società a responsabilità limitata nella quale gli operatori dei club possiedono interessi finanziari nella lega. Fonte: https://www.mlssoccer.com/news/about-major-league-soccer-x8297."
+ ]
+}

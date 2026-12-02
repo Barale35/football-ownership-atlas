@@ -1530,36 +1530,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "real-salt-lake-stadium",
-  "name": "America First Field",
-  "city": "Sandy",
-  "capacity": 20213,
-  "opened": 2008,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
-  "id": "san-diego-fc-stadium",
-  "name": "Snapdragon Stadium",
-  "city": "San Diego",
-  "capacity": 35000,
-  "opened": 2022,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
   "id": "san-jose-earthquakes-stadium",
   "name": "PayPal Park",
   "city": "San Jose",
@@ -1575,21 +1545,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "seattle-sounders-stadium",
-  "name": "Lumen Field",
-  "city": "Seattle",
-  "capacity": 68740,
-  "opened": 2002,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
   "id": "sporting-kansas-city-stadium",
   "name": "Children's Mercy Park",
   "city": "Kansas City",
@@ -1602,36 +1557,6 @@
    "it": ""
   },
   "capacity_source": "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
-  "verification": "to_verify"
- },
- {
-  "id": "st-louis-city-stadium",
-  "name": "Energizer Park",
-  "city": "St. Louis",
-  "capacity": 22500,
-  "opened": null,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
-  "id": "toronto-fc-stadium",
-  "name": "BMO Field",
-  "city": "Toronto",
-  "capacity": 30991,
-  "opened": 2007,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
   "verification": "to_verify"
  },
  {
@@ -2052,6 +1977,81 @@
    "it": ""
   },
   "capacity_source": "https://www.bbc.co.uk/news/articles/c862er3v5245o",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-salt-lake-stadium",
+  "name": "America First Field",
+  "city": "Sandy",
+  "capacity": 20000,
+  "opened": "2008-10",
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlssoccer.com/news/real-salt-lake-rename-stadium-america-first-field",
+  "verification": "to_verify"
+ },
+ {
+  "id": "san-diego-fc-stadium",
+  "name": "Snapdragon Stadium",
+  "city": "San Diego",
+  "capacity": 35000,
+  "opened": "2022-08",
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.snapdragonstadium.com/about/vision",
+  "verification": "to_verify"
+ },
+ {
+  "id": "seattle-sounders-stadium",
+  "name": "Lumen Field",
+  "city": "Seattle",
+  "capacity": 68000,
+  "opened": "2002",
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.lumenfield.com/venue-info/stadium-history-facts",
+  "verification": "to_verify"
+ },
+ {
+  "id": "st-louis-city-stadium",
+  "name": "Energizer Park",
+  "city": "St. Louis",
+  "capacity": 22500,
+  "opened": "2022",
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.hok.com/design-annual/hok-2024-design-annual/st-louis-city-scs-citypark/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "toronto-fc-stadium",
+  "name": "BMO Field",
+  "city": "Toronto",
+  "capacity": 28000,
+  "opened": "2007-04",
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlse.com/news/bmo-and-mlse-announce-10-year-naming-rights-renewal-for-bmo-field",
   "verification": "to_verify"
  }
 ]

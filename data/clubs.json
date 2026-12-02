@@ -1517,7 +1517,7 @@
   "city": "Sandy",
   "stadium": "real-salt-lake-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "san-diego-fc",
@@ -1527,7 +1527,7 @@
   "city": "San Diego",
   "stadium": "san-diego-fc-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "san-jose-earthquakes",
@@ -1547,7 +1547,7 @@
   "city": "Seattle",
   "stadium": "seattle-sounders-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "sporting-kansas-city",
@@ -1567,7 +1567,7 @@
   "city": "St. Louis",
   "stadium": "st-louis-city-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "toronto-fc",
@@ -1577,7 +1577,7 @@
   "city": "Toronto",
   "stadium": "toronto-fc-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "vancouver-whitecaps",

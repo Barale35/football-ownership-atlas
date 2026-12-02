@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown, X, ExternalLink, Columns3 } from 'lucide-react'
 import { clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes, stakesOf, fmtPct, sourceHost, type Club, type Stake, type Deal } from '@/lib/atlas'
-import { useLang, country, TYPE, STADIUM } from '@/lib/i18n'
+import { useLang, country, TYPE, STADIUM, TYPE_COLOR } from '@/lib/i18n'
 import { PageHeader, Panel, Label, Provenance, EntityLink, Status, Confidence, useSourceDrawer } from '@/ui'
 import { priceText } from '@/pages/Overview'
 
@@ -80,7 +80,7 @@ export function ClubsPage() {
                   <td className={`sticky left-0 bg-inherit px-3 ${py} font-medium`}><EntityLink href={`#/club/${r.c.id}`}>{r.name}</EntityLink></td>
                   {!hidden.has('league') && <td className={`px-3 ${py} text-muted`}>{r.league}</td>}
                   {!hidden.has('country') && <td className={`px-3 ${py}`}><span className="num mr-1.5 text-[11px] text-muted">{r.c.country}</span>{r.country}</td>}
-                  {!hidden.has('controller') && <td className={`max-w-[280px] truncate px-3 ${py}`}>{r.p.direct ? <EntityLink href={`#/owner/${r.p.direct.id}`}>{r.controller}</EntityLink> : <span className="text-muted">—</span>}</td>}
+                  {!hidden.has('controller') && <td className={`max-w-[280px] truncate px-3 ${py}`}>{r.p.top && <span className="mr-2 inline-block h-2 w-2 rounded-full align-middle" style={{ background: TYPE_COLOR[r.p.top.type] }} title={TYPE[r.p.top.type]?.[lang]} />}{r.p.direct ? <EntityLink href={`#/owner/${r.p.direct.id}`}>{r.controller}</EntityLink> : <span className="text-muted">—</span>}</td>}
                   {!hidden.has('ubo') && <td className={`px-3 ${py}`}>{r.p.origin ? <><span className="num mr-1.5 text-[11px] text-muted">{r.p.origin}</span>{r.ubo}</> : <span className="text-muted">{it ? 'non stabilito' : 'not established'}</span>}</td>}
                   {!hidden.has('model') && <td className={`px-3 ${py} text-muted`}>{r.model}</td>}
                   {!hidden.has('stadium') && <td className={`px-3 ${py} text-muted`}>{r.stadium || '—'}</td>}
@@ -122,8 +122,8 @@ function OwnershipTree({ c }: { c: Club }) {
   const { lang } = useLang()
   const it = lang === 'it'
   const holders = currentStakes('club', c.id).sort((a, b) => Number(b.control) - Number(a.control) || (b.pct ?? 0) - (a.pct ?? 0))
-  const Node = ({ name, sub, href, tone = 'default' }: { name: string; sub?: string; href?: string; tone?: 'club' | 'default' | 'missing' }) => (
-    <div className={`min-w-[170px] max-w-[230px] rounded-md border px-3 py-2 ${tone === 'club' ? 'border-navy bg-navy text-white' : tone === 'missing' ? 'border-dashed border-line-strong bg-canvas text-muted' : 'border-line bg-surface'}`}>
+  const Node = ({ name, sub, href, tone = 'default', color }: { name: string; sub?: string; href?: string; tone?: 'club' | 'default' | 'missing'; color?: string }) => (
+    <div className={`min-w-[170px] max-w-[230px] rounded-md border px-3 py-2 ${tone === 'club' ? 'border-navy bg-navy text-white' : tone === 'missing' ? 'border-dashed border-line-strong bg-canvas text-muted' : 'border-line bg-surface'}`} style={color ? { boxShadow: `inset 3px 0 0 ${color}` } : undefined}>
       {href ? <a href={href} className="block text-[13px] font-medium leading-tight hover:text-blue">{name}</a> : <div className="text-[13px] font-medium leading-tight">{name}</div>}
       {sub && <div className={`mt-0.5 text-[11px] ${tone === 'club' ? 'text-white/60' : 'text-muted'}`}>{sub}</div>}
     </div>
@@ -148,10 +148,10 @@ function OwnershipTree({ c }: { c: Club }) {
             return (
               <div key={h.id} className="flex items-start">
                 <Edge s={h} />
-                <Node name={o?.name ?? h.owner} sub={`${TYPE[o?.type]?.[lang] ?? o?.type} · ${country(o?.ubo_country, lang)}${h.control ? ` · ${it ? 'controllo' : 'control'}` : ''}`} href={`#/owner/${h.owner}`} />
+                <Node name={o?.name ?? h.owner} sub={`${TYPE[o?.type]?.[lang] ?? o?.type} · ${country(o?.ubo_country, lang)}${h.control ? ` · ${it ? 'controllo' : 'control'}` : ''}`} href={`#/owner/${h.owner}`} color={TYPE_COLOR[o?.type]} />
                 {up.map((u) => {
                   const link = currentStakes('owner', prev).find((x) => x.control); prev = u.id
-                  return <div key={u.id} className="flex items-start"><Edge s={link} /><Node name={u.name} sub={`${TYPE[u.type]?.[lang] ?? u.type} · ${country(u.ubo_country, lang)}`} href={`#/owner/${u.id}`} /></div>
+                  return <div key={u.id} className="flex items-start"><Edge s={link} /><Node name={u.name} sub={`${TYPE[u.type]?.[lang] ?? u.type} · ${country(u.ubo_country, lang)}`} href={`#/owner/${u.id}`} color={TYPE_COLOR[u.type]} /></div>
                 })}
                 {h.control && up.length === 0 && !o?.ubo_country && <div className="flex items-start"><Edge /><Node name={it ? 'UBO non stabilito' : 'UBO not established'} tone="missing" /></div>}
               </div>
@@ -180,7 +180,7 @@ function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) =
           const a = pos(y(p.start)), b = pos(y(p.end))
           return (
             <button key={p.id} onClick={() => onPick(p.start ?? '', p.end ?? '9999')} title={`${ownerById[p.owner]?.name}: ${p.start} – ${p.end ?? (it ? 'oggi' : 'today')}`}
-              className="absolute top-0 h-9 overflow-hidden rounded-[3px] border border-white px-2 text-left text-[11px] text-white hover:brightness-110" style={{ left: `${a}%`, width: `${Math.max(b - a, 0.8)}%`, background: shades[i % shades.length] }}>
+              className="absolute top-0 h-9 overflow-hidden rounded-[3px] border border-white px-2 text-left text-[11px] text-white hover:brightness-110" style={{ left: `${a}%`, width: `${Math.max(b - a, 0.8)}%`, background: TYPE_COLOR[ownerById[p.owner]?.type] ?? shades[i % shades.length] }}>
               <span className="block truncate leading-9">{ownerById[p.owner]?.name.split(' (')[0]}</span>
             </button>
           )

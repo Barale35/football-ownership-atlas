@@ -51,7 +51,8 @@ function SourceDrawer({ info, onClose }: { info: SourceInfo | null; onClose: () 
 /* ---------- Confidence (A/B/C) and verification status: two separate signals ---------- */
 export function Confidence({ c, plain = false, onClick }: { c?: string; plain?: boolean; onClick?: () => void }) {
   if (!c) return <span className="text-muted">—</span>
-  const el = <span className="num inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[3px] border border-line-strong px-1 text-[11px] text-navy/80">{c}</span>
+  const tint: Record<string, string> = { A: 'border-[#BFE3C9] bg-[#EEF8F1] text-[#1F7A3D]', B: 'border-[#C9D8FB] bg-[#EEF3FE] text-[#1D4FD7]', C: 'border-line-strong bg-canvas text-muted' }
+  const el = <span className={`num inline-flex h-[18px] min-w-[18px] items-center justify-center rounded-[3px] border px-1 text-[11px] ${tint[c] ?? 'border-line-strong text-navy/80'}`}>{c}</span>
   if (plain || !onClick) return el
   return <button onClick={onClick} className="hover:opacity-70" title="Source">{el}</button>
 }

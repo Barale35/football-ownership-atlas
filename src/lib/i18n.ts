@@ -93,3 +93,7 @@ export const COUNTRY: Record<string, { en: string; it: string }> = {
   LUX: { en: 'Luxembourg', it: 'Lussemburgo' }, SGP: { en: 'Singapore', it: 'Singapore' }, ISR: { en: 'Israel', it: 'Israele' }, MCO: { en: 'Monaco', it: 'Monaco' }, ARM: { en: 'Armenia', it: 'Armenia' }, AZE: { en: 'Azerbaijan', it: 'Azerbaigian' }, LBN: { en: 'Lebanon', it: 'Libano' }, DZA: { en: 'Algeria', it: 'Algeria' }, KOR: { en: 'South Korea', it: 'Corea del Sud' }, MYS: { en: 'Malaysia', it: 'Malesia' }, NGA: { en: 'Nigeria', it: 'Nigeria' }, ZAF: { en: 'South Africa', it: 'Sudafrica' }, POL: { en: 'Poland', it: 'Polonia' }, SWE: { en: 'Sweden', it: 'Svezia' }, NOR: { en: 'Norway', it: 'Norvegia' }, DNK: { en: 'Denmark', it: 'Danimarca' }, ARG: { en: 'Argentina', it: 'Argentina' }, COL: { en: 'Colombia', it: 'Colombia' }, CYP: { en: 'Cyprus', it: 'Cipro' }, IRL: { en: 'Ireland', it: 'Irlanda' }, SCO: { en: 'Scotland', it: 'Scozia' },
 }
 export const country = (c: string | null, lang: Lang) => (c ? COUNTRY[c]?.[lang] ?? c : '—')
+
+export const TYPE_COLOR: Record<string, string> = { family: '#334155', individual: '#94A3B8', private_equity: '#2563EB', us_sports_group: '#0EA5A4', mco_holding: '#7C5CDB', state_linked: '#E8932B', corporate: '#C2A878', members: '#3BA55C', other: '#E2E8F0' }
+export const FLOW_OUT = '#2563EB'
+export const FLOW_IN = '#F06A3A'

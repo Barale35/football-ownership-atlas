@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, type Deal } from '@/lib/atlas'
-import { useLang, country, TYPE } from '@/lib/i18n'
+import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
 
 export function priceText(d: Deal) {
@@ -59,7 +59,7 @@ function CapitalBalance() {
         </div>
       </div>
       <div className="grid grid-cols-[150px_1fr_1fr_92px] items-center gap-x-0 px-5 pt-4 text-[11px] text-muted">
-        <span>{it ? 'Paese' : 'Country'}</span><span className="pr-2 text-right">← {it ? 'importa capitale' : 'imports capital'}</span><span className="pl-2">{it ? 'esporta capitale' : 'exports capital'} →</span><span className="text-right">{it ? 'Saldo' : 'Net'}</span>
+        <span>{it ? 'Paese' : 'Country'}</span><span className="pr-2 text-right" style={{ color: FLOW_IN }}>← {it ? 'importa capitale' : 'imports capital'}</span><span className="pl-2" style={{ color: FLOW_OUT }}>{it ? 'esporta capitale' : 'exports capital'} →</span><span className="text-right">{it ? 'Saldo' : 'Net'}</span>
       </div>
       <ul className="px-5 py-2">
         {rows.list.length === 0 && <li className="py-8 text-sm text-muted">{it ? 'Nessuna operazione con prezzo in euro in questo periodo.' : 'No deals with a euro price in this period.'}</li>}
@@ -67,9 +67,9 @@ function CapitalBalance() {
           <li key={r.iso}>
             <a href={`#/countries/${r.iso}`} className="grid grid-cols-[150px_1fr_1fr_92px] items-center rounded py-[6px] hover:bg-canvas" title={`${it ? 'Uscita' : 'Out'} ${fmtEur(r.out)} · ${it ? 'Entrata' : 'In'} ${fmtEur(r.inn)}`}>
               <span className="truncate text-[13px] text-navy"><span className="num mr-2 text-[11px] text-muted">{r.iso}</span>{country(r.iso, lang)}</span>
-              <span className="flex justify-end border-r border-navy pr-0">{r.net < 0 && <span className="h-2.5 bg-line-strong" style={{ width: `${(Math.abs(r.net) / max) * 100}%` }} />}</span>
-              <span className="flex pl-0">{r.net > 0 && <span className="h-2.5 bg-navy" style={{ width: `${(r.net / max) * 100}%` }} />}</span>
-              <span className={`num text-right text-[12px] ${r.net >= 0 ? 'text-navy' : 'text-muted'}`}>{r.net >= 0 ? '+' : '−'}{fmtEur(Math.abs(r.net)).replace('€', '€')}</span>
+              <span className="flex justify-end border-r border-navy pr-0">{r.net < 0 && <span className="h-2.5 rounded-l-[2px]" style={{ background: FLOW_IN, width: `${(Math.abs(r.net) / max) * 100}%` }} />}</span>
+              <span className="flex pl-0">{r.net > 0 && <span className="h-2.5 rounded-r-[2px]" style={{ background: FLOW_OUT, width: `${(r.net / max) * 100}%` }} />}</span>
+              <span className="num text-right text-[12px]" style={{ color: r.net >= 0 ? FLOW_OUT : FLOW_IN }}>{r.net >= 0 ? '+' : '−'}{fmtEur(Math.abs(r.net)).replace('€', '€')}</span>
             </a>
           </li>
         ))}
@@ -95,7 +95,7 @@ function DealFeed() {
           const p = priceText(d)
           return (
             <li key={d.id} className="relative py-2 pl-6">
-              <span className="absolute left-[3px] top-[13px] h-[7px] w-[7px] rounded-full border border-navy bg-white" />
+              <span className="absolute left-[3px] top-[13px] h-[7px] w-[7px] rounded-full border-2 bg-white" style={{ borderColor: b ? TYPE_COLOR[b.type] ?? FLOW_OUT : FLOW_OUT }} />
               <div className="flex items-baseline justify-between gap-2">
                 <span className="num text-[11px] text-muted">{String(d.date).slice(0, 7)}</span>
                 <span className="flex items-center gap-2"><span className="num text-[12px] text-navy">{p ?? (it ? 'n.d.' : 'undisclosed')}</span><Provenance title={`${clubById[d.club].name} · ${d.date}`} sources={d.sources} confidence={d.confidence} verification={(d as Deal & { verification?: string }).verification ?? 'verified'} note={d.note?.en} /></span>
@@ -126,7 +126,7 @@ export default function Overview() {
   profiles.forEach(({ p }) => { if (p.top) typeMap.set(p.top.type, (typeMap.get(p.top.type) ?? 0) + 1) })
   const types = [...typeMap.entries()].sort((a, b) => b[1] - a[1])
   const typeTotal = types.reduce((a, [, n]) => a + n, 0)
-  const typeColor: Record<string, string> = { family: '#0A0A0A', individual: '#3F3F3F', private_equity: '#0060F0', us_sports_group: '#6B6B6B', mco_holding: '#8FB4FF', state_linked: '#E5A00D', corporate: '#A3A3A3', members: '#D4D4D4', other: '#EDEDED' }
+  const typeColor = TYPE_COLOR
 
   const metrics: [number, string, string][] = [
     [leaguesN, it ? 'Campionati' : 'Leagues', '#/countries'],
@@ -171,7 +171,7 @@ export default function Overview() {
               <li key={iso}>
                 <a href={`#/countries/${iso}`} className="grid grid-cols-[150px_1fr_40px] items-center gap-3 rounded py-1.5 hover:bg-canvas">
                   <span className="truncate text-[13px]"><span className="num mr-2 text-[11px] text-muted">{iso}</span>{country(iso, lang)}</span>
-                  <span className="h-1.5 rounded-full bg-canvas"><span className="block h-1.5 rounded-full bg-navy" style={{ width: `${(n / origins[0][1]) * 100}%` }} /></span>
+                  <span className="h-1.5 rounded-full bg-canvas"><span className="block h-1.5 rounded-full" style={{ background: TYPE_COLOR.private_equity, width: `${(n / origins[0][1]) * 100}%` }} /></span>
                   <span className="num text-right text-[12px]">{n}</span>
                 </a>
               </li>

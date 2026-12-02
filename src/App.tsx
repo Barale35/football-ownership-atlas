@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import WorldMap from '@/WorldMap'
+import Overview from '@/Overview'
 import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip, SankeyValueSuffix } from '@/components/charts/sankey'
 import {
   clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes,
@@ -34,15 +34,15 @@ function Grade({ s }: { s: Pick<Stake, 'confidence' | 'verification' | 'sources'
 function Shell({ children }: { children: React.ReactNode }) {
   const { lang, setLang } = useLang()
   const route = useRoute()
-  const nav: [string, Key][] = [['/', 'nav_home'], ['/clubs', 'nav_clubs'], ['/owners', 'nav_owners'], ['/countries', 'nav_countries'], ['/methodology', 'nav_method']]
+  const nav: [string, Key][] = [['/', 'nav_home'], ['/countries', 'nav_countries'], ['/clubs', 'nav_clubs'], ['/owners', 'nav_owners'], ['/methodology', 'nav_method']]
   return (
     <div className="mx-auto max-w-6xl px-5 md:px-8">
-      <header className="flex flex-wrap items-baseline justify-between gap-4 border-b border-ink py-5">
-        <a href="#/" className="font-serif text-2xl text-ink">Football Atlas</a>
-        <nav className="flex flex-wrap items-center gap-5 text-sm">
+      <header className="flex flex-wrap items-center justify-between gap-4 border-b border-line py-4">
+        <a href="#/" className="flex items-center gap-2 font-display text-lg font-semibold tracking-tight text-ink"><span className="inline-block h-3 w-3 rounded-sm bg-lime ring-1 ring-ink/20" />Football Atlas</a>
+        <nav className="flex flex-wrap items-center gap-1 text-sm">
           {nav.map(([to, k]) => {
             const active = (to === '/' && route.length === 0) || (to !== '/' && `/${route[0]}`.startsWith(to))
-            return <a key={to} href={`#${to}`} className={active ? 'text-ink border-b border-accent pb-0.5' : 'text-muted hover:text-ink'}><T k={k} /></a>
+            return <a key={to} href={`#${to}`} className={active ? 'rounded-md bg-ink/[0.06] px-2.5 py-1 text-ink' : 'px-2.5 py-1 text-muted hover:text-ink'}><T k={k} /></a>
           })}
           <span className="ml-2 flex overflow-hidden rounded-sm border border-line font-mono text-xs">
             {(['en', 'it'] as Lang[]).map((l) => (
@@ -51,7 +51,7 @@ function Shell({ children }: { children: React.ReactNode }) {
           </span>
         </nav>
       </header>
-      <main className="py-10">{children}</main>
+      <main className="py-8">{children}</main>
       <footer className="border-t border-line py-6 text-sm text-muted flex flex-wrap justify-between gap-3">
         <span><T k="footer" /></span>
         <span><T k="newsletter" /></span>
@@ -60,7 +60,7 @@ function Shell({ children }: { children: React.ReactNode }) {
   )
 }
 
-function Home() {
+export function LeaguesAndFlows() {
   const { lang } = useLang()
   const it = lang === 'it'
   const full = [...new Set(clubs.filter((c) => c.coverage === 'full' && leagueById[c.league].tier === 1).map((c) => c.league))]
@@ -98,16 +98,6 @@ function Home() {
   const cols: [keyof (typeof stats)[number], string][] = [['foreign', it ? 'Controllati dall’estero' : 'Controlled from abroad'], ['us', it ? 'Capitale USA' : 'US capital'], ['funds', it ? 'Fondi d’investimento' : 'Investment funds'], ['state', it ? 'Legati a uno Stato' : 'State-linked']]
   return (
     <div className="space-y-16">
-      <section className="max-w-3xl">
-        <p className="font-serif text-3xl leading-snug text-ink md:text-4xl"><T k="lead" /></p>
-      </section>
-      <section>
-        <h2 className="font-serif text-2xl text-ink">{it ? 'La bilancia dei capitali' : 'The balance of capital'}</h2>
-        <p className="mt-2 max-w-3xl text-muted">{it
-          ? 'Quanto ogni paese ha speso per comprare quote di club all’estero, meno quanto investitori stranieri hanno speso per comprare i suoi club. Verde: il paese esporta capitale nel calcio. Ocra: lo importa. Clicca un paese per vedere le singole operazioni.'
-          : 'How much each country has spent buying stakes in clubs abroad, minus what foreign investors have spent buying its clubs. Green: the country exports capital into football. Ochre: it imports it. Click a country to see the individual deals.'}</p>
-        <div className="mt-6"><WorldMap /></div>
-      </section>
       <section>
         <h2 className="font-serif text-2xl text-ink"><T k="flows_title" /></h2>
         <p className="mt-2 max-w-3xl text-muted">{it
@@ -133,25 +123,6 @@ function Home() {
             ))}
           </tbody>
         </table>
-      </section>
-      <section>
-        <h2 className="font-serif text-2xl text-ink"><T k="recent_title" /></h2>
-        <ul className="mt-4 divide-y divide-line border-y border-line">
-          {recentChanges(8).map((s) => {
-            const prev = history(s.target).find((h) => h.end && h.end === s.start) ?? history(s.target).find((h) => h.end)
-            return (
-              <li key={s.id} className="grid grid-cols-[5rem_1fr] gap-4 py-3 text-sm md:grid-cols-[6rem_14rem_1fr]">
-                <span className="font-mono text-muted">{fmtYear(s.start)}</span>
-                <A to={`/club/${s.target}`}>{clubById[s.target].name}</A>
-                <span className="col-span-2 text-ink md:col-span-1">
-                  {prev && <><span className="text-muted">{ownerById[prev.owner].name}</span> → </>}
-                  <A to={`/owner/${s.owner}`}>{ownerById[s.owner].name}</A>
-                  <Grade s={s} />
-                </span>
-              </li>
-            )
-          })}
-        </ul>
       </section>
     </div>
   )
@@ -357,6 +328,7 @@ function CountriesPage() {
   return (
     <div>
       <h1 className="font-serif text-3xl text-ink"><T k="nav_countries" /></h1>
+      <div className="mt-8 mb-14"><LeaguesAndFlows /></div>
       <p className="mt-2 max-w-3xl text-muted">{lang === 'it' ? 'Club tracciati raggruppati per paese del proprietario finale, risalendo la catena di controllo (es. Palermo → City Football Group → Abu Dhabi United Group → Emirati).' : 'Tracked clubs grouped by the country of the ultimate owner, following the chain of control (e.g. Palermo → City Football Group → Abu Dhabi United Group → UAE).'}</p>
       <div className="mt-8 space-y-6">
         {sorted.map(([o, xs]) => (
@@ -410,6 +382,6 @@ export default function App() {
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const r = useRoute()
   const page = r[0] === 'clubs' ? <ClubsPage /> : r[0] === 'club' ? <ClubPage id={r[1]} /> : r[0] === 'owners' ? <OwnersPage />
-    : r[0] === 'owner' ? <OwnerPage id={r[1]} /> : r[0] === 'countries' ? <CountriesPage /> : r[0] === 'methodology' ? <Method /> : <Home />
+    : r[0] === 'owner' ? <OwnerPage id={r[1]} /> : r[0] === 'countries' ? <CountriesPage /> : r[0] === 'methodology' ? <Method /> : <Overview />
   return <LangCtx.Provider value={{ lang, setLang }}><Shell>{page}</Shell></LangCtx.Provider>
 }

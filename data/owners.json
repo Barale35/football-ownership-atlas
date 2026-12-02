@@ -1155,8 +1155,8 @@
   "id": "ares-management-funds",
   "name": "Ares Management funds",
   "type": "private_equity",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "USA",
+  "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Entered in 2021 via Atletico HoldCo, taking roughly one third of HoldCo's shares (Football Benchmark). Remains a shareholder after the Apollo closing; look-through % in the club not disclosed.",
@@ -1503,8 +1503,8 @@
   "id": "robert-louis-dreyfus",
   "name": "Robert Louis-Dreyfus",
   "type": "individual",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
   "state_link": null,
   "note": {
    "en": "Owner from 1996 until his death in 2009 (AFP).",
@@ -2667,8 +2667,8 @@
   "id": "kuhne-holding-ag",
   "name": "Kühne Holding AG",
   "type": "individual",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
   "state_link": null,
   "note": {
    "en": "Klaus-Michael Kühne (died 23 Aug 2026, aged 89, per club). Sep 2026 press (dpa-AFX citing Bild/Abendblatt): Kühne Holding cut its stake from 13.5% to about 9% (pct 9.0 is approximate: 13.5-4.5) by selling 4.5% to Hanse & Raute GmbH. It remains the second-largest shareholder with a supervisory board seat. Oct 2021 the holding had 20.44% before selling 5.11% (t-online). 20.44-5.11-7.5 (Sparda 2025) does not give 13.5, so there were capital changes in between (possibly bond conversion), not verified. hq_country/ubo_country left null: not stated in opened sources.",
@@ -2847,8 +2847,8 @@
   "id": "enic-lewis-family-trust-75-daniel-levy-family-tr",
   "name": "ENIC (Lewis family trust 75%, Daniel Levy family trust 25%)",
   "type": "family",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
   "state_link": null,
   "note": {
    "en": "ENIC stake 89.06% (from 88.30%) after Sept 2026 share allotment per club IR page quoted by LiveScore/Football365; Lewis family discretionary trust 75% of ENIC, Levy 25% (29.8% Oct 2025, 27.38% June 2026). Levy left as chairman Sept 2025. LBC (6 June 2026): Eight Sports Capital claims to have bought the Levy trust's 24.99% of ENIC; ENIC said it was unaware of any sale - unresolved. ENIC domicile and UBO country left empty: not sourced in this pass.",

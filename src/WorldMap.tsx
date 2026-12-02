@@ -24,7 +24,7 @@ function useFlows() {
   }, [])
 }
 
-export default function WorldMap() {
+export default function WorldMap({ dark = false }: { dark?: boolean }) {
   const { lang } = useLang()
   const it = lang === 'it'
   const { priced, changes } = useFlows()
@@ -47,10 +47,13 @@ export default function WorldMap() {
 
   const maxAbs = Math.max(1, ...data.features.map((f) => Math.abs(Number(f.properties?.value ?? 0))))
   const color = (v: number, iso?: string) => {
-    if (iso && iso === sel) return 'var(--color-ink)'
-    if (!v) return '#e7e3d9'
-    const t = Math.round((0.3 + 0.7 * Math.sqrt(Math.abs(v) / maxAbs)) * 100)
-    return v > 0 ? `color-mix(in oklab, var(--color-accent) ${t}%, #e7e3d9)` : `color-mix(in oklab, #a8742c ${t}%, #e7e3d9)`
+    const base = dark ? '#2a312f' : '#e7e3d9'
+    const isSel = iso && iso === sel
+    if (!v) return isSel ? (dark ? '#5b6461' : '#b9b3a6') : base
+    const t = isSel ? 100 : Math.round((0.25 + 0.6 * Math.sqrt(Math.abs(v) / maxAbs)) * 100)
+    const pos = dark ? 'var(--color-lime)' : 'var(--color-petrol)'
+    const neg = dark ? 'var(--color-orange)' : '#a8742c'
+    return v > 0 ? `color-mix(in oklab, ${pos} ${t}%, ${base})` : `color-mix(in oklab, ${neg} ${t}%, ${base})`
   }
 
   const o = outE(sel), i = inE(sel)
@@ -65,23 +68,23 @@ export default function WorldMap() {
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_20rem]">
       <div>
-        <div className="rounded-sm border border-line bg-[#efece4]">
+        <div className={`rounded-md border ${dark ? 'border-white/10 bg-[#1d2322]' : 'border-line bg-[#efece4]'}`}>
           <ChoroplethChart data={data} aspectRatio="2 / 1" zoomEnabled>
             <ChoroplethFeatureComponent
-              stroke="#f5f3ee" strokeWidth={0.5} fadedOpacity={0.85}
+              stroke={dark ? '#151a19' : '#f5f3ee'} strokeWidth={0.5} fadedOpacity={0.85}
               getFeatureColor={(f) => color(Number(f.properties?.value ?? 0), f.properties?.iso as string | undefined)}
               onSelect={(f) => { const iso = f.properties?.iso as string | undefined; if (iso) setSel(iso) }}
             />
             <ChoroplethTooltip />
           </ChoroplethChart>
         </div>
-        <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted">
-          <span className="flex items-center gap-2"><span className="h-3 w-3 bg-accent" />{it ? 'esporta capitale' : 'capital exporter'}</span>
-          <span className="flex items-center gap-2"><span className="h-3 w-3 bg-[#a8742c]" />{it ? 'importa capitale' : 'capital importer'}</span>
+        <div className={`mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs ${dark ? 'text-white/60' : 'text-muted'}`}>
+          <span className="flex items-center gap-2"><span className={`h-3 w-3 ${dark ? 'bg-lime' : 'bg-accent'}`} />{it ? 'esporta capitale' : 'capital exporter'}</span>
+          <span className="flex items-center gap-2"><span className={`h-3 w-3 ${dark ? 'bg-orange' : 'bg-[#a8742c]'}`} />{it ? 'importa capitale' : 'capital importer'}</span>
           <span>{it ? `Calcolato su ${priced.length} operazioni con prezzo pubblico, su ${changes} cambi di controllo tracciati dal 2000.` : `Based on ${priced.length} deals with a disclosed price, out of ${changes} changes of control tracked since 2000.`}</span>
         </div>
       </div>
-      <aside className="text-sm lg:max-h-[34rem] lg:overflow-y-auto lg:pr-2">
+      <aside className={`text-sm lg:max-h-[34rem] lg:overflow-y-auto lg:pr-2 ${dark ? 'atlas-dark' : ''}`}>
         <h3 className="font-serif text-2xl text-ink">{country(sel, lang)}</h3>
         <dl className="mt-4 grid grid-cols-3 gap-3 border-y border-line py-3 font-mono tabular-nums">
           <div><dt className="font-sans text-xs text-muted">{it ? 'investito fuori' : 'invested abroad'}</dt><dd className="mt-1 text-lg text-ink">{fmtEur(sum(o))}</dd></div>

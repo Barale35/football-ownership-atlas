@@ -8,8 +8,8 @@ const D = {
   brand: { en: 'Football Atlas', it: 'Football Atlas' },
   nav_home: { en: 'Overview', it: 'Panoramica' },
   nav_clubs: { en: 'Clubs', it: 'Club' },
-  nav_owners: { en: 'Owners', it: 'Proprietari' },
-  nav_countries: { en: 'Capital origin', it: 'Origine del capitale' },
+  nav_owners: { en: 'Investors', it: 'Investitori' },
+  nav_countries: { en: 'Countries', it: 'Paesi' },
   nav_method: { en: 'Methodology', it: 'Metodo' },
   lead: {
     en: 'Who controls football clubs, where the capital comes from and how it moves. Every figure carries its source and a confidence grade.',

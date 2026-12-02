@@ -2,6 +2,9 @@ import { useEffect, useMemo, useState } from 'react'
 import Overview from '@/pages/Overview'
 import { ClubsPage as ClubsDirectory, ClubPage as ClubProfile } from '@/pages/Clubs'
 import { AppShell } from '@/ui'
+import { CountriesPage as CountriesV2, CountryPage } from '@/pages/Countries'
+import { InvestorsPage, InvestorPage } from '@/pages/Investors'
+import { MethodPage } from '@/pages/Method'
 import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip, SankeyValueSuffix } from '@/components/charts/sankey'
 import {
   clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes,
@@ -383,7 +386,7 @@ export default function App() {
   const setLang = (l: Lang) => { setLangState(l); try { localStorage.setItem('lang', l) } catch { /* ignore */ } }
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const r = useRoute()
-  const page = r[0] === 'clubs' ? <ClubsDirectory /> : r[0] === 'club' ? <ClubProfile id={r[1]} /> : r[0] === 'owners' ? <OwnersPage />
-    : r[0] === 'owner' ? <OwnerPage id={r[1]} /> : r[0] === 'countries' ? <CountriesPage /> : r[0] === 'methodology' ? <Method /> : <Overview />
+  const page = r[0] === 'clubs' ? <ClubsDirectory /> : r[0] === 'club' ? <ClubProfile id={r[1]} /> : r[0] === 'owners' ? <InvestorsPage />
+    : r[0] === 'owner' ? <InvestorPage id={r[1]} /> : r[0] === 'countries' ? (r[1] ? <CountryPage iso={r[1]} /> : <CountriesV2 />) : r[0] === 'methodology' ? <MethodPage /> : <Overview />
   return <LangCtx.Provider value={{ lang, setLang }}><AppShell route={r}>{page}</AppShell></LangCtx.Provider>
 }

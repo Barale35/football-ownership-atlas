@@ -2668,5 +2668,275 @@
   },
   "capacity_source": "https://www.besoccer.com/Competition/info/pro_league_belgium/2027",
   "verification": "to_verify"
+ },
+ {
+  "id": "ado-den-haag-stadium",
+  "name": "WerkTalent Stadion",
+  "city": "The Hague",
+  "capacity": 15123,
+  "opened": 2007,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://adodenhaag.nl/nl/club/werktalent-stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "ajax-stadium",
+  "name": "Johan Cruijff ArenA",
+  "city": "Amsterdam",
+  "capacity": null,
+  "opened": 1996,
+  "club_owned": "no",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.johancruijffarena.nl/en/discover-the-arena/school-presentation/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "az-stadium",
+  "name": "AFAS Stadion",
+  "city": "Alkmaar",
+  "capacity": 19500,
+  "opened": 2006,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.az.nl/club/afas-stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "excelsior-rotterdam-stadium",
+  "name": "Stadion Woudestein",
+  "city": "Rotterdam",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://excelsiorrotterdam.nl/club/algemene-informatie/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-groningen-stadium",
+  "name": "Euroborg",
+  "city": "Groningen",
+  "capacity": 20000,
+  "opened": 2006,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.euroborgstadion.nl/over/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-twente-stadium",
+  "name": "De Grolsch Veste",
+  "city": "Enschede",
+  "capacity": 30000,
+  "opened": 1998,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://fctwente.nl/club/organisatie/bestuur-organisatie",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-utrecht-stadium",
+  "name": "Stadion Galgenwaard",
+  "city": "Utrecht",
+  "capacity": 23750,
+  "opened": 1982,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fcutrecht.nl/stadion/historie",
+  "verification": "to_verify"
+ },
+ {
+  "id": "feyenoord-stadium",
+  "name": "Stadion Feijenoord (De Kuip)",
+  "city": "Rotterdam",
+  "capacity": 51177,
+  "opened": 1937,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.feyenoord.com/en/our-club/locations/the-stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fortuna-sittard-stadium",
+  "name": "Fortuna Sittard Stadion",
+  "city": "Sittard",
+  "capacity": null,
+  "opened": 1999,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://fortunasittard.nl/club/accommodaties-stadion/stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "go-ahead-eagles-stadium",
+  "name": "De Adelaarshorst",
+  "city": "Deventer",
+  "capacity": 9979,
+  "opened": 1920,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.ga-eagles.nl/in-seizoen-2025-2026-weer-met-full-support-in-de-adelaarshorst/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "nec-stadium",
+  "name": "Goffertstadion",
+  "city": "Nijmegen",
+  "capacity": 12650,
+  "opened": 1939,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.nec-nijmegen.nl/club/goffertstadion.htm",
+  "verification": "to_verify"
+ },
+ {
+  "id": "pec-zwolle-stadium",
+  "name": "MAC³PARK stadion",
+  "city": "Zwolle",
+  "capacity": 14000,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://peczwolle.nl/nieuws/mac3park-voor-elfde-seizoen-op-rij-naamgever-stadion-pec-zwolle",
+  "verification": "to_verify"
+ },
+ {
+  "id": "psv-stadium",
+  "name": "Philips Stadion",
+  "city": "Eindhoven",
+  "capacity": 35000,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.psv.nl/club/organisatie/structuur",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sc-cambuur-stadium",
+  "name": "Kooi Stadion",
+  "city": "Leeuwarden",
+  "capacity": null,
+  "opened": 2024,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x45445=",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sc-heerenveen-stadium",
+  "name": "Abe Lenstra Stadion",
+  "city": "Heerenveen",
+  "capacity": 26100,
+  "opened": 1994,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.sc-heerenveen.nl/club/abe-lenstra-stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sparta-rotterdam-stadium",
+  "name": "Spartastadion Het Kasteel",
+  "city": "Rotterdam",
+  "capacity": null,
+  "opened": 1916,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.sparta-rotterdam.nl/team-historie/19161917/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "telstar-stadium",
+  "name": "BUKO Stadion",
+  "city": "Velsen-Zuid",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://eredivisie.nl/competitie/clubs/telstar/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "willem-ii-stadium",
+  "name": "Koning Willem II Stadion",
+  "city": "Tilburg",
+  "capacity": 14500,
+  "opened": 1995,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.willem-ii.nl/koning-willem-ii-stadion",
+  "verification": "to_verify"
  }
 ]

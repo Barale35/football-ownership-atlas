@@ -9916,5 +9916,630 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ado-den-haag-bolt-ado-den-haag-llc-2022",
+  "owner": "bolt-ado-den-haag-llc",
+  "target_type": "club",
+  "target": "ado-den-haag",
+  "pct": 99.99,
+  "control": true,
+  "start": "2022",
+  "end": null,
+  "vehicle": "Bolt ADO Den Haag LLC",
+  "sources": [
+   "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
+   "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bolt-ado-den-haag-llc-david-blitzer-bolt-football-holdings",
+  "owner": "david-blitzer-bolt-football-holdings",
+  "target_type": "owner",
+  "target": "bolt-ado-den-haag-llc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
+   "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ajax-vereniging-afc-ajax-",
+  "owner": "vereniging-afc-ajax",
+  "target_type": "club",
+  "target": "ajax",
+  "pct": 73,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "AFC Ajax N.V.",
+  "sources": [
+   "https://www.ajax.nl/club/organisatie/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "vereniging-afc-ajax-members-of-vereniging-afc-ajax",
+  "owner": "members-of-vereniging-afc-ajax",
+  "target_type": "owner",
+  "target": "vereniging-afc-ajax",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ajax.nl/club/organisatie/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "az-az-holding-b-v-",
+  "owner": "az-holding-b-v",
+  "target_type": "club",
+  "target": "az",
+  "pct": 100,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "AZ Holding B.V.",
+  "sources": [
+   "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "az-holding-b-v-stichting-az-alkmaar",
+  "owner": "stichting-az-alkmaar",
+  "target_type": "owner",
+  "target": "az-holding-b-v",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "excelsior-rotterdam-stichting-betaald-voetbal-excelsior-",
+  "owner": "stichting-betaald-voetbal-excelsior",
+  "target_type": "club",
+  "target": "excelsior-rotterdam",
+  "pct": null,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Excelsior Rotterdam Management B.V.",
+  "sources": [
+   "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/excelsior-rotterdam-management-b-v-rotterdam-83076565-000049273469",
+   "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/stichting-betaald-voetbal-excelsior-rotterdam-41131181-000014766507",
+   "https://excelsiorrotterdam.nl/club/algemene-informatie/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-groningen-stichting-houdstermaatschappij-aandelen-fc-groni-",
+  "owner": "stichting-houdstermaatschappij-aandelen-fc-groni",
+  "target_type": "club",
+  "target": "fc-groningen",
+  "pct": 100,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "FC Groningen Beheer B.V.",
+  "sources": [
+   "https://gemeenteraad.groningen.nl/Documenten/Collegebrief/Aanvullende-informatie-Afkoop-onderhoudsbijdrage-Euroborg.pdf#page=3"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-twente-stichting-fc-twente-65-",
+  "owner": "stichting-fc-twente-65",
+  "target_type": "club",
+  "target": "fc-twente",
+  "pct": 75.73,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "FC Twente '65 B.V.",
+  "sources": [
+   "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-twente-noabers-fc-twente-b-v-",
+  "owner": "noabers-fc-twente-b-v",
+  "target_type": "club",
+  "target": "fc-twente",
+  "pct": 21.81,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": "Noabers FC Twente B.V.",
+  "sources": [
+   "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "noabers-fc-twente-b-v-stichting-administratiekantoor-noabers-fc-twente",
+  "owner": "stichting-administratiekantoor-noabers-fc-twente",
+  "target_type": "owner",
+  "target": "noabers-fc-twente-b-v",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-utrecht-frans-van-seumeren-holding-b-v-2013-06",
+  "owner": "frans-van-seumeren-holding-b-v",
+  "target_type": "club",
+  "target": "fc-utrecht",
+  "pct": 99,
+  "control": true,
+  "start": "2013-06",
+  "end": null,
+  "vehicle": "Frans van Seumeren Holding B.V.",
+  "sources": [
+   "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/",
+   "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "frans-van-seumeren-holding-b-v-frans-van-seumeren",
+  "owner": "frans-van-seumeren",
+  "target_type": "owner",
+  "target": "frans-van-seumeren-holding-b-v",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/",
+   "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "feyenoord-stichting-continuiteit-feyenoord-2010",
+  "owner": "stichting-continuiteit-feyenoord",
+  "target_type": "club",
+  "target": "feyenoord",
+  "pct": 51,
+  "control": true,
+  "start": "2010",
+  "end": null,
+  "vehicle": "Feyenoord Rotterdam N.V.",
+  "sources": [
+   "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "feyenoord-stichting-vrienden-van-feyenoord-2010",
+  "owner": "stichting-vrienden-van-feyenoord",
+  "target_type": "club",
+  "target": "feyenoord",
+  "pct": 49,
+  "control": false,
+  "start": "2010",
+  "end": null,
+  "vehicle": "Feyenoord Rotterdam N.V.",
+  "sources": [
+   "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-agd-sports-management-2017",
+  "owner": "agd-sports-management",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": null,
+  "vehicle": "AGD Sports Management B.V.",
+  "sources": [
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-principion-holding-b-v-",
+  "owner": "principion-holding-b-v",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": "Principion Holding B.V.",
+  "sources": [
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-stichting-fortuna-sittard-",
+  "owner": "stichting-fortuna-sittard",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-stichting-administratiekantoor-fortuna-sittard-",
+  "owner": "stichting-administratiekantoor-fortuna-sittard",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": 5,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": "STAK Fortuna Sittard",
+  "sources": [
+   "https://fortunasittard.nl/en/news/fortuna-voert-wijzigingen-door-binnen-rvc",
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-ron-quaedvlieg-2025-07",
+  "owner": "ron-quaedvlieg",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": false,
+  "start": "2025-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fortuna-sittard-jos-van-de-mortel-2025-07",
+  "owner": "jos-van-de-mortel",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": false,
+  "start": "2025-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "go-ahead-eagles-kowet-b-v-2022",
+  "owner": "kowet-b-v",
+  "target_type": "club",
+  "target": "go-ahead-eagles",
+  "pct": 89.99,
+  "control": true,
+  "start": "2022",
+  "end": null,
+  "vehicle": "KOWET B.V.",
+  "sources": [
+   "https://www.ga-eagles.nl/club/historie/",
+   "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kowet-b-v-kees-vierhouten-group",
+  "owner": "kees-vierhouten-group",
+  "target_type": "owner",
+  "target": "kowet-b-v",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "go-ahead-eagles-de-vroome-beheer-b-v-2022",
+  "owner": "de-vroome-beheer-b-v",
+  "target_type": "club",
+  "target": "go-ahead-eagles",
+  "pct": 10,
+  "control": false,
+  "start": "2022",
+  "end": null,
+  "vehicle": "De Vroome Beheer B.V.",
+  "sources": [
+   "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "de-vroome-beheer-b-v-hans-de-vroome",
+  "owner": "hans-de-vroome",
+  "target_type": "owner",
+  "target": "de-vroome-beheer-b-v",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "nec-stichting-aandelen-n-e-c-holding-",
+  "owner": "stichting-aandelen-n-e-c-holding",
+  "target_type": "club",
+  "target": "nec",
+  "pct": null,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "N.E.C. Holding B.V.",
+  "sources": [
+   "https://www.nec-nijmegen.nl/web/file?contentid=22704&owner=fbd571c6-702e-43c7-ab22-913e876cfe3e&uuid=78e42ccc-fd33-4ebc-a673-e38e872c9cea#page=5"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pec-zwolle-stichting-aandelenbezit-pec-zwolle-",
+  "owner": "stichting-aandelenbezit-pec-zwolle",
+  "target_type": "club",
+  "target": "pec-zwolle",
+  "pct": 92.9,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "PEC Zwolle B.V.",
+  "sources": [
+   "https://peczwolle.nl/storage/files/Jaarverslag%202024-2025.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "psv-stichting-psv-voetbal-2000",
+  "owner": "stichting-psv-voetbal",
+  "target_type": "club",
+  "target": "psv",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": "PSV N.V.",
+  "sources": [
+   "https://www.psv.nl/club/organisatie/structuur"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sc-cambuur-stichting-beheer-sc-cambuur-leeuwarden-",
+  "owner": "stichting-beheer-sc-cambuur-leeuwarden",
+  "target_type": "club",
+  "target": "sc-cambuur",
+  "pct": 100,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "SC Cambuur Leeuwarden B.V.",
+  "sources": [
+   "https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x45445=#page=5"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sc-heerenveen-s-c-heerenveen-holding-b-v-",
+  "owner": "s-c-heerenveen-holding-b-v",
+  "target_type": "club",
+  "target": "sc-heerenveen",
+  "pct": 100,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "S.C. Heerenveen Holding B.V.",
+  "sources": [
+   "https://www.sc-heerenveen.nl/media/4rwbf4wa/publicatiejaarrekening-sc-heerenveen-holding-bv-2024-2025-final-10-11-2025.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "s-c-heerenveen-holding-b-v-stichting-sportclub-heerenveen",
+  "owner": "stichting-sportclub-heerenveen",
+  "target_type": "owner",
+  "target": "s-c-heerenveen-holding-b-v",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.sc-heerenveen.nl/media/4rwbf4wa/publicatiejaarrekening-sc-heerenveen-holding-bv-2024-2025-final-10-11-2025.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sparta-rotterdam-stichting-sparta-1888-",
+  "owner": "stichting-sparta-1888",
+  "target_type": "club",
+  "target": "sparta-rotterdam",
+  "pct": 85.31,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Sparta Beheer B.V.",
+  "sources": [
+   "https://www.sparta-rotterdam.nl/wp-content/uploads/2026/04/Jaarrekening-Sparta-Beheer-BV-2024-2025-Website-v2.pdf#page=48"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sparta-rotterdam-stichting-administratiekantoor-roodwit-",
+  "owner": "stichting-administratiekantoor-roodwit",
+  "target_type": "club",
+  "target": "sparta-rotterdam",
+  "pct": 14.69,
+  "control": false,
+  "start": "",
+  "end": null,
+  "vehicle": "Sparta Beheer B.V.",
+  "sources": [
+   "https://www.sparta-rotterdam.nl/wp-content/uploads/2026/04/Jaarrekening-Sparta-Beheer-BV-2024-2025-Website-v2.pdf#page=48"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "telstar-stichting-pro-telstar-",
+  "owner": "stichting-pro-telstar",
+  "target_type": "club",
+  "target": "telstar",
+  "pct": null,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Telstar 1963 N.V.",
+  "sources": [
+   "https://companyinfo.nl/organisatieprofiel/activiteiten-van-veldvoetbalclubs/telstar-1963-n-v-velsen-zuid-34162098-000016429877"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "willem-ii-willem-ii-holding-b-v-2022-10",
+  "owner": "willem-ii-holding-b-v",
+  "target_type": "club",
+  "target": "willem-ii",
+  "pct": 99.5,
+  "control": true,
+  "start": "2022-10",
+  "end": null,
+  "vehicle": "Willem II Holding B.V.",
+  "sources": [
+   "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6",
+   "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "willem-ii-holding-b-v-stichting-beheer-betaald-voetbalorganisatie-will",
+  "owner": "stichting-beheer-betaald-voetbalorganisatie-will",
+  "target_type": "owner",
+  "target": "willem-ii-holding-b-v",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6",
+   "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

@@ -2368,5 +2368,185 @@
   "stadium": null,
   "ownership_model": "private",
   "coverage": "full"
+ },
+ {
+  "id": "ado-den-haag",
+  "name": "ADO Den Haag",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "The Hague",
+  "stadium": "ado-den-haag-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "ajax",
+  "name": "AFC Ajax",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Amsterdam",
+  "stadium": "ajax-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "az",
+  "name": "AZ",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Alkmaar",
+  "stadium": "az-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "excelsior-rotterdam",
+  "name": "Excelsior Rotterdam",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Rotterdam",
+  "stadium": "excelsior-rotterdam-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-groningen",
+  "name": "FC Groningen",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Groningen",
+  "stadium": "fc-groningen-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-twente",
+  "name": "FC Twente",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Enschede",
+  "stadium": "fc-twente-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-utrecht",
+  "name": "FC Utrecht",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Utrecht",
+  "stadium": "fc-utrecht-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "feyenoord",
+  "name": "Feyenoord",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Rotterdam",
+  "stadium": "feyenoord-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fortuna-sittard",
+  "name": "Fortuna Sittard",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Sittard",
+  "stadium": "fortuna-sittard-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "go-ahead-eagles",
+  "name": "Go Ahead Eagles",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Deventer",
+  "stadium": "go-ahead-eagles-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "nec",
+  "name": "N.E.C. Nijmegen",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Nijmegen",
+  "stadium": "nec-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "pec-zwolle",
+  "name": "PEC Zwolle",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Zwolle",
+  "stadium": "pec-zwolle-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "psv",
+  "name": "PSV",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Eindhoven",
+  "stadium": "psv-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "sc-cambuur",
+  "name": "SC Cambuur",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Leeuwarden",
+  "stadium": "sc-cambuur-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "sc-heerenveen",
+  "name": "sc Heerenveen",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Heerenveen",
+  "stadium": "sc-heerenveen-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "sparta-rotterdam",
+  "name": "Sparta Rotterdam",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Rotterdam",
+  "stadium": "sparta-rotterdam-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "telstar",
+  "name": "Telstar",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Velsen-Zuid",
+  "stadium": "telstar-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "willem-ii",
+  "name": "Willem II",
+  "league": "nld-1",
+  "country": "NLD",
+  "city": "Tilburg",
+  "stadium": "willem-ii-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
  }
 ]

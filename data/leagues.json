@@ -63,6 +63,13 @@
   "coverage": "partial"
  },
  {
+  "id": "nld-1",
+  "name": "Eredivisie",
+  "country": "NLD",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
   "id": "usa-1",
   "name": "MLS",
   "country": "USA",

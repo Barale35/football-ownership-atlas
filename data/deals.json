@@ -7817,5 +7817,267 @@
    "en": "Price not disclosed in sources opened.",
    "it": ""
   }
+ },
+ {
+  "id": "ado-den-haag-2022-0",
+  "date": "2022",
+  "club": "ado-den-haag",
+  "buyer": [
+   "bolt-ado-den-haag-llc"
+  ],
+  "seller": [
+   "Previous ADO Den Haag shareholders; exact seller group not established"
+  ],
+  "stake_pct": 99.99,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of the controlling shareholding following the club's restructuring and insolvency-related proceedings.",
+  "sources": [
+   "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
+   "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The final ownership structure is confirmed by the annual report. The aggregate transaction price and precise closing date were not disclosed in the opened sources. The proposed Globalon transaction was not completed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "az-2024-0",
+  "date": "2024",
+  "club": "az",
+  "buyer": [],
+  "seller": [
+   "AZ Holding B.V. / newly issued shares"
+  ],
+  "stake_pct": 5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "Minority equity investment through the issue and acquisition of 2,369 Class B shares, representing 5% of the share capital.",
+  "sources": [
+   "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The annual report identifies the investment in the 2023-24 season. The exact closing day and subscription price were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "az-2025-12-1",
+  "date": "2025-12",
+  "club": "az",
+  "buyer": [
+   "az-holding-b-v"
+  ],
+  "seller": [
+   "WLBIII LLC"
+  ],
+  "stake_pct": 5,
+  "price_eur": 4100000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 4100000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Repurchase of all 2,369 Class B shares from WLBIII LLC following exercise of the relevant option.",
+  "sources": [
+   "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The reported EUR 4.1 million includes dividend tax. Following this repurchase, all shares are held within the AZ ownership structure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-utrecht-2013-06-0",
+  "date": "2013-06",
+  "club": "fc-utrecht",
+  "buyer": [
+   "frans-van-seumeren-holding-b-v"
+  ],
+  "seller": [
+   "Existing FC Utrecht shareholders; individual sellers not identified"
+  ],
+  "stake_pct": 36,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Increase in the holding's ownership from 63% to 99%, following a change to the club's shareholding structure.",
+  "sources": [
+   "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/",
+   "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club disclosed the final 99% holding and the earlier 63% position. The incremental 36% is the difference between those disclosed positions; the purchase price was not published.",
+   "it": ""
+  }
+ },
+ {
+  "id": "feyenoord-2010-0",
+  "date": "2010",
+  "club": "feyenoord",
+  "buyer": [
+   "stichting-vrienden-van-feyenoord"
+  ],
+  "seller": [
+   "Feyenoord Rotterdam N.V. through an equity contribution"
+  ],
+  "stake_pct": 49,
+  "price_eur": 32600000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 32600000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Risk-bearing equity investment in exchange for 49% of Feyenoord. The transaction was structured as capital support rather than a disclosed leveraged acquisition.",
+  "sources": [
+   "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club reports EUR 32.6 million invested for the 49% shareholding. The amount is the reported equity contribution, not an enterprise value.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fortuna-sittard-2017-0",
+  "date": "2017",
+  "club": "fortuna-sittard",
+  "buyer": [
+   "agd-sports-management"
+  ],
+  "seller": [
+   "Previous Fortuna Sittard shareholders; exact sellers not identified"
+  ],
+  "stake_pct": 65,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a majority shareholding during the club's ownership restructuring.",
+  "sources": [
+   "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The 65% holding is disclosed in the 2023-24 annual report as the resulting shareholder structure. The original acquisition price and precise closing date were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fortuna-sittard-2025-07-11-1",
+  "date": "2025-07-11",
+  "club": "fortuna-sittard",
+  "buyer": [
+   "ron-quaedvlieg"
+  ],
+  "seller": [
+   "Not disclosed"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry of two local entrepreneurs as minority shareholders.",
+  "sources": [
+   "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club announcement does not disclose the acquired percentages, seller or consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "go-ahead-eagles-2022-0",
+  "date": "2022",
+  "club": "go-ahead-eagles",
+  "buyer": [
+   "kowet-b-v"
+  ],
+  "seller": [
+   "Previous Go Ahead Eagles shareholders; exact sellers not identified"
+  ],
+  "stake_pct": 89.99,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a controlling stake in the professional football company.",
+  "sources": [
+   "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The annual report confirms the shareholding structure for the 2022-23 season. The price was not disclosed. A proposed 2024 sale to John Lageman was later cancelled and was not a completed transaction.",
+   "it": ""
+  }
+ },
+ {
+  "id": "willem-ii-2022-10-0",
+  "date": "2022-10",
+  "club": "willem-ii",
+  "buyer": [
+   "willem-ii-holding-b-v"
+  ],
+  "seller": [
+   "Previous shareholders of Willem II Tilburg B.V.; exact sellers not identified"
+  ],
+  "stake_pct": 99.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 99.5% of the shares in Willem II Tilburg B.V. The club foundation retained 0.5% non-voting shares and special governance rights.",
+  "sources": [
+   "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6",
+   "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The annual report confirms the resulting shareholding. The acquisition price and exact closing day were not disclosed in the opened sources.",
+   "it": ""
+  }
  }
 ]

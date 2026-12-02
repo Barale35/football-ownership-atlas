@@ -5866,5 +5866,425 @@
    "en": "Tony Beeuwsaert is majority shareholder/owner; his son Michiel Beeuwsaert is CEO. Exact stake and start date not sourced.",
    "it": ""
   }
+ },
+ {
+  "id": "bolt-ado-den-haag-llc",
+  "name": "Bolt ADO Den Haag LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report identifies Bolt ADO Den Haag LLC as 99.99% shareholder and David S. Blitzer as its owner. The remaining 0.01% is a special identity share held by HFC ADO Den Haag Association; it carries protective rights but not general economic control.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vereniging-afc-ajax",
+  "name": "Vereniging AFC Ajax",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The association owns 73% of AFC Ajax N.V. and has more than 700 voting members. The remaining shares are publicly traded. No individual shareholder controlling more than 10% of the listed company was established from the opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "members-of-vereniging-afc-ajax",
+  "name": "Members of Vereniging AFC Ajax",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "az-holding-b-v",
+  "name": "AZ Holding B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Stichting AZ Alkmaar owns AZ Holding B.V., which holds all ordinary shares in A.Z. N.V. A 5% minority investment by WLBIII LLC was repurchased in December 2025. The 2025-26 annual report confirms that all shares are now held within the AZ structure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-az-alkmaar",
+  "name": "Stichting AZ Alkmaar",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-betaald-voetbal-excelsior",
+  "name": "Stichting Betaald Voetbal Excelsior",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Company-information records identify Stichting Betaald Voetbal Excelsior as owner of the professional football management company. An exact percentage and the foundation's membership or beneficial ownership details were not available in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-houdstermaatschappij-aandelen-fc-groni",
+  "name": "Stichting Houdstermaatschappij aandelen FC Groningen Beheer",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The municipal document states that the foundation owns 100% of FC Groningen Beheer B.V. The holding company sits above the professional club. The foundation's individual beneficial owners or member structure are not disclosed in the opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-fc-twente-65",
+  "name": "Stichting FC Twente '65",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The official ownership chart shows 75.73% of shares and voting rights held by Stichting FC Twente '65.",
+   "it": ""
+  }
+ },
+ {
+  "id": "noabers-fc-twente-b-v",
+  "name": "Noabers FC Twente B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The official ownership chart reports 21.81%. The ultimate holders of the depositary receipts and their individual economic interests were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-administratiekantoor-noabers-fc-twente",
+  "name": "Stichting Administratiekantoor Noabers FC Twente",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "frans-van-seumeren-holding-b-v",
+  "name": "Frans van Seumeren Holding B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The club announced that the holding company reached 99% of FC Utrecht shares in June 2013. The remaining 1% is a special share held by Stichting Beheer Aandelen FC Utrecht, with protective governance rights. The special share is not a controlling economic stake.",
+   "it": ""
+  }
+ },
+ {
+  "id": "frans-van-seumeren",
+  "name": "Frans van Seumeren",
+  "type": "individual",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-continuiteit-feyenoord",
+  "name": "Stichting Continuïteit Feyenoord",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "STICO holds 51% of Feyenoord. Its role is to safeguard continuity and the club's identity; the foundation does not have individual beneficial owners.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-vrienden-van-feyenoord",
+  "name": "Stichting Vrienden van Feyenoord",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Vrienden van Feyenoord is an investor foundation representing approximately 30 investors. Its underlying certificate holders and individual beneficial percentages were not fully disclosed in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "agd-sports-management",
+  "name": "AGD Sports Management",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "AGD was reported as holding 65% in the 2023-24 annual report. The 2024-25 report confirms its continued position among shareholders but does not publish an updated percentage after the arrival of local investors in July 2025.",
+   "it": ""
+  }
+ },
+ {
+  "id": "principion-holding-b-v",
+  "name": "Principion Holding B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Reported at 20% in the 2023-24 annual report. Its current percentage after later minority investments was not disclosed in the opened 2024-25 report.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-fortuna-sittard",
+  "name": "Stichting Fortuna Sittard",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Reported at 10% in the 2023-24 annual report. The current percentage was not updated in the 2024-25 report.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-administratiekantoor-fortuna-sittard",
+  "name": "Stichting Administratiekantoor Fortuna Sittard",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 5% STAK holding includes a special share with identity-protection rights. It is included despite being below the 10% threshold because of its special governance role.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ron-quaedvlieg",
+  "name": "Ron Quaedvlieg",
+  "type": "individual",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The club announced his entry as a local minority shareholder. The percentage and investment amount were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jos-van-de-mortel",
+  "name": "Jos van de Mortel",
+  "type": "individual",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The club announced his entry as a local minority shareholder. The percentage and investment amount were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kowet-b-v",
+  "name": "KOWET B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2023-24 annual report records KOWET B.V. as holder of 89.99%, part of the Kees Vierhouten Group. The individual succession and UBO structure following Kees Vierhouten's death have not been established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kees-vierhouten-group",
+  "name": "Kees Vierhouten Group",
+  "type": "family",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "de-vroome-beheer-b-v",
+  "name": "De Vroome Beheer B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The annual report records a 10% stake held through De Vroome Beheer B.V. The foundation holding the special identity share owns only 0.01% and is not included as an economic shareholder above the reporting threshold.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hans-de-vroome",
+  "name": "Hans de Vroome",
+  "type": "individual",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-aandelen-n-e-c-holding",
+  "name": "Stichting Aandelen N.E.C. Holding",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2021-22 annual report identifies Stichting Aandelen N.E.C. Holding as the registered sole shareholder of N.E.C. Holding B.V. The precise shareholding between the holding company and each operating entity was not fully detailed in the opened extract. Marcel Boekhoorn is identified as a major supporter and investor, but not established as a direct shareholder in this source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-aandelenbezit-pec-zwolle",
+  "name": "Stichting Aandelenbezit PEC Zwolle",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report records the foundation as holder of 92.9% of the shares. PEC Zwolle Participatie I B.V. holds 7.1%. The Supportersclub holds a special identity share with protective rights, but no material economic stake.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-psv-voetbal",
+  "name": "Stichting PSV Voetbal",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "Stichting PSV Voetbal manages the ordinary shares of PSV N.V. The amateur association holds a separate special share with protective rights over the club's identity. The precise ordinary-share percentage and any individual UBO are not disclosed as a conventional private shareholding.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-beheer-sc-cambuur-leeuwarden",
+  "name": "Stichting Beheer SC Cambuur Leeuwarden",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The annual report identifies Stichting Beheer SC Cambuur Leeuwarden as sole shareholder of the professional club company. The club group owns 100% of Stadion058 B.V., which holds the stadium-related vehicle.",
+   "it": ""
+  }
+ },
+ {
+  "id": "s-c-heerenveen-holding-b-v",
+  "name": "S.C. Heerenveen Holding B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report identifies Stichting Sportclub Heerenveen at the head of the group and as sole shareholder of the holding company. The holding company owns 100% of S.C. Heerenveen B.V. and S.C. Heerenveen Vastgoed B.V.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-sportclub-heerenveen",
+  "name": "Stichting Sportclub Heerenveen",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-sparta-1888",
+  "name": "Stichting Sparta 1888",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report records Stichting Sparta 1888 as holder of 85.31% of Sparta Beheer B.V.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-administratiekantoor-roodwit",
+  "name": "Stichting Administratiekantoor RoodWit",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report records Stichting Administratiekantoor RoodWit as holder of 14.69%. The amateur association R.V. & A.V. Sparta also holds a special identity share in the professional club, but it does not represent a material economic stake.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-pro-telstar",
+  "name": "Stichting Pro Telstar",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The company-information record identifies Stichting Pro Telstar as the owner of Telstar 1963 N.V. An exact ownership percentage and the foundation's underlying control arrangements were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "willem-ii-holding-b-v",
+  "name": "Willem II Holding B.V.",
+  "type": "corporate",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 annual report records Willem II Holding B.V. as holder of 99.5% of Willem II Tilburg B.V. The remaining 0.5% is held by the club foundation and carries no ordinary voting rights. The foundation also retains special approval rights and a golden share.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stichting-beheer-betaald-voetbalorganisatie-will",
+  "name": "Stichting Beheer Betaald Voetbalorganisatie Willem II Tilburg",
+  "type": "members",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

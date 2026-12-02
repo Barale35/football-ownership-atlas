@@ -1,0 +1,1380 @@
+{
+ "scope": "All 18 clubs participating in the 2026-27 VriendenLoterij Eredivisie season, as of 2026-12-03.",
+ "researched_on": "2026-12-03",
+ "researched_by": "GPT-6",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "ado-den-haag",
+   "name": "ADO Den Haag",
+   "city": "The Hague",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "WerkTalent Stadion",
+    "capacity": 15123,
+    "opened": 2007,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://adodenhaag.nl/nl/club/werktalent-stadion",
+     "https://adodenhaag.nl/images/kids/spreekbeurt.pdf#page=9",
+     "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/overig/18739-einde-van-een-tijdperk-stadionletters-verwijderd"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bolt ADO Den Haag LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 99.99,
+     "control": true,
+     "start": "2022",
+     "end": null,
+     "vehicle": "Bolt ADO Den Haag LLC",
+     "chain": [
+      {
+       "owner_name": "David Blitzer (Bolt Football Holdings)",
+       "owner_type": "individual",
+       "hq_country": "USA",
+       "ubo_country": "USA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
+        "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
+      "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report identifies Bolt ADO Den Haag LLC as 99.99% shareholder and David S. Blitzer as its owner. The remaining 0.01% is a special identity share held by HFC ADO Den Haag Association; it carries protective rights but not general economic control."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Bolt ADO Den Haag LLC / David S. Blitzer",
+     "ubo_country": "USA",
+     "start": "2022",
+     "end": null,
+     "sources": [
+      "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd",
+      "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022",
+     "buyer": "Bolt ADO Den Haag LLC",
+     "seller": "Previous ADO Den Haag shareholders; exact seller group not established",
+     "stake_pct": 99.99,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of the controlling shareholding following the club's restructuring and insolvency-related proceedings.",
+     "sources": [
+      "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd",
+      "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2"
+     ],
+     "confidence": "A",
+     "note": "The final ownership structure is confirmed by the annual report. The aggregate transaction price and precise closing date were not disclosed in the opened sources. The proposed Globalon transaction was not completed."
+    }
+   ]
+  },
+  {
+   "id": "ajax",
+   "name": "AFC Ajax",
+   "city": "Amsterdam",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "Johan Cruijff ArenA",
+    "capacity": null,
+    "opened": 1996,
+    "club_owned": "no",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.johancruijffarena.nl/en/discover-the-arena/school-presentation/",
+     "https://www.johancruijffarena.nl/ontdek-de-arena/onze-organisatie/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Vereniging AFC Ajax",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 73,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "AFC Ajax N.V.",
+     "chain": [
+      {
+       "owner_name": "Members of Vereniging AFC Ajax",
+       "owner_type": "members",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.ajax.nl/club/organisatie/"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.ajax.nl/club/organisatie/"
+     ],
+     "confidence": "A",
+     "note": "The association owns 73% of AFC Ajax N.V. and has more than 700 voting members. The remaining shares are publicly traded. No individual shareholder controlling more than 10% of the listed company was established from the opened source."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "az",
+   "name": "AZ",
+   "city": "Alkmaar",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "AFAS Stadion",
+    "capacity": 19500,
+    "opened": 2006,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.az.nl/club/afas-stadion",
+     "https://www.az.nl/nieuws/2017/az-neemt-afas-stadion-over",
+     "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "AZ Holding B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "AZ Holding B.V.",
+     "chain": [
+      {
+       "owner_name": "Stichting AZ Alkmaar",
+       "owner_type": "members",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+     ],
+     "confidence": "A",
+     "note": "Stichting AZ Alkmaar owns AZ Holding B.V., which holds all ordinary shares in A.Z. N.V. A 5% minority investment by WLBIII LLC was repurchased in December 2025. The 2025-26 annual report confirms that all shares are now held within the AZ structure."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Stichting AZ Alkmaar through AZ Holding B.V.",
+     "ubo_country": "NLD",
+     "start": "",
+     "end": null,
+     "sources": [
+      "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024",
+     "buyer": "WLBIII LLC",
+     "seller": "AZ Holding B.V. / newly issued shares",
+     "stake_pct": 5,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Minority equity investment through the issue and acquisition of 2,369 Class B shares, representing 5% of the share capital.",
+     "sources": [
+      "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+     ],
+     "confidence": "A",
+     "note": "The annual report identifies the investment in the 2023-24 season. The exact closing day and subscription price were not disclosed."
+    },
+    {
+     "date": "2025-12",
+     "buyer": "AZ Holding B.V.",
+     "seller": "WLBIII LLC",
+     "stake_pct": 5,
+     "price_eur": 4100000,
+     "price_original": {
+      "amount": 4100000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Repurchase of all 2,369 Class B shares from WLBIII LLC following exercise of the relevant option.",
+     "sources": [
+      "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
+     ],
+     "confidence": "A",
+     "note": "The reported EUR 4.1 million includes dividend tax. Following this repurchase, all shares are held within the AZ ownership structure."
+    }
+   ]
+  },
+  {
+   "id": "excelsior-rotterdam",
+   "name": "Excelsior Rotterdam",
+   "city": "Rotterdam",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Stadion Woudestein",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://excelsiorrotterdam.nl/club/algemene-informatie/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Betaald Voetbal Excelsior",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Excelsior Rotterdam Management B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/excelsior-rotterdam-management-b-v-rotterdam-83076565-000049273469",
+      "https://companyinfo.nl/organisatieprofiel/activiteiten-van-financiele-holdings/stichting-betaald-voetbal-excelsior-rotterdam-41131181-000014766507",
+      "https://excelsiorrotterdam.nl/club/algemene-informatie/"
+     ],
+     "confidence": "C",
+     "note": "Company-information records identify Stichting Betaald Voetbal Excelsior as owner of the professional football management company. An exact percentage and the foundation's membership or beneficial ownership details were not available in the opened sources."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "fc-groningen",
+   "name": "FC Groningen",
+   "city": "Groningen",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Euroborg",
+    "capacity": 20000,
+    "opened": 2006,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.euroborgstadion.nl/over/",
+     "https://gemeenteraad.groningen.nl/Documenten/Collegebrief/Aanvullende-informatie-Afkoop-onderhoudsbijdrage-Euroborg.pdf#page=3",
+     "https://groningen.begroting-2025.nl/p42600/euroborg-nv"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Houdstermaatschappij aandelen FC Groningen Beheer",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "FC Groningen Beheer B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://gemeenteraad.groningen.nl/Documenten/Collegebrief/Aanvullende-informatie-Afkoop-onderhoudsbijdrage-Euroborg.pdf#page=3"
+     ],
+     "confidence": "A",
+     "note": "The municipal document states that the foundation owns 100% of FC Groningen Beheer B.V. The holding company sits above the professional club. The foundation's individual beneficial owners or member structure are not disclosed in the opened source."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "fc-twente",
+   "name": "FC Twente",
+   "city": "Enschede",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "De Grolsch Veste",
+    "capacity": 30000,
+    "opened": 1998,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://fctwente.nl/club/organisatie/bestuur-organisatie",
+     "https://fctwente.nl/club/historie/stadions"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting FC Twente '65",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 75.73,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "FC Twente '65 B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+     ],
+     "confidence": "A",
+     "note": "The official ownership chart shows 75.73% of shares and voting rights held by Stichting FC Twente '65."
+    },
+    {
+     "owner_name": "Noabers FC Twente B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 21.81,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": "Noabers FC Twente B.V.",
+     "chain": [
+      {
+       "owner_name": "Stichting Administratiekantoor Noabers FC Twente",
+       "owner_type": "members",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://fctwente.nl/club/organisatie/bestuur-organisatie"
+     ],
+     "confidence": "A",
+     "note": "The official ownership chart reports 21.81%. The ultimate holders of the depositary receipts and their individual economic interests were not established."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "fc-utrecht",
+   "name": "FC Utrecht",
+   "city": "Utrecht",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadion Galgenwaard",
+    "capacity": 23750,
+    "opened": 1982,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.fcutrecht.nl/stadion/historie"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Frans van Seumeren Holding B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 99,
+     "control": true,
+     "start": "2013-06",
+     "end": null,
+     "vehicle": "Frans van Seumeren Holding B.V.",
+     "chain": [
+      {
+       "owner_name": "Frans van Seumeren",
+       "owner_type": "individual",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/",
+        "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/",
+      "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/"
+     ],
+     "confidence": "A",
+     "note": "The club announced that the holding company reached 99% of FC Utrecht shares in June 2013. The remaining 1% is a special share held by Stichting Beheer Aandelen FC Utrecht, with protective governance rights. The special share is not a controlling economic stake."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Frans van Seumeren through Frans van Seumeren Holding B.V.",
+     "ubo_country": "NLD",
+     "start": "2013-02",
+     "end": null,
+     "sources": [
+      "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/",
+      "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-06",
+     "buyer": "Frans van Seumeren Holding B.V.",
+     "seller": "Existing FC Utrecht shareholders; individual sellers not identified",
+     "stake_pct": 36,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Increase in the holding's ownership from 63% to 99%, following a change to the club's shareholding structure.",
+     "sources": [
+      "https://www.fcutrecht.nl/nieuws/2013/02/aandelenstructuur-fc-utrecht-wijzigt-in-de-toekomst/",
+      "https://www.fcutrecht.nl/nieuws/2013/06/aandeelhoudersstructuur-en-statutenwijziging-gerealiseerd/"
+     ],
+     "confidence": "A",
+     "note": "The club disclosed the final 99% holding and the earlier 63% position. The incremental 36% is the difference between those disclosed positions; the purchase price was not published."
+    }
+   ]
+  },
+  {
+   "id": "feyenoord",
+   "name": "Feyenoord",
+   "city": "Rotterdam",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadion Feijenoord (De Kuip)",
+    "capacity": 51177,
+    "opened": 1937,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.feyenoord.com/en/our-club/locations/the-stadium",
+     "https://www.feyenoord.com/nl/news/overname-de-kuip-door-feyenoord-officieel-afgerond-140726"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Continuïteit Feyenoord",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 51,
+     "control": true,
+     "start": "2010",
+     "end": null,
+     "vehicle": "Feyenoord Rotterdam N.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+     ],
+     "confidence": "A",
+     "note": "STICO holds 51% of Feyenoord. Its role is to safeguard continuity and the club's identity; the foundation does not have individual beneficial owners."
+    },
+    {
+     "owner_name": "Stichting Vrienden van Feyenoord",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 49,
+     "control": false,
+     "start": "2010",
+     "end": null,
+     "vehicle": "Feyenoord Rotterdam N.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+     ],
+     "confidence": "A",
+     "note": "Vrienden van Feyenoord is an investor foundation representing approximately 30 investors. Its underlying certificate holders and individual beneficial percentages were not fully disclosed in the opened sources."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Stichting Continuïteit Feyenoord and Stichting Vrienden van Feyenoord",
+     "ubo_country": "NLD",
+     "start": "2010",
+     "end": null,
+     "sources": [
+      "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2010",
+     "buyer": "Stichting Vrienden van Feyenoord",
+     "seller": "Feyenoord Rotterdam N.V. through an equity contribution",
+     "stake_pct": 49,
+     "price_eur": 32600000,
+     "price_original": {
+      "amount": 32600000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Risk-bearing equity investment in exchange for 49% of Feyenoord. The transaction was structured as capital support rather than a disclosed leveraged acquisition.",
+     "sources": [
+      "https://www.feyenoord.com/nl/de-club/organisatie/vrienden-van-feyenoord"
+     ],
+     "confidence": "A",
+     "note": "The club reports EUR 32.6 million invested for the 49% shareholding. The amount is the reported equity contribution, not an enterprise value."
+    }
+   ]
+  },
+  {
+   "id": "fortuna-sittard",
+   "name": "Fortuna Sittard",
+   "city": "Sittard",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Fortuna Sittard Stadion",
+    "capacity": null,
+    "opened": 1999,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://fortunasittard.nl/club/accommodaties-stadion/stadion"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "AGD Sports Management",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2017",
+     "end": null,
+     "vehicle": "AGD Sports Management B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+     ],
+     "confidence": "A",
+     "note": "AGD was reported as holding 65% in the 2023-24 annual report. The 2024-25 report confirms its continued position among shareholders but does not publish an updated percentage after the arrival of local investors in July 2025."
+    },
+    {
+     "owner_name": "Principion Holding B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": "Principion Holding B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+     ],
+     "confidence": "A",
+     "note": "Reported at 20% in the 2023-24 annual report. Its current percentage after later minority investments was not disclosed in the opened 2024-25 report."
+    },
+    {
+     "owner_name": "Stichting Fortuna Sittard",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+     ],
+     "confidence": "A",
+     "note": "Reported at 10% in the 2023-24 annual report. The current percentage was not updated in the 2024-25 report."
+    },
+    {
+     "owner_name": "Stichting Administratiekantoor Fortuna Sittard",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 5,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": "STAK Fortuna Sittard",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/en/news/fortuna-voert-wijzigingen-door-binnen-rvc",
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8"
+     ],
+     "confidence": "A",
+     "note": "The 5% STAK holding includes a special share with identity-protection rights. It is included despite being below the 10% threshold because of its special governance role."
+    },
+    {
+     "owner_name": "Ron Quaedvlieg",
+     "owner_type": "individual",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2025-07",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+     ],
+     "confidence": "A",
+     "note": "The club announced his entry as a local minority shareholder. The percentage and investment amount were not disclosed."
+    },
+    {
+     "owner_name": "Jos van de Mortel",
+     "owner_type": "individual",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2025-07",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+     ],
+     "confidence": "A",
+     "note": "The club announced his entry as a local minority shareholder. The percentage and investment amount were not disclosed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "AGD Sports Management",
+     "ubo_country": null,
+     "start": "2017",
+     "end": null,
+     "sources": [
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8",
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2024-2025-Fortuna-Sittard.pdf#page=12"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017",
+     "buyer": "AGD Sports Management",
+     "seller": "Previous Fortuna Sittard shareholders; exact sellers not identified",
+     "stake_pct": 65,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a majority shareholding during the club's ownership restructuring.",
+     "sources": [
+      "https://fortunasittard.nl/storage/documents/Jaarverslag-2023-24.pdf#page=8"
+     ],
+     "confidence": "A",
+     "note": "The 65% holding is disclosed in the 2023-24 annual report as the resulting shareholder structure. The original acquisition price and precise closing date were not disclosed."
+    },
+    {
+     "date": "2025-07-11",
+     "buyer": "Ron Quaedvlieg",
+     "seller": "Not disclosed",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Entry of two local entrepreneurs as minority shareholders.",
+     "sources": [
+      "https://fortunasittard.nl/nieuws/lokale-ondernemers-worden-aandeelhouder-van-fortuna-sittard"
+     ],
+     "confidence": "A",
+     "note": "The club announcement does not disclose the acquired percentages, seller or consideration."
+    }
+   ]
+  },
+  {
+   "id": "go-ahead-eagles",
+   "name": "Go Ahead Eagles",
+   "city": "Deventer",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "De Adelaarshorst",
+    "capacity": 9979,
+    "opened": 1920,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.ga-eagles.nl/in-seizoen-2025-2026-weer-met-full-support-in-de-adelaarshorst/",
+     "https://www.ga-eagles.nl/club/historie/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "KOWET B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 89.99,
+     "control": true,
+     "start": "2022",
+     "end": null,
+     "vehicle": "KOWET B.V.",
+     "chain": [
+      {
+       "owner_name": "Kees Vierhouten Group",
+       "owner_type": "family",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6",
+      "https://www.ga-eagles.nl/club/historie/"
+     ],
+     "confidence": "A",
+     "note": "The 2023-24 annual report records KOWET B.V. as holder of 89.99%, part of the Kees Vierhouten Group. The individual succession and UBO structure following Kees Vierhouten's death have not been established."
+    },
+    {
+     "owner_name": "De Vroome Beheer B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 10,
+     "control": false,
+     "start": "2022",
+     "end": null,
+     "vehicle": "De Vroome Beheer B.V.",
+     "chain": [
+      {
+       "owner_name": "Hans de Vroome",
+       "owner_type": "individual",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+     ],
+     "confidence": "A",
+     "note": "The annual report records a 10% stake held through De Vroome Beheer B.V. The foundation holding the special identity share owns only 0.01% and is not included as an economic shareholder above the reporting threshold."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Kees Vierhouten Group through KOWET B.V.",
+     "ubo_country": "NLD",
+     "start": "2022",
+     "end": null,
+     "sources": [
+      "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022",
+     "buyer": "KOWET B.V.",
+     "seller": "Previous Go Ahead Eagles shareholders; exact sellers not identified",
+     "stake_pct": 89.99,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a controlling stake in the professional football company.",
+     "sources": [
+      "https://www.ga-eagles.nl/wp-content/uploads/2024/10/Jaarverslag_Go-Ahead-Eagles_2324.pdf#page=6"
+     ],
+     "confidence": "A",
+     "note": "The annual report confirms the shareholding structure for the 2022-23 season. The price was not disclosed. A proposed 2024 sale to John Lageman was later cancelled and was not a completed transaction."
+    }
+   ]
+  },
+  {
+   "id": "nec",
+   "name": "N.E.C. Nijmegen",
+   "city": "Nijmegen",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Goffertstadion",
+    "capacity": 12650,
+    "opened": 1939,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.nec-nijmegen.nl/club/goffertstadion.htm",
+     "https://www.nec-nijmegen.nl/nieuws/nieuws/n.e.c.-neemt-goffertstadion-over-van-gemeente-nijmegen.htm"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Aandelen N.E.C. Holding",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "N.E.C. Holding B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.nec-nijmegen.nl/web/file?contentid=22704&owner=fbd571c6-702e-43c7-ab22-913e876cfe3e&uuid=78e42ccc-fd33-4ebc-a673-e38e872c9cea#page=5"
+     ],
+     "confidence": "A",
+     "note": "The 2021-22 annual report identifies Stichting Aandelen N.E.C. Holding as the registered sole shareholder of N.E.C. Holding B.V. The precise shareholding between the holding company and each operating entity was not fully detailed in the opened extract. Marcel Boekhoorn is identified as a major supporter and investor, but not established as a direct shareholder in this source."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "pec-zwolle",
+   "name": "PEC Zwolle",
+   "city": "Zwolle",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "MAC³PARK stadion",
+    "capacity": 14000,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://peczwolle.nl/nieuws/mac3park-voor-elfde-seizoen-op-rij-naamgever-stadion-pec-zwolle",
+     "https://peczwolle.nl/storage/files/Jaarverslag%202024-2025.pdf#page=7"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Aandelenbezit PEC Zwolle",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 92.9,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "PEC Zwolle B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://peczwolle.nl/storage/files/Jaarverslag%202024-2025.pdf#page=7"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report records the foundation as holder of 92.9% of the shares. PEC Zwolle Participatie I B.V. holds 7.1%. The Supportersclub holds a special identity share with protective rights, but no material economic stake."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "psv",
+   "name": "PSV",
+   "city": "Eindhoven",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Philips Stadion",
+    "capacity": 35000,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.psv.nl/club/organisatie/structuur",
+     "https://werkenbij.psv.nl/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting PSV Voetbal",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": "PSV N.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.psv.nl/club/organisatie/structuur"
+     ],
+     "confidence": "A",
+     "note": "Stichting PSV Voetbal manages the ordinary shares of PSV N.V. The amateur association holds a separate special share with protective rights over the club's identity. The precise ordinary-share percentage and any individual UBO are not disclosed as a conventional private shareholding."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Stichting PSV Voetbal",
+     "ubo_country": "NLD",
+     "start": "2000",
+     "end": null,
+     "sources": [
+      "https://www.psv.nl/club/organisatie/structuur",
+      "https://www.psv.nl/club/historie/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "sc-cambuur",
+   "name": "SC Cambuur",
+   "city": "Leeuwarden",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Kooi Stadion",
+    "capacity": null,
+    "opened": 2024,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x45445=",
+     "https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x45445=#page=5"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Beheer SC Cambuur Leeuwarden",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "SC Cambuur Leeuwarden B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x45445=#page=5"
+     ],
+     "confidence": "A",
+     "note": "The annual report identifies Stichting Beheer SC Cambuur Leeuwarden as sole shareholder of the professional club company. The club group owns 100% of Stadion058 B.V., which holds the stadium-related vehicle."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "sc-heerenveen",
+   "name": "sc Heerenveen",
+   "city": "Heerenveen",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Abe Lenstra Stadion",
+    "capacity": 26100,
+    "opened": 1994,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.sc-heerenveen.nl/club/abe-lenstra-stadion",
+     "https://www.sc-heerenveen.nl/media/4rwbf4wa/publicatiejaarrekening-sc-heerenveen-holding-bv-2024-2025-final-10-11-2025.pdf"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "S.C. Heerenveen Holding B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "S.C. Heerenveen Holding B.V.",
+     "chain": [
+      {
+       "owner_name": "Stichting Sportclub Heerenveen",
+       "owner_type": "members",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.sc-heerenveen.nl/media/4rwbf4wa/publicatiejaarrekening-sc-heerenveen-holding-bv-2024-2025-final-10-11-2025.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.sc-heerenveen.nl/media/4rwbf4wa/publicatiejaarrekening-sc-heerenveen-holding-bv-2024-2025-final-10-11-2025.pdf"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report identifies Stichting Sportclub Heerenveen at the head of the group and as sole shareholder of the holding company. The holding company owns 100% of S.C. Heerenveen B.V. and S.C. Heerenveen Vastgoed B.V."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "sparta-rotterdam",
+   "name": "Sparta Rotterdam",
+   "city": "Rotterdam",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Spartastadion Het Kasteel",
+    "capacity": null,
+    "opened": 1916,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.sparta-rotterdam.nl/team-historie/19161917/",
+     "https://www.sparta-rotterdam.nl/wp-content/uploads/2026/04/Jaarrekening-Sparta-Beheer-BV-2024-2025-Website-v2.pdf#page=48"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Sparta 1888",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 85.31,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Sparta Beheer B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.sparta-rotterdam.nl/wp-content/uploads/2026/04/Jaarrekening-Sparta-Beheer-BV-2024-2025-Website-v2.pdf#page=48"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report records Stichting Sparta 1888 as holder of 85.31% of Sparta Beheer B.V."
+    },
+    {
+     "owner_name": "Stichting Administratiekantoor RoodWit",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 14.69,
+     "control": false,
+     "start": "",
+     "end": null,
+     "vehicle": "Sparta Beheer B.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.sparta-rotterdam.nl/wp-content/uploads/2026/04/Jaarrekening-Sparta-Beheer-BV-2024-2025-Website-v2.pdf#page=48"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report records Stichting Administratiekantoor RoodWit as holder of 14.69%. The amateur association R.V. & A.V. Sparta also holds a special identity share in the professional club, but it does not represent a material economic stake."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "telstar",
+   "name": "Telstar",
+   "city": "Velsen-Zuid",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "BUKO Stadion",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://eredivisie.nl/competitie/clubs/telstar/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Stichting Pro Telstar",
+     "owner_type": "members",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Telstar 1963 N.V.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://companyinfo.nl/organisatieprofiel/activiteiten-van-veldvoetbalclubs/telstar-1963-n-v-velsen-zuid-34162098-000016429877"
+     ],
+     "confidence": "C",
+     "note": "The company-information record identifies Stichting Pro Telstar as the owner of Telstar 1963 N.V. An exact ownership percentage and the foundation's underlying control arrangements were not established."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "willem-ii",
+   "name": "Willem II",
+   "city": "Tilburg",
+   "country": "NLD",
+   "league": "Eredivisie",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Koning Willem II Stadion",
+    "capacity": 14500,
+    "opened": 1995,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.willem-ii.nl/koning-willem-ii-stadion",
+     "https://www.willem-ii.nl/artikel/willem-ii-eigenaar-van-het-koning-willem-ii-stadion"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Willem II Holding B.V.",
+     "owner_type": "corporate",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": false,
+     "pct": 99.5,
+     "control": true,
+     "start": "2022-10",
+     "end": null,
+     "vehicle": "Willem II Holding B.V.",
+     "chain": [
+      {
+       "owner_name": "Stichting Beheer Betaald Voetbalorganisatie Willem II Tilburg",
+       "owner_type": "members",
+       "hq_country": "NLD",
+       "ubo_country": "NLD",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6",
+        "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12",
+      "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 annual report records Willem II Holding B.V. as holder of 99.5% of Willem II Tilburg B.V. The remaining 0.5% is held by the club foundation and carries no ordinary voting rights. The foundation also retains special approval rights and a golden share."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Willem II Holding B.V. / Stichting Beheer Betaald Voetbalorganisatie Willem II Tilburg",
+     "ubo_country": "NLD",
+     "start": "2022-10",
+     "end": null,
+     "sources": [
+      "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12",
+      "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-10",
+     "buyer": "Willem II Holding B.V.",
+     "seller": "Previous shareholders of Willem II Tilburg B.V.; exact sellers not identified",
+     "stake_pct": 99.5,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of 99.5% of the shares in Willem II Tilburg B.V. The club foundation retained 0.5% non-voting shares and special governance rights.",
+     "sources": [
+      "https://www.willem-ii.nl/sites/default/files/pdf/2025-11/Willem%20II%20Jaarverslag%202024-2025.pdf#page=12",
+      "https://www.willem-ii.nl/sites/default/files/pdf/2023-03/Zo%20werkt%20Willem%20II.pdf#page=6"
+     ],
+     "confidence": "A",
+     "note": "The annual report confirms the resulting shareholding. The acquisition price and exact closing day were not disclosed in the opened sources."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "ADO Den Haag: the ownership structure before the 2022 Bolt acquisition and the exact acquisition closing date and price were not established. The legal owner of WerkTalent Stadion was not verified.",
+  "Ajax: the association's 73% ownership is confirmed, but the date when this structure was established and any earlier controlling changes since 2000 were not verified. The exact current capacity of Johan Cruijff ArenA was not stated in the opened official source, which describes it as more than 55,000.",
+  "AZ: the precise start date of Stichting AZ's control and the UBO structure of WLBIII LLC at the time of its 5% investment were not established. The current foundation-led ownership structure is confirmed by the 2025-26 annual report.",
+  "Excelsior Rotterdam: the exact legal shareholding, percentage and underlying control of Stichting Betaald Voetbal Excelsior were not available in the opened sources. Stadium capacity, opening year and legal owner were not verified.",
+  "FC Groningen: the full company chain between FC Groningen Beheer B.V. and the operating football company, as well as the foundation's underlying governance and membership, needs further verification. No historical control change since 2000 was established.",
+  "FC Twente: the ultimate holders of Noabers FC Twente B.V. depositary receipts and the start date of the current foundation-led ownership structure were not established. The legal owner of De Grolsch Veste was not verified.",
+  "FC Utrecht: the initial acquisition date by Frans van Seumeren before the February 2013 disclosure of a 63% holding was not established. The 2013 increase to 99% is documented, but its transaction consideration is undisclosed.",
+  "Feyenoord: the underlying holders of Vrienden van Feyenoord certificates and the individuals governing the STICO foundation were not identified. The disclosed EUR 32.6 million refers to the reported equity investment for 49%, not a company enterprise value.",
+  "Fortuna Sittard: the 2024-25 annual report does not disclose updated percentages following the July 2025 entry of Ron Quaedvlieg and Jos van de Mortel. The UBO and full corporate chain of AGD Sports Management and Principion Holding B.V. remain unresolved. The stadium's exact capacity and legal owner were not verified.",
+  "Go Ahead Eagles: the present individual UBOs succeeding Kees Vierhouten and the precise ownership chain above KOWET B.V. remain unresolved. The proposed sale to John Lageman was cancelled and must not be recorded as a completed deal. The stadium's legal owner was not verified.",
+  "N.E.C.: the legal ownership chain from Stichting Aandelen N.E.C. Holding through N.E.C. Holding B.V. to the operating club company requires the latest annual report and company-register extracts. The foundation's individual UBOs and historical control changes since 2000 were not established.",
+  "PEC Zwolle: the ultimate governance of Stichting Aandelenbezit PEC Zwolle and earlier controlling ownership history were not established. The stadium opening year and legal owner were not verified.",
+  "PSV: the exact ordinary-share percentage controlled by Stichting PSV Voetbal and the stadium's legal owner and formal opening date were not established in the opened sources. The amateur association's special share carries identity-protection rights, not general economic control.",
+  "SC Cambuur: the foundation is confirmed as sole shareholder and Stadion058 B.V. as a wholly owned club-group vehicle. The stadium capacity and earlier controlling ownership history were not verified.",
+  "sc Heerenveen: the foundation-to-holding chain is confirmed, but no individual UBO or change of control since 2000 was established. The club's reported interest in Sportstad Heerenveen does not by itself prove direct legal ownership of the stadium property.",
+  "Sparta Rotterdam: the 2024-25 annual report confirms the current two-foundation shareholding in Sparta Beheer B.V. The date at which this ownership structure was established, earlier changes of control and the exact legal title to Het Kasteel need further verification.",
+  "Telstar: Stichting Pro Telstar is identified as owner of Telstar 1963 N.V. by a company-information source, but exact shareholding and the foundation's underlying control structure were not established. Stadium capacity, opening year and ownership were not verified.",
+  "Willem II: the 99.5% holding by Willem II Holding B.V. is documented from October 2022. The UBO chain above the holding company, previous controlling owners since 2000 and transaction consideration remain unverified.",
+  "League population: all 18 clubs were verified against the official Eredivisie club directory, but the directory does not itself document ownership or stadium legal title. Source: https://eredivisie.nl/competitie/clubs/.",
+  "Foreign ownership classification is based on the registered country of the direct holding or the disclosed ultimate owner. Some Dutch-registered holding companies have unresolved foreign or individual UBOs; those are not classified as foreign without evidence.",
+  "For several foundations and STAK structures, the legal entity is the controlling shareholder but there is no conventional individual beneficial owner. Their governance is therefore represented as member- or foundation-controlled rather than attributed to an individual.",
+  "Some historical ownership periods begin before the first opened source that confirms the current structure. Blank start dates are intentional and should not be replaced with assumed founding or restructuring dates."
+ ]
+}

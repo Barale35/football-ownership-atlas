@@ -25,4 +25,4 @@ npm install
 npm run dev
 npm run build   # static site in dist/
 ```
-`scripts/build_seed.py` generated the first seed (2 Dec 2026). After the seed, edit the JSON directly.
+`scripts/build_seed.py` generated the first seed (2 Dec 2026) and must not be re-run: the JSON in `data/` is now the source of truth. New leagues and corrections arrive through the two-agent workflow in `agents/` (researcher → fact-checker → `scripts/merge_research.py`, which publishes only confirmed or corrected records).

@@ -1,0 +1,1975 @@
+{
+ "scope": "Serie A 2026-27 and Premier League 2026-27 changes of control since 2000; CFG acquisitions (not completed in this pass)",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "atalanta",
+   "name": "Atalanta",
+   "city": "Bergamo",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Percassi family",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2010-06",
+     "end": "2022-02",
+     "vehicle": null,
+     "sources": [
+      "https://archivio.blitzquotidiano.it/sport/atalanta-ruggeri-percassi-408386/",
+      "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
+     ],
+     "confidence": "B",
+     "note": "Deal signed late on 3 June 2010 with the Ruggeri family (Blitz Quotidiano, 4 June 2010); stake and price not stated in the source opened. Control passed to the shared La Dea structure in Feb 2022."
+    },
+    {
+     "owner_name": "Stephen Pagliuca (investor group, via La Dea Srl)",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 62,
+     "control": true,
+     "start": "2022-02",
+     "end": null,
+     "vehicle": "La Dea H Srl",
+     "sources": [
+      "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/",
+      "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+     ],
+     "confidence": "B",
+     "note": "55% of La Dea from Feb 2022; 62% after the Jan 2025 recapitalisation (67m of the 72m from the US group). La Dea H now owns 100% of Atalanta after buying out the ~14% minorities (it held ~86% in 2022). Arctos Partners is part of the US group. Governance described as an equal partnership; the Percassi family remains the largest single shareholder and holds a pledge over the majority stake linked to a 23m vendor loan, so \"control\" is shared in practice."
+    },
+    {
+     "owner_name": "Percassi family",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 38,
+     "control": false,
+     "start": "2022-02",
+     "end": null,
+     "vehicle": "Odissea Srl via La Dea H Srl",
+     "sources": [
+      "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/",
+      "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+     ],
+     "confidence": "B",
+     "note": "45% of La Dea in 2022, 38% after the Jan 2025 recapitalisation. Antonio Percassi remains president and Luca Percassi CEO."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2010-06",
+     "buyer": "Percassi family",
+     "seller": "Ruggeri family",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://archivio.blitzquotidiano.it/sport/atalanta-ruggeri-percassi-408386/"
+     ],
+     "confidence": "C",
+     "note": "Signing late on 3 June 2010, board ratification 4 June. Stake and price not disclosed in the source opened."
+    },
+    {
+     "date": "2022-02",
+     "buyer": "Stephen Pagliuca-led US investor group",
+     "seller": "Percassi family (La Dea Srl)",
+     "stake_pct": 55,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Purchase of 55% of the holding La Dea Srl, which then held about 86% of Atalanta",
+     "sources": [
+      "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
+     ],
+     "confidence": "B",
+     "note": "Announced 19 Feb 2022; price not disclosed. Look-through stake in Atalanta at the time about 47% (55% x 86%), not stated by the source."
+    },
+    {
+     "date": "2025-01",
+     "buyer": "Pagliuca-led US investor group (incl. Arctos)",
+     "seller": "n/a (recapitalisation)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 72000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase of 72m at La Dea H (67m US group, 5m Percassi); US group to 62%, Percassi to 38%; La Dea H buys out minorities to 100% of Atalanta",
+     "sources": [
+      "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+     ],
+     "confidence": "B",
+     "note": "Not a change of control; 72m is the recapitalisation amount, not a purchase price. Headline cites 70m."
+    }
+   ]
+  },
+  {
+   "id": "bologna",
+   "name": "Bologna",
+   "city": "Bologna",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Joey Saputo (Saputo family)",
+     "owner_type": "family",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2014-10",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.ilpost.it/2014/10/14/bologna-tacopina-saputo/"
+     ],
+     "confidence": "B",
+     "note": "Acquired in Oct 2014 by a North American group fronted by Joe Tacopina, with Saputo as main financial backer (\"socio forte\"). Saputo's later sole control and the current 99.93% figure were not re-verified in this pass; the dataset vehicle \"Saputo Inc.\" is not supported by the source opened."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014-10",
+     "buyer": "North American investor group led by Joe Tacopina, backed by Joey Saputo",
+     "seller": "Board shareholders led by Albano Guaraldi",
+     "stake_pct": 99,
+     "price_eur": 6000000,
+     "price_original": {
+      "amount": 6000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": 6060606,
+     "structure": "Share purchase of 99% for 6m plus a 12m capital increase (6m paid immediately to cover debts)",
+     "sources": [
+      "https://www.ilpost.it/2014/10/14/bologna-tacopina-saputo/"
+     ],
+     "confidence": "B",
+     "note": "Completed evening of 13 Oct 2014. Implied value = 6m / 99% (equity only, before the capital increase). Remaining 1% with a fan association."
+    }
+   ]
+  },
+  {
+   "id": "cagliari",
+   "name": "Cagliari",
+   "city": "Cagliari",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Tommaso Giulini (Fluorsid)",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2014-06",
+     "end": null,
+     "vehicle": "Fluorsid Group",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=3700"
+     ],
+     "confidence": "B",
+     "note": "Contract signed overnight 15-16 June 2014 for 100% of the shares. Previous controlling owner Massimo Cellino (president for 22 years) not separately recorded here."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014-06",
+     "buyer": "Fluorsid Group (Tommaso Giulini)",
+     "seller": "Massimo Cellino",
+     "stake_pct": 100,
+     "price_eur": 48000000,
+     "price_original": {
+      "amount": 48000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": 48000000,
+     "structure": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=3700"
+     ],
+     "confidence": "B",
+     "note": "Debt treatment not stated in the source."
+    }
+   ]
+  },
+  {
+   "id": "como",
+   "name": "Como",
+   "city": "Como",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Hartono family (Djarum, via SENT Entertainment)",
+     "owner_type": "family",
+     "hq_country": "GBR",
+     "ubo_country": "IDN",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2019-04",
+     "end": null,
+     "vehicle": "SENT Entertainment Ltd",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=44650"
+     ],
+     "confidence": "B",
+     "note": "Sale announced 4 April 2019; UK register lists Robert Budi Hartono as person with significant control of SENT. Stake not stated (described as a full handover)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-04",
+     "buyer": "SENT Entertainment (Hartono)",
+     "seller": "Massimo Nicastro (implied)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=44650"
+     ],
+     "confidence": "B",
+     "note": "Price and stake not disclosed. Seller named only implicitly (\"ormai ex patron\")."
+    }
+   ]
+  },
+  {
+   "id": "fiorentina",
+   "name": "Fiorentina",
+   "city": "Florence",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Della Valle family",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2002",
+     "end": "2019-06",
+     "vehicle": null,
+     "sources": [
+      "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+     ],
+     "confidence": "B",
+     "note": "Took over in 2002 after the collapse of Cecchi Gori's group (club restarted in Serie C2); owned for 17 years."
+    },
+    {
+     "owner_name": "Commisso family",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2019-06",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.ilpost.it/2019/06/06/fiorentina-commisso/",
+      "https://www.foxsports.com/articles/soccer/son-of-late-fiorentina-owner-rocco-commisso-takes-over-club"
+     ],
+     "confidence": "B",
+     "note": "Rocco Commisso completed the purchase on 6 June 2019; he died in Jan 2026 and his son Giuseppe became president on 27 Jan 2026, family ownership continuing. The dataset 97% was not re-verified."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-06",
+     "buyer": "Rocco Commisso",
+     "seller": "Della Valle family",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+     ],
+     "confidence": "B",
+     "note": "Price estimated at 160-170m (range, not disclosed officially), covering players, corporate structures and brand. Stake not stated."
+    }
+   ]
+  },
+  {
+   "id": "frosinone",
+   "name": "Frosinone",
+   "city": "Frosinone",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Maurizio Stirpe",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2003",
+     "end": "2026-07",
+     "vehicle": null,
+     "sources": [
+      "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD"
+     ],
+     "confidence": "C",
+     "note": "Start year derived from Il Sole 24 Ore (July 2026): \"at the helm for twenty-three years\"; exact month and whether this marks ownership or presidency not verified. 100% before the sale not directly stated."
+    },
+    {
+     "owner_name": "Maurizio Stirpe",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 20,
+     "control": false,
+     "start": "2026-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/",
+      "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD"
+     ],
+     "confidence": "B",
+     "note": "Retains 20% and remains president; stays on the board for at least two years."
+    },
+    {
+     "owner_name": "Clara Vista Investment Partners",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 80,
+     "control": true,
+     "start": "2026-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/",
+      "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD",
+      "https://www.sidley.com/en/newslanding/newsannouncements/2026/07/sidley-represents-clara-vista-investment-partners"
+     ],
+     "confidence": "B",
+     "note": "Binding offer accepted 15 June 2026, contract signed 1 July 2026; closing was expected end of July 2026 (Sidley release of 6 July 2026 says the stake was acquired). Also takes 51% of the company managing the stadium and facilities."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-07",
+     "buyer": "Clara Vista Investment Partners",
+     "seller": "Maurizio Stirpe",
+     "stake_pct": 80,
+     "price_eur": 41500000,
+     "price_original": {
+      "amount": 41500000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Mostly primary capital: 35m injected into the club plus 6.5m to settle the shareholder's outstanding liabilities; includes 51% of the stadium/facilities company",
+     "sources": [
+      "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD",
+      "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/",
+      "https://www.twtd.co.uk/ipswich-town-news/52292/"
+     ],
+     "confidence": "B",
+     "note": "Total deal value 41.5m (Il Sole 24 Ore; also TWTD). Calcio e Finanza reports the price as undisclosed. Implied value left null: the 41.5m is mostly new money into the club, so price/stake (51.9m, as in data/deals.json) is not a like-for-like equity valuation. Exact closing date not confirmed."
+    }
+   ]
+  },
+  {
+   "id": "genoa",
+   "name": "Genoa",
+   "city": "Genoa",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Enrico Preziosi",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2003",
+     "end": "2021-09",
+     "vehicle": null,
+     "sources": [
+      "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news"
+     ],
+     "confidence": "B",
+     "note": "Owner since 2003, when he rescued the club from bankruptcy (Sky Sport)."
+    },
+    {
+     "owner_name": "777 Partners",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99.9,
+     "control": true,
+     "start": "2021-09",
+     "end": "2024-12",
+     "vehicle": null,
+     "sources": [
+      "https://www.cbssports.com/soccer/news/serie-as-genoa-are-now-under-american-ownership-after-miami-based-777-partners-completes-takeover",
+      "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news"
+     ],
+     "confidence": "B",
+     "note": "Acquired 99.9% in Sept 2021; diluted to a minority by the Dec 2024 capital increase. Ownership of the residual stake has been disputed with 777's creditor A-CAP."
+    },
+    {
+     "owner_name": "Dan Șucu",
+     "owner_type": "individual",
+     "hq_country": "ROU",
+     "ubo_country": "ROU",
+     "state_link": null,
+     "pct": 77,
+     "control": true,
+     "start": "2024-12",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=174797",
+      "https://www.calcioefinanza.it/?p=212110"
+     ],
+     "confidence": "B",
+     "note": "About 77% (\"nell'intorno del 77%\") via subscription of the entire capital increase approved 18 Dec 2024."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-09",
+     "buyer": "777 Partners",
+     "seller": "Enrico Preziosi",
+     "stake_pct": 99.9,
+     "price_eur": null,
+     "price_original": {
+      "amount": 175000000,
+      "currency": "USD"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Share purchase plus new capital and assumption of certain liabilities",
+     "sources": [
+      "https://www.cbssports.com/soccer/news/serie-as-genoa-are-now-under-american-ownership-after-miami-based-777-partners-completes-takeover",
+      "https://ca.sports.yahoo.com/777-partners-acquires-serie-genoa-094523645.html",
+      "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news"
+     ],
+     "confidence": "C",
+     "note": "Announced 23 Sept 2021. 175m USD is an \"enterprise value\" from unnamed sources (Yahoo, corrected from 150m); not officially disclosed, no EUR figure given."
+    },
+    {
+     "date": "2024-12",
+     "buyer": "Dan Șucu (investment vehicle)",
+     "seller": "n/a (capital increase; 777 Partners diluted)",
+     "stake_pct": 77,
+     "price_eur": 40000000,
+     "price_original": {
+      "amount": 40000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Reserved capital increase of 45,356,262 EUR, of which 40m paid and 5,356,262 free; subscribed entirely by Șucu",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=174797"
+     ],
+     "confidence": "B",
+     "note": "Board approval 18 Dec 2024. Stake \"around 77%\". A-CAP (777's main creditor) contested the operation; the Tribunale di Genova rejected its precautionary appeal in July 2025, merits hearing pending."
+    }
+   ]
+  },
+  {
+   "id": "inter",
+   "name": "Inter",
+   "city": "Milan",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Massimo Moratti",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "1995",
+     "end": "2013-11",
+     "vehicle": "Internazionale Holding Srl",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=1212",
+      "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente"
+     ],
+     "confidence": "B",
+     "note": "Start year 1995 not re-verified (pre-2000). Kept 29.5% after Nov 2013; sold it in 2016 as part of the Suning deal (transferred to Thohir first)."
+    },
+    {
+     "owner_name": "Erick Thohir (International Sports Capital)",
+     "owner_type": "individual",
+     "hq_country": "IDN",
+     "ubo_country": "IDN",
+     "state_link": null,
+     "pct": 70,
+     "control": true,
+     "start": "2013-11",
+     "end": "2016-06",
+     "vehicle": "International Sports Capital",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=1212",
+      "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente",
+      "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/"
+     ],
+     "confidence": "B",
+     "note": "70% via a reserved capital increase; binding agreement 15 Oct 2013, shareholders' meeting 15 Nov 2013. Remained a minority holder (31.05%) until Jan 2019, when ISC HK sold to LionRock Capital."
+    },
+    {
+     "owner_name": "Suning Holdings (Zhang family)",
+     "owner_type": "corporate",
+     "hq_country": "CHN",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": 68.55,
+     "control": true,
+     "start": "2016-06",
+     "end": "2024-05",
+     "vehicle": "Grand Tower S.à r.l.",
+     "sources": [
+      "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/",
+      "https://inter.it/en/news/corporate-communication-05-23-2024"
+     ],
+     "confidence": "B",
+     "note": "68.55% held by Grand Tower S.à r.l.; lost control on enforcement of the pledge on Great Horizon S.à r.l. shares, May 2024."
+    },
+    {
+     "owner_name": "Oaktree Capital Management",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99.6,
+     "control": true,
+     "start": "2024-05",
+     "end": null,
+     "vehicle": "OCM Luxembourg Sunshine S.à r.l. / Great Horizon S.à r.l.",
+     "sources": [
+      "https://inter.it/en/news/corporate-communication-05-23-2024",
+      "https://www.calcioefinanza.it/?p=153630",
+      "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/"
+     ],
+     "confidence": "A",
+     "note": "Indirect control of 99.6%: Grand Tower 68.55% plus 31.05% held through LionRock Zuqiu Ltd / International Sports Capital S.p.A., both under Great Horizon."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-11",
+     "buyer": "International Sports Capital (Erick Thohir, Rosan Roeslani, Handy Soetedjo)",
+     "seller": "Internazionale Holding (Moratti) - no shares sold",
+     "stake_pct": 70,
+     "price_eur": 250000000,
+     "price_original": {
+      "amount": 250000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Reserved capital increase; Moratti received nothing",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=1212",
+      "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente"
+     ],
+     "confidence": "B",
+     "note": "Calcio e Finanza: club valued about 350m \"including debts\" (~200m), but also says 70% \"is worth about 250m\" - internally inconsistent, so implied value left null."
+    },
+    {
+     "date": "2016-06",
+     "buyer": "Suning (Zhang Jindong)",
+     "seller": "International Sports Capital (Thohir) and Internazionale Holding (Moratti)",
+     "stake_pct": 68.55,
+     "price_eur": 270000000,
+     "price_original": {
+      "amount": 270000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": 393873085,
+     "structure": "Mix of share purchase and reserved capital increase; Suning also took on a substantial part of club debts (per Reuters, cited by Calcio e Finanza)",
+     "sources": [
+      "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/"
+     ],
+     "confidence": "B",
+     "note": "Announced 6 June 2016, ratified at shareholders' meeting 28 June 2016. Implied value = 270m / 68.55% (mechanical; ignores the primary/secondary mix and debt)."
+    },
+    {
+     "date": "2019-01",
+     "buyer": "LionRock Capital",
+     "seller": "International Sports Capital HK Ltd (Thohir)",
+     "stake_pct": 31.05,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://inter.it/en/news/2019-01-25-lionrock-capital-acquires-3105percent-of-fc-internazionale-milano-spa"
+     ],
+     "confidence": "A",
+     "note": "Minority stake, price not disclosed."
+    },
+    {
+     "date": "2024-05",
+     "buyer": "Oaktree (OCM Luxembourg Sunshine S.à r.l.)",
+     "seller": "Suning / Zhang family (Great Horizon S.à r.l.)",
+     "stake_pct": 99.6,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Enforcement of pledge on Great Horizon S.à r.l. shares by Security Agent GLAS Trust after non-repayment of a 3-year loan (275m at 12%, May 2021) maturing 21 May 2024, with ~395m outstanding",
+     "sources": [
+      "https://inter.it/en/news/corporate-communication-05-23-2024",
+      "https://www.calcioefinanza.it/?p=153630",
+      "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/",
+      "https://www.cbssports.com/soccer/news/inter-sale-what-takeover-by-american-fund-oaktree-means-for-the-serie-a-champions"
+     ],
+     "confidence": "A",
+     "note": "No cash price: debt-for-control enforcement. 395m is the outstanding loan, not a valuation."
+    }
+   ]
+  },
+  {
+   "id": "juventus",
+   "name": "Juventus",
+   "city": "Turin",
+   "country": "ITA",
+   "ownership_model": "listed",
+   "ownership": [
+    {
+     "owner_name": "Agnelli family (Exor)",
+     "owner_type": "family",
+     "hq_country": "NLD",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 65.375,
+     "control": true,
+     "start": "1923",
+     "end": null,
+     "vehicle": "Exor N.V.",
+     "sources": [
+      "https://www.calcioefinanza.it/2026/03/10/azionariato-juventus-exor-tether-lindsell-train-aumento-capitale/",
+      "https://www.milanofinanza.it/news/exor-dice-no-a-tether-respinta-all-unanimita-l-offerta-per-la-quota-di-controllo-della-juventus-202512131526118167"
+     ],
+     "confidence": "A",
+     "note": "Corrected from 63.77%: 65.375% of capital and 78.081% of voting rights after the 2025-26 capital increase (Juventus 31 Dec 2025 financial statements, via Calcio e Finanza). Exor's board unanimously rejected Tether's Dec 2025 offer (2.66 EUR/share, ~1.1bn equity value for 100%)."
+    },
+    {
+     "owner_name": "Tether",
+     "owner_type": "corporate",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 11.527,
+     "control": false,
+     "start": "2025",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2026/03/10/azionariato-juventus-exor-tether-lindsell-train-aumento-capitale/",
+      "https://www.milanofinanza.it/news/exor-dice-no-a-tether-respinta-all-unanimita-l-offerta-per-la-quota-di-controllo-della-juventus-202512131526118167"
+     ],
+     "confidence": "B",
+     "note": "11.527% of capital, 7.297% of votes (31 Dec 2025). Entry date and HQ country not verified in this pass."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "lazio",
+   "name": "Lazio",
+   "city": "Rome",
+   "country": "ITA",
+   "ownership_model": "listed",
+   "ownership": [
+    {
+     "owner_name": "Claudio Lotito",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 67,
+     "control": true,
+     "start": "2004-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=158996"
+     ],
+     "confidence": "B",
+     "note": "Became owner on 19 July 2004 with 26.9%; raised to about 67% by 2010. The dataset 66.7% could not be checked against the Consob register (page blocked); 67% is the figure reported by Calcio e Finanza."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2004-07",
+     "buyer": "Claudio Lotito",
+     "seller": "Not stated (post-Cragnotti crisis)",
+     "stake_pct": 26.9,
+     "price_eur": 18200000,
+     "price_original": {
+      "amount": 18200000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": 67657993,
+     "structure": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=158996"
+     ],
+     "confidence": "B",
+     "note": "18,268,506 shares. Implied value = 18.2m / 26.9%. Lotito spent about 29m more on shares 2004-2010 (incl. a 2006 tender offer that was not completed)."
+    }
+   ]
+  },
+  {
+   "id": "lecce",
+   "name": "Lecce",
+   "city": "Lecce",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Saverio Sticchi Damiani",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.tuttomercatoweb.com/serie-a/lecce-sono-passati-ormai-10-anni-sticchi-damiani-racconta-la-sua-storia-tra-bilanci-e-futuro-2077118",
+      "https://www.tuttomercatoweb.com/altre-notizie/ufficiale-lecce-sticchi-damiani-acquisisce-le-quote-di-de-picciotto-la-nota-del-club-1692614"
+     ],
+     "confidence": "C",
+     "note": "Described as majority shareholder (\"socio di maggioranza\") of a group of local entrepreneurs that took over about ten years before March 2025; bought René De Picciotto's stake (closing 1 July 2022). The dataset 54.6% could not be verified and is removed; start date unknown."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "milan",
+   "name": "AC Milan",
+   "city": "Milan",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Fininvest (Berlusconi family)",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 99.93,
+     "control": true,
+     "start": "1986",
+     "end": "2017-04",
+     "vehicle": null,
+     "sources": [
+      "https://www.ilpost.it/2017/04/13/milan-closing-vendita/"
+     ],
+     "confidence": "B",
+     "note": "Start year 1986 not re-verified (pre-2000)."
+    },
+    {
+     "owner_name": "Li Yonghong (Rossoneri Sport Investment Lux)",
+     "owner_type": "individual",
+     "hq_country": "CHN",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": 99.93,
+     "control": true,
+     "start": "2017-04",
+     "end": "2018-07",
+     "vehicle": "Rossoneri Sport Investment Luxembourg",
+     "sources": [
+      "https://www.ilpost.it/2017/04/13/milan-closing-vendita/",
+      "https://www.insideworldfootball.com/2018/07/12/elliott-takes-control-ac-milan-throws-club-another-e50m/"
+     ],
+     "confidence": "B",
+     "note": "Sole owner of the Luxembourg vehicle; purchase partly funded by Elliott."
+    },
+    {
+     "owner_name": "Elliott Management",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99.93,
+     "control": true,
+     "start": "2018-07",
+     "end": "2022-08",
+     "vehicle": "Rossoneri Sport Investment Luxembourg",
+     "sources": [
+      "https://www.football-italia.net/124293/official-elliott-now-own-milan",
+      "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+      "https://www.ilpost.it/2022/08/31/redbird-acquista-milan/"
+     ],
+     "confidence": "B",
+     "note": "Took control 10 July 2018 by enforcing its security after Li defaulted. Kept a minority stake and board seats after the 2022 sale; Elliott managers left the board after the Jan 2026 refinancing."
+    },
+    {
+     "owner_name": "RedBird Capital Partners (Gerry Cardinale)",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99.93,
+     "control": true,
+     "start": "2022-08",
+     "end": null,
+     "vehicle": "ACM Bidco B.V.",
+     "sources": [
+      "https://en.ilsole24ore.com/art/milan-redbird-pays-170-million-and-reduces-debt-AGfKnTtB",
+      "https://www.ilpost.it/2022/08/31/redbird-acquista-milan/",
+      "https://www.milanofinanza.it/news/milan-redbird-chiude-l-acquisto-da-1-2-mld-i-new-york-yankees-entrano-nel-club-rossonero-202208311528234429"
+     ],
+     "confidence": "B",
+     "note": "Corrected from 99% to 99.93% (stake acquired via Dutch vehicle ACM Bidco per Il Sole 24 Ore). Yankee Global Enterprises holds an undisclosed minority stake."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-04",
+     "buyer": "Rossoneri Sport Investment Lux (Li Yonghong)",
+     "seller": "Fininvest",
+     "stake_pct": 99.93,
+     "price_eur": 740000000,
+     "price_original": {
+      "amount": 740000000,
+      "currency": "EUR"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Total valuation 740m including ~220m debt (at 30 June 2016); plus 90m to repay Fininvest's capital contributions since 1 July 2016; final payment 270m at closing. Financed in part by an Elliott loan (180m to the vehicle plus 123m of club bonds = 303m)",
+     "sources": [
+      "https://www.ilpost.it/2017/04/13/milan-closing-vendita/",
+      "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+      "https://www.football-italia.net/124293/official-elliott-now-own-milan"
+     ],
+     "confidence": "B",
+     "note": "Closed 13 April 2017. Implied value left null because the price is an enterprise value."
+    },
+    {
+     "date": "2018-07",
+     "buyer": "Elliott Management",
+     "seller": "Li Yonghong (Rossoneri Sport Investment Lux)",
+     "stake_pct": 99.93,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Debt default / enforcement of pledge over shares after Li failed to repay a 32m advance for a capital increase; total exposure 303m loan+bonds",
+     "sources": [
+      "https://www.football-italia.net/124293/official-elliott-now-own-milan",
+      "https://www.insideworldfootball.com/2018/07/12/elliott-takes-control-ac-milan-throws-club-another-e50m/",
+      "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/"
+     ],
+     "confidence": "B",
+     "note": "No price. Elliott then injected ~50m immediately and about 538m in total."
+    },
+    {
+     "date": "2022-08",
+     "buyer": "RedBird Capital Partners (ACM Bidco)",
+     "seller": "Elliott Management",
+     "stake_pct": 99.93,
+     "price_eur": 1200000000,
+     "price_original": {
+      "amount": 1200000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Equity ~650m from RedBird fund subscribers plus a 550m vendor loan from Elliott (8%, due 31 Aug 2025, secured on Milan shares); 170m repaid and maturity extended to July 2028 in Dec 2024; refinanced with Comvest for ~550m in Jan 2026",
+     "sources": [
+      "https://en.ilsole24ore.com/art/milan-redbird-pays-170-million-and-reduces-debt-AGfKnTtB",
+      "https://www.ilpost.it/2022/08/31/redbird-acquista-milan/",
+      "https://www.milanofinanza.it/news/milan-redbird-chiude-l-acquisto-da-1-2-mld-i-new-york-yankees-entrano-nel-club-rossonero-202208311528234429",
+      "https://www.acmilan.com/it/news/articoli/club/2022-08-31/redbird-capital-partners-completa-l-acquisizione-di-ac-milan",
+      "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+      "https://www.calcioefinanza.it/2026/01/30/redbird-cifre-del-nuovo-finanziamento-da-comvest-per-il-milan/",
+      "https://www.acmilan.com/en/news/articles/club/2026-01-30/redbird-capital-partners-completes-refinancing-of-ac-milan"
+     ],
+     "confidence": "B",
+     "note": "Closed 31 Aug 2022. 1.2bn is the reported valuation of the club; Calcio e Finanza says Elliott collected 1.16bn and puts the vendor loan at 560m (vs 550m in Il Sole 24 Ore). Whether 1.2bn includes debt not stated."
+    }
+   ]
+  },
+  {
+   "id": "monza",
+   "name": "Monza",
+   "city": "Monza",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Fininvest (Berlusconi family)",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2018-09",
+     "end": "2025-09",
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2018/09/25/berlusconi-compra-il-monza-fininvest/",
+      "https://www.calcioefinanza.it/?p=204212"
+     ],
+     "confidence": "B",
+     "note": "Bought 100% from Nicola Colombo (Sept 2018). Retained 20% after the first closing (25 Sept 2025), to be sold by June 2026; completion of that second step not verified."
+    },
+    {
+     "owner_name": "Beckett Layne Ventures",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 80,
+     "control": true,
+     "start": "2025-09",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=204212",
+      "https://en.ilsole24ore.com/art/monza-officially-passes-us-fund-beckett-layne-ventures-AH887MpC",
+      "https://www.calciomercato.com/notizie/monza-ufficiale-la-cessione-del-100-delle-quote-del-club-il-comunicato/blt5e0047dffbb84a7f"
+     ],
+     "confidence": "B",
+     "note": "Start corrected from 2025 to 2025-09 (first closing 25 Sept 2025). Agreement of 1 July 2025 covers 100%; remaining 20% due by June 2026 (not verified, so 80% kept)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-09",
+     "buyer": "Fininvest",
+     "seller": "Nicola Colombo",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2018/09/25/berlusconi-compra-il-monza-fininvest/"
+     ],
+     "confidence": "B",
+     "note": "Valuation estimated between 2.5m and 3m (range; headline says 2-3m); final price to be set after 2017-18 accounts."
+    },
+    {
+     "date": "2025-09",
+     "buyer": "Beckett Layne Ventures",
+     "seller": "Fininvest",
+     "stake_pct": 80,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Two-step sale of 100%: 80% at first closing 25 Sept 2025, 20% by June 2026",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=204212",
+      "https://en.ilsole24ore.com/art/monza-officially-passes-us-fund-beckett-layne-ventures-AH887MpC",
+      "https://www.calciomercato.com/notizie/monza-ufficiale-la-cessione-del-100-delle-quote-del-club-il-comunicato/blt5e0047dffbb84a7f"
+     ],
+     "confidence": "B",
+     "note": "Il Sole 24 Ore: deal based on an enterprise value of approximately 45m and equity value of 30m for 100% (\"approximately\"); price for the 80% not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "napoli",
+   "name": "Napoli",
+   "city": "Naples",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Aurelio De Laurentiis (Filmauro)",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2004-09",
+     "end": null,
+     "vehicle": "Filmauro",
+     "sources": [
+      "https://www.uefa.com/news-media/news/01a1-0f8ee0761708-0380e6ed64ff-1000--new-beginning-for-napoli",
+      "https://en.ilsole24ore.com/art/napoli-de-laurentiis-20-years-of-financial-success-in-italian-football-AHw9LNv"
+     ],
+     "confidence": "B",
+     "note": "New company \"Napoli Soccer\" owned by De Laurentiis formed after SSC Napoli's bankruptcy (UEFA, 7 Sept 2004). Vehicle (Filmauro) and 100% not confirmed by the sources opened."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2004-09",
+     "buyer": "Aurelio De Laurentiis",
+     "seller": "n/a (new company after bankruptcy of SSC Napoli)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.uefa.com/news-media/news/01a1-0f8ee0761708-0380e6ed64ff-1000--new-beginning-for-napoli",
+      "https://en.ilsole24ore.com/art/napoli-de-laurentiis-20-years-of-financial-success-in-italian-football-AHw9LNv"
+     ],
+     "confidence": "B",
+     "note": "Price not stated; Il Sole 24 Ore mentions a 32m UniCredit loan and 16.6m capital in Serie C as financing, not a purchase price."
+    }
+   ]
+  },
+  {
+   "id": "parma",
+   "name": "Parma",
+   "city": "Parma",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Krause Group (Kyle Krause)",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99,
+     "control": true,
+     "start": "2020-09",
+     "end": null,
+     "vehicle": "Krause Group Italia",
+     "sources": [
+      "https://www.calcioefinanza.it/2020/09/18/ufficiale-krause-e-il-nuovo-proprietario-del-parma/",
+      "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+     ],
+     "confidence": "B",
+     "note": "90% from 18 Sept 2020; 99% after buying Nuovo Inizio's 9% (Oct 2024). 1% held by Parma Partecipazioni Calcistiche."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-09",
+     "buyer": "Krause Group",
+     "seller": "Nuovo Inizio (Parma entrepreneurs)",
+     "stake_pct": 90,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Also 99% of Progetto Stadio Parma srl",
+     "sources": [
+      "https://www.calcioefinanza.it/2020/09/18/ufficiale-krause-e-il-nuovo-proprietario-del-parma/",
+      "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+     ],
+     "confidence": "B",
+     "note": "Deed signed 18 Sept 2020. Price not disclosed; a 2024 article refers to \"about 100m\" in connection with the 2020 transaction without saying whether it is price or total commitment."
+    },
+    {
+     "date": "2024-10",
+     "buyer": "Krause Group Italia",
+     "seller": "Nuovo Inizio",
+     "stake_pct": 9,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Execution of 2020 agreements",
+     "sources": [
+      "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "roma",
+   "name": "Roma",
+   "city": "Rome",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Sensi family",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "1993",
+     "end": "2011-08",
+     "vehicle": "Italpetroli / Newco Roma / Roma 2000",
+     "sources": [
+      "https://sport.sky.it/calcio/2010/07/31/roma_unicredit_sensi_opzione_di_acquisto",
+      "https://borsaitaliana.it/eurotlx/notices/4e3a6a03ed7cb.pdf"
+     ],
+     "confidence": "B",
+     "note": "From July 2010 control sat in Newco Roma (Sensi 51%, UniCredit 49%) under a debt settlement; UniCredit held a call option and ran the sale. 1993 start not re-verified."
+    },
+    {
+     "owner_name": "James Pallotta (US investor group)",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2011-08",
+     "end": "2020-08",
+     "vehicle": "NEEP Roma Holding S.p.A. / AS Roma SPV LLC",
+     "sources": [
+      "https://borsaitaliana.it/eurotlx/notices/4e3b91f9cc915.pdf",
+      "https://www.espn.com/sports/soccer/news/_/id/6873119/group-led-thomas-dibenedetto-buys-italian-club-roma",
+      "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf"
+     ],
+     "confidence": "B",
+     "note": "Initially DiBenedetto AS Roma LLC (Thomas DiBenedetto, with Pallotta, Ruane, D'Amore) held 60% of NEEP Roma Holding, UniCredit 40%; NEEP held ~67.1% of AS Roma. AS Roma SPV bought UniCredit's NEEP stake in Aug 2014. At exit, AS Roma SPV held 86.6% (3.3% direct, 83.3% via NEEP)."
+    },
+    {
+     "owner_name": "The Friedkin Group (Dan Friedkin)",
+     "owner_type": "family",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2020-08",
+     "end": null,
+     "vehicle": "Romulus and Remus Investments LLC",
+     "sources": [
+      "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf",
+      "https://www.asroma.com/en/news/58441/official-statement-regarding-the-ownership-of-as-roma"
+     ],
+     "confidence": "A",
+     "note": "86.6% acquired 17 Aug 2020, followed by a mandatory tender offer for the remaining 13.4% at 0.1165 EUR/share. Current 100% not re-verified in this pass."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2011-08",
+     "buyer": "NEEP Roma Holding (DiBenedetto AS Roma LLC 60%, UniCredit 40%)",
+     "seller": "Roma 2000 (Sensi family / UniCredit)",
+     "stake_pct": 67.097,
+     "price_eur": null,
+     "price_original": {
+      "amount": 100000000,
+      "currency": "USD"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Also acquired 100% of ASR Real Estate and Brand Management; mandatory tender offer at 0.6781 EUR/share for remaining 32.1%",
+     "sources": [
+      "https://borsaitaliana.it/eurotlx/notices/4e3b91f9cc915.pdf",
+      "https://borsaitaliana.it/eurotlx/notices/4e3a6a03ed7cb.pdf",
+      "https://www.espn.com/sports/soccer/news/_/id/6873119/group-led-thomas-dibenedetto-buys-italian-club-roma",
+      "https://www.finanzaonline.com/notizie/roma-di-benedettounicredit-lanciano-opa-obbligatoria-06781-euro-azione-344611"
+     ],
+     "confidence": "B",
+     "note": "Closed 18 Aug 2011. Price not disclosed in the official notices; ESPN/AP reports \"about $100 million\"."
+    },
+    {
+     "date": "2014-08",
+     "buyer": "AS Roma SPV LLC",
+     "seller": "UniCredit",
+     "stake_pct": null,
+     "price_eur": 33000000,
+     "price_original": {
+      "amount": 33000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Purchase of UniCredit's entire stake in NEEP Roma Holding",
+     "sources": [
+      "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2014/unicredit-cede-ad-as-roma-spv--llc-lintera-partecipazione-aziona.html"
+     ],
+     "confidence": "A",
+     "note": "UniCredit release 11 Aug 2014; consideration 33m paid at closing. Percentage of NEEP not stated in release."
+    },
+    {
+     "date": "2020-08",
+     "buyer": "The Friedkin Group (Romulus and Remus Investments LLC)",
+     "seller": "AS Roma SPV LLC (Pallotta group)",
+     "stake_pct": 86.6,
+     "price_eur": 63414047,
+     "price_original": {
+      "amount": 63414047,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": 73226382,
+     "structure": "Purchase of shares at 0.1165 EUR/share plus certain other assets and liabilities (incl. funds advanced by the SPV); mandatory tender offer for remaining 13.4%",
+     "sources": [
+      "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf",
+      "https://www.asroma.com/en/news/58441/official-statement-regarding-the-ownership-of-as-roma"
+     ],
+     "confidence": "A",
+     "note": "Completed 17 Aug 2020. Club statement: transaction valued at approximately 591m (EV, breakdown not given). Implied value = equity price / 86.6% and excludes the liabilities assumed."
+    }
+   ]
+  },
+  {
+   "id": "sassuolo",
+   "name": "Sassuolo",
+   "city": "Sassuolo",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Squinzi family (Mapei)",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2003",
+     "end": null,
+     "vehicle": "Mapei S.p.A.",
+     "sources": [
+      "https://www.sassuolocalcio.it/en/?p=8891",
+      "https://www.calcioefinanza.it/2019/10/03/quanto-ha-speso-squinzi-sassuolo/"
+     ],
+     "confidence": "B",
+     "note": "Club site: Squinzi joined as main sponsor in 2002 and acquired the club in 2003 (corrected from 2002); Calcio e Finanza says 2002. Mapei S.p.A. exercises management and coordination. Dataset 100% not verified."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "torino",
+   "name": "Torino",
+   "city": "Turin",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Urbano Cairo",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2005-09",
+     "end": null,
+     "vehicle": "UT Communications S.p.A.",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=201927",
+      "https://www.calcioefinanza.it/2026/04/07/cairo-quanto-ha-speso-torino-quanto-ha-incassato/"
+     ],
+     "confidence": "B",
+     "note": "Corrected: the stake is held by UT Communications, Cairo's personal holding, not by listed Cairo Communication. Owner since Sept 2005 (20th anniversary 2 Sept 2025). Percentage not verified. 80.7m injected 2005-2024."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "venezia",
+   "name": "Venezia",
+   "city": "Venice",
+   "country": "ITA",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Joe Tacopina (US investor group)",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2015",
+     "end": "2020-02",
+     "vehicle": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=56742"
+     ],
+     "confidence": "C",
+     "note": "End date from the Feb 2020 handover; 2015 start not verified in this pass. Tacopina became honorary president."
+    },
+    {
+     "owner_name": "VFC Newco 2020 LLC (North American investors)",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2020-02",
+     "end": null,
+     "vehicle": "VFC Newco 2020 LLC",
+     "sources": [
+      "https://www.calcioefinanza.it/?p=56742",
+      "https://veneziafc.it/en/news/drake-brings-together-new-ownership-as-venezia-fc-announces-strategic-investment-from-tim-leiweke-and-francesca-bodie-as-part-of-eur100-million-fund-raise-during-2025-26-season",
+      "https://www.businesswire.com/news/home/20260506538467/en/"
+     ],
+     "confidence": "B",
+     "note": "Acquired 100% (19 Feb 2020). May 2026: a vehicle led by Tim Leiweke and Francesca Bodie made a significant minority investment within a 100m fund raise and became the largest outside shareholder; Niederauer stepped down as president keeping a small stake. Current percentages not disclosed."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-02",
+     "buyer": "VFC Newco 2020 LLC",
+     "seller": "Tacopina-era shareholders",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.calcioefinanza.it/?p=56742"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed."
+    },
+    {
+     "date": "2026-05",
+     "buyer": "Investment vehicle led by Tim Leiweke and Francesca Bodie",
+     "seller": "n/a (fund raise)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority investment within a 100m fund raise by the VFC Operating Committee during 2025-26",
+     "sources": [
+      "https://veneziafc.it/en/news/drake-brings-together-new-ownership-as-venezia-fc-announces-strategic-investment-from-tim-leiweke-and-francesca-bodie-as-part-of-eur100-million-fund-raise-during-2025-26-season",
+      "https://www.businesswire.com/news/home/20260506538467/en/"
+     ],
+     "confidence": "A",
+     "note": "Not a change of control per the release."
+    }
+   ]
+  },
+  {
+   "id": "arsenal",
+   "name": "Arsenal",
+   "city": "London",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Kroenke Sports & Entertainment (Stan Kroenke)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2011-04",
+     "end": null,
+     "vehicle": "KSE UK Inc.",
+     "sources": [
+      "https://m.washingtontimes.com/news/2011/apr/11/kroenke-mounts-full-takeover-bid-for-arsenal/",
+      "https://sportingintelligence832.substack.com/p/kroenke-takes-majority-control-at-arsenal-but-business-as-usual-at-emirates-110401",
+      "https://www.skysports.com/football/news/11670/11464420/alisher-usmanov-agrees-to-sell-arsenal-shares-to-stan-kroenke",
+      "https://www.bloomberg.com/news/articles/2018-08-07/arsenal-owner-kroenke-agrees-to-buy-usmanov-stake-in-soccer-club"
+     ],
+     "confidence": "B",
+     "note": "Start corrected from 2018-08: Kroenke gained control on 11 April 2011 (29.99% to ~62.9%); 100% after buying Usmanov's 30.05% in Aug 2018 and the offer for remaining shares. Before 2011 no single controlling owner (board families)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2011-04",
+     "buyer": "Stan Kroenke (KSE)",
+     "seller": "Danny Fiszman; Lady Nina Bracewell-Smith; ~1% board family and friends",
+     "stake_pct": 32.01,
+     "price_eur": null,
+     "price_original": {
+      "amount": 234000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Share purchase at about £11,750/share, triggering mandatory cash offer",
+     "sources": [
+      "https://sportingintelligence832.substack.com/p/kroenke-takes-majority-control-at-arsenal-but-business-as-usual-at-emirates-110401",
+      "https://m.washingtontimes.com/news/2011/apr/11/kroenke-mounts-full-takeover-bid-for-arsenal/"
+     ],
+     "confidence": "B",
+     "note": "Fiszman 16.11% + Bracewell-Smith 15.9%. Sporting Intelligence: implied valuation about £731m (AP: about $1.2bn). No EUR figure given."
+    },
+    {
+     "date": "2018-08",
+     "buyer": "KSE UK (Stan Kroenke)",
+     "seller": "Red and White Securities (Alisher Usmanov)",
+     "stake_pct": 30.05,
+     "price_eur": null,
+     "price_original": {
+      "amount": 550000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Cash at £29,419.64/share; offer extended to all remaining shares",
+     "sources": [
+      "https://www.skysports.com/football/news/11670/11464420/alisher-usmanov-agrees-to-sell-arsenal-shares-to-stan-kroenke",
+      "https://www.bloomberg.com/news/articles/2018-08-07/arsenal-owner-kroenke-agrees-to-buy-usmanov-stake-in-soccer-club"
+     ],
+     "confidence": "B",
+     "note": "Agreed 7 Aug 2018; Usmanov stake \"just over £550m\". Bloomberg: club valued about £1.8bn and quotes £602.4m (apparently the value of all shares not already owned). No EUR figure."
+    }
+   ]
+  },
+  {
+   "id": "astonvilla",
+   "name": "Aston Villa",
+   "city": "Birmingham",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Randy Lerner",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2006",
+     "end": "2016-06",
+     "vehicle": null,
+     "sources": [
+      "https://irishtimes.com/news/lerner-to-buy-aston-villa-for-63-million-1.794001",
+      "https://uk.sports.yahoo.com/news/day-2006-randy-lerner-takes-050000956.html",
+      "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia"
+     ],
+     "confidence": "B",
+     "note": "Added (missing from dataset). Takeover agreed Aug 2006 from Doug Ellis (chairman 24 years); completion month not verified."
+    },
+    {
+     "owner_name": "Tony Xia (Recon Group)",
+     "owner_type": "individual",
+     "hq_country": "CHN",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2016-06",
+     "end": "2018-07",
+     "vehicle": "Recon Group",
+     "sources": [
+      "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia",
+      "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/",
+      "https://www.cityam.com/?p=2171607"
+     ],
+     "confidence": "B",
+     "note": "Completed 14 June 2016. Kept a minority after July 2018, bought out about a year later."
+    },
+    {
+     "owner_name": "V Sports (Nassef Sawiris, Wes Edens)",
+     "owner_type": "family",
+     "hq_country": "GBR",
+     "ubo_country": "EGY",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2018-07",
+     "end": null,
+     "vehicle": "NSWE / V Sports",
+     "sources": [
+      "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/",
+      "https://www.cityam.com/?p=2171607"
+     ],
+     "confidence": "B",
+     "note": "55% in July 2018 (reported), 100% after buying out Xia; Atairos is a minority investor in the group (stake not stated)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2006",
+     "buyer": "Randy Lerner",
+     "seller": "Doug Ellis and other shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 62600000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://irishtimes.com/news/lerner-to-buy-aston-villa-for-63-million-1.794001"
+     ],
+     "confidence": "B",
+     "note": "Takeover \"values the club at £62.6m\" (Irish Times, 14 Aug 2006). Treated as a 100% valuation; stake not stated."
+    },
+    {
+     "date": "2016-06",
+     "buyer": "Recon Group (Tony Xia)",
+     "seller": "Randy Lerner",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 75000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.expressandstar.com/sport/football/aston-villa/2016/06/14/tony-xia-completes-75m-villa-takeover",
+      "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia",
+      "https://www.cityam.com/?p=2171607"
+     ],
+     "confidence": "B",
+     "note": "Completed 14 June 2016. Express & Star: £75m; City AM: £76m. No EUR figure disclosed."
+    },
+    {
+     "date": "2018-07",
+     "buyer": "NSWE (Nassef Sawiris, Wes Edens)",
+     "seller": "Tony Xia (Recon Group)",
+     "stake_pct": 55,
+     "price_eur": null,
+     "price_original": {
+      "amount": 30000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Purchase of stake plus immediate capital injection",
+     "sources": [
+      "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/",
+      "https://www.cityam.com/?p=2171607"
+     ],
+     "confidence": "B",
+     "note": "55% and £30m are reported, not officially confirmed."
+    }
+   ]
+  },
+  {
+   "id": "bournemouth",
+   "name": "Bournemouth",
+   "city": "Bournemouth",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Maxim Demin",
+     "owner_type": "individual",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2011",
+     "end": "2022-12",
+     "vehicle": null,
+     "sources": [
+      "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+     ],
+     "confidence": "C",
+     "note": "Added (missing from dataset). Start derived from \"departs after 11 years as owner\"; nationality/UBO country not verified."
+    },
+    {
+     "owner_name": "Black Knight Football (Bill Foley)",
+     "owner_type": "mco_holding",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2022-12",
+     "end": null,
+     "vehicle": "Black Knight Football Club",
+     "sources": [
+      "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+     ],
+     "confidence": "B",
+     "note": "100% acquired 14 Dec 2022 (Sky Sports)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-12",
+     "buyer": "Black Knight Football Club (Bill Foley)",
+     "seller": "Maxim Demin",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 100000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+     ],
+     "confidence": "B",
+     "note": "\"In excess of £100m\" per Sky Sports News; not officially confirmed."
+    }
+   ]
+  },
+  {
+   "id": "brentford",
+   "name": "Brentford",
+   "city": "London",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Matthew Benham",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2012-06",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.beesunited.org.uk/heritage/the-day-bu-handed-brentford-over-to-matthew-benham/"
+     ],
+     "confidence": "B",
+     "note": "Bees United members voted 18 June 2012 to transfer their shares; Benham converted loans into equity. Bees United (supporters' trust, previous majority owner) keeps a golden share over the ground."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2012-06",
+     "buyer": "Matthew Benham",
+     "seller": "Bees United",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Share transfer plus conversion of Benham's loans into equity",
+     "sources": [
+      "https://www.beesunited.org.uk/heritage/the-day-bu-handed-brentford-over-to-matthew-benham/"
+     ],
+     "confidence": "B",
+     "note": "Price not stated."
+    }
+   ]
+  },
+  {
+   "id": "brighton",
+   "name": "Brighton & Hove Albion",
+   "city": "Brighton",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Tony Bloom",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 75.61,
+     "control": true,
+     "start": "2009-05",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.brightonandhovealbion.com/media-article/tony-bloom-mbe"
+     ],
+     "confidence": "B",
+     "note": "Chairman from May 2009 succeeding Dick Knight; investor/shareholder since 2000. Club page does not state a percentage or transaction terms; 75.61% not verified."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "chelsea",
+   "name": "Chelsea",
+   "city": "London",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Roman Abramovich",
+     "owner_type": "individual",
+     "hq_country": "RUS",
+     "ubo_country": "RUS",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2003-07",
+     "end": "2022-05",
+     "vehicle": "Chelsea Village plc / Fordstam",
+     "sources": [
+      "https://citywire.com/wealth-manager/news/chelsea-sold-to-russian-businessman-for-59-million/a249479",
+      "https://www.espn.co.uk/football/story/_/id/37350698/roman-abramovich-decade-dominance-chelsea-owner",
+      "https://www.uefa.com/uefachampionsleague/news/0193-0e6a6632f70f-ab1404cbaa55-1000--russian-businessman-buys-chelsea",
+      "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit"
+     ],
+     "confidence": "B",
+     "note": "Bought parent Chelsea Village from Ken Bates and shareholders, July 2003; sold under UK sanctions licence May 2022."
+    },
+    {
+     "owner_name": "BlueCo (Clearlake Capital, Todd Boehly)",
+     "owner_type": "private_equity",
+     "hq_country": "GBR",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2022-05",
+     "end": null,
+     "vehicle": "BlueCo 22 Ltd",
+     "sources": [
+      "https://www.skysports.com/football/news/11668/12620985/chelsea-takeover-todd-boehly-completes-4-25bn-takeover-as-roman-abramovich-era-ends",
+      "https://global.espn.com/football/story/_/id/37628834/todd-boehly-completes-chelsea-takeover-deal-worth-425bn",
+      "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit"
+     ],
+     "confidence": "B",
+     "note": "Clearlake majority shareholder; Boehly controlling owner/chairman with equal voting rights; Mark Walter, Hansjörg Wyss among investors."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2003-07",
+     "buyer": "Roman Abramovich",
+     "seller": "Ken Bates and Chelsea Village shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 59300000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Takeover of listed Chelsea Village at 35p/share",
+     "sources": [
+      "https://citywire.com/wealth-manager/news/chelsea-sold-to-russian-businessman-for-59-million/a249479",
+      "https://www.espn.co.uk/football/story/_/id/37350698/roman-abramovich-decade-dominance-chelsea-owner"
+     ],
+     "confidence": "B",
+     "note": "Equity £59.3m; ESPN cites about £80m of debt taken on. Stake not stated."
+    },
+    {
+     "date": "2022-05",
+     "buyer": "Consortium led by Todd Boehly and Clearlake Capital",
+     "seller": "Roman Abramovich",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 2500000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "£2.5bn for shares paid into a frozen UK account for Ukraine-related humanitarian causes, plus £1.75bn committed investment (total £4.25bn); Abramovich did not seek repayment of loans to club affiliates",
+     "sources": [
+      "https://global.espn.com/football/story/_/id/37628834/todd-boehly-completes-chelsea-takeover-deal-worth-425bn",
+      "https://www.skysports.com/football/news/11668/12620985/chelsea-takeover-todd-boehly-completes-4-25bn-takeover-as-roman-abramovich-era-ends",
+      "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit",
+      "https://www.bloomberg.com/news/articles/2022-05-30/todd-boehly-completes-takeover-of-uk-s-chelsea-football-club"
+     ],
+     "confidence": "B",
+     "note": "Completion 30 May 2022 (expected per club statement; Bloomberg reports completion that Monday). The £2.5bn split is reported by ESPN as the asking price; Bloomberg/Sky give only the £4.25bn total."
+    }
+   ]
+  },
+  {
+   "id": "coventry",
+   "name": "Coventry City",
+   "city": "Coventry",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Doug King",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2023-01",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://itv.com/news/central/2023-01-10/doug-king-confirmed-as-new-majority-owner-of-coventry-city-fc-in-takeover-deal",
+      "https://itv.com/news/central/2023-01-27/doug-king-becomes-full-owner-of-coventry-city-fc"
+     ],
+     "confidence": "B",
+     "note": "85% from 10 Jan 2023, 100% from 27 Jan 2023. Previous owner SISU Capital (start not verified)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-01",
+     "buyer": "Doug King",
+     "seller": "SISU Capital Ltd",
+     "stake_pct": 85,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://itv.com/news/central/2023-01-10/doug-king-confirmed-as-new-majority-owner-of-coventry-city-fc-in-takeover-deal"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed."
+    },
+    {
+     "date": "2023-01",
+     "buyer": "Doug King",
+     "seller": "SISU Capital Ltd (Otium Entertainment Group)",
+     "stake_pct": 15,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://itv.com/news/central/2023-01-27/doug-king-becomes-full-owner-of-coventry-city-fc"
+     ],
+     "confidence": "B",
+     "note": "Completed 27 Jan 2023; price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "ipswich",
+   "name": "Ipswich Town",
+   "city": "Ipswich",
+   "country": "ENG",
+   "ownership_model": "private",
+   "ownership": [
+    {
+     "owner_name": "Gamechanger 20 Ltd (US investors)",
+     "owner_type": "private_equity",
+     "hq_country": "GBR",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Gamechanger 20 Ltd",
+     "sources": [
+      "https://www.twtd.co.uk/ipswich-town-news/52292/"
+     ],
+     "confidence": "C",
+     "note": "Per TWTD (1 July 2026): Portman Holdings LLC owns 45% of Gamechanger 20 (Clara Vista, ORG and the Three Lions Fund in broadly equal parts) and Bright Path 43%, rest small holders. Clara Vista joined in March 2024 and added at end-2025. Clara Vista is therefore NOT the majority owner (contrary to the note on owner \"claravista\"). Dataset start 2021-04 not re-verified."
+    }
+   ],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "NOT RESEARCHED (web search budget exhausted): Premier League deals and history for Everton (Moshiri 2016, Friedkin 2024), Fulham (Khan 2013), Hull (Ilicali 2022), Leeds (49ers 2023, Red Bull minority), Liverpool (Hicks/Gillett 2007, FSG 2010), Manchester United (Glazer 2005, INEOS 2024), Newcastle (Ashley 2007, PIF 2021), Nottingham Forest (Al-Hasawi 2012, Marinakis 2017), Sunderland (Louis-Dreyfus 2021), Tottenham (ENIC 2001), Manchester City (Thaksin 2007, ADUG 2008), Crystal Palace (Woody Johnson 2025). Existing records for these clubs should be kept unchanged until researched.",
+  "NOT RESEARCHED: all City Football Group acquisitions (NYCFC, Melbourne, Yokohama, Torque, Girona, Sichuan/Shenzhen, Mumbai, Lommel, Troyes, Palermo, Bahia), CFG shareholder deals (CMC/CITIC 2015, Silver Lake 2019 and later), and the to_verify record yokohama-nissan-2026-06. Wikipedia (City_Football_Group) points to f-marinos.com news 2026-06-25 for Nissan buying all CFG shares, and to Times of India 25 Dec 2025 for the Mumbai City exit; these could not be fetched here.",
+  "Udinese not included: Pozzo control since 1986, no change of control since 2000; not re-checked.",
+  "Monza: second closing of Fininvest's residual 20% to BLV (due by June 2026) not confirmed.",
+  "Frosinone: exact closing date (expected end July 2026) not confirmed; data/deals.json implied value 51.875m should be dropped (41.5m is mostly new capital).",
+  "Lecce: exact shareholding of Sticchi Damiani and date he became majority holder unknown (54.6% unverifiable).",
+  "Bologna: date Saputo became sole controlling shareholder (after Tacopina) and current 99.93% not verified.",
+  "Roma: whether Friedkin reached 100% after the 2020 tender/delisting not verified.",
+  "Atalanta: control is arguably shared (equal-partnership governance, Percassi pledge on majority stake). Look-through percentages in Atalanta changed in 2025 (La Dea H now 100%).",
+  "Ipswich: owner note for \"claravista\" (\"majority shareholder of Ipswich Town\") conflicts with TWTD breakdown.",
+  "Torino: owner record names Cairo Communication; Calcio e Finanza says UT Communications holds the stake - owners.json entry \"cairo\" should be updated.",
+  "Sassuolo: Calcio e Finanza (2019) states the club bought Stadio Giglio (Mapei Stadium), while data/stadiums.json says owned by Mapei; not resolved - stadium not changed.",
+  "Juventus: date Tether crossed 10% and Tether HQ/UBO country not sourced.",
+  "Arsenal 2018: Bloomberg £602.4m vs Sky \"just over £550m\" (Usmanov stake only) - kept Sky figure for the Usmanov block.",
+  "Milan 2022: vendor loan reported as 550m (Il Sole 24 Ore) vs 560m (Calcio e Finanza); price 1.2bn vs 1.16bn collected by Elliott.",
+  "Chelsea 2022: £2.5bn share price is reported (ESPN) as the asking price; no official breakdown found."
+ ]
+}

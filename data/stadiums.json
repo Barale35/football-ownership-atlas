@@ -568,5 +568,305 @@
   },
   "capacity_source": null,
   "verification": "to_verify"
+ },
+ {
+  "id": "real-madrid-stadium",
+  "name": "Estadio Santiago Bernabeu",
+  "city": "Madrid",
+  "capacity": 84000,
+  "opened": 1947,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-santiago-bernabeu-cumple-78-anos-14-12-2025",
+  "verification": "to_verify"
+ },
+ {
+  "id": "barcelona-stadium",
+  "name": "Spotify Camp Nou",
+  "city": "Barcelona",
+  "capacity": null,
+  "opened": 1957,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://espaibarca.fcbarcelona.com/en/spaces/future-spotify-camp-nou",
+  "verification": "to_verify"
+ },
+ {
+  "id": "athletic-club-stadium",
+  "name": "San Mames",
+  "city": "Bilbao",
+  "capacity": 53331,
+  "opened": 2013,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://sanmames.athletic-club.eus/en/visit-the-stadium/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "osasuna-stadium",
+  "name": "Estadio El Sadar",
+  "city": "Pamplona",
+  "capacity": 23576,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.boe.es/boe/dias/2019/04/16/pdfs/BOE-A-2019-5736.pdf",
+  "verification": "to_verify"
+ },
+ {
+  "id": "atletico-madrid-stadium",
+  "name": "Riyadh Air Metropolitano",
+  "city": "Madrid",
+  "capacity": 70000,
+  "opened": 2017,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://footballbenchmark.com/e/blog/28466/355783",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-sociedad-stadium",
+  "name": "Reale Arena (Anoeta)",
+  "city": "San Sebastian",
+  "capacity": 40000,
+  "opened": 1993,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.laliga.com/noticias/historia-reale-arena-estadio-real-sociedad",
+  "verification": "to_verify"
+ },
+ {
+  "id": "villarreal-stadium",
+  "name": "Estadio de la Ceramica",
+  "city": "Vila-real",
+  "capacity": 23000,
+  "opened": 1923,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://villarrealcf.es/en/estadio-de-la-ceramica/informacion-basica/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-betis-stadium",
+  "name": "Estadio de La Cartuja (temporary home)",
+  "city": "Seville",
+  "capacity": 70000,
+  "opened": 1999,
+  "club_owned": "no",
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.realbetisbalompie.es/club/la-cartuja",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sevilla-stadium",
+  "name": "Estadio Ramon Sanchez-Pizjuan",
+  "city": "Seville",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "valencia-stadium",
+  "name": "Camp de Mestalla",
+  "city": "Valencia",
+  "capacity": 49000,
+  "opened": null,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-pitchwise-entra-en-el-valencia-con-una-inversion-de-100-millones-de-euros/C433zeBb/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "espanyol-stadium",
+  "name": "RCDE Stadium",
+  "city": "Cornella de Llobregat / El Prat de Llobregat",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "getafe-stadium",
+  "name": "Coliseum (Estadio Coliseum Alfonso Perez)",
+  "city": "Getafe",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "rayo-vallecano-stadium",
+  "name": "Estadio de Vallecas",
+  "city": "Madrid",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "elche-stadium",
+  "name": "Estadio Manuel Martinez Valero",
+  "city": "Elche",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "alaves-stadium",
+  "name": "Mendizorrotza",
+  "city": "Vitoria-Gasteiz",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "celta-stadium",
+  "name": "Balaidos (Estadio ABANCA Balaidos)",
+  "city": "Vigo",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "levante-stadium",
+  "name": "Estadio Ciutat de Valencia",
+  "city": "Valencia",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "deportivo-stadium",
+  "name": "Riazor (Estadio ABANCA-Riazor)",
+  "city": "A Coruna",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "racing-santander-stadium",
+  "name": "El Sardinero",
+  "city": "Santander",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "malaga-stadium",
+  "name": "La Rosaleda",
+  "city": "Malaga",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
  }
 ]

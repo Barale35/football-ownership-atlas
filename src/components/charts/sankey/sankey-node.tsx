@@ -2,7 +2,10 @@
 
 import type { SankeyNode as SankeyNodeType } from "d3-sankey";
 import { m, type Transition } from "motion/react";
-import { type ReactNode, useCallback, useMemo } from "react";
+import { createContext, type ReactNode, useCallback, useContext, useMemo } from "react";
+
+/** Football Atlas addition: unit shown after node values. */
+export const SankeyValueSuffix = createContext(" sessions");
 import { intFmt } from "../chart-formatters";
 import { transitionWithDelay } from "../motion-utils";
 import {
@@ -233,6 +236,7 @@ function AnimatedNode({
   labelOrientation,
 }: AnimatedNodeProps) {
   const { enterTransition, revealEpoch } = useSankey();
+  const valueSuffix = useContext(SankeyValueSuffix);
 
   const nodeAnimDuration = animationDuration * 0.6;
   const staggerDelaySec =
@@ -296,7 +300,7 @@ function AnimatedNode({
               opacity={valueOpacity}
               transition={valueEnter}
             >
-              {intFmt(value)} sessions
+              {intFmt(value)}{valueSuffix}
             </NodeLabel>
           ) : null}
         </>

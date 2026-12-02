@@ -1,0 +1,1227 @@
+{
+  "scope": "LaLiga 2026-27",
+  "researched_on": "2026-12-02",
+  "clubs": [
+    {
+      "id": "real-madrid",
+      "name": "Real Madrid CF",
+      "city": "Madrid",
+      "country": "ESP",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Estadio Santiago Bernabeu",
+        "capacity": 84000,
+        "opened": 1947,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-santiago-bernabeu-cumple-78-anos-14-12-2025",
+          "https://www.laliga.com/noticias/historia-santiago-bernabeu-estadio-real-madrid"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Members (socios) of Real Madrid CF",
+          "owner_type": "members",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2016/357/L00001-00016.pdf",
+            "https://www.realmadrid.com/es-ES/noticias/club/actualidad/florentino-perez-societario-23-11-2025",
+            "https://www.elgoldigital.com/futbol/real-madrid-cf/asamblea-real-madrid-2026-venta-club-laghrari-capital-privado/",
+            "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-sabado-21-de-noviembre-tendran-lugar-las-asambleas-generales-ordinaria-y-extraordinaria-de-socios-representantes-04-11-2026"
+          ],
+          "confidence": "A",
+          "note": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7). Member-owned throughout the period since 2000. On 23 Nov 2025 president Florentino Perez proposed a subsidiary controlled by members with an outside investor taking a minority stake (about 5% given as an example), subject to an extraordinary assembly and a members' referendum. As of 29 Oct 2026 no stake had been sold and no vote held (El Gol Digital); the 21 Nov 2026 extraordinary assembly agenda only covered ratifying a board member (club notice). pct=100 means no external shareholder, not a share register."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "barcelona",
+      "name": "FC Barcelona",
+      "city": "Barcelona",
+      "country": "ESP",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Spotify Camp Nou",
+        "capacity": null,
+        "opened": 1957,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://espaibarca.fcbarcelona.com/en/spaces/future-spotify-camp-nou",
+          "https://euronews.com/culture/2025/11/22/barca-return-home-new-camp-nou-reopens-after-900-days-with-a-big-party"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Members (socis) of FC Barcelona",
+          "owner_type": "members",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+          ],
+          "confidence": "A",
+          "note": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7). Sales of stakes in commercial subsidiaries (e.g. Barca Studios / BLM) do not change ownership of the club and are not recorded here."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "athletic-club",
+      "name": "Athletic Club",
+      "city": "Bilbao",
+      "country": "ESP",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "San Mames",
+        "capacity": 53331,
+        "opened": 2013,
+        "club_owned": "partial",
+        "owner_type": "other",
+        "sources": [
+          "https://sanmames.athletic-club.eus/en/visit-the-stadium/",
+          "https://www.elgoldigital.com/futbol/athletic-club/modelo-san-mames-barria-detalle-retorno-economico-bilbao-bizkaia/",
+          "https://www.athletic-club.eus/en/news/2010/12/15/san-mames-barria-sl"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Members (socios) of Athletic Club",
+          "owner_type": "members",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+          ],
+          "confidence": "A",
+          "note": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7)."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "osasuna",
+      "name": "CA Osasuna",
+      "city": "Pamplona",
+      "country": "ESP",
+      "ownership_model": "members",
+      "stadium": {
+        "name": "Estadio El Sadar",
+        "capacity": 23576,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "state",
+        "sources": [
+          "https://www.boe.es/boe/dias/2019/04/16/pdfs/BOE-A-2019-5736.pdf",
+          "https://www.ondavasca.com/tajonar-siete-anos-despues/",
+          "https://www.osasuna.es/en/osasuna-presents-el-sadar-stadium-expansion-project-to-the-government-of-navarre"
+        ],
+        "confidence": "A"
+      },
+      "ownership": [
+        {
+          "owner_name": "Members (socios) of CA Osasuna",
+          "owner_type": "members",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+          ],
+          "confidence": "A",
+          "note": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7)."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "atletico-madrid",
+      "name": "Club Atletico de Madrid",
+      "city": "Madrid",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Riyadh Air Metropolitano",
+        "capacity": 70000,
+        "opened": 2017,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://footballbenchmark.com/e/blog/28466/355783"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Miguel Angel Gil Marin and Enrique Cerezo",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2026-03",
+          "vehicle": "Atletico HoldCo (partly)",
+          "sources": [
+            "https://en.atleticodemadrid.com/noticias/quantum-pacific-group-acquires-dalian-wanda-groups-shares-in-atletico-de-madrid",
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
+            "https://www.sportcal.com/news/deal-focus-apollo-takes-55-stake-in-atletico-madrid/"
+          ],
+          "confidence": "B",
+          "note": "Majority shareholders until Apollo closed in March 2026 (club statement 2018 calls them the club's majority shareholders). Control predates 2000; start date not sourced in this session. Held largely via Atletico HoldCo, which owned about 70% of the club before the Apollo deal (Sportcal). Both remain minority shareholders after closing; Gil stays CEO and Cerezo president."
+        },
+        {
+          "owner_name": "Apollo Sports Capital (Apollo Global Management)",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 55,
+          "control": true,
+          "start": "2026-03",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
+            "https://www.sportcal.com/news/deal-focus-apollo-takes-55-stake-in-atletico-madrid/",
+            "https://forbes.es/sports/825395/apollo-adquiere-el-55-del-atletico-de-madrid-y-lo-valora-en-mas-de-2-000-millones/"
+          ],
+          "confidence": "A",
+          "note": "Majority shareholder from 12 Mar 2026 (Apollo press release, A). The 55% figure comes from press (Sportcal, Forbes Espana, B); Apollo's releases do not state a percentage. Atletico de San Luis (MEX) and Atletico Ottawa (CAN) also pass to ASC majority ownership."
+        },
+        {
+          "owner_name": "Quantum Pacific Group (Idan Ofer)",
+          "owner_type": "corporate",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2017",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+            "https://en.atleticodemadrid.com/noticias/quantum-pacific-group-acquires-dalian-wanda-groups-shares-in-atletico-de-madrid",
+            "https://www.calcioefinanza.it/?p=32036"
+          ],
+          "confidence": "A",
+          "note": "Held 32% after buying Wanda's 17% in 2018. After the Apollo closing it kept substantially all its stake and became the second-largest shareholder (Apollo, Mar 2026); current percentage not disclosed, so the >10% threshold is presumed but not confirmed. Principal Idan Ofer; hq/ubo country not stated in the sources opened."
+        },
+        {
+          "owner_name": "Ares Management funds",
+          "owner_type": "private_equity",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2021",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+            "https://footballbenchmark.com/e/blog/28466/355783",
+            "https://theobjective.com/deportes/futbol/2025-11-10/gil-cerezo-atletico-madrid-apollo/"
+          ],
+          "confidence": "B",
+          "note": "Entered in 2021 via Atletico HoldCo, taking roughly one third of HoldCo's shares (Football Benchmark). Remains a shareholder after the Apollo closing; look-through % in the club not disclosed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2015-01",
+          "buyer": "Dalian Wanda Group",
+          "seller": "Atletico de Madrid (new shares)",
+          "stake_pct": 20,
+          "price_eur": 45000000,
+          "price_original": {
+            "amount": 45000000,
+            "currency": "EUR"
+          },
+          "includes_debt": false,
+          "implied_value_eur": 225000000,
+          "structure": "capital increase (rights issue)",
+          "sources": [
+            "https://en.atleticodemadrid.com/noticias/wanda-group-will-become-a-shareholder-of-club-atletico-de-madrid",
+            "https://footballbenchmark.com/e/blog/28466/355783"
+          ],
+          "confidence": "A",
+          "note": "Minority deal, not a change of control. Club says the whole EUR 45m went into the club as new shares. The month comes from press dated Jan 2015; the club page carries no date. Implied value is post-money."
+        },
+        {
+          "date": "2017",
+          "buyer": "Quantum Pacific Group",
+          "seller": "Atletico de Madrid (new shares)",
+          "stake_pct": 15,
+          "price_eur": 50000000,
+          "price_original": {
+            "amount": 50000000,
+            "currency": "EUR"
+          },
+          "includes_debt": false,
+          "implied_value_eur": 333333333,
+          "structure": "capital increase",
+          "sources": [
+            "https://www.calcioefinanza.it/?p=32036",
+            "https://footballbenchmark.com/e/blog/28466/355783"
+          ],
+          "confidence": "B",
+          "note": "Minority deal, not a change of control. Agreed at end-2017 (Calcio e Finanza). Implied value is post-money."
+        },
+        {
+          "date": "2018-02",
+          "buyer": "Quantum Pacific Group",
+          "seller": "Dalian Wanda Group",
+          "stake_pct": 17,
+          "price_eur": 50000000,
+          "price_original": {
+            "amount": 50000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "secondary share purchase",
+          "sources": [
+            "https://en.atleticodemadrid.com/noticias/quantum-pacific-group-acquires-dalian-wanda-groups-shares-in-atletico-de-madrid",
+            "https://www.calcioefinanza.it/?p=32036",
+            "https://www.si.com/soccer/2018/02/14/quantum-pacific-group-reach-agreement-dalian-wanda-group-buy-shares-atletico-madrid"
+          ],
+          "confidence": "B",
+          "note": "Minority deal. Price is an 'around EUR 50m' press figure (Calcio e Finanza); the club did not disclose it. Took Quantum from 15% to 32%, subject to approval by the Consejo Superior de Deportes. Implied value not computed because the price is approximate."
+        },
+        {
+          "date": "2021",
+          "buyer": "Ares Management funds",
+          "seller": "Atletico HoldCo (new shares)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "holding-level capital increase",
+          "sources": [
+            "https://footballbenchmark.com/e/blog/28466/355783"
+          ],
+          "confidence": "B",
+          "note": "Part of a EUR 181.8m capital increase at Atletico HoldCo (holding company), giving Ares roughly a third of HoldCo; Ares' own contribution not split out. Indirect minority stake in the club."
+        },
+        {
+          "date": "2026-03",
+          "buyer": "Apollo Sports Capital",
+          "seller": "Undisclosed existing shareholders (Gil, Cerezo, HoldCo and others)",
+          "stake_pct": 55,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share purchase; shareholders also approved up to EUR 100m of additional equity/strategic capital",
+          "sources": [
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
+            "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+            "https://www.sportcal.com/news/deal-focus-apollo-takes-55-stake-in-atletico-madrid/",
+            "https://forbes.es/sports/825395/apollo-adquiere-el-55-del-atletico-de-madrid-y-lo-valora-en-mas-de-2-000-millones/",
+            "https://theobjective.com/deportes/futbol/2025-11-10/gil-cerezo-atletico-madrid-apollo/"
+          ],
+          "confidence": "A",
+          "note": "Announced 10 Nov 2025, closed 12 Mar 2026 (Apollo). Terms not disclosed. Reported valuations differ: about EUR 2.2bn / USD 2.55bn (Sportico via Sportcal) and over EUR 2bn (Forbes Espana). Stake % is a press figure."
+        }
+      ]
+    },
+    {
+      "id": "real-sociedad",
+      "name": "Real Sociedad de Futbol",
+      "city": "San Sebastian",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Reale Arena (Anoeta)",
+        "capacity": 40000,
+        "opened": 1993,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://www.laliga.com/noticias/historia-reale-arena-estadio-real-sociedad",
+          "https://argia.eus/en/argia-astekaria/2626/anoeta-nork-estaliko-du-obren-zuloa"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Dispersed shareholders (statutory cap of 2% per shareholder)",
+          "owner_type": "members",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://cdn.realsociedad.eus//Uploads/CntDetalles/336/1/cab12b93-9e86-4422-8be6-38a0d5aa9769.pdf"
+          ],
+          "confidence": "A",
+          "note": "SAD, but the club's statutes (consolidated text approved 14 Dec 2021) bar any shareholder from holding more than 2% of the capital (art. 8) and cap voting at 5% per shareholder or group (art. 9). No controlling owner since 2000 was found. owner_type 'members' is used as the nearest fit for a widely held, capped SAD."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "villarreal",
+      "name": "Villarreal CF",
+      "city": "Vila-real",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio de la Ceramica",
+        "capacity": 23000,
+        "opened": 1923,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://villarrealcf.es/en/estadio-de-la-ceramica/informacion-basica/"
+        ],
+        "confidence": "A"
+      },
+      "ownership": [
+        {
+          "owner_name": "Fernando Roig",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1997",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://dspace.umh.es/bitstream/11000/37699/1/TFG%20Morales%20Cabrera%2c%20Juan%20Francisco.pdf",
+            "https://villarrealcf.es/en/the-arrival-of-roig-and-llaneza/"
+          ],
+          "confidence": "C",
+          "note": "Club president since 1997 (UMH thesis; the club page says only 'in the 1990s'). Controlling-shareholder status and % NOT confirmed by any page opened; treat as a lead to verify against the club's transparency section or BORME."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "real-betis",
+      "name": "Real Betis Balompie",
+      "city": "Seville",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio de La Cartuja (temporary home)",
+        "capacity": 70000,
+        "opened": 1999,
+        "club_owned": "no",
+        "owner_type": null,
+        "sources": [
+          "https://en.realbetisbalompie.es/club/la-cartuja"
+        ],
+        "confidence": "A"
+      },
+      "ownership": [
+        {
+          "owner_name": "Manuel Ruiz de Lopera (incl. Farusa)",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1992",
+          "end": "2010-08",
+          "vehicle": "Farusa (Familia Ruiz Avalo)",
+          "sources": [
+            "https://www.eldiario.es/andalucia/claves-situarse-judicializado-betis_1_4881184.amp.html",
+            "https://www.football-espana.net/2012/07/04/lopera-took-money-out-of-betis-claim",
+            "https://www.elindependiente.com/espana/tribunales/2023/10/30/supremo-lopera-se-adueno-parte-acciones-betis-sin-pagarlas/amp/"
+          ],
+          "confidence": "B",
+          "note": "Reported to control over 50% (eldiario.es); took over in 1992. In Aug 2010 judge Mercedes Alaya stripped the political rights of his shares and appointed administrators. His vehicle Farusa held 31.37% (36,869 shares); in Oct 2023 the Supreme Court upheld that those subscriptions were never paid (absolute simulation) and ordered the certificates returned to Betis for destruction."
+        },
+        {
+          "owner_name": "Court-appointed administrators of Lopera's shares",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2010-08",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.eldiario.es/andalucia/claves-situarse-judicializado-betis_1_4881184.amp.html",
+            "https://www.football-espana.net/2012/07/04/lopera-took-money-out-of-betis-claim"
+          ],
+          "confidence": "C",
+          "note": "Administrators (Rafael Gordillo and others, later Francisco Estepa) exercised the frozen block's rights. End date not sourced; the shift to today's dispersed board-led governance needs dating."
+        },
+        {
+          "owner_name": "Touzi Soccer, S.L.",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 11.22,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.realbetisbalompie.es/media/files/rbetis/pdf/realbetisbalompie_folleto_ampliaci%C3%B3n_de_capital_2023.pdf"
+          ],
+          "confidence": "A",
+          "note": "Largest shareholder in the 2023 capital-increase prospectus. The prospectus names no controlling shareholder; listed holders total 42.59%. Widely associated with president Angel Haro in the press, but the prospectus does not make that link; verify."
+        },
+        {
+          "owner_name": "LC Balompie, S.L.",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 11.1,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.realbetisbalompie.es/media/files/rbetis/pdf/realbetisbalompie_folleto_ampliaci%C3%B3n_de_capital_2023.pdf"
+          ],
+          "confidence": "A",
+          "note": "Second-largest shareholder (2023 prospectus). Widely associated with vice-president Jose Miguel Lopez Catalan, but the prospectus does not make that link; verify."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2010-07",
+          "buyer": "Bitton Sport (fronted by Luis Oliver)",
+          "seller": "Manuel Ruiz de Lopera",
+          "stake_pct": 51,
+          "price_eur": 16000000,
+          "price_original": {
+            "amount": 16000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share purchase (not completed)",
+          "sources": [
+            "https://www.football-espana.net/2012/07/04/lopera-took-money-out-of-betis-claim",
+            "https://www.eldiario.es/andalucia/claves-situarse-judicializado-betis_1_4881184.amp.html"
+          ],
+          "confidence": "C",
+          "note": "94% of Lopera's holding (51% of the club) for EUR 16m with EUR 1m paid upfront. Judge Alaya froze the shares before ratification, so control never passed; Bitton contested this. Single specialist-press source for the price."
+        }
+      ]
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla FC",
+      "city": "Seville",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio Ramon Sanchez-Pizjuan",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "No single controlling shareholder (competing shareholder blocs)",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/",
+            "https://www.elgoldigital.com/futbol/sevilla-fc/venta-del-sevilla-fc-junior-castro-carrion-ales-guijarro-y-777-ya-tienen-la-mayoria-accionarial/",
+            "https://www.elespanol.com/invertia/economia/20260512/claves-venta-sevilla-accion-convencer-nido-padre-hijo-fichar/1003744242292_0.html"
+          ],
+          "confidence": "C",
+          "note": "Control is decided by coalitions. 2021: Jose Castro plus Sevillistas de Nervion and minority allies about 33% (some sources 40%), Jose Maria del Nido Benavente a similar figure, 777 Partners about 8%. Mar 2025: Del Nido Carrasco ('Junior'), Castro, Carrion, Ales, Guijarro and 777 together passed 51% (El Gol Digital). Controlling-coalition history since 2000 not reconstructed."
+        },
+        {
+          "owner_name": "777 Partners",
+          "owner_type": "private_equity",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 16,
+          "control": false,
+          "start": "2020",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.elespanol.com/invertia/economia/20260512/claves-venta-sevilla-accion-convencer-nido-padre-hijo-fichar/1003744242292_0.html",
+            "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/",
+            "https://www.elgoldigital.com/futbol/sevilla-fc/venta-del-sevilla-fc-junior-castro-carrion-ales-guijarro-y-777-ya-tienen-la-mayoria-accionarial/"
+          ],
+          "confidence": "B",
+          "note": "16% per El Espanol (May 2026); about 8% in Oct 2021. Entry around 2020 inferred from 'a little over a year' before Oct 2021. The shares were reported under judicial seizure in Mar 2025."
+        },
+        {
+          "owner_name": "Jose Maria del Nido Benavente (and family)",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/"
+          ],
+          "confidence": "C",
+          "note": "Stake described in 2021 as similar to the Castro bloc's ~33%; no current figure found. Presumed above 10%, unconfirmed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2026-05",
+          "buyer": "Sergio Ramos-led group with Five Eleven Capital",
+          "seller": "Main shareholder groups",
+          "stake_pct": 85,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share purchase about EUR 3,400 per share + assumption of EUR 88m net financial debt + EUR 80m capital injection (agreement terminated)",
+          "sources": [
+            "https://www.elespanol.com/invertia/economia/20260512/claves-venta-sevilla-accion-convencer-nido-padre-hijo-fichar/1003744242292_0.html"
+          ],
+          "confidence": "B",
+          "note": "Agreement announced 12 May 2026 and collapsed by early June 2026 (multiple press headlines; shareholders threatened lawsuits). Never completed. Total price not given. In Nov 2026 a new Goldman Sachs-run process was reported with groups linked to the Syed brothers / Juggernaut Capital (Gareth Bale adviser) and HD Ventures, about 85% offered at a valuation near EUR 500m; no agreement (comuniate.com, 16 Nov 2026, C)."
+        }
+      ]
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia CF",
+      "city": "Valencia",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Camp de Mestalla",
+        "capacity": 49000,
+        "opened": null,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-pitchwise-entra-en-el-valencia-con-una-inversion-de-100-millones-de-euros/C433zeBb/"
+        ],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Dispersed shareholders (Juan Soler largest, up to 37%)",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": null,
+          "end": "2009-11",
+          "vehicle": null,
+          "sources": [
+            "https://alicanteplaza.es/alicanteplaza/deportesalicante/soler-alcanza-acuerdo-para-venta-de-sus-acciones-a-nou-valencia"
+          ],
+          "confidence": "C",
+          "note": "Before the 2009 capital increase no majority owner was identified. Juan Soler was the largest shareholder with up to 37% at peak (Alicante Plaza, 2011)."
+        },
+        {
+          "owner_name": "Fundacion Valencia CF",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 70.6,
+          "control": true,
+          "start": "2009-11",
+          "end": "2014-10",
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2017/055/L00012-00037.pdf",
+            "https://africa.espn.com/football/story/_/id/37387779/peter-lim-completes-valencia-takeover-100-million-euros"
+          ],
+          "confidence": "A",
+          "note": "Club foundation. Acquired 70.6% in the 2009 capital increase, funded by a EUR 75m Bancaja loan guaranteed by the regional Instituto Valenciano de Finanzas (EU Commission Decision 2017/365 on state aid). The start month uses the guarantee date (5 Nov 2009); the subscription date is not given separately."
+        },
+        {
+          "owner_name": "Meriton Holdings (Peter Lim)",
+          "owner_type": "individual",
+          "hq_country": "SGP",
+          "ubo_country": "SGP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2014-10",
+          "end": null,
+          "vehicle": "Meriton Holdings",
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37387779/peter-lim-completes-valencia-takeover-100-million-euros",
+            "https://www.insideworldfootball.com/2026/10/26/us-private-investors-pitchwise-holdings-to-take-42-stake-in-valencia/",
+            "https://www.vozpopuli.com/espana/comunidad-valenciana/peter-lim-vende-el-42-de-sus-acciones-a-pitchwise-holdings-a-cambio-de-cien-millones-de-euros.html"
+          ],
+          "confidence": "B",
+          "note": "Bought 70.4% in Oct 2014. Later holding reported as 80% (UMH thesis, 2025) and 'over 92%' before the Pitchwise deal (Vozpopuli, Oct 2026); current exact % not confirmed. Keeps majority control after the announced Pitchwise deal; Kiat Lim (Peter Lim's son) is club president."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2009-11",
+          "buyer": "Fundacion Valencia CF",
+          "seller": "Valencia CF (new shares)",
+          "stake_pct": 70.6,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": false,
+          "implied_value_eur": null,
+          "structure": "capital increase funded by bank loan",
+          "sources": [
+            "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+          ],
+          "confidence": "A",
+          "note": "Total capital increase EUR 92.4m (1,922,250 new shares at EUR 48.08); other participants took EUR 18.8m. The Foundation financed its subscription with a EUR 75m Bancaja loan under a 100% IVF guarantee granted 5 Nov 2009. The Foundation's own subscription amount is not stated directly, so price_eur is left null."
+        },
+        {
+          "date": "2014-10",
+          "buyer": "Meriton Holdings (Peter Lim)",
+          "seller": "Fundacion Valencia CF",
+          "stake_pct": 70.4,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": "EUR"
+          },
+          "includes_debt": false,
+          "implied_value_eur": null,
+          "structure": "share purchase + refinancing of club debt with Bankia",
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37387779/peter-lim-completes-valencia-takeover-100-million-euros",
+            "https://www.business-standard.com/article/news-ians/peter-lim-completes-purchase-of-valencia-football-club-114102500325_1.html"
+          ],
+          "confidence": "B",
+          "note": "Signed 24 Oct 2014. Price reported as EUR 100m total with EUR 22m paid first (ESPN) versus EUR 94m (IANS via Business Standard); the sources are of equal grade, so price_eur is left null. Alongside the share purchase, about EUR 230m of club debt owed to Bankia was refinanced; the debt is not part of the share price."
+        },
+        {
+          "date": "2026-10",
+          "buyer": "Pitchwise Holdings (Ann Rodriguez, Corey Woolfolk; backers include George Roberts and Henry Kravis of KKR and Penner Sports Group)",
+          "seller": "Meriton Holdings",
+          "stake_pct": 42,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "secondary share purchase + EUR 100m capital increase; minority (Meriton keeps majority)",
+          "sources": [
+            "https://www.insideworldfootball.com/2026/10/26/us-private-investors-pitchwise-holdings-to-take-42-stake-in-valencia/",
+            "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-pitchwise-entra-en-el-valencia-con-una-inversion-de-100-millones-de-euros/C433zeBb/",
+            "https://www.vozpopuli.com/espana/comunidad-valenciana/peter-lim-vende-el-42-de-sus-acciones-a-pitchwise-holdings-a-cambio-de-cien-millones-de-euros.html"
+          ],
+          "confidence": "B",
+          "note": "Announced 23 Oct 2026; subject to regulatory approval and closing conditions; NOT closed as of research date. Club-stated enterprise value EUR 1.25bn (an EV, not the price of the stake). Vozpopuli cites unnamed sources for 'just over EUR 350m' paid to Lim (C, unconfirmed). Not a change of control."
+        }
+      ]
+    },
+    {
+      "id": "espanyol",
+      "name": "RCD Espanyol de Barcelona",
+      "city": "Cornella de Llobregat / El Prat de Llobregat",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "RCDE Stadium",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Rastar Group (Chen Yansheng)",
+          "owner_type": "corporate",
+          "hq_country": "CHN",
+          "ubo_country": "CHN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2016-01",
+          "end": "2025-10",
+          "vehicle": null,
+          "sources": [
+            "https://www.business-standard.com/article/news-ians/chinese-carmaker-completes-takeover-of-espanyol-116012100624_1.html",
+            "https://en.ara.cat/sports/it-s-official-chen-yansheng-is-no-longer-espanyol-s-largest-shareholder_1_5442961.html"
+          ],
+          "confidence": "B",
+          "note": "Took a 54% stake in Jan 2016 and later held 99.66%. Chen Yansheng reportedly invested more than EUR 240m in the club (Ara)."
+        },
+        {
+          "owner_name": "Velocity Sports Partners (ALK Capital, Alan Pace)",
+          "owner_type": "mco_holding",
+          "hq_country": null,
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2025-10",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.catalannews.com/sports/item/american-alan-pace-officially-acquires-rcd-espanyol-football-team-9-october-2025",
+            "https://www.insideworldfootball.com/2025/10/10/alan-paces-vsp-agrees-e130m-cash-share-deal-laligas-espanyol/"
+          ],
+          "confidence": "B",
+          "note": "Majority since 9 Oct 2025 (exact % not disclosed). VSP, the sports arm of ALK Capital, also owns Burnley FC (ENG). Alan Pace is described as an American businessman. ALK's HQ country not stated in the sources opened."
+        },
+        {
+          "owner_name": "Rastar Group",
+          "owner_type": "corporate",
+          "hq_country": "CHN",
+          "ubo_country": "CHN",
+          "state_link": null,
+          "pct": 16.45,
+          "control": false,
+          "start": "2025-10",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.insideworldfootball.com/2025/10/10/alan-paces-vsp-agrees-e130m-cash-share-deal-laligas-espanyol/",
+            "https://en.ara.cat/sports/it-s-official-chen-yansheng-is-no-longer-espanyol-s-largest-shareholder_1_5442961.html"
+          ],
+          "confidence": "B",
+          "note": "16.45% of the VSP holding company (not directly of the club), received as the share component of the price. It can sell this to ALK Capital/VSL within 2-5 years for EUR 81m (Inside World Football)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-01",
+          "buyer": "Rastar Group",
+          "seller": "Daniel Sanchez Llibre and other shareholders",
+          "stake_pct": 54,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share purchase",
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37441409/espanyol-sells-50-percent-share-chinese-company-rastar",
+            "https://www.business-standard.com/article/news-ians/chinese-carmaker-completes-takeover-of-espanyol-116012100624_1.html"
+          ],
+          "confidence": "B",
+          "note": "Agreement reported Nov 2015, completion Jan 2016. Price not disclosed; Rastar 'initially invested EUR 50m' (IANS), which is not confirmed to be the share price."
+        },
+        {
+          "date": "2025-10",
+          "buyer": "Velocity Sports Partners (ALK Capital)",
+          "seller": "Rastar Group",
+          "stake_pct": null,
+          "price_eur": 130000000,
+          "price_original": {
+            "amount": 130000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "EUR 65m cash + EUR 65m in VSP/VSL holding shares (16.45%)",
+          "sources": [
+            "https://www.insideworldfootball.com/2025/10/10/alan-paces-vsp-agrees-e130m-cash-share-deal-laligas-espanyol/",
+            "https://en.ara.cat/sports/it-s-official-chen-yansheng-is-no-longer-espanyol-s-largest-shareholder_1_5442961.html",
+            "https://www.catalannews.com/sports/item/american-alan-pace-officially-acquires-rcd-espanyol-football-team-9-october-2025"
+          ],
+          "confidence": "B",
+          "note": "Agreed Jul 2025, completed 9 Oct 2025. Catalan News says the price was not officially confirmed (early reports said 'almost EUR 200m'); EUR 130m per Ara and Inside World Football. Stake % not disclosed (majority). Whether debt is included is not stated."
+        }
+      ]
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe CF",
+      "city": "Getafe",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Coliseum (Estadio Coliseum Alfonso Perez)",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Angel Torres",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2002",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.football-espana.net/2012/07/27/angel-torres-vs-the-people",
+            "https://www.skysports.com/football/news/11841/6890421/getafe-deny-dubai-deal"
+          ],
+          "confidence": "C",
+          "note": "President and reported owner since 2002. The 2002 date comes from a Wikipedia footnote (El Diario Vasco) not opened here. His % is not disclosed in the sources opened. Treated as continuous because the 2011 Royal Emirates sale did not complete."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2011-04",
+          "buyer": "Royal Emirates Group (Dubai)",
+          "seller": "Angel Torres / Getafe shareholders",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "announced share purchase (not completed)",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2011-04-21/royal-emirates-group-says-it-bought-spanish-soccer-team-getafe",
+            "https://www.skysports.com/football/news/11841/6890421/getafe-deny-dubai-deal",
+            "https://www.skysports.com/football/news/11841/6897283/getafe-deal-complete",
+            "https://www.football-espana.net/2012/07/27/angel-torres-vs-the-people"
+          ],
+          "confidence": "C",
+          "note": "REG announced on 21 Apr 2011 that it had bought 100% for EUR 70-90m (range, Bloomberg). Torres first denied, then completion was reported (Sky, 25 Apr 2011). By Jul 2012 the deal had stalled, was reported in June 2012 as a hoax with arrests, and Torres remained president. Treated as not completed; needs an A-grade check (registry)."
+        }
+      ]
+    },
+    {
+      "id": "rayo-vallecano",
+      "name": "Rayo Vallecano de Madrid",
+      "city": "Madrid",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio de Vallecas",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Ruiz-Mateos family (Nueva Rumasa)",
+          "owner_type": "family",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1991",
+          "end": "2011-05",
+          "vehicle": null,
+          "sources": [
+            "https://www.publico.es/deportes/milagro-herederos-ruiz-mateos.html"
+          ],
+          "confidence": "B",
+          "note": "Jose Maria Ruiz-Mateos bought the club in 1991 (85m pesetas); Teresa Rivero was president."
+        },
+        {
+          "owner_name": "Raul Martin Presa",
+          "owner_type": "individual",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 98.6,
+          "control": true,
+          "start": "2011-05",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.publico.es/deportes/milagro-herederos-ruiz-mateos.html",
+            "https://www.elgoldigital.com/futbol/rayo-vallecano/strategic-value-partners-fondo-buitre-compra-rayo-vallecano/"
+          ],
+          "confidence": "B",
+          "note": "Acquired 98.6% in May 2011 (Publico, 2013). Current % not re-verified. Feb 2026: Strategic Value Partners reportedly interested at EUR 100-150m; Presa refused to sell (El Gol Digital, C)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2011-05",
+          "buyer": "Raul Martin Presa",
+          "seller": "Ruiz-Mateos family / Nueva Rumasa",
+          "stake_pct": 98.6,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "share purchase",
+          "sources": [
+            "https://www.publico.es/deportes/milagro-herederos-ruiz-mateos.html"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed in the sources opened. A secondary source cited on Wikipedia suggests a nominal sum with the club's debts assumed; not verified."
+        }
+      ]
+    },
+    {
+      "id": "elche",
+      "name": "Elche CF",
+      "city": "Elche",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio Manuel Martinez Valero",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Fundacion Elche CF",
+          "owner_type": "other",
+          "hq_country": "ESP",
+          "ubo_country": "ESP",
+          "state_link": null,
+          "pct": 63.45,
+          "control": true,
+          "start": "2011-02",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+          ],
+          "confidence": "A",
+          "note": "Acquired 63.45% in a 2011 capital increase funded by EUR 14m of loans guaranteed by the regional IVF (EU Commission Decision 2017/365); it was then the only shareholder above 10%. The end date and every later owner are NOT sourced in this session; see open_questions."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2011-02",
+          "buyer": "Fundacion Elche CF",
+          "seller": "Elche CF (new shares)",
+          "stake_pct": 63.45,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": false,
+          "implied_value_eur": null,
+          "structure": "capital increase funded by bank loans (CAM EUR 9m + Banco de Valencia EUR 5m)",
+          "sources": [
+            "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+          ],
+          "confidence": "A",
+          "note": "IVF guarantee dated 17 Feb 2011. Subscription amount not stated separately from the EUR 14m of loans, so price_eur is null."
+        }
+      ]
+    },
+    {
+      "id": "alaves",
+      "name": "Deportivo Alaves",
+      "city": "Vitoria-Gasteiz",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Mendizorrotza",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "celta",
+      "name": "RC Celta de Vigo",
+      "city": "Vigo",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Balaidos (Estadio ABANCA Balaidos)",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "city": "Valencia",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Estadio Ciutat de Valencia",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "deportivo",
+      "name": "RC Deportivo de La Coruna",
+      "city": "A Coruna",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Riazor (Estadio ABANCA-Riazor)",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "racing-santander",
+      "name": "Real Racing Club de Santander",
+      "city": "Santander",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "El Sardinero",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "malaga",
+      "name": "Malaga CF",
+      "city": "Malaga",
+      "country": "ESP",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "La Rosaleda",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C"
+      },
+      "ownership": [],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "[scope] 2026-27 club list confirmed: promoted Racing Santander, Deportivo, Malaga; relegated Real Oviedo, Girona, Mallorca, so Girona (City Football Group) and Mallorca are out of scope. Sources: https://www.laliga.com/es-AR/noticias/laliga-da-la-bienvenida-a-los-siete-clubes-ascendidos-para-la-temporada-2026-27, https://www.laliga.com/noticias/equipos-que-bajan-a-segunda, https://www.esdiario.com/deportes/260814/195409/radiografia-20-equipos-laliga-2026-2027-fichajes-bajas-cambios-plantilla_amp.html",
+    "[real-madrid stadium] Opened 14 Dec 1947 (club site). Capacity 84,000 after latest renovation (LaLiga). Neither page states ownership in so many words (LaLiga says the club decided to build its own stadium); club ownership needs an A-grade confirmation.",
+    "[barcelona stadium] Opened 24 Sep 1957 (club site). Under phased redevelopment: partially reopened 22 Nov 2025 with 45,000+ capacity; final capacity planned at nearly/over 105,000 (club site / Euronews). Capacity left null because the 2026-27 operating capacity was not confirmed. Ownership not explicitly stated in the cited pages.",
+    "[athletic-club stadium] Owned by San Mames Barria SL. Shareholders as of Dec 2025 (El Gol Digital): Diputacion Foral de Bizkaia 28.83%, Athletic Club 24.66%, Basque Government 23.54%, Kutxabank 23.18%, Bilbao City Council 0.03% (figures sum to 100.24% as published). In 2010 the club held about 61% of the company's capital (club statement), with the plan for the main partners to end with equal shares. Capacity 53,331 and 2013 opening per the club's stadium site.",
+    "[osasuna stadium] Owned by the Government of Navarre (regional government): Osasuna transferred El Sadar and Tajonar to the Comunidad Foral de Navarra to settle tax debt (Ley Foral 26/2014; dacion en pago signed 16 Jun 2015), receiving 30-year use of El Sadar. Ley Foral 14/2019 still describes Navarre as owner. In 2022 the club began buying back only the unbuilt part of Tajonar (EUR 6.5m + VAT), not the stadium. Capacity 23,576 derived from the club's Jan 2026 statement (expansion adds 1,178 seats to reach 24,754). Opening year not sourced in this session.",
+    "[atletico-madrid stadium] Opened September 2017 replacing the Vicente Calderon; about 70,000 seats (Football Benchmark). Ownership of the stadium not confirmed by any page opened in this session.",
+    "[real-sociedad stadium] Municipal stadium, managed by San Sebastian City Hall through the public company Anoeta Kiroldegia. Under the 2017-19 rebuild deal the club's operating period was extended from 2033 to 2067 (Argia). Opened 13 Aug 1993; capacity 40,000 after the rebuild (LaLiga).",
+    "[villarreal stadium] Capacity 23,000; inaugurated 17 Jun 1923 as Campo del Villarreal (club site). Ownership (municipal or club) not confirmed by any page opened.",
+    "[real-betis stadium] Betis plays at La Cartuja on a provisional basis from 2025-26 while the club's Estadio Benito Villamarin is rebuilt (club site). La Cartuja opened 5 May 1999, 70,000 capacity. The owner of La Cartuja is not stated in the source (not the club). Villamarin ownership not confirmed in this session.",
+    "[valencia stadium] The 2026 deal's enterprise value covers the club's assets including the current Mestalla (49,000) and the Nou Mestalla project (70,000+), which implies club ownership, but this is not an explicit ownership statement. Opening year not sourced.",
+    "SEARCH BUDGET EXHAUSTED mid-task: Alaves, Celta, Levante, Deportivo, Racing Santander and Malaga have no sourced ownership, deal or stadium data. Unverified leads to check: Alaves - Josean Querejeta / Baskonia group (since ~2011; earlier Dmitry Piterman 2004-07); Celta - Carlos Mourino (since ~2006); Deportivo - ABANCA (Juan Carlos Escotet) majority via debt-for-equity; Racing - Pitma group majority after the Ali Syed/Harry Ghosh era; Malaga - Sheikh Abdullah Al-Thani (2010) and court-appointed administration since ~2020, current status in 2026 unknown; Levante - possible 2025-26 change in the controlling group around the club foundation, unknown.",
+    "Elche: owner after Fundacion Elche (2011). Lead: Argentine agent Christian Bragarnik took control around 2019-20; verify the date, stake and price.",
+    "Stadium data missing (capacity / opening year / owner) for Sevilla, Espanyol, Getafe, Rayo, Elche, Alaves, Celta, Levante, Deportivo, Racing, Malaga; ownership unconfirmed for the Metropolitano, Estadio de la Ceramica, Bernabeu, Camp Nou, Mestalla and Villamarin. Leads (unverified): Coliseum, Vallecas, Mendizorrotza, Balaidos, Riazor, El Sardinero and La Rosaleda are publicly owned (municipal or regional).",
+    "Atletico de Madrid: exact post-closing stakes of Quantum Pacific, Ares, Gil and Cerezo; the 55% Apollo figure is press-only; deal price undisclosed. Valuations reported at EUR 2.2bn (Sportico) and over EUR 2bn (Forbes); a Vozpopuli headline of EUR 2.5bn was seen but not opened.",
+    "Atletico: start of Gil/Cerezo control (pre-2000) and the % held directly versus via Atletico HoldCo.",
+    "Valencia: whether the Pitchwise 42% deal (announced 23 Oct 2026) has closed; Meriton's exact % before and after; 2014 price conflict (EUR 94m vs EUR 100m).",
+    "Sevilla: no single controller. Reconstruct controlling coalitions and presidents since 2000 (Del Nido Benavente 2002-13, Castro, Del Nido Carrasco) with share percentages; confirm 777 Partners' 16% and the judicial seizure; follow the Nov 2026 Goldman Sachs sale process.",
+    "Real Betis: end date of the judicial administration of Lopera's block; the fate of Bitton Sport's claim; whether Touzi Soccer and LC Balompie are Haro and Lopez Catalan vehicles; current share register after the 2023 Supreme Court ruling voiding Farusa's 31.37%.",
+    "Villarreal: Fernando Roig's % and whether Pamesa/Roig family vehicles hold the stake; La Ceramica ownership.",
+    "Getafe: Angel Torres' %; formal confirmation (registry) that the 2011 Royal Emirates Group sale never completed.",
+    "Rayo Vallecano: 2011 price/debt assumption; whether any 2026 sale talks progressed.",
+    "Real Madrid: the corporate-reform plan (member-controlled subsidiary with an outside investor taking about 5%) was still pending at the research date; monitor for an investor deal."
+  ]
+}

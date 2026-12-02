@@ -71,6 +71,7 @@ export const TYPE: Record<string, { en: string; it: string }> = {
   individual: { en: 'Individual', it: 'Persona fisica' },
   corporate: { en: 'Company', it: 'Azienda' },
   members: { en: 'Members', it: 'Soci' },
+  other: { en: 'Other', it: 'Altro' },
 }
 export const STADIUM: Record<string, { en: string; it: string }> = {
   yes: { en: 'Yes', it: 'Sì' }, no: { en: 'No', it: 'No' }, partial: { en: 'Partial', it: 'Parziale' },

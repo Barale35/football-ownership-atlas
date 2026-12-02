@@ -1782,5 +1782,492 @@
   "confidence": "B",
   "verification": "verified",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-madrid-members-socios-of-real-madrid-cf-None",
+  "owner": "members-socios-of-real-madrid-cf",
+  "target_type": "club",
+  "target": "real-madrid",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boe.es/doue/2016/357/L00001-00016.pdf",
+   "https://www.elgoldigital.com/futbol/real-madrid-cf/asamblea-real-madrid-2026-venta-club-laghrari-capital-privado/",
+   "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-sabado-21-de-noviembre-tendran-lugar-las-asambleas-generales-ordinaria-y-extraordinaria-de-socios-representantes-04-11-2026",
+   "https://www.realmadrid.com/es-ES/noticias/club/actualidad/florentino-perez-societario-23-11-2025"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "barcelona-members-socis-of-fc-barcelona-None",
+  "owner": "members-socis-of-fc-barcelona",
+  "target_type": "club",
+  "target": "barcelona",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "athletic-club-members-socios-of-athletic-club-None",
+  "owner": "members-socios-of-athletic-club",
+  "target_type": "club",
+  "target": "athletic-club",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "osasuna-members-socios-of-ca-osasuna-None",
+  "owner": "members-socios-of-ca-osasuna",
+  "target_type": "club",
+  "target": "osasuna",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boe.es/doue/2016/357/L00001-00016.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atletico-madrid-miguel-angel-gil-marin-and-enrique-cerezo-None",
+  "owner": "miguel-angel-gil-marin-and-enrique-cerezo",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2026-03",
+  "vehicle": "Atletico HoldCo (partly)",
+  "sources": [
+   "https://en.atleticodemadrid.com/noticias/quantum-pacific-group-acquires-dalian-wanda-groups-shares-in-atletico-de-madrid",
+   "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
+   "https://www.sportcal.com/news/deal-focus-apollo-takes-55-stake-in-atletico-madrid/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atletico-madrid-apollo-sports-capital-apollo-global-management-2026-03",
+  "owner": "apollo-sports-capital-apollo-global-management",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": 55,
+  "control": true,
+  "start": "2026-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://forbes.es/sports/825395/apollo-adquiere-el-55-del-atletico-de-madrid-y-lo-valora-en-mas-de-2-000-millones/",
+   "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
+   "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+   "https://www.sportcal.com/news/deal-focus-apollo-takes-55-stake-in-atletico-madrid/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atletico-madrid-quantum-pacific-group-idan-ofer-2017",
+  "owner": "quantum-pacific-group-idan-ofer",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": null,
+  "control": false,
+  "start": "2017",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.atleticodemadrid.com/noticias/quantum-pacific-group-acquires-dalian-wanda-groups-shares-in-atletico-de-madrid",
+   "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+   "https://www.calcioefinanza.it/?p=32036"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atletico-madrid-ares-management-funds-2021",
+  "owner": "ares-management-funds",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": null,
+  "control": false,
+  "start": "2021",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://footballbenchmark.com/e/blog/28466/355783",
+   "https://theobjective.com/deportes/futbol/2025-11-10/gil-cerezo-atletico-madrid-apollo/",
+   "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-sociedad-dispersed-shareholders-statutory-cap-of-2-per-sh-None",
+  "owner": "dispersed-shareholders-statutory-cap-of-2-per-sh",
+  "target_type": "club",
+  "target": "real-sociedad",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cdn.realsociedad.eus//Uploads/CntDetalles/336/1/cab12b93-9e86-4422-8be6-38a0d5aa9769.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "villarreal-fernando-roig-1997",
+  "owner": "fernando-roig",
+  "target_type": "club",
+  "target": "villarreal",
+  "pct": null,
+  "control": true,
+  "start": "1997",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://dspace.umh.es/bitstream/11000/37699/1/TFG%20Morales%20Cabrera%2c%20Juan%20Francisco.pdf",
+   "https://villarrealcf.es/en/the-arrival-of-roig-and-llaneza/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-betis-manuel-ruiz-de-lopera-incl-farusa-1992",
+  "owner": "manuel-ruiz-de-lopera-incl-farusa",
+  "target_type": "club",
+  "target": "real-betis",
+  "pct": null,
+  "control": true,
+  "start": "1992",
+  "end": "2010-08",
+  "vehicle": "Farusa (Familia Ruiz Avalo)",
+  "sources": [
+   "https://www.eldiario.es/andalucia/claves-situarse-judicializado-betis_1_4881184.amp.html",
+   "https://www.elindependiente.com/espana/tribunales/2023/10/30/supremo-lopera-se-adueno-parte-acciones-betis-sin-pagarlas/amp/",
+   "https://www.football-espana.net/2012/07/04/lopera-took-money-out-of-betis-claim"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-betis-court-appointed-administrators-of-lopera-s-share-2010-08",
+  "owner": "court-appointed-administrators-of-lopera-s-share",
+  "target_type": "club",
+  "target": "real-betis",
+  "pct": null,
+  "control": true,
+  "start": "2010-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.eldiario.es/andalucia/claves-situarse-judicializado-betis_1_4881184.amp.html",
+   "https://www.football-espana.net/2012/07/04/lopera-took-money-out-of-betis-claim"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-betis-touzi-soccer-s-l-None",
+  "owner": "touzi-soccer-s-l",
+  "target_type": "club",
+  "target": "real-betis",
+  "pct": 11.22,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.realbetisbalompie.es/media/files/rbetis/pdf/realbetisbalompie_folleto_ampliaci%C3%B3n_de_capital_2023.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "real-betis-lc-balompie-s-l-None",
+  "owner": "lc-balompie-s-l",
+  "target_type": "club",
+  "target": "real-betis",
+  "pct": 11.1,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.realbetisbalompie.es/media/files/rbetis/pdf/realbetisbalompie_folleto_ampliaci%C3%B3n_de_capital_2023.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sevilla-no-single-controlling-shareholder-competing-shar-None",
+  "owner": "no-single-controlling-shareholder-competing-shar",
+  "target_type": "club",
+  "target": "sevilla",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.elespanol.com/invertia/economia/20260512/claves-venta-sevilla-accion-convencer-nido-padre-hijo-fichar/1003744242292_0.html",
+   "https://www.elgoldigital.com/futbol/sevilla-fc/venta-del-sevilla-fc-junior-castro-carrion-ales-guijarro-y-777-ya-tienen-la-mayoria-accionarial/",
+   "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sevilla-777-2020",
+  "owner": "777",
+  "target_type": "club",
+  "target": "sevilla",
+  "pct": 16,
+  "control": false,
+  "start": "2020",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.elespanol.com/invertia/economia/20260512/claves-venta-sevilla-accion-convencer-nido-padre-hijo-fichar/1003744242292_0.html",
+   "https://www.elgoldigital.com/futbol/sevilla-fc/venta-del-sevilla-fc-junior-castro-carrion-ales-guijarro-y-777-ya-tienen-la-mayoria-accionarial/",
+   "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sevilla-jose-maria-del-nido-benavente-and-family-None",
+  "owner": "jose-maria-del-nido-benavente-and-family",
+  "target_type": "club",
+  "target": "sevilla",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.elindependiente.com/economia/2021/10/25/guerra-abierta-en-el-sevilla-del-nido-reune-los-apoyos-suficientes-de-los-accionistas-para-regresar-al-club/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "valencia-dispersed-shareholders-juan-soler-largest-up-to--None",
+  "owner": "dispersed-shareholders-juan-soler-largest-up-to-",
+  "target_type": "club",
+  "target": "valencia",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": "2009-11",
+  "vehicle": null,
+  "sources": [
+   "https://alicanteplaza.es/alicanteplaza/deportesalicante/soler-alcanza-acuerdo-para-venta-de-sus-acciones-a-nou-valencia"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "valencia-fundacion-valencia-cf-2009-11",
+  "owner": "fundacion-valencia-cf",
+  "target_type": "club",
+  "target": "valencia",
+  "pct": 70.6,
+  "control": true,
+  "start": "2009-11",
+  "end": "2014-10",
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37387779/peter-lim-completes-valencia-takeover-100-million-euros",
+   "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "valencia-meriton-holdings-peter-lim-2014-10",
+  "owner": "meriton-holdings-peter-lim",
+  "target_type": "club",
+  "target": "valencia",
+  "pct": null,
+  "control": true,
+  "start": "2014-10",
+  "end": null,
+  "vehicle": "Meriton Holdings",
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37387779/peter-lim-completes-valencia-takeover-100-million-euros",
+   "https://www.insideworldfootball.com/2026/10/26/us-private-investors-pitchwise-holdings-to-take-42-stake-in-valencia/",
+   "https://www.vozpopuli.com/espana/comunidad-valenciana/peter-lim-vende-el-42-de-sus-acciones-a-pitchwise-holdings-a-cambio-de-cien-millones-de-euros.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "espanyol-rastar-group-chen-yansheng-2016-01",
+  "owner": "rastar-group-chen-yansheng",
+  "target_type": "club",
+  "target": "espanyol",
+  "pct": null,
+  "control": true,
+  "start": "2016-01",
+  "end": "2025-10",
+  "vehicle": null,
+  "sources": [
+   "https://en.ara.cat/sports/it-s-official-chen-yansheng-is-no-longer-espanyol-s-largest-shareholder_1_5442961.html",
+   "https://www.business-standard.com/article/news-ians/chinese-carmaker-completes-takeover-of-espanyol-116012100624_1.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "espanyol-velocity-sports-partners-alk-capital-alan-pace-2025-10",
+  "owner": "velocity-sports-partners-alk-capital-alan-pace",
+  "target_type": "club",
+  "target": "espanyol",
+  "pct": null,
+  "control": true,
+  "start": "2025-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.catalannews.com/sports/item/american-alan-pace-officially-acquires-rcd-espanyol-football-team-9-october-2025",
+   "https://www.insideworldfootball.com/2025/10/10/alan-paces-vsp-agrees-e130m-cash-share-deal-laligas-espanyol/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "espanyol-rastar-group-2025-10",
+  "owner": "rastar-group",
+  "target_type": "club",
+  "target": "espanyol",
+  "pct": 16.45,
+  "control": false,
+  "start": "2025-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.ara.cat/sports/it-s-official-chen-yansheng-is-no-longer-espanyol-s-largest-shareholder_1_5442961.html",
+   "https://www.insideworldfootball.com/2025/10/10/alan-paces-vsp-agrees-e130m-cash-share-deal-laligas-espanyol/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "getafe-angel-torres-2002",
+  "owner": "angel-torres",
+  "target_type": "club",
+  "target": "getafe",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.football-espana.net/2012/07/27/angel-torres-vs-the-people",
+   "https://www.skysports.com/football/news/11841/6890421/getafe-deny-dubai-deal"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "rayo-vallecano-ruiz-mateos-family-nueva-rumasa-1991",
+  "owner": "ruiz-mateos-family-nueva-rumasa",
+  "target_type": "club",
+  "target": "rayo-vallecano",
+  "pct": null,
+  "control": true,
+  "start": "1991",
+  "end": "2011-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.publico.es/deportes/milagro-herederos-ruiz-mateos.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "rayo-vallecano-raul-martin-presa-2011-05",
+  "owner": "raul-martin-presa",
+  "target_type": "club",
+  "target": "rayo-vallecano",
+  "pct": 98.6,
+  "control": true,
+  "start": "2011-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.elgoldigital.com/futbol/rayo-vallecano/strategic-value-partners-fondo-buitre-compra-rayo-vallecano/",
+   "https://www.publico.es/deportes/milagro-herederos-ruiz-mateos.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elche-fundacion-elche-cf-2011-02",
+  "owner": "fundacion-elche-cf",
+  "target_type": "club",
+  "target": "elche",
+  "pct": 63.45,
+  "control": true,
+  "start": "2011-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
  }
 ]

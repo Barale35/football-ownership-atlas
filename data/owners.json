@@ -1078,5 +1078,317 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "members-socios-of-real-madrid-cf",
+  "name": "Members (socios) of Real Madrid CF",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7). Member-owned throughout the period since 2000. On 23 Nov 2025 president Florentino Perez proposed a subsidiary controlled by members with an outside investor taking a minority stake (about 5% given as an example), subject to an extraordinary assembly and a members' referendum. As of 29 Oct 2026 no stake had been sold and no vote held (El Gol Digital); the 21 Nov 2026 extraordinary assembly agenda only covered ratifying a board member (club notice). pct=100 means no external shareholder, not a share register.",
+   "it": ""
+  }
+ },
+ {
+  "id": "members-socis-of-fc-barcelona",
+  "name": "Members (socis) of FC Barcelona",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7). Sales of stakes in commercial subsidiaries (e.g. Barca Studios / BLM) do not change ownership of the club and are not recorded here.",
+   "it": ""
+  }
+ },
+ {
+  "id": "members-socios-of-athletic-club",
+  "name": "Members (socios) of Athletic Club",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7).",
+   "it": ""
+  }
+ },
+ {
+  "id": "members-socios-of-ca-osasuna",
+  "name": "Members (socios) of CA Osasuna",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "One of the four clubs exempted from conversion into a sociedad anonima deportiva under Law 10/1990; non-profit club whose members (socios) cannot receive distributed profits (EU Commission Decision 2016/2391, recital 7).",
+   "it": ""
+  }
+ },
+ {
+  "id": "miguel-angel-gil-marin-and-enrique-cerezo",
+  "name": "Miguel Angel Gil Marin and Enrique Cerezo",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Majority shareholders until Apollo closed in March 2026 (club statement 2018 calls them the club's majority shareholders). Control predates 2000; start date not sourced in this session. Held largely via Atletico HoldCo, which owned about 70% of the club before the Apollo deal (Sportcal). Both remain minority shareholders after closing; Gil stays CEO and Cerezo president.",
+   "it": ""
+  }
+ },
+ {
+  "id": "apollo-sports-capital-apollo-global-management",
+  "name": "Apollo Sports Capital (Apollo Global Management)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Majority shareholder from 12 Mar 2026 (Apollo press release, A). The 55% figure comes from press (Sportcal, Forbes Espana, B); Apollo's releases do not state a percentage. Atletico de San Luis (MEX) and Atletico Ottawa (CAN) also pass to ASC majority ownership.",
+   "it": ""
+  }
+ },
+ {
+  "id": "quantum-pacific-group-idan-ofer",
+  "name": "Quantum Pacific Group (Idan Ofer)",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Held 32% after buying Wanda's 17% in 2018. After the Apollo closing it kept substantially all its stake and became the second-largest shareholder (Apollo, Mar 2026); current percentage not disclosed, so the >10% threshold is presumed but not confirmed. Principal Idan Ofer; hq/ubo country not stated in the sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ares-management-funds",
+  "name": "Ares Management funds",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Entered in 2021 via Atletico HoldCo, taking roughly one third of HoldCo's shares (Football Benchmark). Remains a shareholder after the Apollo closing; look-through % in the club not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dispersed-shareholders-statutory-cap-of-2-per-sh",
+  "name": "Dispersed shareholders (statutory cap of 2% per shareholder)",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "SAD, but the club's statutes (consolidated text approved 14 Dec 2021) bar any shareholder from holding more than 2% of the capital (art. 8) and cap voting at 5% per shareholder or group (art. 9). No controlling owner since 2000 was found. owner_type 'members' is used as the nearest fit for a widely held, capped SAD.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fernando-roig",
+  "name": "Fernando Roig",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Club president since 1997 (UMH thesis; the club page says only 'in the 1990s'). Controlling-shareholder status and % NOT confirmed by any page opened; treat as a lead to verify against the club's transparency section or BORME.",
+   "it": ""
+  }
+ },
+ {
+  "id": "manuel-ruiz-de-lopera-incl-farusa",
+  "name": "Manuel Ruiz de Lopera (incl. Farusa)",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Reported to control over 50% (eldiario.es); took over in 1992. In Aug 2010 judge Mercedes Alaya stripped the political rights of his shares and appointed administrators. His vehicle Farusa held 31.37% (36,869 shares); in Oct 2023 the Supreme Court upheld that those subscriptions were never paid (absolute simulation) and ordered the certificates returned to Betis for destruction.",
+   "it": ""
+  }
+ },
+ {
+  "id": "court-appointed-administrators-of-lopera-s-share",
+  "name": "Court-appointed administrators of Lopera's shares",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Administrators (Rafael Gordillo and others, later Francisco Estepa) exercised the frozen block's rights. End date not sourced; the shift to today's dispersed board-led governance needs dating.",
+   "it": ""
+  }
+ },
+ {
+  "id": "touzi-soccer-s-l",
+  "name": "Touzi Soccer, S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Largest shareholder in the 2023 capital-increase prospectus. The prospectus names no controlling shareholder; listed holders total 42.59%. Widely associated with president Angel Haro in the press, but the prospectus does not make that link; verify.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lc-balompie-s-l",
+  "name": "LC Balompie, S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Second-largest shareholder (2023 prospectus). Widely associated with vice-president Jose Miguel Lopez Catalan, but the prospectus does not make that link; verify.",
+   "it": ""
+  }
+ },
+ {
+  "id": "no-single-controlling-shareholder-competing-shar",
+  "name": "No single controlling shareholder (competing shareholder blocs)",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Control is decided by coalitions. 2021: Jose Castro plus Sevillistas de Nervion and minority allies about 33% (some sources 40%), Jose Maria del Nido Benavente a similar figure, 777 Partners about 8%. Mar 2025: Del Nido Carrasco ('Junior'), Castro, Carrion, Ales, Guijarro and 777 together passed 51% (El Gol Digital). Controlling-coalition history since 2000 not reconstructed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jose-maria-del-nido-benavente-and-family",
+  "name": "Jose Maria del Nido Benavente (and family)",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Stake described in 2021 as similar to the Castro bloc's ~33%; no current figure found. Presumed above 10%, unconfirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dispersed-shareholders-juan-soler-largest-up-to-",
+  "name": "Dispersed shareholders (Juan Soler largest, up to 37%)",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Before the 2009 capital increase no majority owner was identified. Juan Soler was the largest shareholder with up to 37% at peak (Alicante Plaza, 2011).",
+   "it": ""
+  }
+ },
+ {
+  "id": "fundacion-valencia-cf",
+  "name": "Fundacion Valencia CF",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Club foundation. Acquired 70.6% in the 2009 capital increase, funded by a EUR 75m Bancaja loan guaranteed by the regional Instituto Valenciano de Finanzas (EU Commission Decision 2017/365 on state aid). The start month uses the guarantee date (5 Nov 2009); the subscription date is not given separately.",
+   "it": ""
+  }
+ },
+ {
+  "id": "meriton-holdings-peter-lim",
+  "name": "Meriton Holdings (Peter Lim)",
+  "type": "individual",
+  "hq_country": "SGP",
+  "ubo_country": "SGP",
+  "state_link": null,
+  "note": {
+   "en": "Bought 70.4% in Oct 2014. Later holding reported as 80% (UMH thesis, 2025) and 'over 92%' before the Pitchwise deal (Vozpopuli, Oct 2026); current exact % not confirmed. Keeps majority control after the announced Pitchwise deal; Kiat Lim (Peter Lim's son) is club president.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rastar-group-chen-yansheng",
+  "name": "Rastar Group (Chen Yansheng)",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "Took a 54% stake in Jan 2016 and later held 99.66%. Chen Yansheng reportedly invested more than EUR 240m in the club (Ara).",
+   "it": ""
+  }
+ },
+ {
+  "id": "velocity-sports-partners-alk-capital-alan-pace",
+  "name": "Velocity Sports Partners (ALK Capital, Alan Pace)",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Majority since 9 Oct 2025 (exact % not disclosed). VSP, the sports arm of ALK Capital, also owns Burnley FC (ENG). Alan Pace is described as an American businessman. ALK's HQ country not stated in the sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rastar-group",
+  "name": "Rastar Group",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "16.45% of the VSP holding company (not directly of the club), received as the share component of the price. It can sell this to ALK Capital/VSL within 2-5 years for EUR 81m (Inside World Football).",
+   "it": ""
+  }
+ },
+ {
+  "id": "angel-torres",
+  "name": "Angel Torres",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "President and reported owner since 2002. The 2002 date comes from a Wikipedia footnote (El Diario Vasco) not opened here. His % is not disclosed in the sources opened. Treated as continuous because the 2011 Royal Emirates sale did not complete.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ruiz-mateos-family-nueva-rumasa",
+  "name": "Ruiz-Mateos family (Nueva Rumasa)",
+  "type": "family",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Jose Maria Ruiz-Mateos bought the club in 1991 (85m pesetas); Teresa Rivero was president.",
+   "it": ""
+  }
+ },
+ {
+  "id": "raul-martin-presa",
+  "name": "Raul Martin Presa",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Acquired 98.6% in May 2011 (Publico, 2013). Current % not re-verified. Feb 2026: Strategic Value Partners reportedly interested at EUR 100-150m; Presa refused to sell (El Gol Digital, C).",
+   "it": ""
+  }
+ },
+ {
+  "id": "fundacion-elche-cf",
+  "name": "Fundacion Elche CF",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Acquired 63.45% in a 2011 capital increase funded by EUR 14m of loans guaranteed by the regional IVF (EU Commission Decision 2017/365); it was then the only shareholder above 10%. The end date and every later owner are NOT sourced in this session; see open_questions.",
+   "it": ""
+  }
  }
 ]

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import WorldMap from '@/WorldMap'
+import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip, SankeyValueSuffix } from '@/components/charts/sankey'
 import {
   clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes,
   portfolio, recentChanges, sourceHost, fmtYear, fmtPct, fmtEur, owners, type Stake, type Club,
@@ -68,6 +69,23 @@ function Home() {
     return { l, n: xs.length, foreign: xs.filter((p) => p.foreign).length, us: xs.filter((p) => p.origin === 'USA').length,
       funds: xs.filter((p) => p.top?.type === 'private_equity').length, state: xs.filter((p) => p.top?.type === 'state_linked').length }
   })
+  const { sankey, sankeyN } = useMemo(() => {
+    const counts = new Map<string, number>()
+    let n = 0
+    clubs.forEach((c) => {
+      const p = clubProfile(c)
+      if (!p.origin || c.league === 'outside') return
+      n++
+      const k = `${p.origin}|${c.league}`
+      counts.set(k, (counts.get(k) ?? 0) + 1)
+    })
+    const keys = [...counts.keys()]
+    const origins = [...new Set(keys.map((k) => k.split('|')[0]))].sort((a, b) => keys.filter((k) => k.startsWith(b)).length - keys.filter((k) => k.startsWith(a)).length)
+    const lgs = [...new Set(keys.map((k) => k.split('|')[1]))]
+    const nodes = [...origins.map((o) => ({ name: country(o, lang) })), ...lgs.map((l) => ({ name: leagueById[l].name }))]
+    const links = [...counts.entries()].map(([k, v]) => { const [o, l] = k.split('|'); return { source: origins.indexOf(o), target: origins.length + lgs.indexOf(l), value: v } })
+    return { sankey: { nodes, links }, sankeyN: n }
+  }, [lang])
   const cols: [keyof (typeof stats)[number], string][] = [['foreign', it ? 'Controllati dall’estero' : 'Controlled from abroad'], ['us', it ? 'Capitale USA' : 'US capital'], ['funds', it ? 'Fondi d’investimento' : 'Investment funds'], ['state', it ? 'Legati a uno Stato' : 'State-linked']]
   return (
     <div className="space-y-16">
@@ -75,11 +93,26 @@ function Home() {
         <p className="font-serif text-3xl leading-snug text-ink md:text-4xl"><T k="lead" /></p>
       </section>
       <section>
-        <h2 className="font-serif text-2xl text-ink">{it ? 'La mappa dei capitali' : 'The map of capital'}</h2>
+        <h2 className="font-serif text-2xl text-ink">{it ? 'La bilancia dei capitali' : 'The balance of capital'}</h2>
         <p className="mt-2 max-w-3xl text-muted">{it
-          ? 'Ogni paese è colorato in base a quanti club controlla fuori dai propri confini, risalendo fino al proprietario finale. Più è scuro, più club possiede all’estero. Clicca un paese per vedere quali club controlla e da dove arriva il capitale dei suoi club.'
-          : 'Each country is shaded by how many clubs it controls beyond its borders, traced back to the ultimate owner. The darker it is, the more clubs it owns abroad. Click a country to see which clubs it controls and where the money behind its own clubs comes from.'}</p>
+          ? 'Quanto ogni paese ha speso per comprare quote di club all’estero, meno quanto investitori stranieri hanno speso per comprare i suoi club. Verde: il paese esporta capitale nel calcio. Ocra: lo importa. Clicca un paese per vedere le singole operazioni.'
+          : 'How much each country has spent buying stakes in clubs abroad, minus what foreign investors have spent buying its clubs. Green: the country exports capital into football. Ochre: it imports it. Click a country to see the individual deals.'}</p>
         <div className="mt-6"><WorldMap /></div>
+      </section>
+      <section>
+        <h2 className="font-serif text-2xl text-ink"><T k="flows_title" /></h2>
+        <p className="mt-2 max-w-3xl text-muted">{it
+          ? `Ogni banda collega il paese del proprietario finale (a sinistra) al campionato del club (a destra). Lo spessore è il numero di club controllati. Costruito su ${sankeyN} club tracciati.`
+          : `Each band links the country of the ultimate owner (left) to the club's league (right). Its thickness is the number of clubs controlled. Built on ${sankeyN} tracked clubs.`}</p>
+        <div className="mt-6 rounded-sm border border-line p-4">
+          <SankeyValueSuffix.Provider value={it ? ' club' : ' clubs'}>
+            <SankeyChart key={lang} data={sankey} aspectRatio="16 / 10" nodePadding={18}>
+              <SankeyLink />
+              <SankeyNode />
+              <SankeyTooltip formatValue={(v) => `${v} ${it ? 'club' : v === 1 ? 'club' : 'clubs'}`} />
+            </SankeyChart>
+          </SankeyValueSuffix.Provider>
+        </div>
       </section>
       <section>
         <h2 className="font-serif text-2xl text-ink">{it ? 'I campionati in sintesi' : 'Leagues at a glance'}</h2>
@@ -149,9 +182,9 @@ function ClubsPage() {
                 <td className="py-2.5 pr-4"><A to={`/club/${c.id}`}>{c.name}</A></td>
                 <td className="pr-4 text-muted">{leagueById[c.league].name}</td>
                 <td className="pr-4">{p.direct ? <A to={`/owner/${p.direct.id}`}>{p.direct.name}</A> : '—'}{p.stake && <Grade s={p.stake} />}</td>
-                <td className="pr-4 text-muted">{p.top ? TYPE[p.top.type][lang] : '—'}</td>
+                <td className="pr-4 text-muted">{p.top ? TYPE[p.top.type]?.[lang] ?? p.top.type : '—'}</td>
                 <td className="pr-4">{country(p.origin, lang)}</td>
-                <td className="pr-4 text-muted">{c.stadium ? STADIUM[stadiumById[c.stadium].club_owned][lang] : '—'}</td>
+                <td className="pr-4 text-muted">{c.stadium ? (STADIUM[stadiumById[c.stadium].club_owned]?.[lang] ?? '—') : '—'}</td>
                 <td className="font-mono text-xs text-muted">{c.coverage}</td>
               </tr>
             ))}
@@ -185,12 +218,12 @@ function ClubPage({ id }: { id: string }) {
         <section>
           <h2 className="font-serif text-xl text-ink"><T k="stadium" />: {s.name}</h2>
           <dl className="mt-4 grid grid-cols-2 gap-6 border-y border-line py-4 md:grid-cols-4">
-            <Fact k="stadium_owned" v={STADIUM[s.club_owned][lang]} />
-            <Fact k="capacity" v={s.capacity.toLocaleString('en')} />
-            <Fact k="opened" v={s.opened} />
+            <Fact k="stadium_owned" v={STADIUM[s.club_owned]?.[lang] ?? 'n.d.'} />
+            <Fact k="capacity" v={s.capacity ? s.capacity.toLocaleString('en') : 'n.d.'} />
+            <Fact k="opened" v={s.opened ?? 'n.d.'} />
             <Fact k="owned_by" v={({ club: { en: 'Club', it: 'Club' }, municipality: { en: 'Municipality', it: 'Comune' }, state: { en: 'State', it: 'Stato' }, corporate: { en: 'Owner’s company', it: 'Società del proprietario' }, other: { en: 'Third party', it: 'Terzi' } } as Record<string, { en: string; it: string }>)[s.owner_type]?.[lang] ?? s.owner_type} />
           </dl>
-          {s.note[lang] && <p className="mt-2 text-sm text-muted">{s.note[lang]}{s.verification !== 'verified' && ` (${tr('to_verify', lang)})`}</p>}
+          {(s.note[lang] || s.note.en) && <p className="mt-2 text-sm text-muted">{(s.note[lang] || s.note.en)}{s.verification !== 'verified' && ` (${tr('to_verify', lang)})`}</p>}
         </section>
       )}
       {p.direct && (
@@ -208,7 +241,7 @@ function ClubPage({ id }: { id: string }) {
               )
             })}
           </ol>
-          {p.top?.note[lang] && <p className="mt-3 max-w-3xl text-sm text-muted">{p.top.note[lang]}</p>}
+          {(p.top?.note[lang] || p.top?.note.en) && <p className="mt-3 max-w-3xl text-sm text-muted">{(p.top.note[lang] || p.top.note.en)}</p>}
         </section>
       )}
       <section>
@@ -233,7 +266,7 @@ function ClubPage({ id }: { id: string }) {
               <Fact k="stake" v={fmtPct(d.stake_pct)} />
               <Fact k="price" v={fmtEur(d.price_eur)} />
               <Fact k="implied" v={fmtEur(d.implied_value_eur)} />
-              <p className="col-span-full text-sm text-muted">{d.note[lang]} <Grade s={{ confidence: d.confidence as 'B', verification: 'verified', sources: d.sources }} /></p>
+              <p className="col-span-full text-sm text-muted">{(d.note[lang] || d.note.en)} <Grade s={{ confidence: d.confidence as 'B', verification: ((d as { verification?: string }).verification ?? 'verified') as 'verified', sources: d.sources }} /></p>
             </dl>
           ))}
         </section>
@@ -255,7 +288,7 @@ function OwnersPage() {
           {rows.sort((a, b) => b.cur.length - a.cur.length).map(({ o, cur }) => (
             <tr key={o.id}>
               <td className="py-2.5 pr-4"><A to={`/owner/${o.id}`}>{o.name}</A></td>
-              <td className="pr-4 text-muted">{TYPE[o.type][lang]}</td>
+              <td className="pr-4 text-muted">{TYPE[o.type]?.[lang] ?? o.type}</td>
               <td className="pr-4">{country(o.ubo_country, lang)}</td>
               <td className="text-muted">{cur.map((s) => clubById[s.target]?.name).join(', ') || '—'}</td>
             </tr>
@@ -275,9 +308,9 @@ function OwnerPage({ id }: { id: string }) {
   return (
     <div className="space-y-10">
       <header>
-        <p className="text-sm text-muted">{TYPE[o.type][lang]} · {country(o.hq_country, lang)}{o.ubo_country !== o.hq_country && ` → ${country(o.ubo_country, lang)}`}</p>
+        <p className="text-sm text-muted">{TYPE[o.type]?.[lang] ?? o.type} · {country(o.hq_country, lang)}{o.ubo_country !== o.hq_country && ` → ${country(o.ubo_country, lang)}`}</p>
         <h1 className="mt-1 font-serif text-4xl text-ink">{o.name}</h1>
-        {o.note[lang] && <p className="mt-3 max-w-3xl text-muted">{o.note[lang]}</p>}
+        {(o.note[lang] || o.note.en) && <p className="mt-3 max-w-3xl text-muted">{(o.note[lang] || o.note.en)}</p>}
       </header>
       {holders.length > 0 && (
         <section>
@@ -349,7 +382,7 @@ function Method() {
         <li><span className="font-mono">A</span> — {it ? 'documento ufficiale (bilancio, comunicato, registro).' : 'official document (accounts, filing, registry).'}</li>
         <li><span className="font-mono">B</span> — {it ? 'stampa o fonte di riferimento autorevole.' : 'reputable press or reference source.'}</li>
         <li><span className="font-mono">C</span> — {it ? 'stima o fonte singola.' : 'estimate or single source.'}</li>
-        <li><span className="font-mono">?</span> — {it ? 'dato non ancora verificato su una fonte primaria: viene mostrato, ma va preso con cautela.' : 'not yet checked against a source: shown, but handle with care.'}</li>
+        <li><span className="font-mono">?</span> — {it ? 'dato raccolto con fonti dall’agente ricercatore ma non ancora ricontrollato in modo indipendente: viene mostrato, ma va preso con cautela.' : 'gathered with sources by the research agent but not yet independently re-checked: shown, but handle with care.'}</li>
       </ul>
       <h2 className="mt-8 font-serif text-xl">{it ? 'Come viene aggiornato' : 'How it is updated'}</h2>
       <P>{it ? 'Ogni settimana un agente AI cerca nuove operazioni e propone le modifiche con le fonti. Nessuna modifica entra nel database senza la revisione di una persona. Le etichette come “legato a uno Stato” compaiono solo con una fonte documentata.' : 'Every week an AI agent looks for new transactions and proposes changes with their sources. No change enters the database without human review. Labels such as “state-linked” appear only with a documented source.'}</P>

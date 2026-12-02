@@ -1,0 +1,1483 @@
+{
+  "scope": "Ligue 1 2026-27",
+  "researched_on": "2026-12-02",
+  "clubs": [
+    {
+      "id": "psg",
+      "name": "Paris Saint-Germain",
+      "city": "Paris",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Parc des Princes",
+        "capacity": 48000,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://www.paris.fr/pages/paris-rouvre-le-dialogue-avec-le-psg-sur-son-avenir-au-parc-des-princes-34833",
+          "https://lessentieldeleco.fr/7551-le-psg-abandonne-massy-et-poissy-et-reste-au-parc-des-princes/",
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "B",
+        "note": "Capacity 'environ 48 000 places' per City of Paris (June 2026); exact figure not given. Owned by the City of Paris, PSG is tenant. On 14 Apr 2026 the Paris Council authorised the mayor to negotiate a sale, very long lease (bail emphytéotique) or PPP; studies launched 25 Jun 2026, no agreement reached as of the sources. L'Essentiel de l'Éco (23 Jun 2026) reports PSG dropped Massy/Poissy new-stadium projects (official announcement not seen). Opening year not sourced (City page only says PSG home since 1974)."
+      },
+      "ownership": [
+        {
+          "owner_name": "Qatar Sports Investments (QSI)",
+          "owner_type": "state_linked",
+          "hq_country": "QAT",
+          "ubo_country": "QAT",
+          "state_link": "Qatar (QSI)",
+          "pct": 87.5,
+          "control": true,
+          "start": "2011-05",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit",
+            "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+            "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html"
+          ],
+          "confidence": "B",
+          "note": "70% in May 2011, remaining 30% from Colony in Mar 2012 (100%), then 12.5% sold to Arctos in Dec 2023, so 87.5% is derived from the two disclosed stakes. Reuters/Yahoo: QSI keeps full control. Sources name QSI only; state_link not stated on the opened pages (QSI is widely described as an arm of Qatar's sovereign fund - to be verified)."
+        },
+        {
+          "owner_name": "Arctos Partners",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 12.5,
+          "control": false,
+          "start": "2023-12",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+            "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html"
+          ],
+          "confidence": "B",
+          "note": "Minority common equity stake; 12.5% per FT/Bloomberg."
+        },
+        {
+          "owner_name": "Colony Capital (with Butler Capital Partners)",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2006",
+          "end": "2011-05",
+          "vehicle": null,
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+          ],
+          "confidence": "B",
+          "note": "Colony and Butler bought PSG from Canal+ in 2006. Butler fully exited in May 2011; Colony kept 30% as minority until Mar 2012. Individual split between Colony and Butler not stated."
+        },
+        {
+          "owner_name": "Canal+",
+          "owner_type": "corporate",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2006",
+          "vehicle": null,
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+          ],
+          "confidence": "B",
+          "note": "Owner before 2006 (controlling since before 2000; start date not sourced)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2006",
+          "buyer": "Colony Capital, Butler Capital Partners",
+          "seller": "Canal+",
+          "stake_pct": null,
+          "price_eur": 41000000,
+          "price_original": {
+            "amount": 41000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+          ],
+          "confidence": "B",
+          "note": "Price EUR 41m per unquote; split between Colony and Butler not given; month not given."
+        },
+        {
+          "date": "2011-05",
+          "buyer": "Qatar Sports Investments",
+          "seller": "Colony Capital, Butler Capital Partners",
+          "stake_pct": 70,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit",
+            "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+            "https://insideworldfootball.com/?p=10471"
+          ],
+          "confidence": "B",
+          "note": "Price not officially disclosed and sources disagree: Bloomberg (2023) says QSI bought 70% 'for EUR 70 million'; Inside World Football reports an estimate of EUR 30-40m; unquote says the deal valued PSG at around EUR 50m. price_eur left null. Inside World Football dates it 'summer' (June) 2011, unquote May 2011."
+        },
+        {
+          "date": "2012-03",
+          "buyer": "Qatar Sports Investments",
+          "seller": "Colony Capital",
+          "stake_pct": 30,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of remaining shares",
+          "sources": [
+            "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit",
+            "https://insideworldfootball.com/?p=10471"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; unquote says the deal reportedly valued the club at EUR 100m."
+        },
+        {
+          "date": "2023-12",
+          "buyer": "Arctos Partners",
+          "seller": "Qatar Sports Investments",
+          "stake_pct": 12.5,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "minority sale",
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+            "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed. Reported valuation about EUR 4bn (FT/Bloomberg, people familiar). Announced 7 Dec 2023."
+        }
+      ]
+    },
+    {
+      "id": "marseille",
+      "name": "Olympique de Marseille",
+      "city": "Marseille",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "CEPAC Vélodrome (Stade Vélodrome)",
+        "capacity": 67394,
+        "opened": 1937,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://stadiumdb.com/stadiums/fra/stade_velodrome",
+          "https://madeinmarseille.net/urbanisme-marseille/193497-stade-velodrome-la-ville-de-marseille-signe-un-bail-de-15-ans-avec-lom-et-change-le-loyer/",
+          "https://www.groupebpce.com/en/all-the-latest-news/cepac-velodrome-marseilles-famous-stadium-takes-a-new-name/",
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "B",
+        "note": "Renamed CEPAC Vélodrome from 2 Jul 2026 (7-year naming deal, Groupe BPCE). Capacity 67,394 after 2011-14 renovation (StadiumDB); BPCE and Made in Marseille say 67,000. Opened 13 Jun 1937 (StadiumDB). Owned by the City of Marseille, OM tenant; new 15-year lease from 2026 voted Dec 2025 (fixed rent EUR 9.4m/yr); end year inconsistent in source (2041 vs 2046)."
+      },
+      "ownership": [
+        {
+          "owner_name": "Frank McCourt (McCourt Global)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2016-10",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing",
+            "https://www.maxifoot.fr/om/ce-que-demande-mccourt-pour-vendre-foot-451196.htm"
+          ],
+          "confidence": "B",
+          "note": "Still owner as of Mar 2026 (Maxifoot citing La Provence: not officially a seller, reportedly ~EUR 1.2bn asking price for a full sale, open to new investors). Stake percentage not stated in sources; vehicle not confirmed in opened sources."
+        },
+        {
+          "owner_name": "Margarita Louis-Dreyfus",
+          "owner_type": "family",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2009",
+          "end": "2016-10",
+          "vehicle": null,
+          "sources": [
+            "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+          ],
+          "confidence": "B",
+          "note": "Took over after Robert Louis-Dreyfus's death in 2009 (AFP)."
+        },
+        {
+          "owner_name": "Robert Louis-Dreyfus",
+          "owner_type": "individual",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1996",
+          "end": "2009",
+          "vehicle": null,
+          "sources": [
+            "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+          ],
+          "confidence": "B",
+          "note": "Owner from 1996 until his death in 2009 (AFP)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-10",
+          "buyer": "Frank McCourt",
+          "seller": "Margarita Louis-Dreyfus",
+          "stake_pct": null,
+          "price_eur": 45000000,
+          "price_original": {
+            "amount": 45000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing",
+            "https://www.maxifoot.fr/om/ce-que-demande-mccourt-pour-vendre-foot-451196.htm"
+          ],
+          "confidence": "B",
+          "note": "Price NOT officially disclosed: AFP says EUR 45m 'a beaucoup circulé' (widely reported); both parties declined to confirm. Closing 17 Oct 2016."
+        }
+      ]
+    },
+    {
+      "id": "monaco",
+      "name": "AS Monaco",
+      "city": "Monaco",
+      "country": "MCO",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Louis II",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "state",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the Principality of Monaco (L'Essentiel de l'Éco, Sep 2026). Capacity and opening year not found in an opened non-Wikipedia source."
+      },
+      "ownership": [
+        {
+          "owner_name": "Dmitry Rybolovlev",
+          "owner_type": "individual",
+          "hq_country": "MCO",
+          "ubo_country": "RUS",
+          "state_link": null,
+          "pct": 66.67,
+          "control": true,
+          "start": "2011-12",
+          "end": null,
+          "vehicle": "Monaco Sports Investment (MSI)",
+          "sources": [
+            "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/",
+            "https://mg.co.za/2011-12-24-russian-billionaire-completes-monaco-takeover/",
+            "https://www.vi.nl/nieuws/waarom-as-monaco-ineens-op-de-centen-moet-letten",
+            "https://ca.sports.yahoo.com/news/monaco-sale-put-ice-prince-102000791.html"
+          ],
+          "confidence": "B",
+          "note": "Via Monaco Sports Investment (MSI). Sale explored from Jan 2024 (Les Échos via GFFN) but put on ice (Nov 2024); still owner as of Jul 2026 (Voetbal International). hq_country = vehicle location assumed Monaco - vehicle domicile not stated in sources."
+        },
+        {
+          "owner_name": "AS Monaco Football Club association (Principality of Monaco interests)",
+          "owner_type": "state_linked",
+          "hq_country": "MCO",
+          "ubo_country": "MCO",
+          "state_link": "Principality of Monaco",
+          "pct": 33.33,
+          "control": false,
+          "start": "2011-12",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/",
+            "https://ca.sports.yahoo.com/news/monaco-sale-put-ice-prince-102000791.html"
+          ],
+          "confidence": "B",
+          "note": "Remaining ~33% held by the AS Monaco FC sport association, which 'represents the principality's interests' (IWF 2011); GFFN (Nov 2024) describes it as the Principality's 33% minority share."
+        },
+        {
+          "owner_name": "AS Monaco Football Club association (Principality of Monaco interests)",
+          "owner_type": "state_linked",
+          "hq_country": "MCO",
+          "ubo_country": "MCO",
+          "state_link": "Principality of Monaco",
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2011-12",
+          "vehicle": null,
+          "sources": [
+            "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/"
+          ],
+          "confidence": "C",
+          "note": "Pre-2011 controlling shareholder inferred: the IWF article does not name the seller of the 66.67%. Needs confirmation."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2011-12",
+          "buyer": "Monaco Sports Investment (Dmitry Rybolovlev)",
+          "seller": null,
+          "stake_pct": 66.67,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of majority stake",
+          "sources": [
+            "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/",
+            "https://mg.co.za/2011-12-24-russian-billionaire-completes-monaco-takeover/"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed. Commitment to invest at least EUR 100m over four years (IWF). Seller not named in sources."
+        }
+      ]
+    },
+    {
+      "id": "lyon",
+      "name": "Olympique Lyonnais",
+      "city": "Lyon (Décines-Charpieu)",
+      "country": "FRA",
+      "ownership_model": "listed",
+      "stadium": {
+        "name": "Groupama Stadium",
+        "capacity": 59186,
+        "opened": null,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the listed holding Eagle Football Group (renamed Olympique Lyonnais Groupe, Oct 2026), parent of the club. Opening year not sourced in an opened page."
+      },
+      "ownership": [
+        {
+          "owner_name": "Michele Kang (Olympe Bidco SAS, via YMK Holdings LLC)",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 87.78,
+          "control": true,
+          "start": "2026-06",
+          "end": null,
+          "vehicle": "Olympe Bidco SAS",
+          "sources": [
+            "https://bdif.amf-france.org/back/api/v1/documents/2026/226C0969/08310162CA08B7F8FFB52307E8F2F05EE64D61909F89CFB08B5FE759E79930BA.pdf",
+            "https://www.boursedirect.fr/fr/actualites/categorie/accords/eagle-football-group-realisation-des-operations-avec-olympe-bidco-de-michele-kang-boursier-1396c383c54dfe88aa2d98472c1f91e1dad3f965",
+            "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+          ],
+          "confidence": "A",
+          "note": "AMF notice (3 Jul 2026): Olympe Bidco, wholly owned by YMK Holdings LLC controlled by Michele Kang, holds 154,382,133 shares = 87.78% of capital / 85.34% of voting rights of Eagle Football Group (threshold crossed 26 Jun 2026); states it acts alone and controls the company. Mandatory tender offer for remaining shares not yet filed as of 19-21 Oct 2026 (expected after annual accounts). Listed company: Eagle Football Group renamed Olympique Lyonnais Groupe (AGM 16 Oct 2026), moving from Euronext Paris to Euronext Growth. Owner type could also be 'us_sports_group' (Kang owns Washington Spirit, London City Lionesses)."
+        },
+        {
+          "owner_name": "Ares Management",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": null,
+          "start": "2026-06",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26-133%20-%20publication%20d%C3%A9cision%20simplifi%C3%A9e%2026DCC138.pdf",
+            "https://news.bloomberglaw.com/mergers-and-acquisitions/ares-said-close-to-deal-to-take-control-of-lyon-football-club",
+            "https://frontofficesports.com/article/michele-kang-to-buy-lyon-in-deal-that-would-end-john-textors-ownership/"
+          ],
+          "confidence": "A",
+          "note": "DISAGREEMENT: Autorité de la concurrence decision 26-DCC-138 (24 Jun 2026) cleared the JOINT acquisition of control of Eagle Football Group by Ares Management with YMK Holdings LLC. The AMF filing shows Olympe Bidco 100% owned by YMK and acting alone; Front Office Sports says Ares keeps a noteholder interest with no direct stake or board seat. Equity stake: none disclosed. Control flag left null pending clarification."
+        },
+        {
+          "owner_name": "Eagle Football Holdings Bidco (John Textor)",
+          "owner_type": "mco_holding",
+          "hq_country": "GBR",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 77.49,
+          "control": true,
+          "start": "2022-12",
+          "end": "2026-06",
+          "vehicle": null,
+          "sources": [
+            "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf",
+            "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon",
+            "https://frontofficesports.com/article/michele-kang-to-buy-lyon-in-deal-that-would-end-john-textors-ownership/"
+          ],
+          "confidence": "A",
+          "note": "77.49% of capital after the 19 Dec 2022 transactions (AMF); stake was 87.78% at the time of the 2026 sale. Eagle Bidco placed in administration (Cork Gully, at Ares' request) in Mar 2026, removing Textor. hq_country GBR inferred from 'Limited' entity name - not stated explicitly."
+        },
+        {
+          "owner_name": "Jean-Michel Aulas (Holnest) in concert with Pathé",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2022-12",
+          "vehicle": null,
+          "sources": [
+            "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf",
+            "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+          ],
+          "confidence": "C",
+          "note": "Textor succeeded Aulas as majority owner in Dec 2022 (AFP/theScore). Pre-2022 stakes and concert structure (Holnest, Pathé, IDG Capital as sellers) per AMF 2022; exact pre-2022 percentages and start date (pre-2000) not sourced in opened pages."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2022-12",
+          "buyer": "Eagle Football Holdings Bidco (John Textor)",
+          "seller": "Pathé (SOJER, OJEJ), IDG European Sports Investment, Holnest (Aulas)",
+          "stake_pct": 77.49,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "secondary purchase of 39,201,514 shares + OSRANEs at EUR 3.00/share plus reserved capital increase of EUR 85,999,998",
+          "sources": [
+            "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf"
+          ],
+          "confidence": "A",
+          "note": "Per-share price EUR 3.00 disclosed; the filing does not state a total consideration, so price_eur left null. stake_pct is the resulting holding (77.49% of capital, 75.54% of voting rights), not the block acquired."
+        },
+        {
+          "date": "2026-06",
+          "buyer": "Olympe Bidco SAS (Michele Kang)",
+          "seller": "Eagle Football Holdings Bidco (in administration)",
+          "stake_pct": 87.78,
+          "price_eur": null,
+          "price_original": {
+            "amount": 30000000,
+            "currency": "USD"
+          },
+          "includes_debt": false,
+          "implied_value_eur": null,
+          "structure": "acquisition in English administration process; release of intra-group debts; OL SASU senior debt restructuring; new shareholder loan EUR 31m (up to EUR 71m over two seasons)",
+          "sources": [
+            "https://www.boursedirect.fr/fr/actualites/categorie/accords/eagle-football-group-realisation-des-operations-avec-olympe-bidco-de-michele-kang-boursier-1396c383c54dfe88aa2d98472c1f91e1dad3f965",
+            "https://bdif.amf-france.org/back/api/v1/documents/2026/226C0969/08310162CA08B7F8FFB52307E8F2F05EE64D61909F89CFB08B5FE759E79930BA.pdf",
+            "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+          ],
+          "confidence": "A",
+          "note": "USD 30m for the block (~USD 0.1943/share), agreed 23 Jun, completed 26 Jun 2026. Price is for shares; intercompany debts owed to Eagle affiliates were released separately - Kang says >EUR 230m written off (AFP), OL Groupe accounts give EUR 128.2m of debts extinguished (Boursier 21 Oct 2026). No EUR equivalent given in sources. Mandatory tender offer at same price to follow."
+        }
+      ]
+    },
+    {
+      "id": "lille",
+      "name": "LOSC Lille",
+      "city": "Lille (Villeneuve-d'Ascq)",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Pierre-Mauroy",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://m.maxifoot.fr/lille/l-exploitation-du-stade-rachetee-foot-465274.htm",
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the Métropole européenne de Lille (MEL); PPP with Eiffage running to 2043. Oct 2026 (L'Équipe via Maxifoot): LOSC to acquire the operating company ELISA (Eiffage subsidiary) by early 2027 at the latest; MEL keeps ownership; club to repay EUR 24m unpaid rent. Capacity and opening year not found in an opened non-Wikipedia source. Commercial name not confirmed in opened sources."
+      },
+      "ownership": [
+        {
+          "owner_name": "Merlyn Partners (via Callisto Sporting)",
+          "owner_type": "private_equity",
+          "hq_country": "LUX",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2020-12",
+          "end": null,
+          "vehicle": "Callisto Sporting",
+          "sources": [
+            "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/",
+            "https://sportbusiness.com/news/luxembourg-based-investment-fund-acquires-ligue-1-leaders-lille",
+            "https://www.foot01.com/equipe/lille/le-losc-en-vente-la-mise-au-point-445746"
+          ],
+          "confidence": "B",
+          "note": "Luxembourg-based fund; head Alessandro Barnaba said in late 2024 a sale was possible, Létang denied the club was for sale (Nov 2024). No 2025-26 ownership change found, but no 2026 source explicitly confirming the shareholder was opened. Stake % and UBO not stated."
+        },
+        {
+          "owner_name": "Gérard Lopez",
+          "owner_type": "individual",
+          "hq_country": "LUX",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2017-01",
+          "end": "2020-12",
+          "vehicle": null,
+          "sources": [
+            "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+          ],
+          "confidence": "B",
+          "note": "Bought from Michel Seydoux in Jan 2017 (AFP); described as Spanish-Luxembourgish; financed with >EUR 225m borrowed from Elliott Management."
+        },
+        {
+          "owner_name": "Michel Seydoux",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2017-01",
+          "vehicle": null,
+          "sources": [
+            "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+          ],
+          "confidence": "C",
+          "note": "Seller to Lopez in 2017; start of his control not sourced in opened pages."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2017-01",
+          "buyer": "Gérard Lopez",
+          "seller": "Michel Seydoux",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/",
+            "https://global.espn.com/football/nice/story/3910120/sources-nice-sale-to-uk-tycoon-surpasses-psg"
+          ],
+          "confidence": "C",
+          "note": "Price not in AFP piece. ESPN (2019) lists 'Lille (EUR 80m)' in a comparison of French club sale prices without detail - single weak mention, so price_eur left null."
+        },
+        {
+          "date": "2020-12",
+          "buyer": "Callisto Sporting (Merlyn Partners)",
+          "seller": "Gérard Lopez",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/",
+            "https://sportbusiness.com/news/luxembourg-based-investment-fund-acquires-ligue-1-leaders-lille"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; Merlyn said Lille's outstanding debt would be significantly reduced."
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "name": "RC Lens",
+      "city": "Lens",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Bollaert-Delelis",
+        "capacity": 38223,
+        "opened": null,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://fr.soccerway.com/actualites/football-ligue-1-le-rc-lens-enterine-le-rachat-de-son-stade-bollaert/IwQ7q0Qb",
+          "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/",
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "B",
+        "note": "Club bought the stadium from the City of Lens for EUR 27m (price set by France Domaine): announced 14 Dec 2025, council approval May 2026, notarial deed signed in 2026 (before Lens v Nice; exact date not given); Rassemblement national appeal pending at the administrative court. Opening year not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "Joseph Oughourlian (Solferino / J4A Holdings II)",
+          "owner_type": "individual",
+          "hq_country": "LUX",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 69.1,
+          "control": true,
+          "start": "2016-05",
+          "end": null,
+          "vehicle": "Solferino SARL",
+          "sources": [
+            "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien",
+            "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/",
+            "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095"
+          ],
+          "confidence": "B",
+          "note": "Solferino (Luxembourg) controlled by J4A Holdings II SARL, owned by Oughourlian; 65% in May 2016, sole control after buying Atlético's 34.6% in Dec 2017; 69.10% as of 1 Sep 2026. UBO nationality not stated in sources."
+        },
+        {
+          "owner_name": "Entrepreneur Equity Partners",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 13.93,
+          "control": false,
+          "start": "2026-09",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien"
+          ],
+          "confidence": "C",
+          "note": "US fund specialised in sports infrastructure. Other new holders: Jean-Paul Lempereur 2.79%, Seko Fofana 0.62%. Side Invest held 13.56% three years earlier - current stake not stated (listed stakes sum to ~86.4%)."
+        },
+        {
+          "owner_name": "Atlético de Madrid",
+          "owner_type": "corporate",
+          "hq_country": "ESP",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 34.6,
+          "control": false,
+          "start": "2016-07",
+          "end": "2017-12",
+          "vehicle": null,
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37541278/atletico-madrid-sell-stake-lens-year-their-investment",
+            "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/"
+          ],
+          "confidence": "B",
+          "note": "Past minority holder (34.6%; 35% in May 2016 reports)."
+        },
+        {
+          "owner_name": "Hafiz Mammadov",
+          "owner_type": "individual",
+          "hq_country": "AZE",
+          "ubo_country": "AZE",
+          "state_link": null,
+          "pct": 99.9,
+          "control": true,
+          "start": "2013",
+          "end": "2016-05",
+          "vehicle": null,
+          "sources": [
+            "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095"
+          ],
+          "confidence": "B",
+          "note": "Azerbaijani businessman holding 99.9% since 2013 (RTBF/Belga)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-05",
+          "buyer": "Solferino (Joseph Oughourlian) 65% and Atlético de Madrid 35%",
+          "seller": "Hafiz Mammadov",
+          "stake_pct": 100,
+          "price_eur": 660000,
+          "price_original": {
+            "amount": 660000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "court-approved takeover; EUR 5.6m total injection incl. capital increase",
+          "sources": [
+            "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095",
+            "https://www.maxifoot.fr/info-239434_160523/football.php",
+            "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/"
+          ],
+          "confidence": "B",
+          "note": "Sale price EUR 660,000 for Mammadov's shares; new owners said they injected EUR 5.6m in total, the rest as capital increase. Approved by Paris commercial court 23 May 2016, subject to DNCG. Club was under court administration."
+        },
+        {
+          "date": "2017-12",
+          "buyer": "Solferino (Joseph Oughourlian)",
+          "seller": "Atlético de Madrid",
+          "stake_pct": 34.6,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of minority stake",
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37541278/atletico-madrid-sell-stake-lens-year-their-investment"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed. ESPN notes Atlético had originally invested EUR 5.6m in 2016 (RTBF gives EUR 5.6m as the new owners' total injection in 2016)."
+        },
+        {
+          "date": "2026-09",
+          "buyer": "Entrepreneur Equity Partners",
+          "seller": null,
+          "stake_pct": 13.93,
+          "price_eur": 30000000,
+          "price_original": {
+            "amount": 30000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "entry into capital alongside Jean-Paul Lempereur (2.79%) and Seko Fofana (0.62%)",
+          "sources": [
+            "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien"
+          ],
+          "confidence": "C",
+          "note": "La Gazette France: the fund's entry 'corresponds to a contribution of EUR 30m', earmarked for works around Bollaert. Unclear whether primary (capital increase) or secondary and whether the EUR 30m buys exactly the 13.93%; implied value therefore left null. Single source."
+        }
+      ]
+    },
+    {
+      "id": "nice",
+      "name": "OGC Nice",
+      "city": "Nice",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Allianz Riviera",
+        "capacity": 36000,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://www.calcioefinanza.it/2026/01/15/ratcliffe-vende-nizza-prezzo-al-ribasso-ligue-1/",
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owner given as City of Nice (L'Essentiel de l'Éco); any PPP/concession arrangement not verified. Capacity ~36,000 (Calcio e Finanza citing Bloomberg). Opening year not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "INEOS (Sir Jim Ratcliffe)",
+          "owner_type": "corporate",
+          "hq_country": "GBR",
+          "ubo_country": "GBR",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019-08",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.ogcnice.com/en/article/34317/ineos-completes-deal-to-acquire-ogc-nice.html",
+            "https://sports.orange.fr/football/ligue-1/nice/article/nice-la-vente-echoue-ineos-conserve-le-club-exclu-CNT000002pVEtg.html",
+            "https://www.calcioefinanza.it/2026/01/15/ratcliffe-vende-nizza-prezzo-al-ribasso-ligue-1/"
+          ],
+          "confidence": "B",
+          "note": "Completed 26 Aug 2019. Club put on market in 2025 (Lazard advising; >EUR 200m initially sought per Bloomberg, later reduced). Talks with an unnamed American investor collapsed 12 Jun 2026; INEOS remains owner (Nice-Matin via Orange Sport, Maxifoot). A Morning Foot report the same day of a partial majority sale is contradicted and not retained. Stake % not stated in sources (2019 deal bought out the 100% owners). INEOS HQ country not stated in opened sources."
+        },
+        {
+          "owner_name": "Chien Lee & Alex Zheng consortium (OGC Nice Investment Company Ltd / NewCity Capital, Plateno)",
+          "owner_type": "private_equity",
+          "hq_country": null,
+          "ubo_country": null,
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": "2016-06",
+          "end": "2019-08",
+          "vehicle": "OGC Nice Investment Company Ltd",
+          "sources": [
+            "https://www.sbs.com.au/news/article/chinese-u-s-investors-buy-80-percent-of-french-football-club-nice/1rezxoedr",
+            "https://worldsoccertalk.com/afp/chinese-american-group-set-for-full-nice-ownership-20190111-CMS-261207.html/"
+          ],
+          "confidence": "B",
+          "note": "Chinese-American investors (Zheng - Plateno Group; Lee - NewCity Capital; partners Paul Conway/Pacific Media Group, Elliot Hayes). 80% from Jun 2016, 100% after buying the remaining 20% (agreed Jan 2019, effective end of 2018-19 season). Mixed CHN/USA ownership - countries left null."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-06",
+          "buyer": "Chien Lee, Alex Zheng et al.",
+          "seller": null,
+          "stake_pct": 80,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of majority stake",
+          "sources": [
+            "https://www.sbs.com.au/news/article/chinese-u-s-investors-buy-80-percent-of-french-football-club-nice/1rezxoedr"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed. Seller not named; president Jean-Pierre Rivère kept 20%."
+        },
+        {
+          "date": "2019-01",
+          "buyer": "OGC Nice Investment Company Ltd (Lee/Zheng)",
+          "seller": "Jean-Pierre Rivère, Julien Fournier",
+          "stake_pct": 20,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "buyout of remaining minority",
+          "sources": [
+            "https://worldsoccertalk.com/afp/chinese-american-group-set-for-full-nice-ownership-20190111-CMS-261207.html/"
+          ],
+          "confidence": "B",
+          "note": "Announced 11 Jan 2019, effective at end of season. Price not stated."
+        },
+        {
+          "date": "2019-08",
+          "buyer": "INEOS",
+          "seller": "Chien Lee, Alex Zheng consortium",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition",
+          "sources": [
+            "https://www.ogcnice.com/en/article/34317/ineos-completes-deal-to-acquire-ogc-nice.html",
+            "https://global.espn.com/football/nice/story/3910120/sources-nice-sale-to-uk-tycoon-surpasses-psg"
+          ],
+          "confidence": "B",
+          "note": "Price not officially disclosed; ESPN sources (31 Jul 2019) said 'just over EUR 100 million' - approximate, so price_eur left null. Completed 26 Aug 2019 with French Competition Authority approval."
+        }
+      ]
+    },
+    {
+      "id": "strasbourg",
+      "name": "RC Strasbourg Alsace",
+      "city": "Strasbourg",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade de la Meinau",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Ownership not confirmed by L'Essentiel de l'Éco; City of Strasbourg and Eurométropole financed and ran the renovation. club_owned/owner_type are therefore provisional. Capacity/opening not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "BlueCo (Chelsea FC ownership consortium)",
+          "owner_type": "mco_holding",
+          "hq_country": null,
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2023-06",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.rcstrasbourgalsace.fr/?p=123610",
+            "https://africa.espn.com/football/story/_/id/37899403/chelsea-owners-buy-majority-stake-ligue-1-club-strasbourg",
+            "https://fr.soccerway.com/actualites/football-ligue-1-le-rc-strasbourg-rachete-par-blueco-passe-sous-pavillon-americain/jPnTh2Pr"
+          ],
+          "confidence": "B",
+          "note": "Majority shareholder; ESPN sources say nearly 100%. 'Passe sous pavillon américain' (AFP/Soccerway). No 2025-26 change found, but no 2026 source explicitly re-confirming was opened. BlueCo HQ country not stated in opened sources."
+        },
+        {
+          "owner_name": "Marc Keller and partner shareholders",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2012-06",
+          "end": "2023-06",
+          "vehicle": null,
+          "sources": [
+            "https://www.rcstrasbourgalsace.fr/?p=123610"
+          ],
+          "confidence": "C",
+          "note": "Keller became president in June 2012 with 'shareholder friends' when the club was near liquidation; individual stakes not disclosed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2023-06",
+          "buyer": "BlueCo",
+          "seller": "Marc Keller and existing shareholders",
+          "stake_pct": null,
+          "price_eur": 75000000,
+          "price_original": {
+            "amount": 75000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of majority stake",
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/37899403/chelsea-owners-buy-majority-stake-ligue-1-club-strasbourg",
+            "https://www.insideworldfootball.com/2023/06/23/chelsea-owners-blueco-start-multi-club-ownership-racing-strasbourg-buy/",
+            "https://www.rcstrasbourgalsace.fr/?p=123610"
+          ],
+          "confidence": "B",
+          "note": "EUR 75m per ESPN and 'reports in France' (IWF) - not officially disclosed. Stake: majority, 'nearly 100%' per ESPN sources. Agreement announced by club 22 Jun 2023, subject to DNCG."
+        }
+      ]
+    },
+    {
+      "id": "toulouse",
+      "name": "Toulouse FC",
+      "city": "Toulouse",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stadium de Toulouse",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the City of Toulouse. Capacity/opening not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "RedBird Capital Partners",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 85,
+          "control": true,
+          "start": "2020-07",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club",
+            "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html",
+            "https://fr.soccerway.com/actualites/football-ligue-1-olivier-cloarec-nomme-nouveau-president-du-toulouse-fc/plxasR9m"
+          ],
+          "confidence": "B",
+          "note": "85% since Jul 2020. Sale talks reported (e.g. Dubai fund WGI, Apr 2025, unconfirmed). RedBird chose Olivier Cloarec as president (from 15 Jul 2025). No sale found; latest opened confirmation mid-2025. RedBird also owns AC Milan - owner type could be us_sports_group."
+        },
+        {
+          "owner_name": "Olivier Sadran",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": 15,
+          "control": false,
+          "start": "2020-07",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club",
+            "https://www.foot01.com/toulouse/le-tfc-sans-patron-sadran-ne-reviendra-pas-454925"
+          ],
+          "confidence": "B",
+          "note": "Retained 15% in 2020; still 15% as of Jun 2025 (Foot01)."
+        },
+        {
+          "owner_name": "Olivier Sadran",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2001",
+          "end": "2020-07",
+          "vehicle": null,
+          "sources": [
+            "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html"
+          ],
+          "confidence": "B",
+          "note": "Owner since 2001 (AFP)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2020-07",
+          "buyer": "RedBird Capital Partners",
+          "seller": "Olivier Sadran",
+          "stake_pct": 85,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "acquisition of majority stake",
+          "sources": [
+            "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club",
+            "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; L'Équipe had previously reported EUR 20m (cited by AFP) - unconfirmed, so price_eur left null. Announced 20 Jul 2020."
+        }
+      ]
+    },
+    {
+      "id": "rennes",
+      "name": "Stade Rennais FC",
+      "city": "Rennes",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Roazhon Park",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://www.foot01.com/rennes/rennes-vote-pour-un-stade-a-100-me-qui-va-payer-451096"
+        ],
+        "confidence": "C",
+        "note": "Owned by the City of Rennes (Foot01, Mar 2025); club studying ~EUR 100m expansion to 40,000+. Capacity/opening not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "Pinault family (François Pinault)",
+          "owner_type": "family",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1998",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.leadersleague.com/fr/actualites/francois-henri-pinault-the-man-who-bought-his-boyhood-club",
+            "https://www.foot01.com/rennes/rennes-vote-pour-un-stade-a-100-me-qui-va-payer-451096"
+          ],
+          "confidence": "C",
+          "note": "Pinault father and son in the owner's box since 1998; holding vehicle (commonly cited as Artémis) not confirmed in opened sources; stake % not stated. No 2025-26 change found."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "brest",
+      "name": "Stade Brestois 29",
+      "city": "Brest",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Francis-Le Blé",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+          "https://www.soccerscene.com.au/much-needed-funding-boost-for-stade-brestois-29-in-the-pursuit-of-new-stadium/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the City of Brest. New 15,000-seat stadium project (Espace Froutven, est. EUR 106.5m, Crédit Mutuel Arkéa naming) targeted for 2027 as of Aug 2023; current status not verified."
+      },
+      "ownership": [
+        {
+          "owner_name": "Le Saint family (Gérard and Denis Le Saint)",
+          "owner_type": "family",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.soccerscene.com.au/much-needed-funding-boost-for-stade-brestois-29-in-the-pursuit-of-new-stadium/",
+            "https://www.sportbusiness.club/?p=200072"
+          ],
+          "confidence": "C",
+          "note": "Named co-owners (2023). May 2026: president Denis Le Saint says the club is not for sale but open to a capital change/multi-club partner; nothing agreed. Stakes and start date not sourced."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "lorient",
+      "name": "FC Lorient",
+      "city": "Lorient",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade du Moustoir (Yves-Allainmat)",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+        ],
+        "confidence": "C",
+        "note": "AP mentions renovation of Le Moustoir is supported by the BKFC deal. Owner/capacity/opening not sourced."
+      },
+      "ownership": [
+        {
+          "owner_name": "Black Knight Football Club (Bill Foley)",
+          "owner_type": "mco_holding",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": "2026-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.foxsports.com/articles/soccer/black-knight-becomes-sole-shareholder-of-ligue-1-lorient-as-part-of-multiclub-ownership-strategy",
+            "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+          ],
+          "confidence": "B",
+          "note": "Sole shareholder from Jan 2026 (AP, 28 Jan 2026); minority holder since Jan 2023. Loïc Féry folded his stake into BKFC and became a BKFC shareholder behind Foley. BKFC also owns AFC Bournemouth, Moreirense, Auckland FC."
+        },
+        {
+          "owner_name": "Loïc Féry",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2009",
+          "end": "2026-01",
+          "vehicle": null,
+          "sources": [
+            "https://www.nhl.com/goldenknights/news/black-knight-football-club-fc-lorient-announce-strategic-partnership-339887390",
+            "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+          ],
+          "confidence": "B",
+          "note": "President and owner since 2009 (BKFC release, Jan 2023)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2023-01",
+          "buyer": "Black Knight Football Club",
+          "seller": "Loïc Féry",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "significant minority stake with option to invest further",
+          "sources": [
+            "https://www.nhl.com/goldenknights/news/black-knight-football-club-fc-lorient-announce-strategic-partnership-339887390"
+          ],
+          "confidence": "A",
+          "note": "Announced 12 Jan 2023; percentage and price not disclosed. Seller inferred (Féry was owner) - release does not name a seller."
+        },
+        {
+          "date": "2026-01",
+          "buyer": "Black Knight Football Club",
+          "seller": "Loïc Féry",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "contribution of Féry's stake into BKFC in exchange for BKFC shares (reported intent)",
+          "sources": [
+            "https://www.foxsports.com/articles/soccer/black-knight-becomes-sole-shareholder-of-ligue-1-lorient-as-part-of-multiclub-ownership-strategy",
+            "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed. BKFC becomes 100% owner; Féry becomes BKFC shareholder. Exact share-swap mechanics not stated."
+        }
+      ]
+    },
+    {
+      "id": "le-mans",
+      "name": "Le Mans FC",
+      "city": "Le Mans",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Marie-Marvingt",
+        "capacity": 25000,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/",
+          "https://ligue1.com/en/articles/l1_article_5649-26-27-preview-3-le-mans-fc"
+        ],
+        "confidence": "C",
+        "note": "Capacity ~25,000 (Flashscore). Owner/opening year not sourced in opened pages."
+      },
+      "ownership": [
+        {
+          "owner_name": "OutField (Brazilian investment fund)",
+          "owner_type": "private_equity",
+          "hq_country": "BRA",
+          "ubo_country": "BRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2026-06",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
+            "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+          ],
+          "confidence": "B",
+          "note": "LFP site: club taken over by Brazilian fund OutField. Flashscore (Aug 2026): Thierry Gomez handed control to OutField 'mid-June' (year inferred as 2026 from article context); investors include Novak Djokovic and Thibaut Courtois; new president Pedro Oliveira. Stakes not disclosed."
+        },
+        {
+          "owner_name": "Thierry Gomez",
+          "owner_type": "individual",
+          "hq_country": "FRA",
+          "ubo_country": "FRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2026-06",
+          "vehicle": null,
+          "sources": [
+            "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+          ],
+          "confidence": "C",
+          "note": "Handed control to OutField in mid-June; start of his control and stake not sourced."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2026-06",
+          "buyer": "OutField",
+          "seller": "Thierry Gomez",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "change of control",
+          "sources": [
+            "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+          ],
+          "confidence": "C",
+          "note": "Terms undisclosed; month and year inferred from 'mi-juin' in an Aug 2026 article. Earlier OutField minority entry (Djokovic co-ownership reported Aug 2025) not verified from an opened source."
+        }
+      ]
+    },
+    {
+      "id": "troyes",
+      "name": "ES Troyes AC",
+      "city": "Troyes",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade de l'Aube",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge"
+        ],
+        "confidence": "C",
+        "note": "Name per LFP site; capacity/owner/opening not sourced in opened pages."
+      },
+      "ownership": [
+        {
+          "owner_name": "City Football Group",
+          "owner_type": "mco_holding",
+          "hq_country": "GBR",
+          "ubo_country": "ARE",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
+            "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+          ],
+          "confidence": "B",
+          "note": "LFP site (2026) confirms Troyes and Melbourne City both belong to CFG. Start date (majority stake purchased 3 Sep 2020 per Wikipedia citing Sky Sports) and stake % could not be opened/verified. UBO country from CFG's Abu Dhabi ownership - not stated in opened pages; state_link left null."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre AC",
+      "city": "Le Havre",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Océane (Stade CMA CGM Océane)",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by Le Havre Seine Métropole (urban community)."
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "paris-fc",
+      "name": "Paris FC",
+      "city": "Paris",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Jean-Bouin",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owner not identified in the opened source."
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "angers",
+      "name": "Angers SCO",
+      "city": "Angers",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Raymond-Kopa",
+        "capacity": null,
+        "opened": null,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/"
+        ],
+        "confidence": "C",
+        "note": "Owned by the City of Angers."
+      },
+      "ownership": [],
+      "deals": []
+    },
+    {
+      "id": "auxerre",
+      "name": "AJ Auxerre",
+      "city": "Auxerre",
+      "country": "FRA",
+      "ownership_model": "private",
+      "stadium": {
+        "name": "Stade Abbé-Deschamps",
+        "capacity": null,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [],
+        "confidence": "C",
+        "note": "Name from Wikipedia pointer only; nothing verified."
+      },
+      "ownership": [],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "Club list (18) confirmed from: https://www.flashscore.fr/actualites/football-ligue-1-ligue-1-2026-2027-la-liste-complete-des-18-entraineurs-avec-un-record-de-changements/8Ie2nfWh/; https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge; https://groundhopperguides.com/promotion-relegation-french-football/ - promoted Troyes and Le Mans, relegated Metz and Nantes; Nice stayed up via play-off.",
+    "NOT RESEARCHED (web search budget exhausted): Le Havre, Paris FC, Angers, Auxerre have no sourced ownership/deal records. Unverified leads to check: Paris FC - Arnault family (Agache) majority entry Nov 2024 with Red Bull minority (~10.6%), Pierre Ferracci and Bahrain prior holders; Le Havre - Vincent Volpe (from 2015) and a later sale (possibly Blue Crow Sports Group); Auxerre - James Zhou / ORG Packaging since 2016; Angers - Saïd Chabane family. None of these is verified.",
+    "Lyon: Autorité de la concurrence (26-DCC-138) says Ares and YMK Holdings jointly control Eagle Football Group, while the AMF notice says Olympe Bidco (100% YMK) acts alone and controls. Clarify Ares' rights (notes, governance). Also confirm tender-offer outcome and final Olympe Bidco stake (offer expected after 31 Oct 2026; Euronext Growth transfer not before 16 Dec 2026).",
+    "Lyon: pre-2022 control structure (Aulas/ICMI-Holnest with Pathé, IDG Capital ~20% from 2016) and exact percentages not sourced.",
+    "PSG: 2011 price for 70% conflicting (Bloomberg EUR 70m vs IWF estimate EUR 30-40m vs unquote ~EUR 50m valuation). Find QSI/PSG official figure; confirm QSI-QIA state link from a primary source. Parc des Princes negotiations (sale vs long lease) still open as of autumn 2026.",
+    "Marseille: McCourt's exact stake/vehicle not confirmed; confirm no Q3-Q4 2026 change.",
+    "Monaco: pre-2011 controlling shareholder and seller of the 66.67% not confirmed; Stade Louis II capacity/opening year unsourced.",
+    "Lille: confirm Merlyn Partners/Callisto still controlling in 2026 and its UBO; Lopez 2017 price (ESPN mention EUR 80m) unverified; Seydoux start date (pre-2017) unsourced.",
+    "Lens: Martel-era ownership before 2013 and Mammadov 2013 deal price unsourced; Side Invest current stake; whether EEP's EUR 30m is primary or secondary; exact date of Bollaert deed and outcome of RN appeal.",
+    "Nice: controlling owner(s) 2000-2016 (Rivère group from 2011?) unsourced; INEOS exact stake and HQ country.",
+    "Strasbourg: owners 2000-2012 (IMG/Proisy/Hilali era, liquidation 2011) unsourced; BlueCo stake % and vehicle country; Meinau ownership.",
+    "Toulouse: confirm RedBird 85% / Sadran 15% still current in 2026 (latest opened source mid-2025).",
+    "Rennes: Pinault vehicle (Artémis?) and stake not confirmed from a primary source.",
+    "Brest: Le Saint family stakes and start of control; status of new stadium.",
+    "Lorient: owners before Féry (pre-2009) unsourced; BKFC 2023 stake %; Moustoir owner/capacity.",
+    "Le Mans: OutField entry timeline (minority Aug 2025? control Jun 2026), stakes of Djokovic/Courtois/others, Gomez's prior stake; stadium owner.",
+    "Troyes: CFG start date (Sep 2020) and stake %, pre-2020 owner (Daniel Masoni) - Wikipedia pointers only; Stade de l'Aube capacity/owner.",
+    "Stadium capacities/opening years: most not sourced outside Wikipedia (Wikipedia 2026-27 table used only as pointer); fill from club/LFP/StadiumDB pages in a follow-up."
+  ]
+}

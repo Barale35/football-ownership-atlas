@@ -3,42 +3,64 @@ import { feature } from 'topojson-client'
 import type { FeatureCollection, Geometry } from 'geojson'
 import world from 'world-atlas/countries-110m.json'
 import { ChoroplethChart, ChoroplethFeatureComponent, ChoroplethTooltip } from '@/components/charts/choropleth'
-import { clubs, clubProfile, leagueById, nation, type Club } from '@/lib/atlas'
+import { deals, clubById, ownerById, ultimate, nation, fmtEur, stakes, type Deal } from '@/lib/atlas'
 import { NUM_ISO } from '@/lib/iso'
 import { useLang, country } from '@/lib/i18n'
 
-type Row = { c: Club; owner: string; origin: string }
+type Flow = { d: Deal; from: string; to: string; eur: number }
+
+/** Capital balance: money paid for club stakes, by country of the buyer's ultimate owner vs country of the club. */
+function useFlows() {
+  return useMemo(() => {
+    const priced: Flow[] = []
+    deals.forEach((d) => {
+      const c = clubById[d.club]
+      const b = d.buyer[0] && ownerById[d.buyer[0]] ? ultimate(d.buyer[0]) : undefined
+      if (!c || !b || d.price_eur == null) return
+      priced.push({ d, from: b.ubo_country, to: nation(c.country), eur: d.price_eur })
+    })
+    const changes = stakes.filter((s) => s.target_type === 'club' && s.control && s.start && s.start >= '2000').length
+    return { priced, changes }
+  }, [])
+}
 
 export default function WorldMap() {
   const { lang } = useLang()
   const it = lang === 'it'
-  const rows: Row[] = useMemo(() => clubs.map((c) => { const p = clubProfile(c); return { c, owner: p.top?.name ?? '—', origin: p.origin ?? '' } }).filter((r) => r.origin), [])
-  const outbound = (iso: string) => rows.filter((r) => r.origin === iso && nation(r.c.country) !== iso)
-  const domestic = (iso: string) => rows.filter((r) => r.origin === iso && nation(r.c.country) === iso)
-  const inbound = (iso: string) => rows.filter((r) => nation(r.c.country) === iso && r.origin !== iso)
+  const { priced, changes } = useFlows()
+  const cross = priced.filter((f) => f.from !== f.to)
+  const outE = (iso: string) => cross.filter((f) => f.from === iso)
+  const inE = (iso: string) => cross.filter((f) => f.to === iso)
+  const sum = (xs: Flow[]) => xs.reduce((a, f) => a + f.eur, 0)
+  const net = (iso: string) => sum(outE(iso)) - sum(inE(iso))
 
   const [sel, setSel] = useState<string>('USA')
 
   const data = useMemo(() => {
-    const fc = feature(world as never, (world as never as { objects: { countries: never } }).objects.countries) as unknown as FeatureCollection<Geometry, { name?: string; id?: string }>
+    const fc = feature(world as never, (world as never as { objects: { countries: never } }).objects.countries) as unknown as FeatureCollection<Geometry, { name?: string; iso?: string; value?: number }>
     fc.features = fc.features.filter((f) => f.properties?.name !== 'Antarctica').map((f) => {
       const iso = NUM_ISO[String(f.id).padStart(3, '0')]
-      const out = iso ? outbound(iso).length : 0
-      return { ...f, properties: { ...f.properties, iso, name: iso ? country(iso, lang) : f.properties?.name, value: out } }
+      return { ...f, properties: { ...f.properties, iso, name: iso ? country(iso, lang) : f.properties?.name, value: iso ? Math.round(net(iso) / 1e6) : 0 } }
     })
     return fc
-  }, [lang, rows])
+  }, [lang, priced])
 
-  const max = Math.max(1, ...data.features.map((f) => Number(f.properties?.value ?? 0)))
+  const maxAbs = Math.max(1, ...data.features.map((f) => Math.abs(Number(f.properties?.value ?? 0))))
   const color = (v: number, iso?: string) => {
     if (iso && iso === sel) return 'var(--color-ink)'
-    if (!v) return iso && (inbound(iso).length || domestic(iso).length) ? '#d9d4c7' : '#e7e3d9'
-    const t = 0.25 + 0.75 * (v / max)
-    return `color-mix(in oklab, var(--color-accent) ${Math.round(t * 100)}%, #e7e3d9)`
+    if (!v) return '#e7e3d9'
+    const t = Math.round((0.3 + 0.7 * Math.sqrt(Math.abs(v) / maxAbs)) * 100)
+    return v > 0 ? `color-mix(in oklab, var(--color-accent) ${t}%, #e7e3d9)` : `color-mix(in oklab, #a8742c ${t}%, #e7e3d9)`
   }
 
-  const out = outbound(sel), dom = domestic(sel), inn = inbound(sel)
-  const group = (xs: Row[], key: (r: Row) => string) => [...xs.reduce((m, r) => m.set(key(r), [...(m.get(key(r)) ?? []), r]), new Map<string, Row[]>())]
+  const o = outE(sel), i = inE(sel)
+  const Line = ({ f, dir }: { f: Flow; dir: 'out' | 'in' }) => (
+    <li className="flex justify-between gap-3">
+      <span><a className="underline decoration-line underline-offset-4 hover:decoration-accent" href={`#/club/${f.d.club}`}>{clubById[f.d.club].name}</a>
+        <span className="text-muted"> · {dir === 'out' ? country(f.to, lang) : country(f.from, lang)} · {f.d.date.slice(0, 4)}</span></span>
+      <span className="font-mono tabular-nums">{fmtEur(f.eur)}</span>
+    </li>
+  )
 
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_20rem]">
@@ -54,41 +76,22 @@ export default function WorldMap() {
           </ChoroplethChart>
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-muted">
-          <span className="flex items-center gap-2"><span className="h-3 w-8" style={{ background: 'linear-gradient(90deg, color-mix(in oklab, var(--color-accent) 25%, #e7e3d9), var(--color-accent))' }} />{it ? 'più club controllati all’estero' : 'more clubs controlled abroad'}</span>
-          <span className="flex items-center gap-2"><span className="h-3 w-3 bg-[#d9d4c7]" />{it ? 'paese con club tracciati, nessun investimento all’estero' : 'tracked clubs, no investment abroad'}</span>
-          <span>{it ? 'Clicca un paese. Scorri per zoomare.' : 'Click a country. Scroll to zoom.'}</span>
+          <span className="flex items-center gap-2"><span className="h-3 w-3 bg-accent" />{it ? 'esporta capitale' : 'capital exporter'}</span>
+          <span className="flex items-center gap-2"><span className="h-3 w-3 bg-[#a8742c]" />{it ? 'importa capitale' : 'capital importer'}</span>
+          <span>{it ? `Calcolato su ${priced.length} operazioni con prezzo pubblico, su ${changes} cambi di controllo tracciati dal 2000.` : `Based on ${priced.length} deals with a disclosed price, out of ${changes} changes of control tracked since 2000.`}</span>
         </div>
       </div>
       <aside className="text-sm lg:max-h-[34rem] lg:overflow-y-auto lg:pr-2">
         <h3 className="font-serif text-2xl text-ink">{country(sel, lang)}</h3>
         <dl className="mt-4 grid grid-cols-3 gap-3 border-y border-line py-3 font-mono tabular-nums">
-          <div><dt className="font-sans text-xs text-muted">{it ? 'all’estero' : 'abroad'}</dt><dd className="mt-1 text-xl text-ink">{out.length}</dd></div>
-          <div><dt className="font-sans text-xs text-muted">{it ? 'in patria' : 'at home'}</dt><dd className="mt-1 text-xl text-ink">{dom.length}</dd></div>
-          <div><dt className="font-sans text-xs text-muted">{it ? 'dall’estero' : 'from abroad'}</dt><dd className="mt-1 text-xl text-ink">{inn.length}</dd></div>
+          <div><dt className="font-sans text-xs text-muted">{it ? 'investito fuori' : 'invested abroad'}</dt><dd className="mt-1 text-lg text-ink">{fmtEur(sum(o))}</dd></div>
+          <div><dt className="font-sans text-xs text-muted">{it ? 'ricevuto' : 'received'}</dt><dd className="mt-1 text-lg text-ink">{fmtEur(sum(i))}</dd></div>
+          <div><dt className="font-sans text-xs text-muted">{it ? 'saldo' : 'balance'}</dt><dd className="mt-1 text-lg text-ink">{fmtEur(sum(o) - sum(i))}</dd></div>
         </dl>
-        {out.length > 0 && (
-          <section className="mt-5">
-            <h4 className="text-muted">{it ? `Club controllati con capitale ${country(sel, lang)} fuori dal paese` : `Clubs controlled with ${country(sel, lang)} capital outside the country`}</h4>
-            {group(out, (r) => r.c.league).map(([lg, xs]) => (
-              <div key={lg} className="mt-3">
-                <div className="text-xs text-muted">{leagueById[lg].name}</div>
-                <ul className="mt-1 space-y-1">{xs.map((r) => <li key={r.c.id}><a className="underline decoration-line underline-offset-4 hover:decoration-accent" href={`#/club/${r.c.id}`}>{r.c.name}</a> <span className="text-muted">· {r.owner.split(' (')[0]}</span></li>)}</ul>
-              </div>
-            ))}
-          </section>
-        )}
-        {inn.length > 0 && (
-          <section className="mt-6">
-            <h4 className="text-muted">{it ? 'Club del paese controllati dall’estero' : 'Clubs here controlled from abroad'}</h4>
-            {group(inn, (r) => r.origin).map(([o, xs]) => (
-              <div key={o} className="mt-3">
-                <div className="text-xs text-muted">{it ? 'da' : 'from'} {country(o, lang)}</div>
-                <ul className="mt-1 space-y-1">{xs.map((r) => <li key={r.c.id}><a className="underline decoration-line underline-offset-4 hover:decoration-accent" href={`#/club/${r.c.id}`}>{r.c.name}</a></li>)}</ul>
-              </div>
-            ))}
-          </section>
-        )}
-        {!out.length && !inn.length && !dom.length && <p className="mt-5 text-muted">{it ? 'Nessun club tracciato per questo paese, per ora.' : 'No tracked clubs for this country yet.'}</p>}
+        {o.length > 0 && <section className="mt-5"><h4 className="text-muted">{it ? 'Acquisti all’estero' : 'Purchases abroad'}</h4><ul className="mt-2 space-y-1.5">{o.map((f) => <Line key={f.d.id} f={f} dir="out" />)}</ul></section>}
+        {i.length > 0 && <section className="mt-5"><h4 className="text-muted">{it ? 'Club venduti a investitori esteri' : 'Clubs sold to foreign investors'}</h4><ul className="mt-2 space-y-1.5">{i.map((f) => <Line key={f.d.id} f={f} dir="in" />)}</ul></section>}
+        {!o.length && !i.length && <p className="mt-5 text-muted">{it ? 'Nessuna operazione con prezzo pubblico per questo paese, per ora.' : 'No deals with a disclosed price for this country yet.'}</p>}
+        <p className="mt-6 text-xs text-muted">{it ? 'Prezzi come riportati dalle fonti, per la quota acquistata (non il valore dell’intero club). Le operazioni senza prezzo pubblico non entrano nel saldo.' : 'Prices as reported by sources, for the stake bought (not the whole club). Deals without a disclosed price are left out of the balance.'}</p>
       </aside>
     </div>
   )

@@ -46,7 +46,7 @@
   "name": "MLS",
   "country": "USA",
   "tier": 1,
-  "coverage": "partial"
+  "coverage": "full"
  },
  {
   "id": "outside",
@@ -61,5 +61,19 @@
   "country": "ENG",
   "tier": 2,
   "coverage": "partial"
+ },
+ {
+  "id": "ger-1",
+  "name": "Bundesliga",
+  "country": "DEU",
+  "tier": 1,
+  "coverage": "full"
+ },
+ {
+  "id": "fra-1",
+  "name": "Ligue 1",
+  "country": "FRA",
+  "tier": 1,
+  "coverage": "full"
  }
 ]

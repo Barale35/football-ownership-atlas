@@ -20,3 +20,5 @@ export {
   type SankeyNodeProps,
 } from "./sankey-node";
 export { SankeyTooltip, type SankeyTooltipProps } from "./sankey-tooltip";
+
+export { SankeyValueSuffix } from "./sankey-node";

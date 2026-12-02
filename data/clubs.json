@@ -748,5 +748,205 @@
   "stadium": null,
   "ownership_model": "private",
   "coverage": "base"
+ },
+ {
+  "id": "real-madrid",
+  "name": "Real Madrid CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Madrid",
+  "stadium": "real-madrid-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "barcelona",
+  "name": "FC Barcelona",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Barcelona",
+  "stadium": "barcelona-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "athletic-club",
+  "name": "Athletic Club",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Bilbao",
+  "stadium": "athletic-club-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "osasuna",
+  "name": "CA Osasuna",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Pamplona",
+  "stadium": "osasuna-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "atletico-madrid",
+  "name": "Club Atletico de Madrid",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Madrid",
+  "stadium": "atletico-madrid-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "real-sociedad",
+  "name": "Real Sociedad de Futbol",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "San Sebastian",
+  "stadium": "real-sociedad-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "villarreal",
+  "name": "Villarreal CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Vila-real",
+  "stadium": "villarreal-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "real-betis",
+  "name": "Real Betis Balompie",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Seville",
+  "stadium": "real-betis-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sevilla",
+  "name": "Sevilla FC",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Seville",
+  "stadium": "sevilla-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "valencia",
+  "name": "Valencia CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Valencia",
+  "stadium": "valencia-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "espanyol",
+  "name": "RCD Espanyol de Barcelona",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Cornella de Llobregat / El Prat de Llobregat",
+  "stadium": "espanyol-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "getafe",
+  "name": "Getafe CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Getafe",
+  "stadium": "getafe-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "rayo-vallecano",
+  "name": "Rayo Vallecano de Madrid",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Madrid",
+  "stadium": "rayo-vallecano-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "elche",
+  "name": "Elche CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Elche",
+  "stadium": "elche-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "alaves",
+  "name": "Deportivo Alaves",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Vitoria-Gasteiz",
+  "stadium": "alaves-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "celta",
+  "name": "RC Celta de Vigo",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Vigo",
+  "stadium": "celta-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "levante",
+  "name": "Levante UD",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Valencia",
+  "stadium": "levante-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "deportivo",
+  "name": "RC Deportivo de La Coruna",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "A Coruna",
+  "stadium": "deportivo-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "racing-santander",
+  "name": "Real Racing Club de Santander",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Santander",
+  "stadium": "racing-santander-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "malaga",
+  "name": "Malaga CF",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Malaga",
+  "stadium": "malaga-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
  }
 ]

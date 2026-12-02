@@ -1,6 +1,5 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip, SankeyValueSuffix } from '@/components/charts/sankey'
 import { clubs, deals, leagues, leagueById, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, fmtPct } from '@/lib/atlas'
 import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
@@ -30,38 +29,104 @@ function useCountryStats() {
   }, [])
 }
 
-function Flows({ origin }: { origin?: string }) {
+const ORIGIN_COLORS = ['#2563EB', '#0EA5A4', '#334155', '#3BA55C', '#E8932B', '#7C5CDB', '#D9468F', '#C2A878']
+const OTHER_COLOR = '#CBD5E1'
+
+/** Stacked bar per league: share of clubs by country of the ultimate owner. Replaces the band chart. */
+function LeagueOrigins() {
   const { lang } = useLang()
   const it = lang === 'it'
-  const { sankey, n } = useMemo(() => {
-    const counts = new Map<string, number>()
-    let n = 0
+  const [mode, setMode] = useState<'pct' | 'n'>('pct')
+  const [hover, setHover] = useState<string | null>(null)
+  const data = useMemo(() => {
+    const byLeague = new Map<string, Map<string, number>>()
+    const totals = new Map<string, number>()
     clubs.forEach((c) => {
       const o = clubProfile(c).origin
-      if (!o || c.league === 'outside' || (origin && o !== origin)) return
-      n++; counts.set(`${o}|${c.league}`, (counts.get(`${o}|${c.league}`) ?? 0) + 1)
+      if (!o || c.league === 'outside') return
+      if (!byLeague.has(c.league)) byLeague.set(c.league, new Map())
+      const m = byLeague.get(c.league)!; m.set(o, (m.get(o) ?? 0) + 1)
+      totals.set(o, (totals.get(o) ?? 0) + 1)
     })
-    const byO = new Map<string, number>(); counts.forEach((v, k) => byO.set(k.split('|')[0], (byO.get(k.split('|')[0]) ?? 0) + v))
-    const merged = new Map<string, number>()
-    counts.forEach((v, k) => { const [o, l] = k.split('|'); const key = `${origin || (byO.get(o) ?? 0) > 1 ? o : 'OTHER'}|${l}`; merged.set(key, (merged.get(key) ?? 0) + v) })
-    const tot = new Map<string, number>(); const lt = new Map<string, number>()
-    merged.forEach((v, k) => { const [o, l] = k.split('|'); tot.set(o, (tot.get(o) ?? 0) + v); lt.set(l, (lt.get(l) ?? 0) + v) })
-    const os = [...tot.keys()].sort((a, b) => (a === 'OTHER' ? 1 : b === 'OTHER' ? -1 : (tot.get(b) ?? 0) - (tot.get(a) ?? 0)))
-    const ls = [...lt.keys()].sort((a, b) => (lt.get(b) ?? 0) - (lt.get(a) ?? 0))
-    const nodes = [...os.map((o) => ({ name: `${o === 'OTHER' ? (it ? 'Altri paesi' : 'Other countries') : country(o, lang)} (${tot.get(o)})` })), ...ls.map((l) => ({ name: `${leagueById[l]?.name} (${lt.get(l)})` }))]
-    const links = [...merged.entries()].map(([k, v]) => { const [o, l] = k.split('|'); return { source: os.indexOf(o), target: os.length + ls.indexOf(l), value: v } })
-    return { sankey: { nodes, links }, n }
-  }, [lang, origin])
-  if (!sankey.links.length) return <p className="px-5 py-8 text-sm text-muted">{it ? 'Nessun club controllato da questo paese.' : 'No clubs controlled from this country.'}</p>
+    const top = [...totals.entries()].sort((a, b) => b[1] - a[1]).slice(0, ORIGIN_COLORS.length).map(([o]) => o)
+    const color = (o: string) => (top.includes(o) ? ORIGIN_COLORS[top.indexOf(o)] : OTHER_COLOR)
+    const rows = [...byLeague.entries()].map(([l, m]) => {
+      const n = [...m.values()].reduce((a, b) => a + b, 0)
+      const segs = [...m.entries()].map(([o, v]) => ({ o: top.includes(o) ? o : 'OTHER', v }))
+        .reduce((acc, x) => { const f = acc.find((y) => y.o === x.o); f ? (f.v += x.v) : acc.push({ ...x }); return acc }, [] as { o: string; v: number }[])
+        .sort((a, b) => (a.o === 'OTHER' ? 1 : b.o === 'OTHER' ? -1 : top.indexOf(a.o) - top.indexOf(b.o)))
+      const home = leagueById[l]?.country ? nation(leagueById[l].country!) : null
+      const foreign = [...m.entries()].filter(([o]) => o !== home).reduce((a, [, v]) => a + v, 0)
+      return { l, n, segs, home, foreign }
+    }).filter((r) => r.n >= 2).sort((a, b) => b.foreign / b.n - a.foreign / a.n)
+    const maxN = Math.max(...rows.map((r) => r.n))
+    return { rows, top, color, maxN }
+  }, [])
+  const label = (o: string) => (o === 'OTHER' ? (it ? 'Altri paesi' : 'Other countries') : country(o, lang))
   return (
-    <div className="px-5 py-4">
-      <SankeyValueSuffix.Provider value={it ? ' club' : ' clubs'}>
-        <SankeyChart key={lang + (origin ?? '')} data={sankey} aspectRatio={origin ? '16 / 6' : '16 / 9'} nodePadding={16}>
-          <SankeyLink /><SankeyNode showValueLabels={false} /><SankeyTooltip />
-        </SankeyChart>
-      </SankeyValueSuffix.Provider>
-      <p className="mt-2 text-[11px] text-muted">{it ? `Club controllati, dal paese del proprietario finale al campionato. ${n} club. I paesi con un solo club sono in “Altri paesi”.` : `Clubs controlled, from the ultimate owner's country to the league. ${n} clubs. Countries with a single club are grouped as "Other countries".`}</p>
+    <div className="px-5 py-5">
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-[12px]">
+          {[...data.top, 'OTHER'].map((o) => (
+            <li key={o} onMouseEnter={() => setHover(o)} onMouseLeave={() => setHover(null)} className={`flex cursor-default items-center gap-1.5 ${hover && hover !== o ? 'opacity-40' : ''}`}>
+              <span className="h-2.5 w-2.5 rounded-[2px]" style={{ background: o === 'OTHER' ? OTHER_COLOR : data.color(o) }} />{label(o)}
+            </li>
+          ))}
+        </ul>
+        <div className="flex rounded-md border border-line p-0.5">{([['pct', '%'], ['n', it ? 'Numero' : 'Count']] as const).map(([v, l]) => <button key={v} onClick={() => setMode(v)} className={`num rounded px-2 py-0.5 text-[11px] ${mode === v ? 'bg-navy text-white' : 'text-muted'}`}>{l}</button>)}</div>
+      </div>
+      <div className="grid grid-cols-[170px_1fr_90px] items-center gap-x-4 border-b border-line pb-2 font-mono text-[11px] uppercase tracking-[0.04em] text-muted">
+        <span>{it ? 'Campionato' : 'League'}</span><span>{it ? 'Club per paese del proprietario finale' : 'Clubs by ultimate owner’s country'}</span><span className="text-right">{it ? 'Esteri' : 'Foreign'}</span>
+      </div>
+      <ul>
+        {data.rows.map((r) => (
+          <li key={r.l} className="grid grid-cols-[170px_1fr_90px] items-center gap-x-4 border-b border-line py-3">
+            <span className="text-[13px]">{leagueById[r.l]?.name} <span className="num text-[11px] text-muted">{r.n}</span></span>
+            <div className="flex h-6 overflow-hidden rounded-[3px] bg-canvas" style={{ width: mode === 'n' ? `${(r.n / data.maxN) * 100}%` : '100%' }}>
+              {r.segs.map((sg) => {
+                const isHome = sg.o === r.home
+                return (
+                  <span key={sg.o} onMouseEnter={() => setHover(sg.o)} onMouseLeave={() => setHover(null)}
+                    title={`${label(sg.o)}: ${sg.v} ${it ? 'club' : sg.v === 1 ? 'club' : 'clubs'} (${Math.round((sg.v / r.n) * 100)}%)${isHome ? (it ? ' · capitale nazionale' : ' · domestic capital') : ''}`}
+                    className={`relative flex items-center justify-center border-r border-white text-[10px] font-medium text-white last:border-0 ${hover && hover !== sg.o ? 'opacity-25' : ''}`}
+                    style={{ width: `${(sg.v / r.n) * 100}%`, background: sg.o === 'OTHER' ? OTHER_COLOR : data.color(sg.o), backgroundImage: isHome ? 'repeating-linear-gradient(135deg, rgba(255,255,255,.28) 0 3px, transparent 3px 7px)' : undefined }}>
+                    {sg.v / r.n >= 0.12 && <span className="num">{sg.o === 'OTHER' ? '' : sg.o}</span>}
+                  </span>
+                )
+              })}
+            </div>
+            <span className="num text-right text-[13px]">{Math.round((r.foreign / r.n) * 100)}%</span>
+          </li>
+        ))}
+      </ul>
+      <p className="mt-3 text-[11px] text-muted">{it ? 'Ogni barra è un campionato; i segmenti sono i club controllati da ciascun paese. Il tratteggio indica il capitale nazionale. Campionati ordinati per quota di club controllati dall’estero. Passa sopra un paese per evidenziarlo in tutti i campionati.' : 'Each bar is a league; segments are clubs controlled from each country. Hatching marks domestic capital. Leagues sorted by share of foreign-controlled clubs. Hover a country to highlight it across leagues.'}</p>
     </div>
+  )
+}
+
+/** For one origin country: clubs it controls, by league (simple bars, no crossing lines). */
+function OriginByLeague({ origin }: { origin: string }) {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const m = new Map<string, number>()
+  clubs.forEach((c) => { if (clubProfile(c).origin === origin) m.set(c.league, (m.get(c.league) ?? 0) + 1) })
+  const rows = [...m.entries()].sort((a, b) => b[1] - a[1])
+  if (!rows.length) return <p className="px-5 py-8 text-sm text-muted">{it ? 'Nessun club controllato da questo paese.' : 'No clubs controlled from this country.'}</p>
+  const max = rows[0][1]
+  return (
+    <ul className="px-5 py-4">
+      {rows.map(([l, n]) => {
+        const home = leagueById[l]?.country ? nation(leagueById[l].country!) === origin : false
+        return (
+          <li key={l} className="grid grid-cols-[200px_1fr_40px] items-center gap-4 py-1.5">
+            <span className="text-[13px]">{leagueById[l]?.name}</span>
+            <span className="h-4 rounded-[2px] bg-canvas"><span className="block h-4 rounded-[2px]" style={{ width: `${(n / max) * 100}%`, background: home ? '#94A3B8' : FLOW_OUT }} /></span>
+            <span className="num text-right text-[13px]">{n}</span>
+          </li>
+        )
+      })}
+      <li className="mt-2 flex gap-4 text-[11px] text-muted"><span><span className="mr-1 inline-block h-2 w-2" style={{ background: FLOW_OUT }} />{it ? 'all’estero' : 'abroad'}</span><span><span className="mr-1 inline-block h-2 w-2 bg-[#94A3B8]" />{it ? 'in patria' : 'at home'}</span></li>
+    </ul>
   )
 }
 
@@ -80,7 +145,7 @@ export function CountriesPage() {
   return (
     <div>
       <PageHeader title={it ? 'Paesi' : 'Countries'} sub={it ? 'Da dove arriva il capitale che controlla i club, e dove va.' : 'Where the capital that controls clubs comes from, and where it goes.'} />
-      <Panel title={it ? 'Flussi di controllo' : 'Control flows'}><Flows /></Panel>
+      <Panel title={it ? 'Chi controlla ogni campionato' : 'Who controls each league'}><LeagueOrigins /></Panel>
       <Panel title={it ? 'Elenco paesi' : 'Country directory'} className="mt-6">
         <div className="overflow-x-auto">
           <table className="w-full whitespace-nowrap text-[13px]">
@@ -135,7 +200,7 @@ export function CountryPage({ iso }: { iso: string }) {
         <p className="mt-2 text-[11px] text-muted">{it ? 'Operazioni transfrontaliere con prezzo in euro riportato dalle fonti.' : 'Cross-border deals with a euro price reported by sources.'} · {r.out} {it ? 'club controllati all’estero' : 'clubs controlled abroad'} · {r.inn} {it ? 'club controllati da esteri' : 'clubs controlled from abroad'}</p>
       </div>
       <div className="grid grid-cols-12 gap-6">
-        <Panel title={it ? 'Dove va il capitale di questo paese' : 'Where this country’s capital goes'} className="col-span-12"><Flows origin={iso} /></Panel>
+        <Panel title={it ? 'Dove va il capitale di questo paese' : 'Where this country’s capital goes'} className="col-span-12"><OriginByLeague origin={iso} /></Panel>
         {hostLeagues.length > 0 && (
           <Panel title={it ? 'Esposizione dei campionati' : 'League exposure'} className="col-span-12">
             <div className="overflow-x-auto">

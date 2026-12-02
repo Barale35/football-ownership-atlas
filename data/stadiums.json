@@ -2323,5 +2323,65 @@
   },
   "capacity_source": "https://smisa.net/smisa-stadium",
   "verification": "to_verify"
+ },
+ {
+  "id": "casa-pia-stadium",
+  "name": "Estádio Municipal de Rio Maior",
+  "city": "Lisbon",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210",
+  "verification": "to_verify"
+ },
+ {
+  "id": "estrela-da-amadora-stadium",
+  "name": "Estádio José Gomes",
+  "city": "Amadora",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+  "verification": "to_verify"
+ },
+ {
+  "id": "moreirense-stadium",
+  "name": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+  "city": "Moreira de Cónegos",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority",
+  "verification": "to_verify"
+ },
+ {
+  "id": "santa-clara-stadium",
+  "name": "Estádio de São Miguel",
+  "city": "Ponta Delgada",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883",
+  "verification": "to_verify"
  }
 ]

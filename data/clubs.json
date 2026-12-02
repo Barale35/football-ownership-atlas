@@ -1898,5 +1898,185 @@
   "stadium": "st-mirren-stadium",
   "ownership_model": "members",
   "coverage": "full"
+ },
+ {
+  "id": "academico-de-viseu",
+  "name": "Académico de Viseu FC",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Viseu",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "alverca",
+  "name": "Futebol Clube de Alverca",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Alverca do Ribatejo",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "arouca",
+  "name": "FC Arouca",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Arouca",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "benfica",
+  "name": "Sport Lisboa e Benfica",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Lisbon",
+  "stadium": null,
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "braga",
+  "name": "Sporting Clube de Braga",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Braga",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "casa-pia",
+  "name": "Casa Pia AC",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Lisbon",
+  "stadium": "casa-pia-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "estoril-praia",
+  "name": "GD Estoril Praia",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Estoril",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "estrela-da-amadora",
+  "name": "CF Estrela da Amadora",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Amadora",
+  "stadium": "estrela-da-amadora-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "famalicao",
+  "name": "FC Famalicão",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Vila Nova de Famalicão",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "gil-vicente",
+  "name": "Gil Vicente FC",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Barcelos",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "maritimo",
+  "name": "CS Marítimo",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Funchal",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "moreirense",
+  "name": "Moreirense FC",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Moreira de Cónegos",
+  "stadium": "moreirense-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "nacional",
+  "name": "CD Nacional",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Funchal",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "porto",
+  "name": "FC Porto",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Porto",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "rio-ave",
+  "name": "Rio Ave FC",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Vila do Conde",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "santa-clara",
+  "name": "CD Santa Clara",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Ponta Delgada",
+  "stadium": "santa-clara-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sporting-cp",
+  "name": "Sporting Clube de Portugal",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Lisbon",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "vitoria-sc",
+  "name": "Vitória Sport Clube",
+  "league": "prt-1",
+  "country": "PRT",
+  "city": "Guimarães",
+  "stadium": null,
+  "ownership_model": "members",
+  "coverage": "full"
  }
 ]

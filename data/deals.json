@@ -2049,7 +2049,7 @@
   "date": "2023-01",
   "club": "lorient",
   "buyer": [
-   "black-knight-football-club-bill-foley"
+   "foley"
   ],
   "seller": [
    "Loïc Féry"
@@ -2078,7 +2078,7 @@
   "date": "2026-01",
   "club": "lorient",
   "buyer": [
-   "black-knight-football-club-bill-foley"
+   "foley"
   ],
   "seller": [
    "Loïc Féry"
@@ -6466,6 +6466,238 @@
   "verification": "to_verify",
   "note": {
    "en": "The club and supporters' association describe Kibble as holding approximately 27% (27.5% in the SMiSA historical summary). Seller and consideration were not established in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "academico-de-viseu-2021-0",
+  "date": "2021",
+  "club": "academico-de-viseu",
+  "buyer": [
+   "hobra-gmbh-co-kg"
+  ],
+  "seller": [],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Share purchase. Marca states 51% in 2021. FPF filing for 2026/27 shows 90%. No price disclosed.",
+  "sources": [
+   "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Later increase to 90% is in the FPF list but undated and unpriced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alverca-2025-02-17-0",
+  "date": "2025-02-17",
+  "club": "alverca",
+  "buyer": [
+   "universo-big-7-s-l"
+  ],
+  "seller": [
+   "Ricardo Vicintin"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Sale of a qualified holding. Club said 'up to €10 million'. Futebol & Negócios later logged 'cerca de 10 M€' for '70% a 80%'.",
+  "sources": [
+   "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+   "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Not an exact price. Stake descriptions differ: FPF now shows Universo BIG 7 at 64% and Consulting at 16%; F&N records 70–80%. SAD was in Liga Portugal 2 at the time of the deal.",
+   "it": ""
+  }
+ },
+ {
+  "id": "casa-pia-2026-07-17-0",
+  "date": "2026-07-17",
+  "club": "casa-pia",
+  "buyer": [
+   "krause"
+  ],
+  "seller": [
+   "Casa Pia AC"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Agreement for a majority stake. Percentage and price not disclosed. Members approved SDUQ-to-SAD conversion on 2026-11-27.",
+  "sources": [
+   "https://casapiaac.pt/noticia?n=355",
+   "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac",
+   "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Company release describes an agreement subject to customary conditions. Club and O Jogo later speak of it as already a majority.",
+   "it": ""
+  }
+ },
+ {
+  "id": "estoril-praia-2026-0",
+  "date": "2026",
+  "club": "estoril-praia",
+  "buyer": [
+   "pitville-three-limited"
+  ],
+  "seller": [
+   "Globalon Football Holding Group"
+  ],
+  "stake_pct": 92.27,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Change of registered holder inside the same group. Not described as a third-party sale.",
+  "sources": [
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "No price. Control did not leave the Globalon universe on the evidence opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "estrela-da-amadora-2020-0",
+  "date": "2020",
+  "club": "estrela-da-amadora",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": 72000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 72000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "DN (2026-08-30) says the former majority shareholder bought Estrela for €72,000 in 2020. Stake not stated in that sentence.",
+  "sources": [
+   "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Single retrospective figure. Not tied to a filing in the pages opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "estrela-da-amadora-2026-08-1",
+  "date": "2026-08",
+  "club": "estrela-da-amadora",
+  "buyer": [
+   "pastel-bidco-s-a"
+  ],
+  "seller": [
+   "Adventure Domain Lda"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Club announced a sale of 90%. FPF then showed Pastel Bidco at 80% and Adventure Domain still at 10%, club at 10%.",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+   "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price reported only as 'a rondar os 40 milhões' (DN, 2026-08-30) and 'cerca de 40 M€' for 90% (Futebol & Negócios, 2026-10-12). Not an exact figure, so price left null. Stake in the register is 80%, not the announced 90%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "moreirense-2025-06-18-0",
+  "date": "2025-06-18",
+  "club": "moreirense",
+  "buyer": [
+   "foley"
+  ],
+  "seller": [
+   "Moreirense FC"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a majority interest. Nasdaq does not state the percentage or the price.",
+  "sources": [
+   "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Later registers: Maisfutebol in November 2025 said 70%; FPF 2026/27 filing says 66.67%. No purchase price on the pages opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rio-ave-2024-06-15-0",
+  "date": "2024-06-15",
+  "club": "rio-ave",
+  "buyer": [
+   "rah-sports-investments-limited"
+  ],
+  "seller": [
+   "Rio Ave FC"
+  ],
+  "stake_pct": 80,
+  "price_eur": 20500000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 20500000,
+   "currency": "EUR"
+  },
+  "includes_debt": true,
+  "structure": "SDUQ converted into a SAD. Members approved on 2023-11-19. Club announced completion on 2024-06-15. €20.5 million was the figure put to members for 80%.",
+  "sources": [
+   "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/",
+   "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Futebol & Negócios: the €20.5 million was phased and also paid debt, wages and other liabilities, so it is not only a payment for the shares. Implied equity value left null.",
    "it": ""
   }
  }

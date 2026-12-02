@@ -1,0 +1,1687 @@
+{
+ "scope": "Liga Portugal (Primeira Liga) 2026/27 — 18 clubs",
+ "researched_on": "2026-12-03",
+ "researched_by": "Grok Build",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "academico-de-viseu",
+   "name": "Académico de Viseu FC",
+   "city": "Viseu",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Hobra GmbH & Co. KG",
+     "owner_type": "mco_holding",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 90,
+     "control": true,
+     "start": "2021",
+     "end": null,
+     "vehicle": "Hobra GmbH & Co. KG",
+     "chain": [
+      {
+       "owner_name": "Dietmar Hopp",
+       "owner_type": "individual",
+       "hq_country": "DEU",
+       "ubo_country": "DEU",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [
+      "TSG Hoffenheim",
+      "Barra Futebol Clube"
+     ],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+     ],
+     "confidence": "A",
+     "note": "FPF 2026/27 filing: 90% held by Hobra, 100% by one unnamed person, flagged as holding a foreign sports company. Marca (2026-11-08) identifies that person as Dietmar Hopp and says the group bought 51% in 2021 and also owns Hoffenheim and Barra. Date of the rise from 51% to 90% not found."
+    },
+    {
+     "owner_name": "Académico de Viseu FC (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": ""
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Hobra GmbH & Co. KG (Dietmar Hopp)",
+     "ubo_country": "DEU",
+     "start": "2021",
+     "end": null,
+     "sources": [
+      "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021",
+     "buyer": "Hobra GmbH & Co. KG",
+     "seller": null,
+     "stake_pct": 51,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Share purchase. Marca states 51% in 2021. FPF filing for 2026/27 shows 90%. No price disclosed.",
+     "sources": [
+      "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+     ],
+     "confidence": "B",
+     "note": "Later increase to 90% is in the FPF list but undated and unpriced."
+    }
+   ]
+  },
+  {
+   "id": "alverca",
+   "name": "Futebol Clube de Alverca",
+   "city": "Alverca do Ribatejo",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Complexo Desportivo FC Alverca",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Universo BIG 7 S.L.",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 64,
+     "control": true,
+     "start": "2025-02",
+     "end": null,
+     "vehicle": "Universo BIG 7 S.L.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+      "https://www.cuatrecasas.com/pt/spain/art/law-beyond-sad-investimento-e-multipropriedade-dos-clubes-de-futebol"
+     ],
+     "confidence": "A",
+     "note": "FPF: 64%, 100% one unnamed person. Maisfutebol (2025-11-04), citing the club on 2025-02-17: Ricardo Vicintin sold a qualified holding to a Spanish and Brazilian investor group linked to Vinícius Júnior, for up to €10 million. Cuatrecasas (2026-04-27) says Vinícius is one of several investors in a majority acquisition, not the sole owner. FPF does not name him."
+    },
+    {
+     "owner_name": "Futebol Clube de Alverca (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 20,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": ""
+    },
+    {
+     "owner_name": "Futebol Clube de Alverca Consulting, Lda",
+     "owner_type": "corporate",
+     "hq_country": "PRT",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 16,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Futebol Clube de Alverca Consulting, Lda",
+     "chain": [
+      {
+       "owner_name": "Ribatejo Sports Internacional S.A.",
+       "owner_type": "corporate",
+       "hq_country": null,
+       "ubo_country": null,
+       "pct_of_layer_below": 54,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Was 77% before the 2025 sale (Maisfutebol). Now 16%."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Futebol Clube de Alverca Consulting (Ricardo Vicintin)",
+     "ubo_country": "BRA",
+     "start": "2020",
+     "end": "2025-02",
+     "sources": [
+      "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Universo BIG 7 S.L.",
+     "ubo_country": null,
+     "start": "2025-02",
+     "end": null,
+     "sources": [
+      "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-02-17",
+     "buyer": "Universo BIG 7 S.L.",
+     "seller": "Ricardo Vicintin",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Sale of a qualified holding. Club said 'up to €10 million'. Futebol & Negócios later logged 'cerca de 10 M€' for '70% a 80%'.",
+     "sources": [
+      "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+      "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/"
+     ],
+     "confidence": "B",
+     "note": "Not an exact price. Stake descriptions differ: FPF now shows Universo BIG 7 at 64% and Consulting at 16%; F&N records 70–80%. SAD was in Liga Portugal 2 at the time of the deal."
+    }
+   ]
+  },
+  {
+   "id": "arouca",
+   "name": "FC Arouca",
+   "city": "Arouca",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Arouca (founding club, SDUQ)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Sociedade Desportiva Unipessoal por Quotas",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "B",
+     "note": "DN (2026-10-07), reporting the FPF transparency list: Arouca was still an SDUQ, so the single quota holder is the club. Not in the SAD shareholder PDF. No outside holder at or above 10% found."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "benfica",
+   "name": "Sport Lisboa e Benfica",
+   "city": "Lisbon",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Sport Lisboa e Benfica (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 40,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.rtp.pt/noticias/benfica/acionistas-da-sad-do-benfica-aprovam-contas-com-lucro-de-191-me-por-unanimidade_d1769082"
+     ],
+     "confidence": "A",
+     "note": "FPF filing: club 40% direct plus 23.65% via SL Benfica SGPS, which the filing says is 100% owned by the club (combined 63.65%). RTP (2026-10-02), citing the club, says the club holds 66.98%. Difference of 3.33 points not reconciled. SAD reports to the CMVM; share capital €115 million."
+    },
+    {
+     "owner_name": "Sport Lisboa e Benfica SGPS, SA",
+     "owner_type": "corporate",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 23.65,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Sport Lisboa e Benfica SGPS, SA",
+     "chain": [
+      {
+       "owner_name": "Sport Lisboa e Benfica (founding club)",
+       "owner_type": "members",
+       "hq_country": "PRT",
+       "ubo_country": "PRT",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Same beneficial owner as the 40% club line. Not a separate controller."
+    },
+    {
+     "owner_name": "Unnamed individual (Sport Lisboa e Benfica)",
+     "owner_type": "individual",
+     "hq_country": "PRT",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 13.67,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "FPF lists a single unnamed natural person at 13.67%. Identity not in the filing."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "braga",
+   "name": "Sporting Clube de Braga",
+   "city": "Braga",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Sporting Clube de Braga (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 36.99,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+     ],
+     "confidence": "A",
+     "note": "Largest shareholder, not a majority. Record (2026-11-22), citing the 2025/26 annual report: club 36.99%. Club statutes require the club to keep a majority; president António Salvador told the 2026-11-21 members' meeting he would donate his own shares after the club buys about 9% from members at €7.50 per share. That donation had not been completed in the article."
+    },
+    {
+     "owner_name": "Qatar Sports Investments (QSI)",
+     "owner_type": "state_linked",
+     "hq_country": "QAT",
+     "ubo_country": "QAT",
+     "state_link": "State of Qatar",
+     "pct": 29.6,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Qatar Sports Investments",
+     "chain": [
+      {
+       "owner_name": "State of Qatar",
+       "owner_type": "state_linked",
+       "hq_country": "QAT",
+       "ubo_country": "QAT",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad",
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+     ],
+     "confidence": "A",
+     "note": "FPF: 29.6%, 100% State of Qatar, and flagged as holding a foreign sports company. Record: 29.60% and beneficial owner is the State of Qatar. Other clubs of QSI were not stated on the pages opened."
+    },
+    {
+     "owner_name": "Sundown Investments Limited",
+     "owner_type": "corporate",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 17.04,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Sundown Investments Limited",
+     "chain": [
+      {
+       "owner_name": "Inaete Merali",
+       "owner_type": "individual",
+       "hq_country": null,
+       "ubo_country": null,
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+     ],
+     "confidence": "A",
+     "note": "FPF: 17.04%, 100% one unnamed person. Record names the beneficial owner as Inaete Merali. Country of that person not stated on the page opened."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "casa-pia",
+   "name": "Casa Pia AC",
+   "city": "Lisbon",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estádio Municipal de Rio Maior",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Krause Group (Kyle Krause)",
+     "owner_type": "mco_holding",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2026-07",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Parma Calcio 1913",
+      "Des Moines Menace"
+     ],
+     "sources": [
+      "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac",
+      "https://casapiaac.pt/noticia?n=355",
+      "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210",
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "B",
+     "note": "Krause announced an agreement for a majority stake; the club statement is dated 2026-07-17. Percentage and price not disclosed. O Jogo (2026-11-27): members unanimously approved conversion from SDUQ to SAD and the club said Krause has held the majority since July, with operations unchanged. The October 2026 FPF SAD list did not include Casa Pia and DN (2026-10-07) still classed it as an SDUQ. Registered percentage after the November conversion was not in a filing opened here. DN (2026-08-30) names Kyle Krause."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Casa Pia AC (SDUQ, founding club)",
+     "ubo_country": "PRT",
+     "start": null,
+     "end": "2026-07",
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Krause Group (Kyle Krause)",
+     "ubo_country": "USA",
+     "start": "2026-07",
+     "end": null,
+     "sources": [
+      "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-07-17",
+     "buyer": "Krause Group (Kyle Krause)",
+     "seller": "Casa Pia AC",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Agreement for a majority stake. Percentage and price not disclosed. Members approved SDUQ-to-SAD conversion on 2026-11-27.",
+     "sources": [
+      "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac",
+      "https://casapiaac.pt/noticia?n=355",
+      "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+     ],
+     "confidence": "A",
+     "note": "Company release describes an agreement subject to customary conditions. Club and O Jogo later speak of it as already a majority."
+    }
+   ]
+  },
+  {
+   "id": "estoril-praia",
+   "name": "GD Estoril Praia",
+   "city": "Estoril",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Pitville Three Limited",
+     "owner_type": "mco_holding",
+     "hq_country": null,
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 92.27,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Pitville Three Limited",
+     "chain": [
+      {
+       "owner_name": "GL Globalon Luxembourg S.à r.l.",
+       "owner_type": "mco_holding",
+       "hq_country": "LUX",
+       "ubo_country": "USA",
+       "pct_of_layer_below": 50,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "GL SOF Holdings S.à r.l.",
+       "owner_type": "corporate",
+       "hq_country": "LUX",
+       "ubo_country": null,
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Avenue Sports Opportunities Master Holdco Fund L.P.",
+       "owner_type": "private_equity",
+       "hq_country": null,
+       "ubo_country": null,
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [
+      "SK Beveren",
+      "AD Alcorcón",
+      "FC Augsburg",
+      "ADO Den Haag",
+      "Brøndby IF"
+     ],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "A",
+     "note": "Same 92.27% was registered in 2025/26 as Globalon Football Holding Group; 2026/27 filing moves it to Pitville Three Limited, which DN says is the same group. Filing text: Pitville 'detida por pessoas singulares' and 50% by GL Globalon Luxembourg, itself 100% GL SOF Holdings, 100% Avenue Sports Opportunities Master Holdco Fund L.P., 100% one unnamed person. The other 50% of Pitville is not broken out. DN (2026-08-30) says Globalon, led by David Blitzer, holds 92%, with a majority of Beveren and stakes in Alcorcón, Augsburg, ADO Den Haag and Brøndby, plus about 15% of Crystal Palace held by Blitzer personally. Founding club holds 5%, below the 10% threshold, so not listed as a holder."
+    }
+   ],
+   "history": [],
+   "deals": [
+    {
+     "date": "2026",
+     "buyer": "Pitville Three Limited",
+     "seller": "Globalon Football Holding Group",
+     "stake_pct": 92.27,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Change of registered holder inside the same group. Not described as a third-party sale.",
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "B",
+     "note": "No price. Control did not leave the Globalon universe on the evidence opened."
+    }
+   ]
+  },
+  {
+   "id": "estrela-da-amadora",
+   "name": "CF Estrela da Amadora",
+   "city": "Amadora",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estádio José Gomes",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Pastel Bidco S.A.",
+     "owner_type": "private_equity",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 80,
+     "control": true,
+     "start": "2026-08",
+     "end": null,
+     "vehicle": "Pastel Bidco S.A.",
+     "chain": [
+      {
+       "owner_name": "Co-LEAD Series LLC (fund managed by LEAD Sports, Ltd)",
+       "owner_type": "private_equity",
+       "hq_country": null,
+       "ubo_country": null,
+       "pct_of_layer_below": 20,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "ADvantage Co-Invest Series (fund managed by PMC Sports, LLC)",
+       "owner_type": "private_equity",
+       "hq_country": "USA",
+       "ubo_country": null,
+       "pct_of_layer_below": 14,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A",
+       "of": "Pastel Bidco S.A."
+      },
+      {
+       "owner_name": "KI Capital II GmbH",
+       "owner_type": "corporate",
+       "hq_country": "DEU",
+       "ubo_country": null,
+       "pct_of_layer_below": 9,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A",
+       "of": "Pastel Bidco S.A."
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": "FPF cap table of Pastel Bidco: 20% Co-LEAD Series LLC (managed by LEAD Sports Ltd); 14% ADvantage Co-Invest Series (managed by PMC Sports LLC); 12% one person; 10% one person; 9% KI Capital II GmbH, controlled by one person; 7% one person; 28% other shareholders each under 5%. No single person has a majority of Pastel. DN links the vehicle to the ADvantage/LEAD consortium backed by Grupo KI, with Thomas Müller, Mats Hummels, Yann Sommer and Lucas Hernández named as strategic investors. Their individual percentages are not in the filing."
+    },
+    {
+     "owner_name": "Club Football Estrela (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": ""
+    },
+    {
+     "owner_name": "Adventure Domain Lda",
+     "owner_type": "corporate",
+     "hq_country": "PRT",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Adventure Domain Lda",
+     "chain": [
+      {
+       "owner_name": "Imperium Partners",
+       "owner_type": "corporate",
+       "hq_country": null,
+       "ubo_country": null,
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": "Was 90% before this season. Reduced to 10%."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Adventure Domain Lda",
+     "ubo_country": null,
+     "start": "2020",
+     "end": "2026-08",
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Pastel Bidco S.A.",
+     "ubo_country": null,
+     "start": "2026-08",
+     "end": null,
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020",
+     "buyer": "Paulo Lopo",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 72000,
+     "price_original": {
+      "amount": 72000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "DN (2026-08-30) says the former majority shareholder bought Estrela for €72,000 in 2020. Stake not stated in that sentence.",
+     "sources": [
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "B",
+     "note": "Single retrospective figure. Not tied to a filing in the pages opened."
+    },
+    {
+     "date": "2026-08",
+     "buyer": "Pastel Bidco S.A.",
+     "seller": "Adventure Domain Lda",
+     "stake_pct": 80,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Club announced a sale of 90%. FPF then showed Pastel Bidco at 80% and Adventure Domain still at 10%, club at 10%.",
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+      "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/",
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "B",
+     "note": "Price reported only as 'a rondar os 40 milhões' (DN, 2026-08-30) and 'cerca de 40 M€' for 90% (Futebol & Negócios, 2026-10-12). Not an exact figure, so price left null. Stake in the register is 80%, not the announced 90%."
+    }
+   ]
+  },
+  {
+   "id": "famalicao",
+   "name": "FC Famalicão",
+   "city": "Vila Nova de Famalicão",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Quantum Pacific Group (Idan Ofer)",
+     "owner_type": "mco_holding",
+     "hq_country": null,
+     "ubo_country": "ISR",
+     "state_link": null,
+     "pct": 89.88,
+     "control": true,
+     "start": "2018",
+     "end": null,
+     "vehicle": "Quantum Pacific Management Limited",
+     "chain": [],
+     "other_clubs": [
+      "Atlético de Madrid"
+     ],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "A",
+     "note": "FPF: 89.88%, 100% one unnamed person, flagged as holding a foreign sports company. DN (2026-08-30) still said 85% and named Idan Ofer, with 25% of Atlético de Madrid. The step from 85% to 89.88% is undated. FPF does not print Ofer's name."
+    },
+    {
+     "owner_name": "FC Famalicão (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "0.12% of the SAD is not accounted for in the two lines."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Quantum Pacific (Idan Ofer)",
+     "ubo_country": "ISR",
+     "start": "2018",
+     "end": null,
+     "sources": [
+      "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "gil-vicente",
+   "name": "Gil Vicente FC",
+   "city": "Barcelos",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Gil Vicente FC (founding club, SDUQ)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Sociedade Desportiva Unipessoal por Quotas",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "B",
+     "note": "DN (2026-10-07), reporting the FPF list: Gil Vicente was still an SDUQ. Not in the SAD shareholder PDF. No outside holder at or above 10% found."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "maritimo",
+   "name": "CS Marítimo",
+   "city": "Funchal",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "CS Marítimo (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 91.09,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Only qualified holder in the FPF filing. Remaining 8.91% not itemised."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "moreirense",
+   "name": "Moreirense FC",
+   "city": "Moreira de Cónegos",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Parque de Jogos Comendador Joaquim de Almeida Freitas",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Black Knight Football (Bill Foley)",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 66.67,
+     "control": true,
+     "start": "2025-06",
+     "end": null,
+     "vehicle": "Black Knight Football Club UK Limited",
+     "chain": [
+      {
+       "owner_name": "Black Knight Football Club US, LP",
+       "owner_type": "mco_holding",
+       "hq_country": "USA",
+       "ubo_country": "USA",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Cannae Holdings LLC",
+       "owner_type": "corporate",
+       "hq_country": "USA",
+       "ubo_country": "USA",
+       "pct_of_layer_below": 42.2,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+        "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Bilcar, LLC",
+       "owner_type": "corporate",
+       "hq_country": "USA",
+       "ubo_country": null,
+       "pct_of_layer_below": 18.7,
+       "control": false,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A",
+       "of": "Black Knight Football Club US, LP"
+      },
+      {
+       "owner_name": "William P. Foley II",
+       "owner_type": "individual",
+       "hq_country": "USA",
+       "ubo_country": "USA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+       ],
+       "confidence": "A",
+       "of": "Black Knight Football Club US, LP"
+      }
+     ],
+     "other_clubs": [
+      "AFC Bournemouth",
+      "FC Lorient",
+      "Hibernian FC"
+     ],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": "FPF: UK company 66.67%, 100% owned by Black Knight Football Club US, LP. That LP is 42.2% Cannae Holdings LLC, 18.7% Bilcar LLC, 4.2% BK Football Club US LLC, and 34.9% small holders with no qualified stake. Cannae is not a majority of the LP. Nasdaq (2025-06-18): William P. Foley II is BKFC's general partner. Same release: 100% of AFC Bournemouth, a significant minority of FC Lorient, a minority of Hibernian. Maisfutebol (2025-11-04) had reported 70% Black Knight, 20% one person, 10% club. DN (2026-10-07) matches the later filing: 66.67% / 19.85% / 12.8%."
+    },
+    {
+     "owner_name": "Unnamed individual (Moreirense FC)",
+     "owner_type": "individual",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 19.85,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": "Identity not in the FPF filing."
+    },
+    {
+     "owner_name": "Moreirense FC (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 12.8,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+     ],
+     "confidence": "A",
+     "note": "Up from 10% in the prior season, by 2.8 points (DN)."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Moreirense FC (founding club)",
+     "ubo_country": "PRT",
+     "start": null,
+     "end": "2025-06",
+     "sources": [
+      "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Black Knight Football (Bill Foley)",
+     "ubo_country": "USA",
+     "start": "2025-06",
+     "end": null,
+     "sources": [
+      "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-06-18",
+     "buyer": "Black Knight Football (Bill Foley)",
+     "seller": "Moreirense FC",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a majority interest. Nasdaq does not state the percentage or the price.",
+     "sources": [
+      "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+     ],
+     "confidence": "A",
+     "note": "Later registers: Maisfutebol in November 2025 said 70%; FPF 2026/27 filing says 66.67%. No purchase price on the pages opened."
+    }
+   ]
+  },
+  {
+   "id": "nacional",
+   "name": "CD Nacional",
+   "city": "Funchal",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "CD Nacional SGPS, SA",
+     "owner_type": "corporate",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 60,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Clube Desportivo Nacional SGPS, SA",
+     "chain": [
+      {
+       "owner_name": "CD Nacional (founding club)",
+       "owner_type": "members",
+       "hq_country": "PRT",
+       "ubo_country": "PRT",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "FPF says the SGPS is held by the founding club. It does not print the club's percentage of the SGPS."
+    },
+    {
+     "owner_name": "CD Nacional (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 39,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Direct 39% plus 60% via the SGPS. Combined club interest at least 39% and, if the SGPS is wholly the club's, 99%. The filing does not state the SGPS percentage."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "porto",
+   "name": "FC Porto",
+   "city": "Porto",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Estádio do Dragão",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Porto (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 74.59,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Only holder shown in the FPF filing. No other holder at or above 10% in that document. Whether the SAD is still exchange-listed was not confirmed on a page opened in this session, so the model is recorded as members rather than listed."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "rio-ave",
+   "name": "Rio Ave FC",
+   "city": "Vila do Conde",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "RAH Sports Investments Limited",
+     "owner_type": "mco_holding",
+     "hq_country": "CYP",
+     "ubo_country": "GRC",
+     "state_link": null,
+     "pct": 80,
+     "control": true,
+     "start": "2024-06",
+     "end": null,
+     "vehicle": "RAH Sports Investments Limited",
+     "chain": [
+      {
+       "owner_name": "Evangelos Marinakis",
+       "owner_type": "individual",
+       "hq_country": "GRC",
+       "ubo_country": "GRC",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [
+      "Olympiacos",
+      "Nottingham Forest"
+     ],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/"
+     ],
+     "confidence": "A",
+     "note": "FPF: 80%, 100% one unnamed person. Jornal Económico: Cyprus company, created January 2024, managed by Miltiades Marinakis; the 80% sale was to Evangelos Marinakis, owner of Olympiacos and Nottingham Forest. Completion announced by the club on 2024-06-15. Members approved the SDUQ-to-SAD conversion and the sale on 2023-11-19."
+    },
+    {
+     "owner_name": "Rio Ave FC (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 20,
+     "control": false,
+     "start": "2024-06",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": ""
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Rio Ave FC (SDUQ, founding club)",
+     "ubo_country": "PRT",
+     "start": null,
+     "end": "2024-06",
+     "sources": [
+      "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "RAH Sports Investments Limited",
+     "ubo_country": "GRC",
+     "start": "2024-06",
+     "end": null,
+     "sources": [
+      "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-06-15",
+     "buyer": "RAH Sports Investments Limited",
+     "seller": "Rio Ave FC",
+     "stake_pct": 80,
+     "price_eur": 20500000,
+     "price_original": {
+      "amount": 20500000,
+      "currency": "EUR"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "SDUQ converted into a SAD. Members approved on 2023-11-19. Club announced completion on 2024-06-15. €20.5 million was the figure put to members for 80%.",
+     "sources": [
+      "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/",
+      "https://www.futebolnegocios.com/2026/10/12/quanto-vale-uma-sad-em-portugal/"
+     ],
+     "confidence": "B",
+     "note": "Futebol & Negócios: the €20.5 million was phased and also paid debt, wages and other liabilities, so it is not only a payment for the shares. Implied equity value left null."
+    }
+   ]
+  },
+  {
+   "id": "santa-clara",
+   "name": "CD Santa Clara",
+   "city": "Ponta Delgada",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estádio de São Miguel",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Ikarus Business Inc",
+     "owner_type": "corporate",
+     "hq_country": null,
+     "ubo_country": "BRA",
+     "state_link": null,
+     "pct": 55.8,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Ikarus Business Inc",
+     "chain": [
+      {
+       "owner_name": "Bruno Vicintin",
+       "owner_type": "individual",
+       "hq_country": null,
+       "ubo_country": "BRA",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+     ],
+     "confidence": "A",
+     "note": "FPF: 55.8%, 100% one unnamed person. Açoriano Oriental (2024-07-09): Bruno Vicintin, majority shareholder, holds that 55.8% through Ikarus Business. He presided the SAD from July 2022 to June 2024. Acquisition date of the stake not stated. Still 55.8% in the 2026/27 filing."
+    },
+    {
+     "owner_name": "CD Santa Clara (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 40,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "4.2% not itemised in the filing."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Ikarus Business Inc (Bruno Vicintin)",
+     "ubo_country": "BRA",
+     "start": "2022-07",
+     "end": null,
+     "sources": [
+      "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+     ],
+     "confidence": "C"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "sporting-cp",
+   "name": "Sporting Clube de Portugal",
+   "city": "Lisbon",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Sporting Clube de Portugal (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 75.64,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Plus 12.36% via Sporting SGPS, which the filing says is held by the founding club. Holdimo – Participações e Investimentos SA is at 9.91% (99% one unnamed person), under the 10% cut-off, so not listed as a holder. Exchange listing not confirmed on a page opened this session."
+    },
+    {
+     "owner_name": "Sporting SGPS, SA",
+     "owner_type": "corporate",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 12.36,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Sporting SGPS, SA",
+     "chain": [
+      {
+       "owner_name": "Sporting Clube de Portugal (founding club)",
+       "owner_type": "members",
+       "hq_country": "PRT",
+       "ubo_country": "PRT",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+     ],
+     "confidence": "A",
+     "note": "Filing says 'detida pelo clube fundador' without a percentage of the SGPS."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "vitoria-sc",
+   "name": "Vitória Sport Clube",
+   "city": "Guimarães",
+   "country": "PRT",
+   "league": "Liga Portugal",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Vitória Sport Clube (founding club)",
+     "owner_type": "members",
+     "hq_country": "PRT",
+     "ubo_country": "PRT",
+     "state_link": null,
+     "pct": 67.84,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://vitoriasc.pt/wp-content/uploads/2026/10/FAQ-1.pdf"
+     ],
+     "confidence": "A",
+     "note": "Club FAQ, pre-vote: club 67.84%, V Sports 29.00%, others 3.16%. A sale of a further 17% to V Sports, for €2 million payable to the club and to be injected into the SAD, plus €1.8 million from V Sports (total €3.8 million), would leave the club at 50.84% and V Sports at 46%. FAQ says completion depends on further corporate and regulatory approvals. Not treated as closed. The FAQ says the club would remain in control."
+    },
+    {
+     "owner_name": "V Sports (Nassef Sawiris, Wes Edens)",
+     "owner_type": "mco_holding",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 29,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "V Sports",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+      "https://vitoriasc.pt/wp-content/uploads/2026/10/FAQ-1.pdf"
+     ],
+     "confidence": "A",
+     "note": "FPF: 29%, split 50/50 between two unnamed persons, flagged as holding a foreign sports company. The club FAQ does not name them. It says V Sports was cut to 29% in June 2023 because of UEFA multi-club rules, and the proposed extra 17% would sit in a structure meant to comply with article 5 of the UEFA regulations. Names and the other club were not on the pages opened in full."
+    }
+   ],
+   "history": [],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "FPF percentages are from a 17-page PDF titled Informação Comunicada 2026·2027, downloaded from a third-party copy (sousaf.com.br). The official fpf.pt download returned 403. The header also prints 2024/2025. Estrela, Estoril and Moreirense match the DN report of the FPF list dated 2026-10-07.",
+  "Stadium name, capacity, year opened and owner are missing for almost every club. Confirmed only: Santa Clara's Estádio de São Miguel is owned by the Governo Regional dos Açores; Moreirense plays at Parque de Jogos Comendador Joaquim de Almeida Freitas; Casa Pia was using Estádio Municipal de Rio Maior.",
+  "Control history from 2000 was not reconstructed for Benfica, Porto, Sporting, Braga, Marítimo, Nacional, Arouca, Gil Vicente and Vitória. No control-change price was found for those clubs in the pages opened.",
+  "Benfica: FPF club interest adds to 63.65% (40 direct + 23.65 via SGPS). RTP, citing the club on 2026-10-02, says 66.98%. The 13.67% individual is unnamed.",
+  "Braga: nobody has a majority. Club is largest at 36.99% and is treated as controller. QSI entry date and price not found. Country of Inaete Merali not found. Salvador's personal stake is inside the residual 16.37% and was not quantified.",
+  "Casa Pia: percentage and price of the Krause majority not disclosed. October 2026 FPF list still had the club as an SDUQ; members approved a SAD conversion on 2026-11-27. Registered cap table after that vote was not opened.",
+  "Estoril: FPF traces only 50% of Pitville Three through Globalon Luxembourg to one unnamed person. DN names David Blitzer as leader of Globalon. The other 50% of Pitville is undescribed. Original purchase date and price not opened.",
+  "Estrela: announced sale was 90% for about €40 million; FPF shows 80% in Pastel Bidco. Price is approximate, so not recorded as a figure. Individual stakes of Müller, Hummels, Sommer and Hernández not in the filing.",
+  "Famalicão: FPF 89.88% versus DN 85% on 2026-08-30. Date and price of the increase, and of the 2018 entry, not opened. Jurisdiction of Quantum Pacific Management Limited not in the filing.",
+  "Alverca: FPF says Universo BIG 7 is 100% one unnamed person. Press links the 2025 buyers to Vinícius Júnior without making him the sole owner. Price was 'up to' or 'about' €10 million, and the stake range differs across sources.",
+  "Académico de Viseu: Marca says 51% bought in 2021; FPF now shows 90%. Date and price of the increase not found.",
+  "Moreirense: Nasdaq confirms a majority on 2025-06-18 with no percentage and no price. Later figures are 70% (Maisfutebol, November 2025) and 66.67% (FPF 2026/27). The 19.85% individual is unnamed. Foley is the general partner; his equity percentage in the LP is not stated. Cannae holds 42.2% of the LP, not control by itself.",
+  "Santa Clara: Ikarus is 55.8% and was attributed to Bruno Vicintin in July 2024. Purchase price and exact acquisition date not found. His presidency (2022-07 to 2024-06) is not proof of the purchase date.",
+  "Vitória: a further 17% sale to V Sports for €2 million, plus €1.8 million into the SAD, was still conditional in the club FAQ of October 2026. Not booked as a closed deal. The two individuals behind the 50/50 split, and V Sports' other club, were not named on the pages opened in full.",
+  "Nacional and Sporting: the filing says the SGPS vehicles are held by the founding clubs but does not give the clubs' percentage of those SGPS.",
+  "Porto and Sporting: no CMVM or exchange page was opened, so they are not marked listed despite the SAD form.",
+  "Arouca and Gil Vicente: SDUQ status is from DN's account of the FPF list, not from a club statute opened here."
+ ]
+}

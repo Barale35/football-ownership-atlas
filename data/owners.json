@@ -1132,7 +1132,7 @@
   "name": "Quantum Pacific Group (Idan Ofer)",
   "type": "corporate",
   "hq_country": null,
-  "ubo_country": null,
+  "ubo_country": "ISR",
   "state_link": null,
   "note": {
    "en": "Held 32% after buying Wanda's 17% in 2018. After the Apollo closing it kept substantially all its stake and became the second-largest shareholder (Apollo, Mar 2026); current percentage not disclosed, so the >10% threshold is presumed but not confirmed. Principal Idan Ofer; hq/ubo country not stated in the sources opened.",
@@ -1712,18 +1712,6 @@
   "state_link": null,
   "note": {
    "en": "Named co-owners (2023). May 2026: president Denis Le Saint says the club is not for sale but open to a capital change/multi-club partner; nothing agreed. Stakes and start date not sourced.",
-   "it": ""
-  }
- },
- {
-  "id": "black-knight-football-club-bill-foley",
-  "name": "Black Knight Football Club (Bill Foley)",
-  "type": "mco_holding",
-  "hq_country": "USA",
-  "ubo_country": "USA",
-  "state_link": null,
-  "note": {
-   "en": "Sole shareholder from Jan 2026 (AP, 28 Jan 2026); minority holder since Jan 2023. Loïc Féry folded his stake into BKFC and became a BKFC shareholder behind Foley. BKFC also owns AFC Bournemouth, Moreirense, Auckland FC.",
    "it": ""
   }
  },
@@ -4508,6 +4496,546 @@
   "state_link": false,
   "note": {
    "en": "The club's November 2026 announcement describes Kibble's current holding as 27% and states that Kibble intends to sell it, with SMiSA first in line to buy. The SMiSA historical summary gives 27.5%; the more recent club announcement rounds the holding to 27%. No sale had been completed in the announcement.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hobra-gmbh-co-kg",
+  "name": "Hobra GmbH & Co. KG",
+  "type": "mco_holding",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "FPF 2026/27 filing: 90% held by Hobra, 100% by one unnamed person, flagged as holding a foreign sports company. Marca (2026-11-08) identifies that person as Dietmar Hopp and says the group bought 51% in 2021 and also owns Hoffenheim and Barra. Date of the rise from 51% to 90% not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "academico-de-viseu-fc-founding-club",
+  "name": "Académico de Viseu FC (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "universo-big-7-s-l",
+  "name": "Universo BIG 7 S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "FPF: 64%, 100% one unnamed person. Maisfutebol (2025-11-04), citing the club on 2025-02-17: Ricardo Vicintin sold a qualified holding to a Spanish and Brazilian investor group linked to Vinícius Júnior, for up to €10 million. Cuatrecasas (2026-04-27) says Vinícius is one of several investors in a majority acquisition, not the sole owner. FPF does not name him.",
+   "it": ""
+  }
+ },
+ {
+  "id": "futebol-clube-de-alverca-founding-club",
+  "name": "Futebol Clube de Alverca (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "futebol-clube-de-alverca-consulting-lda",
+  "name": "Futebol Clube de Alverca Consulting, Lda",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Was 77% before the 2025 sale (Maisfutebol). Now 16%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ribatejo-sports-internacional-s-a",
+  "name": "Ribatejo Sports Internacional S.A.",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-arouca-founding-club-sduq",
+  "name": "FC Arouca (founding club, SDUQ)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "DN (2026-10-07), reporting the FPF transparency list: Arouca was still an SDUQ, so the single quota holder is the club. Not in the SAD shareholder PDF. No outside holder at or above 10% found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sport-lisboa-e-benfica-founding-club",
+  "name": "Sport Lisboa e Benfica (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "FPF filing: club 40% direct plus 23.65% via SL Benfica SGPS, which the filing says is 100% owned by the club (combined 63.65%). RTP (2026-10-02), citing the club, says the club holds 66.98%. Difference of 3.33 points not reconciled. SAD reports to the CMVM; share capital €115 million.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sport-lisboa-e-benfica-sgps-sa",
+  "name": "Sport Lisboa e Benfica SGPS, SA",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Same beneficial owner as the 40% club line. Not a separate controller.",
+   "it": ""
+  }
+ },
+ {
+  "id": "unnamed-individual-sport-lisboa-e-benfica",
+  "name": "Unnamed individual (Sport Lisboa e Benfica)",
+  "type": "individual",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "FPF lists a single unnamed natural person at 13.67%. Identity not in the filing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-clube-de-braga-founding-club",
+  "name": "Sporting Clube de Braga (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Largest shareholder, not a majority. Record (2026-11-22), citing the 2025/26 annual report: club 36.99%. Club statutes require the club to keep a majority; president António Salvador told the 2026-11-21 members' meeting he would donate his own shares after the club buys about 9% from members at €7.50 per share. That donation had not been completed in the article.",
+   "it": ""
+  }
+ },
+ {
+  "id": "state-of-qatar",
+  "name": "State of Qatar",
+  "type": "state_linked",
+  "hq_country": "QAT",
+  "ubo_country": "QAT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sundown-investments-limited",
+  "name": "Sundown Investments Limited",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "FPF: 17.04%, 100% one unnamed person. Record names the beneficial owner as Inaete Merali. Country of that person not stated on the page opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inaete-merali",
+  "name": "Inaete Merali",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "casa-pia-ac-sduq-founding-club",
+  "name": "Casa Pia AC (SDUQ, founding club)",
+  "type": "individual",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pitville-three-limited",
+  "name": "Pitville Three Limited",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Same 92.27% was registered in 2025/26 as Globalon Football Holding Group; 2026/27 filing moves it to Pitville Three Limited, which DN says is the same group. Filing text: Pitville 'detida por pessoas singulares' and 50% by GL Globalon Luxembourg, itself 100% GL SOF Holdings, 100% Avenue Sports Opportunities Master Holdco Fund L.P., 100% one unnamed person. The other 50% of Pitville is not broken out. DN (2026-08-30) says Globalon, led by David Blitzer, holds 92%, with a majority of Beveren and stakes in Alcorcón, Augsburg, ADO Den Haag and Brøndby, plus about 15% of Crystal Palace held by Blitzer personally. Founding club holds 5%, below the 10% threshold, so not listed as a holder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gl-globalon-luxembourg-s-a-r-l",
+  "name": "GL Globalon Luxembourg S.à r.l.",
+  "type": "mco_holding",
+  "hq_country": "LUX",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gl-sof-holdings-s-a-r-l",
+  "name": "GL SOF Holdings S.à r.l.",
+  "type": "corporate",
+  "hq_country": "LUX",
+  "ubo_country": "LUX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "avenue-sports-opportunities-master-holdco-fund-l",
+  "name": "Avenue Sports Opportunities Master Holdco Fund L.P.",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pastel-bidco-s-a",
+  "name": "Pastel Bidco S.A.",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "FPF cap table of Pastel Bidco: 20% Co-LEAD Series LLC (managed by LEAD Sports Ltd); 14% ADvantage Co-Invest Series (managed by PMC Sports LLC); 12% one person; 10% one person; 9% KI Capital II GmbH, controlled by one person; 7% one person; 28% other shareholders each under 5%. No single person has a majority of Pastel. DN links the vehicle to the ADvantage/LEAD consortium backed by Grupo KI, with Thomas Müller, Mats Hummels, Yann Sommer and Lucas Hernández named as strategic investors. Their individual percentages are not in the filing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "co-lead-series-llc-fund-managed-by-lead-sports-l",
+  "name": "Co-LEAD Series LLC (fund managed by LEAD Sports, Ltd)",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "advantage-co-invest-series-fund-managed-by-pmc-s",
+  "name": "ADvantage Co-Invest Series (fund managed by PMC Sports, LLC)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ki-capital-ii-gmbh",
+  "name": "KI Capital II GmbH",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "club-football-estrela-founding-club",
+  "name": "Club Football Estrela (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "adventure-domain-lda",
+  "name": "Adventure Domain Lda",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Was 90% before this season. Reduced to 10%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "imperium-partners",
+  "name": "Imperium Partners",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-famalicao-founding-club",
+  "name": "FC Famalicão (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "0.12% of the SAD is not accounted for in the two lines.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gil-vicente-fc-founding-club-sduq",
+  "name": "Gil Vicente FC (founding club, SDUQ)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "DN (2026-10-07), reporting the FPF list: Gil Vicente was still an SDUQ. Not in the SAD shareholder PDF. No outside holder at or above 10% found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cs-maritimo-founding-club",
+  "name": "CS Marítimo (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Only qualified holder in the FPF filing. Remaining 8.91% not itemised.",
+   "it": ""
+  }
+ },
+ {
+  "id": "black-knight-football-club-us-lp",
+  "name": "Black Knight Football Club US, LP",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cannae-holdings-llc",
+  "name": "Cannae Holdings LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bilcar-llc",
+  "name": "Bilcar, LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "william-p-foley-ii",
+  "name": "William P. Foley II",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "moreirense-fc-founding-club",
+  "name": "Moreirense FC (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Up from 10% in the prior season, by 2.8 points (DN).",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-nacional-sgps-sa",
+  "name": "CD Nacional SGPS, SA",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "FPF says the SGPS is held by the founding club. It does not print the club's percentage of the SGPS.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-nacional-founding-club",
+  "name": "CD Nacional (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-porto-founding-club",
+  "name": "FC Porto (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Only holder shown in the FPF filing. No other holder at or above 10% in that document. Whether the SAD is still exchange-listed was not confirmed on a page opened in this session, so the model is recorded as members rather than listed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rah-sports-investments-limited",
+  "name": "RAH Sports Investments Limited",
+  "type": "mco_holding",
+  "hq_country": "CYP",
+  "ubo_country": "GRC",
+  "state_link": null,
+  "note": {
+   "en": "FPF: 80%, 100% one unnamed person. Jornal Económico: Cyprus company, created January 2024, managed by Miltiades Marinakis; the 80% sale was to Evangelos Marinakis, owner of Olympiacos and Nottingham Forest. Completion announced by the club on 2024-06-15. Members approved the SDUQ-to-SAD conversion and the sale on 2023-11-19.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rio-ave-fc-founding-club",
+  "name": "Rio Ave FC (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ikarus-business-inc",
+  "name": "Ikarus Business Inc",
+  "type": "corporate",
+  "hq_country": "BRA",
+  "ubo_country": "BRA",
+  "state_link": null,
+  "note": {
+   "en": "FPF: 55.8%, 100% one unnamed person. Açoriano Oriental (2024-07-09): Bruno Vicintin, majority shareholder, holds that 55.8% through Ikarus Business. He presided the SAD from July 2022 to June 2024. Acquisition date of the stake not stated. Still 55.8% in the 2026/27 filing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bruno-vicintin",
+  "name": "Bruno Vicintin",
+  "type": "individual",
+  "hq_country": "BRA",
+  "ubo_country": "BRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-santa-clara-founding-club",
+  "name": "CD Santa Clara (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "4.2% not itemised in the filing.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-clube-de-portugal-founding-club",
+  "name": "Sporting Clube de Portugal (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Plus 12.36% via Sporting SGPS, which the filing says is held by the founding club. Holdimo – Participações e Investimentos SA is at 9.91% (99% one unnamed person), under the 10% cut-off, so not listed as a holder. Exchange listing not confirmed on a page opened this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-sgps-sa",
+  "name": "Sporting SGPS, SA",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Filing says 'detida pelo clube fundador' without a percentage of the SGPS.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vitoria-sport-clube-founding-club",
+  "name": "Vitória Sport Clube (founding club)",
+  "type": "members",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "Club FAQ, pre-vote: club 67.84%, V Sports 29.00%, others 3.16%. A sale of a further 17% to V Sports, for €2 million payable to the club and to be injected into the SAD, plus €1.8 million from V Sports (total €3.8 million), would leave the club at 50.84% and V Sports at 46%. FAQ says completion depends on further corporate and regulatory approvals. Not treated as closed. The FAQ says the club would remain in control.",
    "it": ""
   }
  }

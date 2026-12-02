@@ -49,6 +49,13 @@
   "coverage": "partial"
  },
  {
+  "id": "prt-1",
+  "name": "Liga Portugal",
+  "country": "PRT",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
   "id": "usa-1",
   "name": "MLS",
   "country": "USA",

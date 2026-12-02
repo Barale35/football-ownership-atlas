@@ -2406,7 +2406,7 @@
  },
  {
   "id": "lorient-black-knight-football-club-bill-foley-2026-01",
-  "owner": "black-knight-football-club-bill-foley",
+  "owner": "foley",
   "target_type": "club",
   "target": "lorient",
   "pct": 100,
@@ -7486,6 +7486,984 @@
    "https://smisa.net/fan-ownership/buythebuds-summary",
    "https://www.stmirren.com/club/about",
    "https://www.stmirren.com/news/kibble-to-sell-its-27-st-mirren-stake-with-smisa-first-in-line-to-buy"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "academico-de-viseu-hobra-gmbh-co-kg-2021",
+  "owner": "hobra-gmbh-co-kg",
+  "target_type": "club",
+  "target": "academico-de-viseu",
+  "pct": 90,
+  "control": true,
+  "start": "2021",
+  "end": null,
+  "vehicle": "Hobra GmbH & Co. KG",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hobra-gmbh-co-kg-dietmar-hopp",
+  "owner": "dietmar-hopp",
+  "target_type": "owner",
+  "target": "hobra-gmbh-co-kg",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.marca.com/futbol/liga-portuguesa/2026/11/08/academico-viseu-revoluciona-portugal-acento-espanol.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "academico-de-viseu-academico-de-viseu-fc-founding-club-None",
+  "owner": "academico-de-viseu-fc-founding-club",
+  "target_type": "club",
+  "target": "academico-de-viseu",
+  "pct": 10,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "alverca-universo-big-7-s-l-2025-02",
+  "owner": "universo-big-7-s-l",
+  "target_type": "club",
+  "target": "alverca",
+  "pct": 64,
+  "control": true,
+  "start": "2025-02",
+  "end": null,
+  "vehicle": "Universo BIG 7 S.L.",
+  "sources": [
+   "https://maisfutebol.iol.pt/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.cuatrecasas.com/pt/spain/art/law-beyond-sad-investimento-e-multipropriedade-dos-clubes-de-futebol"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "alverca-futebol-clube-de-alverca-founding-club-None",
+  "owner": "futebol-clube-de-alverca-founding-club",
+  "target_type": "club",
+  "target": "alverca",
+  "pct": 20,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "alverca-futebol-clube-de-alverca-consulting-lda-None",
+  "owner": "futebol-clube-de-alverca-consulting-lda",
+  "target_type": "club",
+  "target": "alverca",
+  "pct": 16,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Futebol Clube de Alverca Consulting, Lda",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "futebol-clube-de-alverca-consulting-lda-ribatejo-sports-internacional-s-a",
+  "owner": "ribatejo-sports-internacional-s-a",
+  "target_type": "owner",
+  "target": "futebol-clube-de-alverca-consulting-lda",
+  "pct": 54,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "arouca-fc-arouca-founding-club-sduq-None",
+  "owner": "fc-arouca-founding-club-sduq",
+  "target_type": "club",
+  "target": "arouca",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Sociedade Desportiva Unipessoal por Quotas",
+  "sources": [
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "benfica-sport-lisboa-e-benfica-founding-club-None",
+  "owner": "sport-lisboa-e-benfica-founding-club",
+  "target_type": "club",
+  "target": "benfica",
+  "pct": 40,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.rtp.pt/noticias/benfica/acionistas-da-sad-do-benfica-aprovam-contas-com-lucro-de-191-me-por-unanimidade_d1769082"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "benfica-sport-lisboa-e-benfica-sgps-sa-None",
+  "owner": "sport-lisboa-e-benfica-sgps-sa",
+  "target_type": "club",
+  "target": "benfica",
+  "pct": 23.65,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Sport Lisboa e Benfica SGPS, SA",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sport-lisboa-e-benfica-sgps-sa-sport-lisboa-e-benfica-founding-club",
+  "owner": "sport-lisboa-e-benfica-founding-club",
+  "target_type": "owner",
+  "target": "sport-lisboa-e-benfica-sgps-sa",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "benfica-unnamed-individual-sport-lisboa-e-benfica-None",
+  "owner": "unnamed-individual-sport-lisboa-e-benfica",
+  "target_type": "club",
+  "target": "benfica",
+  "pct": 13.67,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "braga-sporting-clube-de-braga-founding-club-None",
+  "owner": "sporting-clube-de-braga-founding-club",
+  "target_type": "club",
+  "target": "braga",
+  "pct": 36.99,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "braga-qatar-sports-investments-qsi-None",
+  "owner": "qatar-sports-investments-qsi",
+  "target_type": "club",
+  "target": "braga",
+  "pct": 29.6,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Qatar Sports Investments",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "qatar-sports-investments-qsi-state-of-qatar",
+  "owner": "state-of-qatar",
+  "target_type": "owner",
+  "target": "qatar-sports-investments-qsi",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad",
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "braga-sundown-investments-limited-None",
+  "owner": "sundown-investments-limited",
+  "target_type": "club",
+  "target": "braga",
+  "pct": 17.04,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Sundown Investments Limited",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sundown-investments-limited-inaete-merali",
+  "owner": "inaete-merali",
+  "target_type": "owner",
+  "target": "sundown-investments-limited",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/antonio-salvador-doa-as-proprias-acoes-para-o-sp-braga-alcancar-maioria-na-sad"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "casa-pia-krause-2026-07",
+  "owner": "krause",
+  "target_type": "club",
+  "target": "casa-pia",
+  "pct": null,
+  "control": true,
+  "start": "2026-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://casapiaac.pt/noticia?n=355",
+   "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45",
+   "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac",
+   "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "casa-pia-casa-pia-ac-sduq-founding-club-na",
+  "owner": "casa-pia-ac-sduq-founding-club",
+  "target_type": "club",
+  "target": "casa-pia",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2026-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "estoril-praia-pitville-three-limited-None",
+  "owner": "pitville-three-limited",
+  "target_type": "club",
+  "target": "estoril-praia",
+  "pct": 92.27,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Pitville Three Limited",
+  "sources": [
+   "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45",
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pitville-three-limited-gl-globalon-luxembourg-s-a-r-l",
+  "owner": "gl-globalon-luxembourg-s-a-r-l",
+  "target_type": "owner",
+  "target": "pitville-three-limited",
+  "pct": 50,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "gl-globalon-luxembourg-s-a-r-l-gl-sof-holdings-s-a-r-l",
+  "owner": "gl-sof-holdings-s-a-r-l",
+  "target_type": "owner",
+  "target": "gl-globalon-luxembourg-s-a-r-l",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "gl-sof-holdings-s-a-r-l-avenue-sports-opportunities-master-holdco-fund-l",
+  "owner": "avenue-sports-opportunities-master-holdco-fund-l",
+  "target_type": "owner",
+  "target": "gl-sof-holdings-s-a-r-l",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "estrela-da-amadora-pastel-bidco-s-a-2026-08",
+  "owner": "pastel-bidco-s-a",
+  "target_type": "club",
+  "target": "estrela-da-amadora",
+  "pct": 80,
+  "control": true,
+  "start": "2026-08",
+  "end": null,
+  "vehicle": "Pastel Bidco S.A.",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pastel-bidco-s-a-co-lead-series-llc-fund-managed-by-lead-sports-l",
+  "owner": "co-lead-series-llc-fund-managed-by-lead-sports-l",
+  "target_type": "owner",
+  "target": "pastel-bidco-s-a",
+  "pct": 20,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pastel-bidco-s-a-advantage-co-invest-series-fund-managed-by-pmc-s",
+  "owner": "advantage-co-invest-series-fund-managed-by-pmc-s",
+  "target_type": "owner",
+  "target": "pastel-bidco-s-a",
+  "pct": 14,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pastel-bidco-s-a-ki-capital-ii-gmbh",
+  "owner": "ki-capital-ii-gmbh",
+  "target_type": "owner",
+  "target": "pastel-bidco-s-a",
+  "pct": 9,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "estrela-da-amadora-club-football-estrela-founding-club-None",
+  "owner": "club-football-estrela-founding-club",
+  "target_type": "club",
+  "target": "estrela-da-amadora",
+  "pct": 10,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "estrela-da-amadora-adventure-domain-lda-None",
+  "owner": "adventure-domain-lda",
+  "target_type": "club",
+  "target": "estrela-da-amadora",
+  "pct": 10,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Adventure Domain Lda",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "adventure-domain-lda-imperium-partners",
+  "owner": "imperium-partners",
+  "target_type": "owner",
+  "target": "adventure-domain-lda",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "famalicao-quantum-pacific-group-idan-ofer-2018",
+  "owner": "quantum-pacific-group-idan-ofer",
+  "target_type": "club",
+  "target": "famalicao",
+  "pct": 89.88,
+  "control": true,
+  "start": "2018",
+  "end": null,
+  "vehicle": "Quantum Pacific Management Limited",
+  "sources": [
+   "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45",
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "famalicao-fc-famalicao-founding-club-None",
+  "owner": "fc-famalicao-founding-club",
+  "target_type": "club",
+  "target": "famalicao",
+  "pct": 10,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "gil-vicente-gil-vicente-fc-founding-club-sduq-None",
+  "owner": "gil-vicente-fc-founding-club-sduq",
+  "target_type": "club",
+  "target": "gil-vicente",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Sociedade Desportiva Unipessoal por Quotas",
+  "sources": [
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "maritimo-cs-maritimo-founding-club-None",
+  "owner": "cs-maritimo-founding-club",
+  "target_type": "club",
+  "target": "maritimo",
+  "pct": 91.09,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "moreirense-foley-2025-06",
+  "owner": "foley",
+  "target_type": "club",
+  "target": "moreirense",
+  "pct": 66.67,
+  "control": true,
+  "start": "2025-06",
+  "end": null,
+  "vehicle": "Black Knight Football Club UK Limited",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+   "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "foley-black-knight-football-club-us-lp",
+  "owner": "black-knight-football-club-us-lp",
+  "target_type": "owner",
+  "target": "foley",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "black-knight-football-club-us-lp-cannae-holdings-llc",
+  "owner": "cannae-holdings-llc",
+  "target_type": "owner",
+  "target": "black-knight-football-club-us-lp",
+  "pct": 42.2,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "black-knight-football-club-us-lp-bilcar-llc",
+  "owner": "bilcar-llc",
+  "target_type": "owner",
+  "target": "black-knight-football-club-us-lp",
+  "pct": 18.7,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "black-knight-football-club-us-lp-william-p-foley-ii",
+  "owner": "william-p-foley-ii",
+  "target_type": "owner",
+  "target": "black-knight-football-club-us-lp",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "moreirense-unnamed-individual-sport-lisboa-e-benfica-None",
+  "owner": "unnamed-individual-sport-lisboa-e-benfica",
+  "target_type": "club",
+  "target": "moreirense",
+  "pct": 19.85,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "moreirense-moreirense-fc-founding-club-None",
+  "owner": "moreirense-fc-founding-club",
+  "target_type": "club",
+  "target": "moreirense",
+  "pct": 12.8,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "nacional-cd-nacional-sgps-sa-None",
+  "owner": "cd-nacional-sgps-sa",
+  "target_type": "club",
+  "target": "nacional",
+  "pct": 60,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Clube Desportivo Nacional SGPS, SA",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-nacional-sgps-sa-cd-nacional-founding-club",
+  "owner": "cd-nacional-founding-club",
+  "target_type": "owner",
+  "target": "cd-nacional-sgps-sa",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "nacional-cd-nacional-founding-club-None",
+  "owner": "cd-nacional-founding-club",
+  "target_type": "club",
+  "target": "nacional",
+  "pct": 39,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "porto-fc-porto-founding-club-None",
+  "owner": "fc-porto-founding-club",
+  "target_type": "club",
+  "target": "porto",
+  "pct": 74.59,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rio-ave-rah-sports-investments-limited-2024-06",
+  "owner": "rah-sports-investments-limited",
+  "target_type": "club",
+  "target": "rio-ave",
+  "pct": 80,
+  "control": true,
+  "start": "2024-06",
+  "end": null,
+  "vehicle": "RAH Sports Investments Limited",
+  "sources": [
+   "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/",
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rah-sports-investments-limited-marinakis",
+  "owner": "marinakis",
+  "target_type": "owner",
+  "target": "rah-sports-investments-limited",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://jornaleconomico.sapo.pt/noticias/abreu-assessora-dono-do-olympiacos-e-nottingham-forest-na-compra-de-80-da-rio-ave-fc-sad/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rio-ave-rio-ave-fc-founding-club-2024-06",
+  "owner": "rio-ave-fc-founding-club",
+  "target_type": "club",
+  "target": "rio-ave",
+  "pct": 20,
+  "control": false,
+  "start": "2024-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "santa-clara-ikarus-business-inc-None",
+  "owner": "ikarus-business-inc",
+  "target_type": "club",
+  "target": "santa-clara",
+  "pct": 55.8,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Ikarus Business Inc",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ikarus-business-inc-bruno-vicintin",
+  "owner": "bruno-vicintin",
+  "target_type": "owner",
+  "target": "ikarus-business-inc",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "santa-clara-cd-santa-clara-founding-club-None",
+  "owner": "cd-santa-clara-founding-club",
+  "target_type": "club",
+  "target": "santa-clara",
+  "pct": 40,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sporting-cp-sporting-clube-de-portugal-founding-club-None",
+  "owner": "sporting-clube-de-portugal-founding-club",
+  "target_type": "club",
+  "target": "sporting-cp",
+  "pct": 75.64,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sporting-cp-sporting-sgps-sa-None",
+  "owner": "sporting-sgps-sa",
+  "target_type": "club",
+  "target": "sporting-cp",
+  "pct": 12.36,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Sporting SGPS, SA",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sporting-sgps-sa-sporting-clube-de-portugal-founding-club",
+  "owner": "sporting-clube-de-portugal-founding-club",
+  "target_type": "owner",
+  "target": "sporting-sgps-sa",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "vitoria-sc-vitoria-sport-clube-founding-club-None",
+  "owner": "vitoria-sport-clube-founding-club",
+  "target_type": "club",
+  "target": "vitoria-sc",
+  "pct": 67.84,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://vitoriasc.pt/wp-content/uploads/2026/10/FAQ-1.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "vitoria-sc-vsports-None",
+  "owner": "vsports",
+  "target_type": "club",
+  "target": "vitoria-sc",
+  "pct": 29,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "V Sports",
+  "sources": [
+   "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
+   "https://vitoriasc.pt/wp-content/uploads/2026/10/FAQ-1.pdf"
   ],
   "confidence": "A",
   "verification": "to_verify",

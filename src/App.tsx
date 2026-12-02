@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
-import WorldMap from '@/WorldMap'
+import Overview from '@/pages/Overview'
+import { ClubsPage as ClubsDirectory, ClubPage as ClubProfile } from '@/pages/Clubs'
+import { AppShell } from '@/ui'
 import { SankeyChart, SankeyLink, SankeyNode, SankeyTooltip, SankeyValueSuffix } from '@/components/charts/sankey'
 import {
   clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes,
@@ -60,7 +62,7 @@ function Shell({ children }: { children: React.ReactNode }) {
   )
 }
 
-function Home() {
+export function LeaguesAndFlows() {
   const { lang } = useLang()
   const it = lang === 'it'
   const full = [...new Set(clubs.filter((c) => c.coverage === 'full' && leagueById[c.league].tier === 1).map((c) => c.league))]
@@ -98,16 +100,6 @@ function Home() {
   const cols: [keyof (typeof stats)[number], string][] = [['foreign', it ? 'Controllati dall’estero' : 'Controlled from abroad'], ['us', it ? 'Capitale USA' : 'US capital'], ['funds', it ? 'Fondi d’investimento' : 'Investment funds'], ['state', it ? 'Legati a uno Stato' : 'State-linked']]
   return (
     <div className="space-y-16">
-      <section className="max-w-3xl">
-        <p className="font-serif text-3xl leading-snug text-ink md:text-4xl"><T k="lead" /></p>
-      </section>
-      <section>
-        <h2 className="font-serif text-2xl text-ink">{it ? 'La bilancia dei capitali' : 'The balance of capital'}</h2>
-        <p className="mt-2 max-w-3xl text-muted">{it
-          ? 'Quanto ogni paese ha speso per comprare quote di club all’estero, meno quanto investitori stranieri hanno speso per comprare i suoi club. Verde: il paese esporta capitale nel calcio. Ocra: lo importa. Clicca un paese per vedere le singole operazioni.'
-          : 'How much each country has spent buying stakes in clubs abroad, minus what foreign investors have spent buying its clubs. Green: the country exports capital into football. Ochre: it imports it. Click a country to see the individual deals.'}</p>
-        <div className="mt-6"><WorldMap /></div>
-      </section>
       <section>
         <h2 className="font-serif text-2xl text-ink"><T k="flows_title" /></h2>
         <p className="mt-2 max-w-3xl text-muted">{it
@@ -133,25 +125,6 @@ function Home() {
             ))}
           </tbody>
         </table>
-      </section>
-      <section>
-        <h2 className="font-serif text-2xl text-ink"><T k="recent_title" /></h2>
-        <ul className="mt-4 divide-y divide-line border-y border-line">
-          {recentChanges(8).map((s) => {
-            const prev = history(s.target).find((h) => h.end && h.end === s.start) ?? history(s.target).find((h) => h.end)
-            return (
-              <li key={s.id} className="grid grid-cols-[5rem_1fr] gap-4 py-3 text-sm md:grid-cols-[6rem_14rem_1fr]">
-                <span className="font-mono text-muted">{fmtYear(s.start)}</span>
-                <A to={`/club/${s.target}`}>{clubById[s.target].name}</A>
-                <span className="col-span-2 text-ink md:col-span-1">
-                  {prev && <><span className="text-muted">{ownerById[prev.owner].name}</span> → </>}
-                  <A to={`/owner/${s.owner}`}>{ownerById[s.owner].name}</A>
-                  <Grade s={s} />
-                </span>
-              </li>
-            )
-          })}
-        </ul>
       </section>
     </div>
   )
@@ -319,7 +292,7 @@ function OwnerPage({ id }: { id: string }) {
       <header>
         <p className="text-sm text-muted">{TYPE[o.type]?.[lang] ?? o.type} · {country(o.hq_country, lang)}{o.ubo_country !== o.hq_country && ` → ${country(o.ubo_country, lang)}`}</p>
         <h1 className="mt-1 font-serif text-4xl text-ink">{o.name}</h1>
-        {(o.note[lang] || o.note.en) && <p className="mt-3 max-w-3xl text-muted">{(o.note[lang] || o.note.en)}</p>}
+        {(o.note[lang] || o.note.en) && <p className="mt-3 max-w-3xl text-muted">{(o.note[lang] || o.note.en).replace('[external AI research] ', '')}</p>}
       </header>
       {holders.length > 0 && (
         <section>
@@ -357,6 +330,7 @@ function CountriesPage() {
   return (
     <div>
       <h1 className="font-serif text-3xl text-ink"><T k="nav_countries" /></h1>
+      <div className="mt-8 mb-14"><LeaguesAndFlows /></div>
       <p className="mt-2 max-w-3xl text-muted">{lang === 'it' ? 'Club tracciati raggruppati per paese del proprietario finale, risalendo la catena di controllo (es. Palermo → City Football Group → Abu Dhabi United Group → Emirati).' : 'Tracked clubs grouped by the country of the ultimate owner, following the chain of control (e.g. Palermo → City Football Group → Abu Dhabi United Group → UAE).'}</p>
       <div className="mt-8 space-y-6">
         {sorted.map(([o, xs]) => (
@@ -409,7 +383,7 @@ export default function App() {
   const setLang = (l: Lang) => { setLangState(l); try { localStorage.setItem('lang', l) } catch { /* ignore */ } }
   useEffect(() => { document.documentElement.lang = lang }, [lang])
   const r = useRoute()
-  const page = r[0] === 'clubs' ? <ClubsPage /> : r[0] === 'club' ? <ClubPage id={r[1]} /> : r[0] === 'owners' ? <OwnersPage />
-    : r[0] === 'owner' ? <OwnerPage id={r[1]} /> : r[0] === 'countries' ? <CountriesPage /> : r[0] === 'methodology' ? <Method /> : <Home />
-  return <LangCtx.Provider value={{ lang, setLang }}><Shell>{page}</Shell></LangCtx.Provider>
+  const page = r[0] === 'clubs' ? <ClubsDirectory /> : r[0] === 'club' ? <ClubProfile id={r[1]} /> : r[0] === 'owners' ? <OwnersPage />
+    : r[0] === 'owner' ? <OwnerPage id={r[1]} /> : r[0] === 'countries' ? <CountriesPage /> : r[0] === 'methodology' ? <Method /> : <Overview />
+  return <LangCtx.Provider value={{ lang, setLang }}><AppShell route={r}>{page}</AppShell></LangCtx.Provider>
 }

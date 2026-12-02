@@ -1,0 +1,194 @@
+import { useMemo, useState } from 'react'
+import { ArrowRight } from 'lucide-react'
+import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, type Deal } from '@/lib/atlas'
+import { useLang, country, TYPE } from '@/lib/i18n'
+import { PageHeader, Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
+
+export function priceText(d: Deal) {
+  if (d.price_eur) return fmtEur(d.price_eur)
+  const po = (d as Deal & { price_original?: { amount: number | null; currency: string | null } }).price_original
+  if (po?.amount && po.currency) return `${po.currency} ${(po.amount / 1e6).toLocaleString('en', { maximumFractionDigits: 1 })}m`
+  return null
+}
+
+type Period = 'all' | '2015' | '2020'
+
+function CapitalBalance() {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const [period, setPeriod] = useState<Period>('all')
+  const [sort, setSort] = useState<'net' | 'out' | 'in'>('net')
+  const rows = useMemo(() => {
+    const m = new Map<string, { out: number; inn: number; n: number }>()
+    let used = 0
+    deals.forEach((d) => {
+      if (!d.price_eur || !d.buyer[0] || !ownerById[d.buyer[0]] || !clubById[d.club]) return
+      if (period !== 'all' && String(d.date) < period) return
+      const from = ultimate(d.buyer[0]).ubo_country, to = nation(clubById[d.club].country)
+      if (!from || from === to) return
+      used++
+      const a = m.get(from) ?? { out: 0, inn: 0, n: 0 }; a.out += d.price_eur; a.n++; m.set(from, a)
+      const b = m.get(to) ?? { out: 0, inn: 0, n: 0 }; b.inn += d.price_eur; b.n++; m.set(to, b)
+    })
+    const list = [...m.entries()].map(([iso, v]) => ({ iso, ...v, net: v.out - v.inn }))
+    list.sort((a, b) => sort === 'net' ? b.net - a.net : sort === 'out' ? b.out - a.out : b.inn - a.inn)
+    return { list, used }
+  }, [period, sort])
+  const max = Math.max(1, ...rows.list.map((r) => Math.abs(r.net)))
+  const totalPriced = deals.filter((d) => d.price_eur).length
+  const Btn = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) =>
+    <button onClick={onClick} className={`rounded px-2 py-1 text-[12px] ${on ? 'bg-white/12 text-white' : 'text-white/55 hover:text-white'}`}>{children}</button>
+  return (
+    <section className="canvas-grid flex flex-col rounded-md bg-ink text-white">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 px-5 py-3">
+        <div>
+          <div className="text-[11px] font-medium uppercase tracking-[0.06em] text-cyan">Global capital flows</div>
+          <h2 className="mt-0.5 text-[15px] font-semibold">{it ? 'Bilancia dei capitali per paese' : 'Capital balance by country'}</h2>
+        </div>
+        <div className="flex items-center gap-3">
+          <div className="flex rounded-md border border-white/10 p-0.5">
+            <Btn on={period === 'all'} onClick={() => setPeriod('all')}>{it ? 'Tutto' : 'All'}</Btn>
+            <Btn on={period === '2015'} onClick={() => setPeriod('2015')}>2015+</Btn>
+            <Btn on={period === '2020'} onClick={() => setPeriod('2020')}>2020+</Btn>
+          </div>
+          <div className="flex rounded-md border border-white/10 p-0.5">
+            <Btn on={sort === 'net'} onClick={() => setSort('net')}>{it ? 'Saldo' : 'Net'}</Btn>
+            <Btn on={sort === 'out'} onClick={() => setSort('out')}>{it ? 'Uscita' : 'Outflow'}</Btn>
+            <Btn on={sort === 'in'} onClick={() => setSort('in')}>{it ? 'Entrata' : 'Inflow'}</Btn>
+          </div>
+        </div>
+      </div>
+      <div className="grid grid-cols-[150px_1fr_1fr_92px] items-center gap-x-0 px-5 pt-3 text-[11px] text-white/45">
+        <span>{it ? 'Paese' : 'Country'}</span><span className="pr-2 text-right">← {it ? 'importa capitale' : 'imports capital'}</span><span className="pl-2">{it ? 'esporta capitale' : 'exports capital'} →</span><span className="text-right">{it ? 'Saldo' : 'Net'}</span>
+      </div>
+      <ul className="px-5 py-2">
+        {rows.list.length === 0 && <li className="py-8 text-sm text-white/55">{it ? 'Nessuna operazione con prezzo in euro in questo periodo.' : 'No deals with a euro price in this period.'}</li>}
+        {rows.list.map((r) => (
+          <li key={r.iso}>
+            <a href={`#/countries/${r.iso}`} className="grid grid-cols-[150px_1fr_1fr_92px] items-center rounded py-[5px] hover:bg-white/5" title={`${it ? 'Uscita' : 'Out'} ${fmtEur(r.out)} · ${it ? 'Entrata' : 'In'} ${fmtEur(r.inn)}`}>
+              <span className="truncate text-[13px] text-white/85"><span className="num mr-2 text-[11px] text-white/40">{r.iso}</span>{country(r.iso, lang)}</span>
+              <span className="flex justify-end border-r border-white/25 pr-0">{r.net < 0 && <span className="h-3 rounded-l-[2px] bg-[#7f8ea3]" style={{ width: `${(Math.abs(r.net) / max) * 100}%` }} />}</span>
+              <span className="flex pl-0">{r.net > 0 && <span className="h-3 rounded-r-[2px] bg-cyan" style={{ width: `${(r.net / max) * 100}%` }} />}</span>
+              <span className={`num text-right text-[12px] ${r.net >= 0 ? 'text-cyan' : 'text-white/60'}`}>{r.net >= 0 ? '+' : '−'}{fmtEur(Math.abs(r.net)).replace('€', '€')}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div className="border-t border-white/10 px-5 py-2.5 text-[11px] text-white/45">
+        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo in euro riportato dalle fonti (${totalPriced} in totale). Le operazioni in altre valute o senza prezzo non entrano nel saldo.`
+          : `Based on ${rows.used} cross-border deals with a euro price reported by sources (${totalPriced} in total). Deals in other currencies or without a price are excluded.`}
+      </div>
+    </section>
+  )
+}
+
+function DealFeed() {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const latest = [...deals].filter((d) => d.date && d.buyer.length && clubById[d.club]).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 6)
+  return (
+    <Panel title={it ? 'Ultime operazioni' : 'Latest deals'} className="h-full" action={<a href="#/clubs" className="text-[12px] text-blue hover:underline">{it ? 'Tutte' : 'All'}</a>}>
+      <ol className="relative px-4 py-2">
+        <span className="absolute bottom-3 left-[22px] top-3 w-px bg-line" />
+        {latest.map((d) => {
+          const b = ownerById[d.buyer[0]]
+          const p = priceText(d)
+          return (
+            <li key={d.id} className="relative py-2 pl-6">
+              <span className="absolute left-[3px] top-[13px] h-[7px] w-[7px] rounded-full border border-blue bg-surface" />
+              <div className="flex items-baseline justify-between gap-2">
+                <span className="num text-[11px] text-muted">{String(d.date).slice(0, 7)}</span>
+                <span className="flex items-center gap-2"><span className="num text-[12px] text-navy">{p ?? (it ? 'n.d.' : 'undisclosed')}</span><Provenance title={`${clubById[d.club].name} · ${d.date}`} sources={d.sources} confidence={d.confidence} verification={(d as Deal & { verification?: string }).verification ?? 'verified'} note={d.note?.en} /></span>
+              </div>
+              <div className="mt-0.5 text-[13px] leading-snug">
+                <EntityLink href={`#/club/${d.club}`}>{clubById[d.club].name}</EntityLink>
+                <span className="text-muted"> ← </span>
+                {b ? <EntityLink href={`#/owner/${b.id}`}>{b.name.split(' (')[0]}</EntityLink> : '—'}
+              </div>
+              {d.seller[0] && <div className="truncate text-[11px] text-muted">{it ? 'da' : 'from'} {ownerById[d.seller[0]]?.name ?? d.seller[0]}</div>}
+            </li>
+          )
+        })}
+      </ol>
+    </Panel>
+  )
+}
+
+export default function Overview() {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const profiles = clubs.map((c) => ({ c, p: clubProfile(c) }))
+  const leaguesN = new Set(clubs.filter((c) => c.league !== 'outside').map((c) => c.league)).size
+  const originsMap = new Map<string, number>()
+  profiles.forEach(({ p }) => { if (p.origin) originsMap.set(p.origin, (originsMap.get(p.origin) ?? 0) + 1) })
+  const origins = [...originsMap.entries()].sort((a, b) => b[1] - a[1])
+  const typeMap = new Map<string, number>()
+  profiles.forEach(({ p }) => { if (p.top) typeMap.set(p.top.type, (typeMap.get(p.top.type) ?? 0) + 1) })
+  const types = [...typeMap.entries()].sort((a, b) => b[1] - a[1])
+  const typeTotal = types.reduce((a, [, n]) => a + n, 0)
+  const typeColor: Record<string, string> = { family: '#172B43', individual: '#647487', private_equity: '#4263EB', us_sports_group: '#31B8C6', mco_holding: '#74D3C5', state_linked: '#D99A36', corporate: '#9AA8B8', members: '#C9D3DE', other: '#E3E8EE' }
+
+  const metrics: [number, string, string][] = [
+    [leaguesN, it ? 'Campionati' : 'Leagues', '#/countries'],
+    [clubs.length, 'Clubs', '#/clubs'],
+    [deals.length, it ? 'Operazioni' : 'Deals', '#/clubs'],
+    [owners.length, it ? 'Investitori' : 'Investors', '#/owners'],
+    [origins.length, it ? 'Paesi d’origine' : 'Origin countries', '#/countries'],
+  ]
+  return (
+    <div>
+      <PageHeader
+        title={it ? 'Panoramica' : 'Overview'}
+        sub={it ? 'Chi controlla i club di calcio, da dove arriva il capitale e come si muove.' : 'Who controls football clubs, where the capital comes from and how it moves.'}
+        right={<span className="text-[12px] text-muted">{it ? 'Aggiornato al' : 'Updated'} <span className="num text-navy">{DATASET_DATE}</span></span>}
+      />
+      {/* Metrics ribbon */}
+      <div className="mb-5 grid grid-cols-5 divide-x divide-line rounded-md border border-line bg-surface">
+        {metrics.map(([n, label, href]) => (
+          <a key={label} href={href} className="group px-5 py-3.5 hover:bg-canvas">
+            <Label>{label}</Label>
+            <div className="mt-1 flex items-baseline justify-between"><span className="num text-[26px] font-medium text-navy">{n}</span><ArrowRight size={14} className="text-muted opacity-0 group-hover:opacity-100" /></div>
+          </a>
+        ))}
+      </div>
+      {/* Main canvas + side rail */}
+      <div className="grid grid-cols-12 items-start gap-5">
+        <div className="col-span-12 xl:col-span-8"><CapitalBalance /></div>
+        <div className="col-span-12 xl:col-span-4"><DealFeed /></div>
+      </div>
+      {/* Lower workspace */}
+      <div className="mt-5 grid grid-cols-12 gap-5">
+        <Panel title={it ? 'Origine del capitale di controllo' : 'Capital origin'} className="col-span-12 lg:col-span-6" action={<a href="#/countries" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
+          <ul className="px-4 py-2">
+            {origins.slice(0, 10).map(([iso, n]) => (
+              <li key={iso}>
+                <a href={`#/countries/${iso}`} className="grid grid-cols-[150px_1fr_40px] items-center gap-3 rounded py-1.5 hover:bg-canvas">
+                  <span className="truncate text-[13px]"><span className="num mr-2 text-[11px] text-muted">{iso}</span>{country(iso, lang)}</span>
+                  <span className="h-1.5 rounded-full bg-canvas"><span className="block h-1.5 rounded-full bg-blue" style={{ width: `${(n / origins[0][1]) * 100}%` }} /></span>
+                  <span className="num text-right text-[12px]">{n}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? 'Club controllati, per paese del proprietario finale.' : 'Clubs controlled, by country of the ultimate owner.'}</p>
+        </Panel>
+        <Panel title={it ? 'Proprietà per tipo' : 'Ownership by type'} className="col-span-12 lg:col-span-6" action={<a href="#/owners" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
+          <div className="px-4 py-4">
+            <div className="flex h-3 overflow-hidden rounded-[3px]">
+              {types.map(([t, n]) => <span key={t} style={{ width: `${(n / typeTotal) * 100}%`, background: typeColor[t] ?? '#ccc' }} title={`${TYPE[t]?.[lang] ?? t}: ${n}`} />)}
+            </div>
+            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2">
+              {types.map(([t, n]) => (
+                <li key={t} className="flex items-center justify-between gap-2 text-[13px]">
+                  <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-[2px]" style={{ background: typeColor[t] ?? '#ccc' }} />{TYPE[t]?.[lang] ?? t}</span>
+                  <span className="num text-[12px] text-muted">{n} · {Math.round((n / typeTotal) * 100)}%</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? `Controllo attuale di ${typeTotal} club, per tipo del proprietario finale.` : `Current control of ${typeTotal} clubs, by type of ultimate owner.`}</p>
+        </Panel>
+      </div>
+    </div>
+  )
+}

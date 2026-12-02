@@ -3988,10 +3988,10 @@
   "name": "Alexander Knaster",
   "type": "individual",
   "hq_country": null,
-  "ubo_country": null,
+  "ubo_country": "USA",
   "state_link": false,
   "note": {
-   "en": "CMS confirms that Knaster personally acquired 75% in January 2021. The club's October 2026 statement still describes him as majority shareholder, but does not reconfirm the exact percentage.",
+   "en": "Russian-born, emigrated to the US in the 1970s, British citizenship since 2009; described as Anglo-American. Founder of Pamplona Capital Management. Recorded as USA for capital-origin counts.",
    "it": ""
   }
  },
@@ -4204,7 +4204,7 @@
   "name": "Football Partners Scotland L.P.",
   "type": "corporate",
   "hq_country": "GBR",
-  "ubo_country": "GBR",
+  "ubo_country": "USA",
   "state_link": false,
   "note": {
    "en": "The accounts for the year ended 31 May 2025 identify Football Partners Scotland L.P. as the controlling shareholder with 74% of the club. The accounts identify T. Keyes as the person controlling the partnership. The 74% figure is the latest shareholding figure verified in the opened accounts; a December 2026 register was not available.",
@@ -4215,11 +4215,11 @@
   "id": "tim-keyes",
   "name": "Tim Keyes",
   "type": "individual",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "USA",
+  "ubo_country": "USA",
   "state_link": null,
   "note": {
-   "en": "",
+   "en": "Texas-based American businessman; owns Football Partners Scotland, the Dundee majority holder.",
    "it": ""
   }
  },

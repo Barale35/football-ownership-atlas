@@ -7018,7 +7018,8 @@
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf"
+   "https://d3g6oc0sv9dsl4.cloudfront.net/2026/03/20104908/DFC_2025_filleted_accounts.pdf",
+   "https://thecourier.co.uk/fp/sport/football/dundee-fc/913170/football-partners-scotland-take-their-shareholding-in-dundee-above-75"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -9330,6 +9331,41 @@
    "https://cvrdb.dk/virksomhed/dk/reedtz-fodbold-aps/42482048"
   ],
   "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "pitville-three-limited-david-blitzer-bolt-football-holdings",
+  "owner": "david-blitzer-bolt-football-holdings",
+  "target_type": "owner",
+  "target": "pitville-three-limited",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "union-sports-entertainment-jay-sugarman",
+  "owner": "jay-sugarman",
+  "target_type": "owner",
+  "target": "union-sports-entertainment",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.philadelphiaunion.com/club/bio/sugarman",
+   "https://www.philadelphiaunion.com/news/union-sports-entertainment-announce-strategic-investment-in-lyngby-boldklub-of-the-danish-superliga"
+  ],
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  }

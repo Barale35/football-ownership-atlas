@@ -6048,21 +6048,22 @@
    "Ricci and Paletti families"
   ],
   "stake_pct": 75,
-  "price_eur": null,
-  "implied_value_eur": null,
+  "price_eur": 12000000,
+  "implied_value_eur": 16000000,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 12000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
   "structure": "Personal acquisition of a 75% shareholding.",
   "sources": [
-   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio",
+   "https://www.lanazione.it/pisa/sport/nasce-il-pisa-internazionale-di-knaster-un-viaggio-nerazzurro-lungo-tre-continenti-mxl0xp2m"
   ],
   "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "The transaction adviser confirms the date, buyer and stake but does not disclose consideration.",
+   "en": "La Nazione (27 Jan 2021) reports EUR 12m as the price paid for the club; recorded against the 75% stake. Implied value = 12m / 0.75.",
    "it": ""
   }
  },

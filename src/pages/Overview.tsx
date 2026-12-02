@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight } from 'lucide-react'
-import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, type Deal } from '@/lib/atlas'
+import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, eurValue, dealBuyer, type Deal } from '@/lib/atlas'
 import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
 
@@ -20,22 +20,24 @@ function CapitalBalance() {
   const [sort, setSort] = useState<'net' | 'out' | 'in'>('net')
   const rows = useMemo(() => {
     const m = new Map<string, { out: number; inn: number; n: number }>()
-    let used = 0
+    let reported = 0, converted = 0
     deals.forEach((d) => {
-      if (!d.price_eur || !d.buyer[0] || !ownerById[d.buyer[0]] || !clubById[d.club]) return
+      // Bahia 2023: the BRL figure is a multi-year commitment, not a price paid
+      if (d.club === 'bahia') return
+      const v = eurValue(d), buyer = dealBuyer(d)
+      if (!v || !buyer || !clubById[d.club]) return
       if (period !== 'all' && String(d.date) < period) return
-      const from = ultimate(d.buyer[0]).ubo_country, to = nation(clubById[d.club].country)
+      const from = ultimate(buyer).ubo_country, to = nation(clubById[d.club].country)
       if (!from || from === to) return
-      used++
-      const a = m.get(from) ?? { out: 0, inn: 0, n: 0 }; a.out += d.price_eur; a.n++; m.set(from, a)
-      const b = m.get(to) ?? { out: 0, inn: 0, n: 0 }; b.inn += d.price_eur; b.n++; m.set(to, b)
+      v.kind === 'reported' ? reported++ : converted++
+      const a = m.get(from) ?? { out: 0, inn: 0, n: 0 }; a.out += v.eur; a.n++; m.set(from, a)
+      const b = m.get(to) ?? { out: 0, inn: 0, n: 0 }; b.inn += v.eur; b.n++; m.set(to, b)
     })
     const list = [...m.entries()].map(([iso, v]) => ({ iso, ...v, net: v.out - v.inn }))
     list.sort((a, b) => sort === 'net' ? b.net - a.net : sort === 'out' ? b.out - a.out : b.inn - a.inn)
-    return { list, used }
+    return { list, used: reported + converted, reported, converted }
   }, [period, sort])
   const max = Math.max(1, ...rows.list.map((r) => Math.abs(r.net)))
-  const totalPriced = deals.filter((d) => d.price_eur).length
   const Btn = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) =>
     <button onClick={onClick} className={`num rounded px-2 py-1 text-[11px] ${on ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>{children}</button>
   return (
@@ -75,8 +77,8 @@ function CapitalBalance() {
         ))}
       </ul>
       <div className="border-t border-line px-5 py-3 text-[11px] text-muted">
-        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo in euro riportato dalle fonti (${totalPriced} in totale). Le operazioni in altre valute o senza prezzo non entrano nel saldo.`
-          : `Based on ${rows.used} cross-border deals with a euro price reported by sources (${totalPriced} in total). Deals in other currencies or without a price are excluded.`}
+        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo pubblico: ${rows.reported} in euro dalle fonti, ${rows.converted} convertite dal prezzo originale al cambio medio annuo BCE dell’anno dell’operazione. Prezzi per la quota acquistata; operazioni senza prezzo escluse.`
+          : `Based on ${rows.used} cross-border deals with a disclosed price: ${rows.reported} in euros from sources, ${rows.converted} converted from the original currency at the ECB annual average rate for the deal year. Prices are for the stake bought; deals without a price are excluded.`}
       </div>
     </section>
   )
@@ -137,10 +139,10 @@ export default function Overview() {
   ]
   return (
     <div>
-      <section className="hair-grid -mx-6 mb-10 border-b border-line px-6 pb-12 pt-6">
+      <section className="mb-10 border-b border-line pb-12 pt-6">
         <div className="flex items-center justify-between"><Label>{it ? 'Ownership intelligence' : 'Ownership intelligence'}</Label><span className="num text-[11px] text-muted">{it ? 'Aggiornato' : 'Updated'} {DATASET_DATE}</span></div>
         <div className="mt-8 grid items-end gap-8 lg:grid-cols-[1.4fr_1fr]">
-          <h1 className="text-[64px] font-medium leading-[0.95] tracking-[-0.05em] text-navy md:text-[84px]">{it ? <>Chi possiede<br />il calcio.</> : <>Who owns<br />football.</>}</h1>
+          <h1 className="text-[64px] font-medium leading-[0.95] tracking-[-0.05em] text-navy md:text-[84px]">{it ? <>Chi <span style={{ color: FLOW_OUT }}>possiede</span><br />il calcio.</> : <>Who <span style={{ color: FLOW_OUT }}>owns</span><br />football.</>}</h1>
           <div>
             <p className="text-[15px] leading-relaxed text-muted">{it ? 'Club, proprietari e operazioni, risaliti fino al capitale che c’è dietro. Ogni dato ha una fonte e un livello di affidabilità.' : 'Clubs, owners and deals, traced back to the capital behind them. Every figure carries a source and a confidence grade.'}</p>
             <div className="mt-5 flex gap-2">

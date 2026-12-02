@@ -4,6 +4,7 @@ import stakesJson from '@data/stakes.json'
 import stadiumsJson from '@data/stadiums.json'
 import leaguesJson from '@data/leagues.json'
 import dealsJson from '@data/deals.json'
+import fxJson from '@data/fx_rates.json'
 
 export type L10n = { en: string; it: string }
 export type Club = { id: string; name: string; league: string; country: string; city: string; stadium: string | null; ownership_model: string; coverage: 'full' | 'base' }
@@ -71,3 +72,23 @@ export const sourceHost = (url: string) => { try { return new URL(url).hostname.
 export const fmtYear = (d: string | null) => (d ? d.slice(0, 7).replace('-', '/') : '—')
 export const fmtPct = (p: number | null) => (p == null ? 'n.d.' : `${p.toLocaleString('en', { maximumFractionDigits: 2 })}%`)
 export const fmtEur = (n: number | null) => (n == null ? 'n.d.' : `€${(n / 1e6).toLocaleString('en', { maximumFractionDigits: 1 })}m`)
+
+/* ---------- Euro value of a deal: reported by the source, or converted at the ECB annual average ---------- */
+const FX = fxJson as unknown as Record<string, Record<string, number>>
+export type EurValue = { eur: number; kind: 'reported' | 'converted'; currency?: string; rate?: number; rateYear?: string }
+export function eurValue(d: Deal): EurValue | null {
+  if (d.price_eur) return { eur: d.price_eur, kind: 'reported' }
+  const po = (d as Deal & { price_original?: { amount: number | null; currency: string | null } }).price_original
+  if (!po?.amount || !po.currency || !FX[po.currency]) return null
+  const y = String(d.date).slice(0, 4)
+  const rateYear = FX[po.currency][y] ? y : y >= '2026' ? '2025' : ''
+  const rate = FX[po.currency][rateYear]
+  if (!rate) return null
+  return { eur: po.amount / rate, kind: 'converted', currency: po.currency, rate, rateYear }
+}
+/** Buyer of a deal; when the source did not name one, the owner whose control period starts in the deal year. */
+export function dealBuyer(d: Deal): string | undefined {
+  if (d.buyer[0] && ownerById[d.buyer[0]]) return d.buyer[0]
+  const y = String(d.date).slice(0, 4)
+  return stakes.find((s) => s.target_type === 'club' && s.target === d.club && s.control && s.start?.slice(0, 4) === y)?.owner
+}

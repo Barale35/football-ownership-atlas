@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { clubs, deals, leagues, leagueById, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, fmtPct } from '@/lib/atlas'
+import { clubs, deals, leagues, leagueById, clubById, ultimate, nation, clubProfile, fmtEur, fmtPct, eurValue, dealBuyer } from '@/lib/atlas'
 import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
 
@@ -19,10 +19,12 @@ function useCountryStats() {
       if (!lg.has(p.origin)) lg.set(p.origin, new Set()); lg.get(p.origin)!.add(c.league)
     })
     deals.forEach((d) => {
-      if (!d.price_eur || !d.buyer[0] || !ownerById[d.buyer[0]] || !clubById[d.club]) return
-      const from = ultimate(d.buyer[0]).ubo_country, to = nation(clubById[d.club].country)
+      if (d.club === 'bahia') return
+      const v = eurValue(d), buyer = dealBuyer(d)
+      if (!v || !buyer || !clubById[d.club]) return
+      const from = ultimate(buyer).ubo_country, to = nation(clubById[d.club].country)
       if (!from || from === to) return
-      get(from).outEur += d.price_eur; get(to).inEur += d.price_eur
+      get(from).outEur += v.eur; get(to).inEur += v.eur
     })
     m.forEach((r) => { r.leagues = lg.get(r.iso)?.size ?? 0 })
     return { rows: [...m.values()], prof }
@@ -169,7 +171,7 @@ export function CountriesPage() {
             </tbody>
           </table>
         </div>
-        <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? 'I valori in euro includono solo le operazioni transfrontaliere con prezzo in euro riportato dalle fonti.' : 'Euro values only include cross-border deals with a euro price reported by sources.'}</p>
+        <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? 'Valori in euro: operazioni transfrontaliere con prezzo pubblico, in euro dalle fonti o convertite al cambio medio annuo BCE.' : 'Euro values: cross-border deals with a disclosed price, in euros from sources or converted at the ECB annual average rate.'}</p>
       </Panel>
     </div>
   )
@@ -197,7 +199,7 @@ export function CountryPage({ iso }: { iso: string }) {
             <div key={String(l)} className={`px-5 py-4 ${i ? 'border-l border-line' : ''}`}><Label>{l as string}</Label><div className="mt-1 text-[28px] font-medium tracking-[-0.03em]" style={{ color: col as string }}>{v ? `${(v as number) < 0 ? '−' : ''}${fmtEur(Math.abs(v as number))}` : '—'}</div></div>
           ))}
         </dl>
-        <p className="mt-2 text-[11px] text-muted">{it ? 'Operazioni transfrontaliere con prezzo in euro riportato dalle fonti.' : 'Cross-border deals with a euro price reported by sources.'} · {r.out} {it ? 'club controllati all’estero' : 'clubs controlled abroad'} · {r.inn} {it ? 'club controllati da esteri' : 'clubs controlled from abroad'}</p>
+        <p className="mt-2 text-[11px] text-muted">{it ? 'Operazioni transfrontaliere con prezzo pubblico (in euro dalle fonti o convertite al cambio medio annuo BCE).' : 'Cross-border deals with a disclosed price (euros from sources or converted at the ECB annual average rate).'} · {r.out} {it ? 'club controllati all’estero' : 'clubs controlled abroad'} · {r.inn} {it ? 'club controllati da esteri' : 'clubs controlled from abroad'}</p>
       </div>
       <div className="grid grid-cols-12 gap-6">
         <Panel title={it ? 'Dove va il capitale di questo paese' : 'Where this country’s capital goes'} className="col-span-12"><OriginByLeague origin={iso} /></Panel>

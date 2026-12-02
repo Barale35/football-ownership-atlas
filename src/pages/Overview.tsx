@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react'
 import { ArrowRight } from 'lucide-react'
 import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, type Deal } from '@/lib/atlas'
 import { useLang, country, TYPE } from '@/lib/i18n'
-import { PageHeader, Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
+import { Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
 
 export function priceText(d: Deal) {
   if (d.price_eur) return fmtEur(d.price_eur)
@@ -37,44 +37,44 @@ function CapitalBalance() {
   const max = Math.max(1, ...rows.list.map((r) => Math.abs(r.net)))
   const totalPriced = deals.filter((d) => d.price_eur).length
   const Btn = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) =>
-    <button onClick={onClick} className={`rounded px-2 py-1 text-[12px] ${on ? 'bg-white/12 text-white' : 'text-white/55 hover:text-white'}`}>{children}</button>
+    <button onClick={onClick} className={`num rounded px-2 py-1 text-[11px] ${on ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>{children}</button>
   return (
-    <section className="canvas-grid flex flex-col rounded-md bg-ink text-white">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 px-5 py-3">
+    <section className="flex flex-col rounded-lg border border-line bg-white">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-5 py-4">
         <div>
-          <div className="text-[11px] font-medium uppercase tracking-[0.06em] text-cyan">Global capital flows</div>
-          <h2 className="mt-0.5 text-[15px] font-semibold">{it ? 'Bilancia dei capitali per paese' : 'Capital balance by country'}</h2>
+          <div className="num text-[11px] uppercase tracking-[0.04em] text-muted">Capital balance</div>
+          <h2 className="mt-1 text-[18px] font-medium tracking-[-0.02em]">{it ? 'Chi esporta capitale, chi lo importa' : 'Who exports capital, who imports it'}</h2>
         </div>
         <div className="flex items-center gap-3">
-          <div className="flex rounded-md border border-white/10 p-0.5">
+          <div className="flex rounded-md border border-line p-0.5">
             <Btn on={period === 'all'} onClick={() => setPeriod('all')}>{it ? 'Tutto' : 'All'}</Btn>
             <Btn on={period === '2015'} onClick={() => setPeriod('2015')}>2015+</Btn>
             <Btn on={period === '2020'} onClick={() => setPeriod('2020')}>2020+</Btn>
           </div>
-          <div className="flex rounded-md border border-white/10 p-0.5">
+          <div className="flex rounded-md border border-line p-0.5">
             <Btn on={sort === 'net'} onClick={() => setSort('net')}>{it ? 'Saldo' : 'Net'}</Btn>
             <Btn on={sort === 'out'} onClick={() => setSort('out')}>{it ? 'Uscita' : 'Outflow'}</Btn>
             <Btn on={sort === 'in'} onClick={() => setSort('in')}>{it ? 'Entrata' : 'Inflow'}</Btn>
           </div>
         </div>
       </div>
-      <div className="grid grid-cols-[150px_1fr_1fr_92px] items-center gap-x-0 px-5 pt-3 text-[11px] text-white/45">
+      <div className="grid grid-cols-[150px_1fr_1fr_92px] items-center gap-x-0 px-5 pt-4 text-[11px] text-muted">
         <span>{it ? 'Paese' : 'Country'}</span><span className="pr-2 text-right">← {it ? 'importa capitale' : 'imports capital'}</span><span className="pl-2">{it ? 'esporta capitale' : 'exports capital'} →</span><span className="text-right">{it ? 'Saldo' : 'Net'}</span>
       </div>
       <ul className="px-5 py-2">
-        {rows.list.length === 0 && <li className="py-8 text-sm text-white/55">{it ? 'Nessuna operazione con prezzo in euro in questo periodo.' : 'No deals with a euro price in this period.'}</li>}
+        {rows.list.length === 0 && <li className="py-8 text-sm text-muted">{it ? 'Nessuna operazione con prezzo in euro in questo periodo.' : 'No deals with a euro price in this period.'}</li>}
         {rows.list.map((r) => (
           <li key={r.iso}>
-            <a href={`#/countries/${r.iso}`} className="grid grid-cols-[150px_1fr_1fr_92px] items-center rounded py-[5px] hover:bg-white/5" title={`${it ? 'Uscita' : 'Out'} ${fmtEur(r.out)} · ${it ? 'Entrata' : 'In'} ${fmtEur(r.inn)}`}>
-              <span className="truncate text-[13px] text-white/85"><span className="num mr-2 text-[11px] text-white/40">{r.iso}</span>{country(r.iso, lang)}</span>
-              <span className="flex justify-end border-r border-white/25 pr-0">{r.net < 0 && <span className="h-3 rounded-l-[2px] bg-[#7f8ea3]" style={{ width: `${(Math.abs(r.net) / max) * 100}%` }} />}</span>
-              <span className="flex pl-0">{r.net > 0 && <span className="h-3 rounded-r-[2px] bg-cyan" style={{ width: `${(r.net / max) * 100}%` }} />}</span>
-              <span className={`num text-right text-[12px] ${r.net >= 0 ? 'text-cyan' : 'text-white/60'}`}>{r.net >= 0 ? '+' : '−'}{fmtEur(Math.abs(r.net)).replace('€', '€')}</span>
+            <a href={`#/countries/${r.iso}`} className="grid grid-cols-[150px_1fr_1fr_92px] items-center rounded py-[6px] hover:bg-canvas" title={`${it ? 'Uscita' : 'Out'} ${fmtEur(r.out)} · ${it ? 'Entrata' : 'In'} ${fmtEur(r.inn)}`}>
+              <span className="truncate text-[13px] text-navy"><span className="num mr-2 text-[11px] text-muted">{r.iso}</span>{country(r.iso, lang)}</span>
+              <span className="flex justify-end border-r border-navy pr-0">{r.net < 0 && <span className="h-2.5 bg-line-strong" style={{ width: `${(Math.abs(r.net) / max) * 100}%` }} />}</span>
+              <span className="flex pl-0">{r.net > 0 && <span className="h-2.5 bg-navy" style={{ width: `${(r.net / max) * 100}%` }} />}</span>
+              <span className={`num text-right text-[12px] ${r.net >= 0 ? 'text-navy' : 'text-muted'}`}>{r.net >= 0 ? '+' : '−'}{fmtEur(Math.abs(r.net)).replace('€', '€')}</span>
             </a>
           </li>
         ))}
       </ul>
-      <div className="border-t border-white/10 px-5 py-2.5 text-[11px] text-white/45">
+      <div className="border-t border-line px-5 py-3 text-[11px] text-muted">
         {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo in euro riportato dalle fonti (${totalPriced} in totale). Le operazioni in altre valute o senza prezzo non entrano nel saldo.`
           : `Based on ${rows.used} cross-border deals with a euro price reported by sources (${totalPriced} in total). Deals in other currencies or without a price are excluded.`}
       </div>
@@ -95,7 +95,7 @@ function DealFeed() {
           const p = priceText(d)
           return (
             <li key={d.id} className="relative py-2 pl-6">
-              <span className="absolute left-[3px] top-[13px] h-[7px] w-[7px] rounded-full border border-blue bg-surface" />
+              <span className="absolute left-[3px] top-[13px] h-[7px] w-[7px] rounded-full border border-navy bg-white" />
               <div className="flex items-baseline justify-between gap-2">
                 <span className="num text-[11px] text-muted">{String(d.date).slice(0, 7)}</span>
                 <span className="flex items-center gap-2"><span className="num text-[12px] text-navy">{p ?? (it ? 'n.d.' : 'undisclosed')}</span><Provenance title={`${clubById[d.club].name} · ${d.date}`} sources={d.sources} confidence={d.confidence} verification={(d as Deal & { verification?: string }).verification ?? 'verified'} note={d.note?.en} /></span>
@@ -126,7 +126,7 @@ export default function Overview() {
   profiles.forEach(({ p }) => { if (p.top) typeMap.set(p.top.type, (typeMap.get(p.top.type) ?? 0) + 1) })
   const types = [...typeMap.entries()].sort((a, b) => b[1] - a[1])
   const typeTotal = types.reduce((a, [, n]) => a + n, 0)
-  const typeColor: Record<string, string> = { family: '#172B43', individual: '#647487', private_equity: '#4263EB', us_sports_group: '#31B8C6', mco_holding: '#74D3C5', state_linked: '#D99A36', corporate: '#9AA8B8', members: '#C9D3DE', other: '#E3E8EE' }
+  const typeColor: Record<string, string> = { family: '#0A0A0A', individual: '#3F3F3F', private_equity: '#0060F0', us_sports_group: '#6B6B6B', mco_holding: '#8FB4FF', state_linked: '#E5A00D', corporate: '#A3A3A3', members: '#D4D4D4', other: '#EDEDED' }
 
   const metrics: [number, string, string][] = [
     [leaguesN, it ? 'Campionati' : 'Leagues', '#/countries'],
@@ -137,34 +137,41 @@ export default function Overview() {
   ]
   return (
     <div>
-      <PageHeader
-        title={it ? 'Panoramica' : 'Overview'}
-        sub={it ? 'Chi controlla i club di calcio, da dove arriva il capitale e come si muove.' : 'Who controls football clubs, where the capital comes from and how it moves.'}
-        right={<span className="text-[12px] text-muted">{it ? 'Aggiornato al' : 'Updated'} <span className="num text-navy">{DATASET_DATE}</span></span>}
-      />
-      {/* Metrics ribbon */}
-      <div className="mb-5 grid grid-cols-5 divide-x divide-line rounded-md border border-line bg-surface">
-        {metrics.map(([n, label, href]) => (
-          <a key={label} href={href} className="group px-5 py-3.5 hover:bg-canvas">
-            <Label>{label}</Label>
-            <div className="mt-1 flex items-baseline justify-between"><span className="num text-[26px] font-medium text-navy">{n}</span><ArrowRight size={14} className="text-muted opacity-0 group-hover:opacity-100" /></div>
-          </a>
-        ))}
-      </div>
+      <section className="hair-grid -mx-6 mb-10 border-b border-line px-6 pb-12 pt-6">
+        <div className="flex items-center justify-between"><Label>{it ? 'Ownership intelligence' : 'Ownership intelligence'}</Label><span className="num text-[11px] text-muted">{it ? 'Aggiornato' : 'Updated'} {DATASET_DATE}</span></div>
+        <div className="mt-8 grid items-end gap-8 lg:grid-cols-[1.4fr_1fr]">
+          <h1 className="text-[64px] font-medium leading-[0.95] tracking-[-0.05em] text-navy md:text-[84px]">{it ? <>Chi possiede<br />il calcio.</> : <>Who owns<br />football.</>}</h1>
+          <div>
+            <p className="text-[15px] leading-relaxed text-muted">{it ? 'Club, proprietari e operazioni, risaliti fino al capitale che c’è dietro. Ogni dato ha una fonte e un livello di affidabilità.' : 'Clubs, owners and deals, traced back to the capital behind them. Every figure carries a source and a confidence grade.'}</p>
+            <div className="mt-5 flex gap-2">
+              <a href="#/clubs" className="rounded-md bg-navy px-4 py-2 text-[13px] text-white hover:bg-navy/85">{it ? 'Esplora i club' : 'Explore the clubs'}</a>
+              <a href="#/countries" className="rounded-md border border-line px-4 py-2 text-[13px] text-navy hover:border-line-strong">{it ? 'Flussi di capitale' : 'Capital flows'}</a>
+            </div>
+          </div>
+        </div>
+        <div className="mt-12 grid grid-cols-2 border border-line bg-white md:grid-cols-5">
+          {metrics.map(([n, label, href], i) => (
+            <a key={label} href={href} className={`group px-5 py-5 hover:bg-canvas ${i ? 'md:border-l border-line' : ''}`}>
+              <Label>{label}</Label>
+              <div className="mt-2 flex items-baseline justify-between"><span className="text-[44px] font-medium leading-none tracking-[-0.04em] text-navy">{n}</span><ArrowRight size={14} className="text-muted opacity-0 group-hover:opacity-100" /></div>
+            </a>
+          ))}
+        </div>
+      </section>
       {/* Main canvas + side rail */}
-      <div className="grid grid-cols-12 items-start gap-5">
+      <div className="grid grid-cols-12 items-start gap-6">
         <div className="col-span-12 xl:col-span-8"><CapitalBalance /></div>
         <div className="col-span-12 xl:col-span-4"><DealFeed /></div>
       </div>
       {/* Lower workspace */}
-      <div className="mt-5 grid grid-cols-12 gap-5">
+      <div className="mt-6 grid grid-cols-12 gap-6">
         <Panel title={it ? 'Origine del capitale di controllo' : 'Capital origin'} className="col-span-12 lg:col-span-6" action={<a href="#/countries" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
           <ul className="px-4 py-2">
             {origins.slice(0, 10).map(([iso, n]) => (
               <li key={iso}>
                 <a href={`#/countries/${iso}`} className="grid grid-cols-[150px_1fr_40px] items-center gap-3 rounded py-1.5 hover:bg-canvas">
                   <span className="truncate text-[13px]"><span className="num mr-2 text-[11px] text-muted">{iso}</span>{country(iso, lang)}</span>
-                  <span className="h-1.5 rounded-full bg-canvas"><span className="block h-1.5 rounded-full bg-blue" style={{ width: `${(n / origins[0][1]) * 100}%` }} /></span>
+                  <span className="h-1.5 rounded-full bg-canvas"><span className="block h-1.5 rounded-full bg-navy" style={{ width: `${(n / origins[0][1]) * 100}%` }} /></span>
                   <span className="num text-right text-[12px]">{n}</span>
                 </a>
               </li>

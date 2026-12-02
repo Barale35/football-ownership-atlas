@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
-import { LayoutGrid, Globe2, Shield, Users, BookOpen, Search, X, PanelLeftClose, PanelLeftOpen, ExternalLink } from 'lucide-react'
+import { Search, X, ExternalLink } from 'lucide-react'
 import { clubs, owners, deals, clubById, ownerById, clubProfile, leagueById, sourceHost } from '@/lib/atlas'
 import { useLang, country, COUNTRY, type Lang } from '@/lib/i18n'
 
@@ -124,64 +124,52 @@ function CommandSearch({ open, setOpen }: { open: boolean; setOpen: (b: boolean)
   )
 }
 
-/* ---------- App shell ---------- */
+/* ---------- App shell (monochrome: top bar + tabs) ---------- */
 export function AppShell({ route, children }: { route: string[]; children: React.ReactNode }) {
   const { lang, setLang } = useLang()
   const it = lang === 'it'
-  const [collapsed, setCollapsed] = useState(false)
   const [search, setSearch] = useState(false)
   const [drawer, setDrawer] = useState<SourceInfo | null>(null)
   const nav = [
-    { to: '/', icon: LayoutGrid, label: it ? 'Panoramica' : 'Overview', match: (r: string[]) => r.length === 0 },
-    { to: '/countries', icon: Globe2, label: it ? 'Paesi' : 'Countries', match: (r: string[]) => r[0] === 'countries' },
-    { to: '/clubs', icon: Shield, label: 'Clubs', match: (r: string[]) => r[0] === 'clubs' || r[0] === 'club' },
-    { to: '/owners', icon: Users, label: it ? 'Investitori' : 'Investors', match: (r: string[]) => r[0] === 'owners' || r[0] === 'owner' },
-    { to: '/methodology', icon: BookOpen, label: it ? 'Metodo' : 'Method', match: (r: string[]) => r[0] === 'methodology' },
+    { to: '/', label: it ? 'Panoramica' : 'Overview', match: (r: string[]) => r.length === 0 },
+    { to: '/countries', label: it ? 'Paesi' : 'Countries', match: (r: string[]) => r[0] === 'countries' },
+    { to: '/clubs', label: 'Clubs', match: (r: string[]) => r[0] === 'clubs' || r[0] === 'club' },
+    { to: '/owners', label: it ? 'Investitori' : 'Investors', match: (r: string[]) => r[0] === 'owners' || r[0] === 'owner' },
+    { to: '/methodology', label: it ? 'Metodo' : 'Method', match: (r: string[]) => r[0] === 'methodology' },
   ]
-  const current = nav.find((n) => n.match(route))
   return (
     <DrawerCtx.Provider value={setDrawer}>
-      <div className="flex min-h-screen">
-        <aside className={`sticky top-0 flex h-screen shrink-0 flex-col bg-ink text-white/80 ${collapsed ? 'w-[68px]' : 'w-[232px]'}`}>
-          <a href="#/" className="flex h-16 items-center gap-2.5 px-5 text-white">
-            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden><circle cx="10" cy="10" r="8.5" fill="none" stroke="#31B8C6" strokeWidth="1.2" /><path d="M1.5 10h17M10 1.5c3 3 3 14 0 17M10 1.5c-3 3-3 14 0 17" fill="none" stroke="#31B8C6" strokeWidth="1" /></svg>
-            {!collapsed && <span className="text-[15px] font-semibold tracking-tight">Football Atlas</span>}
-          </a>
-          <nav className="mt-2 flex flex-col gap-0.5 px-3">
-            {nav.map((n) => {
-              const active = n.match(route)
-              return (
-                <a key={n.to} href={`#${n.to}`} title={n.label} className={`flex items-center gap-3 rounded-md px-2.5 py-2 text-[13px] ${active ? 'bg-white/10 text-white' : 'hover:bg-white/5 hover:text-white'}`}>
-                  <n.icon size={16} className={active ? 'text-cyan' : ''} />{!collapsed && n.label}
-                </a>
-              )
-            })}
-          </nav>
-          <div className="mt-auto border-t border-white/10 p-3 text-[11px] text-white/50">
-            {!collapsed && <div className="px-2 pb-2">{it ? 'Dataset aggiornato al' : 'Dataset as of'} <span className="num text-white/70">{DATASET_DATE}</span></div>}
-            <button onClick={() => setCollapsed(!collapsed)} className="flex items-center gap-2 rounded px-2 py-1.5 hover:bg-white/5 hover:text-white">
-              {collapsed ? <PanelLeftOpen size={15} /> : <><PanelLeftClose size={15} />{it ? 'Comprimi' : 'Collapse'}</>}
-            </button>
-          </div>
-        </aside>
-        <div className="flex min-w-0 flex-1 flex-col">
-          <header className="sticky top-0 z-30 flex h-14 items-center gap-4 border-b border-line bg-surface/95 px-6 backdrop-blur">
-            <div className="text-[13px] text-muted">Football Atlas <span className="mx-1.5">/</span><span className="text-navy">{current?.label ?? (route[0] === 'club' ? 'Club' : route[0] === 'owner' ? (it ? 'Investitore' : 'Investor') : '')}</span></div>
-            <button onClick={() => setSearch(true)} className="ml-auto flex w-[340px] items-center gap-2 rounded-md border border-line bg-canvas px-3 py-1.5 text-left text-[13px] text-muted hover:border-line-strong">
-              <Search size={14} /> {it ? 'Cerca club, investitori, paesi…' : 'Search clubs, investors, countries…'}
-              <kbd className="num ml-auto rounded border border-line bg-surface px-1.5 text-[10px]">⌘K</kbd>
+      <div className="min-h-screen bg-white">
+        <header className="sticky top-0 z-30 border-b border-line bg-white/90 backdrop-blur">
+          <div className="mx-auto flex h-14 max-w-[1400px] items-center gap-5 px-6">
+            <a href="#/" className="flex items-center gap-2 text-[15px] font-medium tracking-tight text-navy">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden><circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" strokeWidth="1.4" /><path d="M1.5 10h17M10 1.5c3 3 3 14 0 17M10 1.5c-3 3-3 14 0 17" fill="none" stroke="currentColor" strokeWidth="1.1" /></svg>
+              Football Atlas
+            </a>
+            <span className="num rounded-full border border-line px-2 py-0.5 text-[11px] text-muted">v0.6</span>
+            <button onClick={() => setSearch(true)} className="ml-auto flex w-[300px] items-center gap-2 rounded-md border border-line px-3 py-1.5 text-left text-[13px] text-muted hover:border-line-strong">
+              <Search size={14} /> {it ? 'Cerca…' : 'Search…'}
+              <kbd className="num ml-auto rounded border border-line px-1.5 text-[10px]">⌘K</kbd>
             </button>
             <div className="flex overflow-hidden rounded-md border border-line text-[12px]">
-              {(['en', 'it'] as Lang[]).map((l) => <button key={l} onClick={() => setLang(l)} className={`px-2.5 py-1 ${lang === l ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>{l.toUpperCase()}</button>)}
+              {(['en', 'it'] as Lang[]).map((l) => <button key={l} onClick={() => setLang(l)} className={`num px-2.5 py-1 ${lang === l ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>{l.toUpperCase()}</button>)}
             </div>
-          </header>
-          <main className="mx-auto w-full max-w-[1600px] flex-1 px-6 py-6">{children}</main>
-          <footer className="flex h-7 items-center gap-4 border-t border-line bg-surface px-6 text-[11px] text-muted">
-            <span>{it ? 'Dataset' : 'Dataset'} <span className="num">{DATASET_DATE}</span></span>
-            <span>{clubs.length} clubs · {deals.length} {it ? 'operazioni' : 'deals'}</span>
-            <span className="ml-auto">{it ? 'Curato da Gianmarco, autore di Expected Money, con una rete di agenti AI' : 'Curated by Gianmarco, author of Expected Money, with a network of AI agents'}</span>
-          </footer>
-        </div>
+          </div>
+          <nav className="mx-auto flex max-w-[1400px] gap-1 px-4">
+            {nav.map((n) => {
+              const active = n.match(route)
+              return <a key={n.to} href={`#${n.to}`} className={`-mb-px border-b-2 px-3 pb-2.5 pt-1 text-[13px] ${active ? 'border-navy text-navy' : 'border-transparent text-muted hover:text-navy'}`}>{n.label}</a>
+            })}
+          </nav>
+        </header>
+        <main className="mx-auto w-full max-w-[1400px] px-6 py-8">{children}</main>
+        <footer className="border-t border-line">
+          <div className="mx-auto flex max-w-[1400px] flex-wrap items-center gap-x-6 gap-y-1 px-6 py-5 text-[12px] text-muted">
+            <span className="num">{it ? 'Dataset al' : 'Dataset as of'} {DATASET_DATE}</span>
+            <span className="num">{clubs.length} clubs · {deals.length} {it ? 'operazioni' : 'deals'}</span>
+            <span className="ml-auto">{it ? 'Curato da Gianmarco, autore di Expected Money, con una rete di agenti AI.' : 'Curated by Gianmarco, author of Expected Money, with a network of AI agents.'}</span>
+          </div>
+        </footer>
       </div>
       <CommandSearch open={search} setOpen={setSearch} />
       <SourceDrawer info={drawer} onClose={() => setDrawer(null)} />
@@ -191,14 +179,14 @@ export function AppShell({ route, children }: { route: string[]; children: React
 
 /* ---------- Small layout primitives ---------- */
 export const PageHeader = ({ title, sub, right }: { title: string; sub?: string; right?: React.ReactNode }) => (
-  <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
-    <div><h1 className="text-[22px] font-semibold tracking-[-0.01em] text-navy">{title}</h1>{sub && <p className="mt-1 max-w-3xl text-[13px] text-muted">{sub}</p>}</div>
+  <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+    <div><h1 className="text-[32px] font-medium leading-none tracking-[-0.035em] text-navy">{title}</h1>{sub && <p className="mt-2 max-w-3xl text-[14px] text-muted">{sub}</p>}</div>
     {right}
   </div>
 )
-export const Label = ({ children }: { children: React.ReactNode }) => <div className="text-[11px] font-medium uppercase tracking-[0.06em] text-muted">{children}</div>
+export const Label = ({ children }: { children: React.ReactNode }) => <div className="num text-[11px] uppercase tracking-[0.04em] text-muted">{children}</div>
 export const Panel = ({ title, action, children, className = '' }: { title?: string; action?: React.ReactNode; children: React.ReactNode; className?: string }) => (
-  <section className={`rounded-md border border-line bg-surface ${className}`}>
+  <section className={`rounded-lg border border-line bg-white ${className}`}>
     {title && <div className="flex items-center justify-between border-b border-line px-4 py-2.5"><Label>{title}</Label>{action}</div>}
     {children}
   </section>

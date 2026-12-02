@@ -36,7 +36,7 @@ export function ClubsPage() {
   const sel_ = 'h-8 w-auto max-w-[200px] rounded-md border border-line bg-surface px-2 text-[13px] text-navy'
   const py = compact ? 'py-1.5' : 'py-2.5'
   const Th = ({ k, children, sticky = false }: { k: string; children: React.ReactNode; sticky?: boolean }) => (
-    <th className={`whitespace-nowrap bg-canvas px-3 py-2 text-left text-[11px] font-medium uppercase tracking-[0.05em] text-muted ${sticky ? 'sticky left-0 z-10' : ''}`}>
+    <th className={`whitespace-nowrap bg-white px-3 py-2.5 text-left font-mono text-[11px] uppercase tracking-[0.04em] text-muted ${sticky ? 'sticky left-0 z-10' : ''}`}>
       <button onClick={() => setSort({ k, dir: sort.k === k ? (-sort.dir as 1 | -1) : 1 })} className="inline-flex items-center gap-1 hover:text-navy">{children}<ArrowUpDown size={11} className={sort.k === k ? 'text-blue' : 'opacity-40'} /></button>
     </th>
   )
@@ -76,7 +76,7 @@ export function ClubsPage() {
             </thead>
             <tbody>
               {shown.map((r) => (
-                <tr key={r.c.id} onClick={() => setSel(r.c.id)} className={`cursor-pointer border-b border-line ${sel === r.c.id ? 'bg-blue/[0.06]' : 'hover:bg-canvas'}`}>
+                <tr key={r.c.id} onClick={() => setSel(r.c.id)} className={`cursor-pointer border-b border-line ${sel === r.c.id ? 'bg-canvas' : 'hover:bg-canvas'}`}>
                   <td className={`sticky left-0 bg-inherit px-3 ${py} font-medium`}><EntityLink href={`#/club/${r.c.id}`}>{r.name}</EntityLink></td>
                   {!hidden.has('league') && <td className={`px-3 ${py} text-muted`}>{r.league}</td>}
                   {!hidden.has('country') && <td className={`px-3 ${py}`}><span className="num mr-1.5 text-[11px] text-muted">{r.c.country}</span>{r.country}</td>}
@@ -112,7 +112,7 @@ function ClubPreview({ r, onClose }: { r: { c: Club; p: ReturnType<typeof clubPr
         <div><dt className="text-[11px] text-muted">{it ? 'Proprietario finale' : 'Ultimate owner'}</dt><dd>{r.p.top?.name ?? (it ? 'non stabilito' : 'not established')}</dd></div>
         <div><dt className="text-[11px] text-muted">{it ? 'Cambi di controllo registrati' : 'Control changes recorded'}</dt><dd className="num">{h.filter((x) => x.control).length}</dd></div>
       </dl>
-      <div className="border-t border-line px-4 py-3"><a href={`#/club/${r.c.id}`} className="inline-flex items-center gap-1.5 rounded-md bg-blue px-3 py-1.5 text-[13px] text-white hover:bg-blue/90">{it ? 'Apri scheda' : 'Open profile'} <ExternalLink size={13} /></a></div>
+      <div className="border-t border-line px-4 py-3"><a href={`#/club/${r.c.id}`} className="inline-flex items-center gap-1.5 rounded-md bg-navy px-3 py-1.5 text-[13px] text-white hover:bg-navy/85">{it ? 'Apri scheda' : 'Open profile'} <ExternalLink size={13} /></a></div>
     </aside>
   )
 }
@@ -171,7 +171,7 @@ function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) =
   const y = (d: string | null) => (d ? Number(d.slice(0, 4)) + (d.length >= 7 ? (Number(d.slice(5, 7)) - 1) / 12 : 0) : 2026.95)
   const min = Math.max(2000, Math.floor(Math.min(...periods.map((p) => y(p.start))))), max = 2027
   const pos = (v: number) => ((Math.max(v, min) - min) / (max - min)) * 100
-  const shades = ['#172B43', '#4263EB', '#31B8C6', '#647487', '#74D3C5', '#9AA8B8']
+  const shades = ['#0A0A0A', '#5A5A5A', '#0060F0', '#8A8A8A', '#2F2F2F', '#A3A3A3']
   const ticks = Array.from({ length: max - min + 1 }, (_, i) => min + i).filter((t) => (t - min) % (max - min > 14 ? 4 : 2) === 0)
   return (
     <div className="px-4 py-4">
@@ -216,7 +216,7 @@ export function ClubPage({ id }: { id: string }) {
       <div className="mb-5 flex flex-wrap items-end justify-between gap-4 border-b border-line pb-4">
         <div>
           <Label>{leagueById[c.league]?.name} · {c.city} · {country(c.country, lang)}</Label>
-          <h1 className="mt-1 text-[26px] font-semibold tracking-[-0.01em]">{c.name}</h1>
+          <h1 className="mt-2 text-[40px] font-medium leading-none tracking-[-0.04em]">{c.name}</h1>
           <div className="mt-1 text-[13px] text-muted">{it ? 'Controllo attuale' : 'Current control'}: {p.direct ? <EntityLink href={`#/owner/${p.direct.id}`}>{p.direct.name}</EntityLink> : '—'}{p.top && p.top.id !== p.direct?.id && <> → <EntityLink href={`#/owner/${p.top.id}`}>{p.top.name}</EntityLink></>}</div>
         </div>
         <div className="text-right text-[12px] text-muted">{it ? 'Ultimo controllo dati' : 'Last checked'} <span className="num text-navy">{p.stake?.last_checked ?? '—'}</span></div>
@@ -229,7 +229,7 @@ export function ClubPage({ id }: { id: string }) {
             {cd.length === 0 ? <p className="px-4 py-6 text-sm text-muted">{it ? 'Nessuna operazione registrata.' : 'No deals recorded.'}</p> : (
               <div className="overflow-x-auto">
                 <table className="w-full text-[13px]">
-                  <thead className="border-b border-line bg-canvas text-left text-[11px] uppercase tracking-[0.05em] text-muted">
+                  <thead className="border-b border-line text-left font-mono text-[11px] uppercase tracking-[0.04em] text-muted">
                     <tr>{(it ? ['Chiusura', 'Compratore', 'Venditore', 'Quota', 'Prezzo originale', 'Prezzo EUR', 'Debito', 'Fonte'] : ['Closing', 'Buyer', 'Seller', 'Stake', 'Original price', 'EUR price', 'Debt', 'Source']).map((h) => <th key={h} className="whitespace-nowrap px-3 py-2 font-medium">{h}</th>)}</tr>
                   </thead>
                   <tbody>

@@ -68,57 +68,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "melbourne-cfg-2014",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "melbourne",
-  "pct": 100,
-  "control": true,
-  "start": "2014",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "torque-cfg-2017",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "torque",
-  "pct": 100,
-  "control": true,
-  "start": "2017",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "girona-cfg-2017",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "girona",
-  "pct": 47,
-  "control": false,
-  "start": "2017",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "shenzhen-cfg-2019",
   "owner": "cfg",
   "target_type": "club",
@@ -133,108 +82,6 @@
   ],
   "confidence": "B",
   "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "lommel-cfg-2020",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "lommel",
-  "pct": 99,
-  "control": true,
-  "start": "2020",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "palermo-cfg-2022",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "palermo",
-  "pct": 94.94,
-  "control": true,
-  "start": "2022",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "bahia-cfg-2023",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "bahia",
-  "pct": 90,
-  "control": true,
-  "start": "2023",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "mumbai-cfg-2019",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "mumbai",
-  "pct": null,
-  "control": true,
-  "start": "2019",
-  "end": "2025-12",
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "yokohama-cfg-2014",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "yokohama",
-  "pct": null,
-  "control": false,
-  "start": "2014",
-  "end": "2026-06",
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "yokohama-nissan-2026-06",
-  "owner": "nissan",
-  "target_type": "club",
-  "target": "yokohama",
-  "pct": 100,
-  "control": true,
-  "start": "2026-06",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
   "last_checked": "2026-12-02"
  },
  {
@@ -2810,24 +2657,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "troyes-cfg-None",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "troyes",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
-   "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "bayern-fc-bayern-munchen-e-v-2002",
   "owner": "fc-bayern-munchen-e-v",
   "target_type": "club",
@@ -3954,63 +3783,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "nycfc-cfg-2013-05",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "nycfc",
-  "pct": 80,
-  "control": true,
-  "start": "2013-05",
-  "end": null,
-  "vehicle": "City Football Group US Holdco LLC",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
-   "https://www.foxsports.com/articles/soccer/new-york-citys-etihad-park-to-open-on-july-17-2027",
-   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
-   "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
-  ],
-  "confidence": "A",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "nycfc-yankee-global-enterprises-2013-05",
-  "owner": "yankee-global-enterprises",
-  "target_type": "club",
-  "target": "nycfc",
-  "pct": 10,
-  "control": false,
-  "start": "2013-05",
-  "end": null,
-  "vehicle": "City Football Group US Holdco LLC",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
-   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
-   "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
-  ],
-  "confidence": "A",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "nycfc-marcelo-claure-2024-09",
-  "owner": "marcelo-claure",
-  "target_type": "club",
-  "target": "nycfc",
-  "pct": 10,
-  "control": false,
-  "start": "2024-09",
-  "end": null,
-  "vehicle": "City Football Group US Holdco LLC",
-  "sources": [
-   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
-   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
-  ],
-  "confidence": "A",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "orlando-city-flavio-augusto-da-silva-None",
   "owner": "flavio-augusto-da-silva",
   "target_type": "club",
@@ -5108,6 +4880,422 @@
    "https://alicanteplaza.es/bragarnik-con-mas-acciones-que-nunca",
    "https://alicanteplaza.es/bragarnik-roza-el-93-del-capital-social-del-elche-al-suscribir-integramente-la-ultima-ampliacion",
    "https://alicanteplaza.es/el-elche-seguira-siendo-de-bragarnik-y-sepulcre"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-cfg-2013-05",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 80,
+  "control": true,
+  "start": "2013-05",
+  "end": null,
+  "vehicle": "City Football Group US Holdco LLC",
+  "sources": [
+   "https://www.cityfootballgroup.com/company/ownership?comp-lzp9ky2r_page=2",
+   "https://www.mancity.com/news/club-news/club-news/2013/may/club-announcement-new-york-city-fc-to-launch-21-may",
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-yankee-global-enterprises-2013-05",
+  "owner": "yankee-global-enterprises",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 10,
+  "control": false,
+  "start": "2013-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-marcelo-claure-2024-09",
+  "owner": "marcelo-claure",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 10,
+  "control": false,
+  "start": "2024-09",
+  "end": null,
+  "vehicle": "City Football Group US Holdco LLC",
+  "sources": [
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+   "https://www.sportsbusinessjournal.com/Articles/2024/09/17/marcelo-claure-new-york-city-fc-stake/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "melbourne-cfg-2014",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "melbourne",
+  "pct": 100,
+  "control": true,
+  "start": "2014",
+  "end": null,
+  "vehicle": "Melbourne City FC Pty Ltd",
+  "sources": [
+   "https://melbournecityfc.com.au/about/about-us/",
+   "https://www.mancity.com/news/club-news/club-news/2014/january/club-announcement-22-january-2014"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "torque-cfg-2017-04",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "torque",
+  "pct": null,
+  "control": true,
+  "start": "2017-04",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://montevideocitytorque.com/en/city-football-group/",
+   "https://montevideocitytorque.com/en/historia/",
+   "https://www.cityfootballgroup.com/clubs/montevideo-city-torque"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "torque-raul-aquino-2007-12",
+  "owner": "raul-aquino",
+  "target_type": "club",
+  "target": "torque",
+  "pct": null,
+  "control": true,
+  "start": "2007-12",
+  "end": "2017-04",
+  "vehicle": null,
+  "sources": [
+   "https://montevideocitytorque.com/en/historia/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "girona-cfg-2017-08",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 47.85,
+  "control": true,
+  "start": "2017-08",
+  "end": null,
+  "vehicle": "City Football Group (Midco) Limited",
+  "sources": [
+   "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+   "https://www.cityfootballgroup.com/company/ownership?comp-lzp9ky2r_page=2",
+   "https://www.gironafc.cat/en/historia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "girona-mc-girona-llc-2020-08",
+  "owner": "mc-girona-llc",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 35.0395,
+  "control": false,
+  "start": "2020-08",
+  "end": null,
+  "vehicle": "MC Girona LLC",
+  "sources": [
+   "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+   "https://www.gironafc.cat/en/historia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "girona-montilivi-ltd-2017-08",
+  "owner": "montilivi-ltd",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 15.8948,
+  "control": false,
+  "start": "2017-08",
+  "end": null,
+  "vehicle": "Montilivi Ltd",
+  "sources": [
+   "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+   "https://www.gironafc.cat/en/historia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lommel-cfg-2020-05",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "lommel",
+  "pct": null,
+  "control": true,
+  "start": "2020-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.cityfootballgroup.com/clubs/lommel-sk",
+   "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lommel-udi-shochatovitch-None",
+  "owner": "udi-shochatovitch",
+  "target_type": "club",
+  "target": "lommel",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.nieuwsblad.be/sport/voetbal/officieel.-city-football-group-bevestigt-overname-van-lommel-sk/57979054.html",
+   "https://www.nieuwsblad.be/sport/voetbal/paul-kerkhofs-voorzitter-van-sk-lommel-het-stadion-aan-de-gestelsedijk-wordt-een-proefproject-voor-city-group/56284453.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "troyes-cfg-2020-09",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "troyes",
+  "pct": null,
+  "control": true,
+  "start": "2020-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.cityfootballgroup.com/clubs/estac-troyes",
+   "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "troyes-maxime-ray-2020-09",
+  "owner": "maxime-ray",
+  "target_type": "club",
+  "target": "troyes",
+  "pct": null,
+  "control": false,
+  "start": "2020-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "troyes-daniel-masoni-None",
+  "owner": "daniel-masoni",
+  "target_type": "club",
+  "target": "troyes",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palermo-cfg-2022-07",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "palermo",
+  "pct": null,
+  "control": true,
+  "start": "2022-07",
+  "end": null,
+  "vehicle": "City Football Group Midco Limited",
+  "sources": [
+   "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/9VufnGDTE2i8ei1xCICG757GLPXd27Uzm0Zbi3HrJIw/application-pdf",
+   "https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc",
+   "https://www.palermofc.com/en/new-story"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palermo-dario-mirri-2019",
+  "owner": "dario-mirri",
+  "target_type": "club",
+  "target": "palermo",
+  "pct": null,
+  "control": false,
+  "start": "2019",
+  "end": null,
+  "vehicle": "Hera Hora S.r.l.",
+  "sources": [
+   "https://www.ansa.it/sito/notizie/sport/calcio/2022/07/01/il-palermo-va-al-city-group-firmato-laccordo_202f8029-76f0-4f5a-8174-388a4aecbc3f.html",
+   "https://www.palermofc.com/it/nuova-storia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bahia-cfg-2023-05",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "bahia",
+  "pct": 90,
+  "control": true,
+  "start": "2023-05",
+  "end": null,
+  "vehicle": "Esporte Clube Bahia SAF",
+  "sources": [
+   "https://esporteclubebahia.com.br/demonstracao-financeira/parceria-cfg/",
+   "https://esporteclubebahia.com.br/wp-content/uploads/2024/09/Esporte-Clube-Bahia-SAF-Relatorio-Anual-da-Sociedade-2023.pdf",
+   "https://repositorio-bahia.s3.amazonaws.com/wp-content/uploads/2025/04/17194246/Relatorio_Fin_ECB_24_v13.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bahia-esporte-clube-bahia-associacao-2023-05",
+  "owner": "esporte-clube-bahia-associacao",
+  "target_type": "club",
+  "target": "bahia",
+  "pct": 10,
+  "control": false,
+  "start": "2023-05",
+  "end": null,
+  "vehicle": "Esporte Clube Bahia Associação",
+  "sources": [
+   "https://esporteclubebahia.com.br/demonstracao-financeira/parceria-cfg/",
+   "https://repositorio-bahia.s3.amazonaws.com/wp-content/uploads/2025/04/17194246/Relatorio_Fin_ECB_24_v13.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mumbai-ranbir-kapoor-e-bimal-parekh-2014",
+  "owner": "ranbir-kapoor-e-bimal-parekh",
+  "target_type": "club",
+  "target": "mumbai",
+  "pct": null,
+  "control": true,
+  "start": "2014",
+  "end": "2019-11",
+  "vehicle": "Mumbai City Football India Pvt Ltd",
+  "sources": [
+   "https://www.cityfootballgroup.com/post/cfg-acquires-majority-stake-in-indian-super-league-s-mumbai-city-fc",
+   "https://www.indiansuperleague.com/press-releases/city-football-group-acquires-majority-stake-in-hero-isl-club-mumbai-city-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mumbai-cfg-2019-11",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "mumbai",
+  "pct": 65,
+  "control": true,
+  "start": "2019-11",
+  "end": "2025-12",
+  "vehicle": null,
+  "sources": [
+   "https://football.newstank.ch/article/view/424692/city-football-group-sale-of-majority-stake-65-in-mumbai-city-fc-india-1st.html",
+   "https://www.indiansuperleague.com/press-releases/city-football-group-acquires-majority-stake-in-hero-isl-club-mumbai-city-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mumbai-ranbir-kapoor-e-bimal-parekh-2025-12",
+  "owner": "ranbir-kapoor-e-bimal-parekh",
+  "target_type": "club",
+  "target": "mumbai",
+  "pct": null,
+  "control": true,
+  "start": "2025-12",
+  "end": null,
+  "vehicle": "Mumbai City Football India Pvt Ltd",
+  "sources": [
+   "https://football.newstank.ch/article/view/424692/city-football-group-sale-of-majority-stake-65-in-mumbai-city-fc-india-1st.html",
+   "https://www.hindustantimes.com/sports/others/mumbai-city-confirms-exit-of-majority-stakeholders-city-football-group-due-to-isl-s-uncertainty-101766746062091-amp.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "yokohama-nissan-motor-co-ltd-None",
+  "owner": "nissan-motor-co-ltd",
+  "target_type": "club",
+  "target": "yokohama",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Yokohama Marinos Ltd.",
+  "sources": [
+   "https://www.f-marinos.com/club/profile/",
+   "https://www.f-marinos.com/en/news/detail/2026-06-25/01"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "yokohama-cfg-2014-05",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "yokohama",
+  "pct": 20,
+  "control": false,
+  "start": "2014-05",
+  "end": "2026-06",
+  "vehicle": null,
+  "sources": [
+   "https://global.nissannews.com/en/releases/140520-01-e",
+   "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos",
+   "https://www.f-marinos.com/en/news/detail/2026-06-25/01"
   ],
   "confidence": "B",
   "verification": "to_verify",

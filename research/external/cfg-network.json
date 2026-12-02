@@ -1,0 +1,1032 @@
+{
+ "scope": "Ricerca sulla proprietà societaria, sui passaggi di controllo dal 2000 al 2026 e sugli stadi degli undici club indicati. Priorità alle fonti ufficiali, ai bilanci depositati e alle comunicazioni societarie. Le percentuali non verificabili, i prezzi non pubblicati e le date non documentate sono lasciati null. Le informazioni sono riferite al 2 dicembre 2026.",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "nycfc",
+   "name": "New York City FC",
+   "city": "New York",
+   "country": "USA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Yankee Stadium",
+    "capacity": 46537,
+    "opened": "2009",
+    "club_owned": "no",
+    "owner_type": "corporate",
+    "sources": [
+     "https://www.mlb.com/yankees/ballpark/new-york-city-football-club",
+     "https://www.newyorkcityfc.com/media/history"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group (CFG)",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 80,
+     "control": true,
+     "start": "2013-05",
+     "end": null,
+     "vehicle": "City Football Group US Holdco LLC",
+     "sources": [
+      "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+      "https://www.mancity.com/news/club-news/club-news/2013/may/club-announcement-new-york-city-fc-to-launch-21-may",
+      "https://www.cityfootballgroup.com/company/ownership?comp-lzp9ky2r_page=2"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La partecipazione è detenuta attraverso la holding statunitense. Il controllo ultimo è riconducibile a Sheikh Mansour bin Zayed Al Nahyan attraverso Newton Investment and Development LLC."
+    },
+    {
+     "owner_name": "Yankee Global Enterprises",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": 10,
+     "control": false,
+     "start": "2013-05",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Socio fondatore. La partecipazione è passata dal 20% a circa il 10% in seguito all'ingresso di Marcelo Claure nel 2024."
+    },
+    {
+     "owner_name": "Marcelo Claure",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "BOL",
+     "state_link": false,
+     "pct": 10,
+     "control": false,
+     "start": "2024-09",
+     "end": null,
+     "vehicle": "City Football Group US Holdco LLC",
+     "sources": [
+      "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+      "https://www.sportsbusinessjournal.com/Articles/2024/09/17/marcelo-claure-new-york-city-fc-stake/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Investimento pari a circa il 10% della holding che detiene il club e il progetto del nuovo stadio."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-05",
+     "buyer": "City Football Group e Yankee Global Enterprises",
+     "seller": "Major League Soccer",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 100000000,
+      "currency": "USD"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione congiunta della franchigia di espansione MLS. L'investimento iniziale di CFG per l'ingresso nella lega è riportato da Forbes in USD 100 milioni; non costituisce un prezzo di compravendita di una società calcistica preesistente.",
+     "sources": [
+      "https://www.mlb.com/yankees/news/mls-announces-new-york-expansion-team/c-48162452",
+      "https://www.forbes.com/sites/bobbymcmahon/2020/04/23/city-football-group-posts-a-gain-of--100-million-on-new-york-city-fc-investment/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La struttura iniziale è descritta come maggioranza Manchester City e partecipazione di minoranza Yankees. La ripartizione 80/20 è documentata da fonti successive."
+    },
+    {
+     "date": "2024-09",
+     "buyer": "Marcelo Claure",
+     "seller": "Non specificato pubblicamente",
+     "stake_pct": 10,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Investimento nella holding City Football Group US Holdco LLC mediante acquisizione di una partecipazione azionaria.",
+     "sources": [
+      "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+      "https://www.sportsbusinessjournal.com/Articles/2024/09/17/marcelo-claure-new-york-city-fc-stake/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prezzo non divulgato."
+    }
+   ]
+  },
+  {
+   "id": "melbourne",
+   "name": "Melbourne City FC",
+   "city": "Melbourne",
+   "country": "AUS",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "AAMI Park",
+    "capacity": 30000,
+    "opened": "2010",
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.melbournepark.com.au/about/our-history/",
+     "https://melbournecityfc.com.au/about/about-us/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 100,
+     "control": true,
+     "start": "2014",
+     "end": null,
+     "vehicle": "Melbourne City FC Pty Ltd",
+     "sources": [
+      "https://melbournecityfc.com.au/about/about-us/",
+      "https://www.mancity.com/news/club-news/club-news/2014/january/club-announcement-22-january-2014"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La partecipazione del consorzio iniziale è stata successivamente consolidata. Il sito ufficiale del club dichiara la proprietà interamente in capo a CFG."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014-01",
+     "buyer": "Consorzio guidato da Manchester City Football Club",
+     "seller": "Peter Sidwell e precedenti azionisti di Melbourne Heart FC",
+     "stake_pct": 80,
+     "price_eur": null,
+     "price_original": {
+      "amount": 5303000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione dell'80% del capitale di Melbourne Heart Football Club Pty Limited. Il consorzio comprendeva anche gli azionisti di minoranza di Melbourne Storm, con il 20%. Il bilancio consolidato di CFG riporta un corrispettivo cash di GBP 5,303 milioni.",
+     "sources": [
+      "https://www.mancity.com/news/club-news/club-news/2014/january/club-announcement-22-january-2014",
+      "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/uuFthcqpRvS8ukgqDZ5jSnl8KX4xY8WLmgfGDtSjLqY/application-pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il comunicato iniziale descrive il 20% degli investitori australiani. Il bilancio CFG documenta l'acquisizione dell'80% e il corrispettivo pagato. Non è documentata in queste fonti la data esatta del successivo consolidamento del restante 20%."
+    }
+   ]
+  },
+  {
+   "id": "torque",
+   "name": "Montevideo City Torque",
+   "city": "Montevideo",
+   "country": "URY",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Centenario",
+    "capacity": 60235,
+    "opened": "1930",
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.estadiocentenario.uy/en/institutional/history/",
+     "https://www.auf.org.uy/download.php?archivo=Q29udGVuaWRvcy8yMzQ2Mi9BVUYgLSBFc3RhZG9zIGZpbmFuY2llcm9zIGFsIDMxLjEyLjIwMjEucGRm&nombre=QVVGIC0gRXN0YWRvcyBmaW5hbmNpZXJvcyBhbCAzMS4xMi4yMDIxLnBkZg%3D%3D&tipo=YXBwbGljYXRpb24vcGRm&tk=6d12a379b3194abb342e84ae676e59ea"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": null,
+     "control": true,
+     "start": "2017-04",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://montevideocitytorque.com/en/historia/",
+      "https://www.cityfootballgroup.com/clubs/montevideo-city-torque",
+      "https://montevideocitytorque.com/en/city-football-group/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il club conferma l'acquisizione il 6 aprile 2017. Esiste una discrepanza: una pagina istituzionale CFG del club indica invece il 5 aprile 2015. La percentuale esatta non è pubblicata. CFG dichiara che la proprietà è attualmente collocata in un blind trust per conformità alle regole CONMEBOL."
+    },
+    {
+     "owner_name": "Raúl Aquino",
+     "owner_type": "individual",
+     "hq_country": "URY",
+     "ubo_country": "URY",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2007-12",
+     "end": "2017-04",
+     "vehicle": null,
+     "sources": [
+      "https://montevideocitytorque.com/en/historia/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Fondatore del Club Atlético Torque. Non è disponibile una documentazione pubblica sufficiente per stabilire la percentuale di proprietà e la data di eventuali passaggi intermedi."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-04",
+     "buyer": "City Football Group",
+     "seller": "Raúl Aquino e precedenti proprietari",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione del club e ingresso nella rete internazionale di CFG.",
+     "sources": [
+      "https://montevideocitytorque.com/en/historia/",
+      "https://www.cityfootballgroup.com/clubs/montevideo-city-torque"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] La data 2017 è quella riportata dalla storia ufficiale del club. La pagina CFG dedicata al gruppo riporta invece 2015. Prezzo e percentuale non pubblicati."
+    }
+   ]
+  },
+  {
+   "id": "girona",
+   "name": "Girona FC",
+   "city": "Girona",
+   "country": "ESP",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadi Municipal de Montilivi",
+    "capacity": 9360,
+    "opened": "1970-08",
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.gironafc.cat/en/montilivi",
+     "https://web.girona.cat/esports/instal-lacions/equipaments/camps-futbol?id_equip=24234&p_p_id=com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_n1qLsX1huisD&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group (Midco) Limited",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 47.85,
+     "control": true,
+     "start": "2017-08",
+     "end": null,
+     "vehicle": "City Football Group (Midco) Limited",
+     "sources": [
+      "https://www.gironafc.cat/en/historia",
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+      "https://www.cityfootballgroup.com/company/ownership?comp-lzp9ky2r_page=2"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il bilancio 2024/25 indica il 47,85%. Nel 2024/25 la partecipazione era stata temporaneamente trasferita a Football Trustee Limited per le regole UEFA e ritrasferita a CFG Midco il 1 luglio 2025."
+    },
+    {
+     "owner_name": "MC Girona LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 35.0395,
+     "control": false,
+     "start": "2020-08",
+     "end": null,
+     "vehicle": "MC Girona LLC",
+     "sources": [
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+      "https://www.gironafc.cat/en/historia"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il veicolo è collegato all'investimento di Marcelo Claure. Il bilancio non identifica direttamente il beneficiario effettivo della partecipazione."
+    },
+    {
+     "owner_name": "Montilivi Ltd",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 15.8948,
+     "control": false,
+     "start": "2017-08",
+     "end": null,
+     "vehicle": "Montilivi Ltd",
+     "sources": [
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
+      "https://www.gironafc.cat/en/historia"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Percentuale risultante dai conti annuali. Il beneficiario effettivo non è identificato nelle fonti consultate."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-08",
+     "buyer": "City Football Group e Girona Football Group",
+     "seller": "Precedenti azionisti del Girona FC",
+     "stake_pct": 44.3,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione congiunta in parti uguali, con il 44,3% ciascuno, annunciata nell'agosto 2017.",
+     "sources": [
+      "https://www.cityfootballgroup.com/post/girona-fc-acquired-by-new-investors",
+      "https://www.gironafc.cat/en/historia"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il comunicato CFG del 13 agosto 2017 documenta il completamento dell'operazione."
+    },
+    {
+     "date": "2020-08",
+     "buyer": "Marcelo Claure",
+     "seller": "Girona Football Group",
+     "stake_pct": 35,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione di una partecipazione azionaria nel gruppo Girona Football Group. La nuova struttura dichiarata era CFG 47%, Claure 35% e Girona Football Group 16%.",
+     "sources": [
+      "https://www.gironafc.cat/en/historia",
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Le percentuali della struttura iniziale differiscono leggermente dalle percentuali risultanti dai conti 2024/25."
+    },
+    {
+     "date": "2024-07",
+     "buyer": "Football Trustee Limited",
+     "seller": "City Football Group (Midco) Limited",
+     "stake_pct": 47.85,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Trasferimento temporaneo della titolarità azionaria a un trustee indipendente per evitare conflitti UEFA tra Girona e Manchester City.",
+     "sources": [
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Trasferimento effettuato il 1 luglio 2024."
+    },
+    {
+     "date": "2025-07",
+     "buyer": "City Football Group (Midco) Limited",
+     "seller": "Football Trustee Limited",
+     "stake_pct": 47.85,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Ritrasferimento delle azioni alla holding CFG dopo la conclusione della stagione sportiva e l'autorizzazione UEFA.",
+     "sources": [
+      "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Data di trasferimento: 1 luglio 2025."
+    }
+   ]
+  },
+  {
+   "id": "shenzhen",
+   "name": "Shenzhen Peng City FC",
+   "city": "Shenzhen",
+   "country": "CHN",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Shenzhen Bao'an Stadium",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.cityfootballgroup.com/clubs/shenzhen-peng-city"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "deals": [],
+   "open_questions": [
+    "CFG conferma che il club, originariamente Sichuan Jiuniu FC, è entrato nel gruppo nel 2019. Il comunicato del 19 febbraio 2019 documenta un acquisto congiunto da parte di CFG, UBTECH e China Sports Capital, ma non specifica le rispettive percentuali.",
+    "Non è stata verificata una ripartizione azionaria aggiornata al dicembre 2026 né l'identità dei beneficiari effettivi degli investitori cinesi.",
+    "Non è stata individuata una fonte societaria sufficientemente affidabile che permetta di stabilire se CFG eserciti attualmente il controllo diretto o indiretto.",
+    "Non sono stati verificati con fonte primaria capienza, anno di inaugurazione e proprietario dello Shenzhen Bao'an Stadium.",
+    "Fonte primaria sull'ingresso nel capitale: https://www.cityfootballgroup.com/post/cfg-ubtech-and-china-sports-capital-acquire-sichuan-jiuniu"
+   ]
+  },
+  {
+   "id": "lommel",
+   "name": "Lommel SK",
+   "city": "Lommel",
+   "country": "BEL",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Soevereinstadion",
+    "capacity": 8000,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk",
+     "https://www.lommelsk.be/nl/nieuws.php?nieuwsId=851"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": null,
+     "control": true,
+     "start": "2020-05",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.cityfootballgroup.com/clubs/lommel-sk",
+      "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] CFG ha acquisito la maggioranza delle azioni. La percentuale esatta non è specificata nel comunicato ufficiale."
+    },
+    {
+     "owner_name": "Udi Shochatovitch",
+     "owner_type": "individual",
+     "hq_country": "ISR",
+     "ubo_country": "ISR",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": "2020-05",
+     "vehicle": null,
+     "sources": [
+      "https://www.nieuwsblad.be/sport/voetbal/paul-kerkhofs-voorzitter-van-sk-lommel-het-stadion-aan-de-gestelsedijk-wordt-een-proefproject-voor-city-group/56284453.html",
+      "https://www.nieuwsblad.be/sport/voetbal/officieel.-city-football-group-bevestigt-overname-van-lommel-sk/57979054.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Precedente proprietario israeliano. La stampa belga riporta che si era ritirato per ragioni finanziarie prima dell'acquisizione CFG."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-05",
+     "buyer": "City Football Group",
+     "seller": "Udi Shochatovitch e fondazione proprietaria precedente",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione della maggioranza delle azioni del club dopo il rinnovo della licenza professionistica. Paul Kerkhofs, presidente della fondazione, è rimasto nel consiglio di amministrazione.",
+     "sources": [
+      "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk",
+      "https://www.lommelsk.be/nl/nieuws.php?nieuwsId=851",
+      "https://www.skysports.com/football/news/11986441/manchester-city-owner-city-football-group-buys-belgian-side-lommel-sk"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il prezzo non è stato divulgato."
+    }
+   ]
+  },
+  {
+   "id": "troyes",
+   "name": "ESTAC Troyes",
+   "city": "Troyes",
+   "country": "FRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade de l'Aube",
+    "capacity": 20400,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club",
+     "https://www.cityfootballgroup.com/clubs/estac-troyes"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": null,
+     "control": true,
+     "start": "2020-09",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club",
+      "https://www.cityfootballgroup.com/clubs/estac-troyes"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] CFG è diventato azionista di maggioranza dopo la revisione DNCG. La percentuale non è indicata nel comunicato."
+    },
+    {
+     "owner_name": "Maxime Ray",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2020-09",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il comunicato CFG conferma una partecipazione di minoranza, senza specificarne la percentuale. Non è possibile verificare che superi il 10%."
+    },
+    {
+     "owner_name": "Daniel Masoni",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": "2020-09",
+     "vehicle": null,
+     "sources": [
+      "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] CFG dichiara di aver acquistato le azioni precedentemente possedute da Daniel Masoni. Non è stata verificata la data iniziale del suo controllo."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-09",
+     "buyer": "City Football Group",
+     "seller": "Daniel Masoni",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione della maggioranza delle azioni precedentemente detenute da Daniel Masoni, subordinata alla revisione e all'approvazione della DNCG. Contestuale ingresso di Maxime Ray come azionista di minoranza.",
+     "sources": [
+      "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prezzo e percentuale non divulgati."
+    }
+   ]
+  },
+  {
+   "id": "palermo",
+   "name": "Palermo FC",
+   "city": "Palermo",
+   "country": "ITA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Renzo Barbera",
+    "capacity": 36349,
+    "opened": "1932",
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.comune.palermo.it/wp-content/uploads/2025/06/f35bff2d-eedc-46a7-acb2-46e0dde9cb9f.pdf"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": null,
+     "control": true,
+     "start": "2022-07",
+     "end": null,
+     "vehicle": "City Football Group Midco Limited",
+     "sources": [
+      "https://www.palermofc.com/en/new-story",
+      "https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc",
+      "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/9VufnGDTE2i8ei1xCICG757GLPXd27Uzm0Zbi3HrJIw/application-pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] L'acquisizione iniziale dell'80% è documentata dal bilancio CFG. Non è stata verificata una percentuale aggiornata al 2 dicembre 2026 attraverso un bilancio societario recente. Eventuali aumenti di capitale successivi potrebbero aver modificato la percentuale."
+    },
+    {
+     "owner_name": "Dario Mirri",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": null,
+     "control": false,
+     "start": "2019",
+     "end": null,
+     "vehicle": "Hera Hora S.r.l.",
+     "sources": [
+      "https://www.palermofc.com/it/nuova-storia",
+      "https://www.ansa.it/sito/notizie/sport/calcio/2022/07/01/il-palermo-va-al-city-group-firmato-laccordo_202f8029-76f0-4f5a-8174-388a4aecbc3f.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Socio e presidente del club dopo il rilancio del 2019. La percentuale residua attuale non è stata verificata."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019",
+     "buyer": "Hera Hora S.r.l., riconducibile a Dario Mirri",
+     "seller": "Nuova acquisizione successiva al fallimento della precedente società",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Costituzione di una nuova struttura societaria e rilancio del Palermo dopo il fallimento della precedente società sportiva.",
+     "sources": [
+      "https://www.palermofc.com/it/nuova-storia"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Non è stato possibile verificare attraverso le fonti aperte il prezzo, la data esatta e la percentuale della procedura di assegnazione."
+    },
+    {
+     "date": "2022-07",
+     "buyer": "City Football Group",
+     "seller": "Dario Mirri tramite Hera Hora S.r.l.",
+     "stake_pct": 80,
+     "price_eur": null,
+     "price_original": {
+      "amount": 12700000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione dell'80% delle azioni di Palermo Football Club S.p.A. mediante pagamento cash e corrispettivo differito subordinato a condizioni di performance.",
+     "sources": [
+      "https://www.ansa.it/sito/notizie/sport/calcio/2022/07/01/il-palermo-va-al-city-group-firmato-laccordo_202f8029-76f0-4f5a-8174-388a4aecbc3f.html",
+      "https://s3.eu-west-2.amazonaws.com/document-api-images-live.ch.gov.uk/docs/9VufnGDTE2i8ei1xCICG757GLPXd27Uzm0Zbi3HrJIw/application-pdf",
+      "https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] ANSA riporta circa EUR 13 milioni più bonus. Il bilancio CFG riporta GBP 12,7 milioni di corrispettivo totale, di cui GBP 4,3 milioni differiti e condizionati. Non si tratta di una cifra convertita: le due fonti riportano valute e modalità di contabilizzazione differenti. Non è verificata l'inclusione del debito."
+    }
+   ]
+  },
+  {
+   "id": "bahia",
+   "name": "Esporte Clube Bahia SAF",
+   "city": "Salvador",
+   "country": "BRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Arena Fonte Nova",
+    "capacity": 50000,
+    "opened": "2013-04",
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.ba.gov.br/esporte/16/arena-fonte-nova",
+     "https://www.ba.gov.br/trabalho/197/arena-fonte-nova",
+     "https://www.arenafontenova.com.br/sobre/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 90,
+     "control": true,
+     "start": "2023-05",
+     "end": null,
+     "vehicle": "Esporte Clube Bahia SAF",
+     "sources": [
+      "https://esporteclubebahia.com.br/demonstracao-financeira/parceria-cfg/",
+      "https://esporteclubebahia.com.br/wp-content/uploads/2024/09/Esporte-Clube-Bahia-SAF-Relatorio-Anual-da-Sociedade-2023.pdf",
+      "https://repositorio-bahia.s3.amazonaws.com/wp-content/uploads/2025/04/17194246/Relatorio_Fin_ECB_24_v13.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il 90% del capitale della SAF appartiene a CFG. Il club associativo conserva il 10%."
+    },
+    {
+     "owner_name": "Esporte Clube Bahia Associação",
+     "owner_type": "members",
+     "hq_country": "BRA",
+     "ubo_country": "BRA",
+     "state_link": false,
+     "pct": 10,
+     "control": false,
+     "start": "2023-05",
+     "end": null,
+     "vehicle": "Esporte Clube Bahia Associação",
+     "sources": [
+      "https://esporteclubebahia.com.br/demonstracao-financeira/parceria-cfg/",
+      "https://repositorio-bahia.s3.amazonaws.com/wp-content/uploads/2025/04/17194246/Relatorio_Fin_ECB_24_v13.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Associazione originaria dei soci del club, con partecipazione del 10% nella SAF."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-05",
+     "buyer": "City Football Group",
+     "seller": "Esporte Clube Bahia Associação",
+     "stake_pct": 90,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1000000000,
+      "currency": "BRL"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Costituzione della Sociedade Anônima do Futebol e trasferimento della gestione del calcio alla nuova società. CFG acquisisce il 90% mediante investimento e impegni finanziari pluriennali. L'investimento complessivo annunciato è BRL 1 miliardo, comprendente pagamento dei debiti, investimenti nella squadra e infrastrutture.",
+     "sources": [
+      "https://ecbahiaassociacao.com.br/wp-content/uploads/2023/11/Comissao-da-SAF-Parecer-Completo.pdf",
+      "https://ge.globo.com/ba/futebol/times/bahia/noticia/2022/12/03/socios-do-bahia-aprovam-a-venda-de-90percent-da-saf-ao-grupo-city.ghtml",
+      "https://esporteclubebahia.com.br/demonstracao-financeira/parceria-cfg/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] BRL 1 miliardo è l'impegno complessivo dell'operazione, non un prezzo cash immediato per il 90% delle azioni. Il contratto prevede un impegno minimo di BRL 800 milioni e ulteriori possibilità di investimento. Durata dell'accordo: 90 anni."
+    }
+   ]
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai City FC",
+   "city": "Mumbai",
+   "country": "IND",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Mumbai Football Arena",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Ranbir Kapoor e Bimal Parekh",
+     "owner_type": "individual",
+     "hq_country": "IND",
+     "ubo_country": "IND",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2014",
+     "end": "2019-11",
+     "vehicle": "Mumbai City Football India Pvt Ltd",
+     "sources": [
+      "https://www.indiansuperleague.com/press-releases/city-football-group-acquires-majority-stake-in-hero-isl-club-mumbai-city-fc",
+      "https://www.cityfootballgroup.com/post/cfg-acquires-majority-stake-in-indian-super-league-s-mumbai-city-fc"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Proprietari fondatori. Le fonti non specificano la ripartizione individuale del capitale."
+    },
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 65,
+     "control": true,
+     "start": "2019-11",
+     "end": "2025-12",
+     "vehicle": null,
+     "sources": [
+      "https://www.indiansuperleague.com/press-releases/city-football-group-acquires-majority-stake-in-hero-isl-club-mumbai-city-fc",
+      "https://football.newstank.ch/article/view/424692/city-football-group-sale-of-majority-stake-65-in-mumbai-city-fc-india-1st.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Acquisizione del 65%, con il restante 35% detenuto congiuntamente dai soci fondatori."
+    },
+    {
+     "owner_name": "Ranbir Kapoor e Bimal Parekh",
+     "owner_type": "individual",
+     "hq_country": "IND",
+     "ubo_country": "IND",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2025-12",
+     "end": null,
+     "vehicle": "Mumbai City Football India Pvt Ltd",
+     "sources": [
+      "https://football.newstank.ch/article/view/424692/city-football-group-sale-of-majority-stake-65-in-mumbai-city-fc-india-1st.html",
+      "https://www.hindustantimes.com/sports/others/mumbai-city-confirms-exit-of-majority-stakeholders-city-football-group-due-to-isl-s-uncertainty-101766746062091-amp.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il 26 dicembre 2025 CFG ha confermato la cessione dell'intera partecipazione ai fondatori. La ripartizione attuale tra Kapoor e Parekh non è stata verificata."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-11",
+     "buyer": "City Football Group",
+     "seller": "Ranbir Kapoor e Bimal Parekh",
+     "stake_pct": 65,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione della partecipazione di maggioranza del club, mantenendo i fondatori come soci di minoranza.",
+     "sources": [
+      "https://www.indiansuperleague.com/press-releases/city-football-group-acquires-majority-stake-in-hero-isl-club-mumbai-city-fc",
+      "https://www.cityfootballgroup.com/post/cfg-acquires-majority-stake-in-indian-super-league-s-mumbai-city-fc"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prezzo non divulgato."
+    },
+    {
+     "date": "2025-12",
+     "buyer": "Ranbir Kapoor e Bimal Parekh tramite Mumbai City Football India Pvt Ltd",
+     "seller": "City Football Group",
+     "stake_pct": 65,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Cessione integrale della partecipazione di maggioranza di CFG ai soci fondatori del club.",
+     "sources": [
+      "https://football.newstank.ch/article/view/424692/city-football-group-sale-of-majority-stake-65-in-mumbai-city-fc-india-1st.html",
+      "https://www.hindustantimes.com/sports/others/mumbai-city-confirms-exit-of-majority-stakeholders-city-football-group-due-to-isl-s-uncertainty-101766746062091-amp.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il club ha confermato l'operazione il 26 dicembre 2025. Corrispettivo non pubblicato."
+    }
+   ]
+  },
+  {
+   "id": "yokohama",
+   "name": "Yokohama F. Marinos",
+   "city": "Yokohama",
+   "country": "JPN",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Nissan Stadium",
+    "capacity": 71624,
+    "opened": "1998-03",
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos",
+     "https://www.jleague.jp/en/club/yokohamafm/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Nissan Motor Co., Ltd.",
+     "owner_type": "corporate",
+     "hq_country": "JPN",
+     "ubo_country": "JPN",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Yokohama Marinos Ltd.",
+     "sources": [
+      "https://www.f-marinos.com/club/profile/",
+      "https://www.f-marinos.com/en/news/detail/2026-06-25/01"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Nissan è il principale azionista storico e ha riacquisito tutte le azioni detenute da CFG nel giugno 2026. La percentuale complessiva attuale non è stata verificata."
+    },
+    {
+     "owner_name": "City Football Group",
+     "owner_type": "mco_holding",
+     "hq_country": "GBR",
+     "ubo_country": "ARE",
+     "state_link": true,
+     "pct": 20,
+     "control": false,
+     "start": "2014-05",
+     "end": "2026-06",
+     "vehicle": null,
+     "sources": [
+      "https://global.nissannews.com/en/releases/140520-01-e",
+      "https://www.f-marinos.com/en/news/detail/2026-06-25/01",
+      "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] CFG è entrato nel capitale nel 2014 con una partecipazione di minoranza del 20%. La collaborazione commerciale e sportiva prosegue anche dopo la cessione."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014-05",
+     "buyer": "City Football Group",
+     "seller": "Nissan Motor Co., Ltd.",
+     "stake_pct": 20,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisizione di una partecipazione minoritaria del 20% e accordo di partnership strategica e commerciale.",
+     "sources": [
+      "https://global.nissannews.com/en/releases/140520-01-e",
+      "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prezzo non divulgato."
+    },
+    {
+     "date": "2026-06",
+     "buyer": "Nissan Motor Co., Ltd.",
+     "seller": "City Football Group",
+     "stake_pct": 20,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Trasferimento integrale a Nissan delle azioni detenute da CFG in Yokohama Marinos Ltd.",
+     "sources": [
+      "https://www.f-marinos.com/en/news/detail/2026-06-25/01",
+      "https://football.newstank.ch/article/view/446441/japan-city-football-group-sells-minority-stake-in-yokohama-f-marinos-back.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Annuncio ufficiale del 25 giugno 2026. Il prezzo non è stato divulgato. Le parti mantengono una partnership sportiva."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "NYCFC: verificare nei registri societari le percentuali esatte e la struttura dei beneficiari effettivi della holding. Le quote pubblicate per CFG, Yankee Global Enterprises e Marcelo Claure sono approssimative.",
+  "Melbourne City: verificare la data e la modalità con cui CFG ha consolidato il restante 20% detenuto inizialmente dal consorzio australiano.",
+  "Montevideo City Torque: risolvere la discrepanza tra la data del 5 aprile 2015 riportata da una pagina CFG e il 6 aprile 2017 indicato dalla storia ufficiale del club.",
+  "Girona: identificare i beneficiari effettivi di Montilivi Ltd e MC Girona LLC. Verificare eventuali variazioni azionarie intervenute dopo il bilancio 2024/25.",
+  "Shenzhen Peng City: mancano percentuali societarie, identificazione dei beneficiari effettivi e verifica dell'effettivo controllo attuale. Il comunicato del 2019 documenta soltanto l'acquisizione congiunta da parte di CFG, UBTECH e China Sports Capital.",
+  "Shenzhen Peng City: verificare capienza, anno di inaugurazione e titolarità dello Shenzhen Bao'an Stadium.",
+  "Lommel: verificare la percentuale esatta acquisita da CFG, la data iniziale del controllo di Udi Shochatovitch e l'eventuale prezzo dell'operazione.",
+  "ESTAC Troyes: verificare la percentuale acquisita da CFG, la quota di Maxime Ray e la data iniziale del controllo di Daniel Masoni.",
+  "Palermo: acquisire il bilancio societario più recente e verificare la percentuale effettiva di CFG, la quota residua di Hera Hora e l'eventuale partecipazione di altri azionisti sopra il 10%. Verificare inoltre la storia proprietaria tra il 2000 e il fallimento del 2019, inclusa la proprietà di Maurizio Zamparini.",
+  "Bahia: verificare gli eventuali aggiornamenti del capitale della SAF successivi al bilancio 2024 e distinguere gli investimenti effettivamente versati dagli impegni contrattuali pluriennali.",
+  "Mumbai City: verificare la ripartizione individuale delle quote tra Ranbir Kapoor e Bimal Parekh dopo il riacquisto del 65% nel dicembre 2025. Mancano anche prezzo e dettagli contrattuali della cessione.",
+  "Mumbai City: verificare capienza, anno di inaugurazione e titolarità giuridica del Mumbai Football Arena.",
+  "Yokohama F. Marinos: verificare le percentuali di Nissan e degli altri azionisti dopo la riacquisizione del 20% di CFG nel giugno 2026.",
+  "Per tutti gli undici club: i prezzi delle operazioni non pubblicati dalle fonti consultate sono stati lasciati null. Non sono state effettuate conversioni valutarie.",
+  "La ricostruzione storica dal 2000 non è completa per tutti i club: in particolare, per Shenzhen, Lommel, Troyes e Palermo occorrono ulteriori registri societari e bilanci storici per documentare tutti i passaggi di controllo."
+ ]
+}

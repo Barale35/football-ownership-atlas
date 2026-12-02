@@ -205,7 +205,7 @@
   "league": "ita-2",
   "country": "ITA",
   "city": "Palermo",
-  "stadium": null,
+  "stadium": "palermo-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -225,7 +225,7 @@
   "league": "esp-2",
   "country": "ESP",
   "city": "Girona",
-  "stadium": null,
+  "stadium": "girona-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -245,7 +245,7 @@
   "league": "bel-2",
   "country": "BEL",
   "city": "Lommel",
-  "stadium": null,
+  "stadium": "lommel-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -265,7 +265,7 @@
   "league": "outside",
   "country": "AUS",
   "city": "Melbourne",
-  "stadium": null,
+  "stadium": "melbourne-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -275,7 +275,7 @@
   "league": "outside",
   "country": "URY",
   "city": "Montevideo",
-  "stadium": null,
+  "stadium": "torque-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -285,7 +285,7 @@
   "league": "outside",
   "country": "CHN",
   "city": "Shenzhen",
-  "stadium": null,
+  "stadium": "shenzhen-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -295,7 +295,7 @@
   "league": "outside",
   "country": "BRA",
   "city": "Salvador",
-  "stadium": null,
+  "stadium": "bahia-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -315,7 +315,7 @@
   "league": "outside",
   "country": "JPN",
   "city": "Yokohama",
-  "stadium": null,
+  "stadium": "yokohama-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },

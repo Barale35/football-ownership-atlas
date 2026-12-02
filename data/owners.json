@@ -3010,5 +3010,125 @@
    "en": "Argentine agent; sole administrator of Score Club 2019, which holds 'just over 97%' of Elche (Alicante Plaza, Apr 2022 and Nov 2023; May 2021 article said 99%, Dec 2020 'more than 98%', Jun 2020 'almost 93%'). pct null because only approximate figures exist. Score Club partners include Jorge Hank (MEX), Dario Benedetto, Gustavo Bou and lawyer Ricardo Pini (May 2021); their stakes are not disclosed. Shares pledged to Tenama until the price is paid. Latest opened source Nov 2023: 2024-26 continuity not confirmed in this session.",
    "it": ""
   }
+ },
+ {
+  "id": "raul-aquino",
+  "name": "Raúl Aquino",
+  "type": "individual",
+  "hq_country": "URY",
+  "ubo_country": "URY",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Fondatore del Club Atlético Torque. Non è disponibile una documentazione pubblica sufficiente per stabilire la percentuale di proprietà e la data di eventuali passaggi intermedi.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mc-girona-llc",
+  "name": "MC Girona LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Il veicolo è collegato all'investimento di Marcelo Claure. Il bilancio non identifica direttamente il beneficiario effettivo della partecipazione.",
+   "it": ""
+  }
+ },
+ {
+  "id": "montilivi-ltd",
+  "name": "Montilivi Ltd",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Percentuale risultante dai conti annuali. Il beneficiario effettivo non è identificato nelle fonti consultate.",
+   "it": ""
+  }
+ },
+ {
+  "id": "udi-shochatovitch",
+  "name": "Udi Shochatovitch",
+  "type": "individual",
+  "hq_country": "ISR",
+  "ubo_country": "ISR",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Precedente proprietario israeliano. La stampa belga riporta che si era ritirato per ragioni finanziarie prima dell'acquisizione CFG.",
+   "it": ""
+  }
+ },
+ {
+  "id": "maxime-ray",
+  "name": "Maxime Ray",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Il comunicato CFG conferma una partecipazione di minoranza, senza specificarne la percentuale. Non è possibile verificare che superi il 10%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "daniel-masoni",
+  "name": "Daniel Masoni",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] CFG dichiara di aver acquistato le azioni precedentemente possedute da Daniel Masoni. Non è stata verificata la data iniziale del suo controllo.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dario-mirri",
+  "name": "Dario Mirri",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Socio e presidente del club dopo il rilancio del 2019. La percentuale residua attuale non è stata verificata.",
+   "it": ""
+  }
+ },
+ {
+  "id": "esporte-clube-bahia-associacao",
+  "name": "Esporte Clube Bahia Associação",
+  "type": "members",
+  "hq_country": "BRA",
+  "ubo_country": "BRA",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Associazione originaria dei soci del club, con partecipazione del 10% nella SAF.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ranbir-kapoor-e-bimal-parekh",
+  "name": "Ranbir Kapoor e Bimal Parekh",
+  "type": "individual",
+  "hq_country": "IND",
+  "ubo_country": "IND",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Proprietari fondatori. Le fonti non specificano la ripartizione individuale del capitale.",
+   "it": ""
+  }
+ },
+ {
+  "id": "nissan-motor-co-ltd",
+  "name": "Nissan Motor Co., Ltd.",
+  "type": "corporate",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": false,
+  "note": {
+   "en": "[external AI research] Nissan è il principale azionista storico e ha riacquisito tutte le azioni detenute da CFG nel giugno 2026. La percentuale complessiva attuale non è stata verificata.",
+   "it": ""
+  }
  }
 ]

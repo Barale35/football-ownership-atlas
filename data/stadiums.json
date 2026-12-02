@@ -1065,21 +1065,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "troyes-stadium",
-  "name": "Stade de l'Aube",
-  "city": "Troyes",
-  "capacity": null,
-  "opened": null,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
-  "verification": "to_verify"
- },
- {
   "id": "le-havre-stadium",
   "name": "Stade Océane (Stade CMA CGM Océane)",
   "city": "Le Havre",
@@ -1485,21 +1470,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "nycfc-stadium",
-  "name": "Yankee Stadium (temporary home; Etihad Park to open 17 Jul 2027)",
-  "city": "New York",
-  "capacity": 46537,
-  "opened": 2009,
-  "club_owned": "no",
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
   "id": "new-york-red-bulls-stadium",
   "name": "Sports Illustrated Stadium (Red Bull Arena)",
   "city": "Harrison",
@@ -1857,6 +1827,156 @@
    "it": ""
   },
   "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "nycfc-stadium",
+  "name": "Yankee Stadium",
+  "city": "New York",
+  "capacity": 46537,
+  "opened": "2009",
+  "club_owned": "no",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlb.com/yankees/ballpark/new-york-city-football-club",
+  "verification": "to_verify"
+ },
+ {
+  "id": "melbourne-stadium",
+  "name": "AAMI Park",
+  "city": "Melbourne",
+  "capacity": 30000,
+  "opened": "2010",
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.melbournepark.com.au/about/our-history/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "torque-stadium",
+  "name": "Estadio Centenario",
+  "city": "Montevideo",
+  "capacity": 60235,
+  "opened": "1930",
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.estadiocentenario.uy/en/institutional/history/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "girona-stadium",
+  "name": "Estadi Municipal de Montilivi",
+  "city": "Girona",
+  "capacity": 9360,
+  "opened": "1970-08",
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.gironafc.cat/en/montilivi",
+  "verification": "to_verify"
+ },
+ {
+  "id": "shenzhen-stadium",
+  "name": "Shenzhen Bao'an Stadium",
+  "city": "Shenzhen",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cityfootballgroup.com/clubs/shenzhen-peng-city",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lommel-stadium",
+  "name": "Soevereinstadion",
+  "city": "Lommel",
+  "capacity": 8000,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk",
+  "verification": "to_verify"
+ },
+ {
+  "id": "troyes-stadium",
+  "name": "Stade de l'Aube",
+  "city": "Troyes",
+  "capacity": 20400,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cityfootballgroup.com/post/city-football-group-add-estac-troyes-as-tenth-club",
+  "verification": "to_verify"
+ },
+ {
+  "id": "palermo-stadium",
+  "name": "Stadio Renzo Barbera",
+  "city": "Palermo",
+  "capacity": 36349,
+  "opened": "1932",
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.comune.palermo.it/wp-content/uploads/2025/06/f35bff2d-eedc-46a7-acb2-46e0dde9cb9f.pdf",
+  "verification": "to_verify"
+ },
+ {
+  "id": "bahia-stadium",
+  "name": "Arena Fonte Nova",
+  "city": "Salvador",
+  "capacity": 50000,
+  "opened": "2013-04",
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.ba.gov.br/esporte/16/arena-fonte-nova",
+  "verification": "to_verify"
+ },
+ {
+  "id": "yokohama-stadium",
+  "name": "Nissan Stadium",
+  "city": "Yokohama",
+  "capacity": 71624,
+  "opened": "1998-03",
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos",
   "verification": "to_verify"
  }
 ]

@@ -70,6 +70,13 @@
   "coverage": "partial"
  },
  {
+  "id": "che-1",
+  "name": "Swiss Super League",
+  "country": "CHE",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
   "id": "usa-1",
   "name": "MLS",
   "country": "USA",

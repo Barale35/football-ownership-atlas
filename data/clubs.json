@@ -2548,5 +2548,125 @@
   "stadium": "willem-ii-stadium",
   "ownership_model": "members",
   "coverage": "full"
+ },
+ {
+  "id": "fc-basel",
+  "name": "FC Basel 1893",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Basel",
+  "stadium": "fc-basel-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "grasshopper-club-zurich",
+  "name": "Grasshopper Club Zürich",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Zurich",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-lausanne-sport",
+  "name": "FC Lausanne-Sport",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Lausanne",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-lugano",
+  "name": "FC Lugano",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Lugano",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-luzern",
+  "name": "FC Luzern",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Lucerne",
+  "stadium": null,
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "servette-fc",
+  "name": "Servette FC",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Geneva",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-sion",
+  "name": "FC Sion",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Sion",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-st-gallen",
+  "name": "FC St. Gallen 1879",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "St. Gallen",
+  "stadium": null,
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-thun",
+  "name": "FC Thun",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Thun",
+  "stadium": null,
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-vaduz",
+  "name": "FC Vaduz",
+  "league": "che-1",
+  "country": "LIE",
+  "city": "Vaduz",
+  "stadium": "fc-vaduz-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "bsc-young-boys",
+  "name": "BSC Young Boys",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Bern",
+  "stadium": null,
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-zurich",
+  "name": "FC Zürich",
+  "league": "che-1",
+  "country": "CHE",
+  "city": "Zurich",
+  "stadium": null,
+  "ownership_model": null,
+  "coverage": "pending"
  }
 ]

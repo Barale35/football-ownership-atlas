@@ -2938,5 +2938,35 @@
   },
   "capacity_source": "https://www.willem-ii.nl/koning-willem-ii-stadion",
   "verification": "to_verify"
+ },
+ {
+  "id": "fc-basel-stadium",
+  "name": "St. Jakob-Park",
+  "city": "Basel",
+  "capacity": 38512,
+  "opened": 2001,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/St._Jakob-Park",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-vaduz-stadium",
+  "name": "Rheinpark Stadion",
+  "city": "Vaduz",
+  "capacity": 7584,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://alchetron.com/FC-Vaduz",
+  "verification": "to_verify"
  }
 ]

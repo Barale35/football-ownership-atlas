@@ -1,0 +1,1010 @@
+{
+ "scope": "Super League (Switzerland) — all 12 clubs of the 2026-27 season",
+ "researched_on": "2026-12-03",
+ "researched_by": "Perplexity",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "fc-basel",
+   "name": "FC Basel 1893",
+   "city": "Basel",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "St. Jakob-Park",
+    "capacity": 38512,
+    "opened": 2001,
+    "club_owned": "no",
+    "owner_type": "other",
+    "sources": [
+     "https://en.wikipedia.org/wiki/St._Jakob-Park",
+     "https://www.football-stadiums.co.uk/grounds/switzerland/st-jakob-park/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Basel Holding AG",
+     "owner_type": "corporate",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": 75,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "FC Basel Holding AG → FC Basel 1893 AG (professional operations)",
+     "chain": [
+      {
+       "owner_name": "David Degen",
+       "owner_type": "individual",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 40,
+       "control": false,
+       "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+       ],
+       "confidence": "B"
+      },
+      {
+       "owner_name": "Andreas Rey",
+       "owner_type": "individual",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 18.41,
+       "control": false,
+       "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+       ],
+       "confidence": "B",
+       "of": "FC Basel Holding AG"
+      },
+      {
+       "owner_name": "Ursula Rey-Krayer",
+       "owner_type": "individual",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 18.41,
+       "control": false,
+       "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+       ],
+       "confidence": "B",
+       "of": "FC Basel Holding AG"
+      },
+      {
+       "owner_name": "Johannes Barth, Marco Gadola, Dani Büchi, Dan Holzmann (group)",
+       "owner_type": "individual",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 15.14,
+       "control": false,
+       "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+       ],
+       "confidence": "B",
+       "of": "FC Basel Holding AG"
+      },
+      {
+       "owner_name": "Manor AG, J. Safra Sarasin, Novasearch AG, MCH Group AG, Weitnauer Holding AG (group)",
+       "owner_type": "corporate",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 8.04,
+       "control": false,
+       "sources": [
+        "https://en.wikipedia.org/wiki/FC_Basel"
+       ],
+       "confidence": "B",
+       "of": "FC Basel Holding AG"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Basel",
+      "https://www.edgepedia.org/fc-basel",
+      "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432"
+     ],
+     "confidence": "B",
+     "note": "Holding owns 75% of the professional company; members' association owns 25%. David Degen took 91.96% of the holding from Bernhard Burgener in May 2021, then resold shares so no single shareholder holds a majority; the split above reflects the announced post-resale distribution. Current exact register not re-verified from a Grade A source."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Bernhard Burgener",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": "2021-05-11",
+     "sources": [
+      "https://www.edgepedia.org/fc-basel"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "David Degen-led shareholder group (FCB Holding AG)",
+     "ubo_country": "CHE",
+     "start": "2021-05-11",
+     "end": null,
+     "sources": [
+      "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432",
+      "https://www.edgepedia.org/fc-basel"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-05-11",
+     "buyer": "David Degen",
+     "seller": "Bernhard Burgener",
+     "stake_pct": 91.96,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Out-of-court settlement; Degen took all of Burgener's shares in FC Basel Holding AG, committing to resell part within a Basel-based solution",
+     "sources": [
+      "https://www.edgepedia.org/fc-basel",
+      "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "grasshopper-club-zurich",
+   "name": "Grasshopper Club Zürich",
+   "city": "Zurich",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bridge Football Group Switzerland AG",
+     "owner_type": "mco_holding",
+     "hq_country": "CHE",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": 96.47,
+     "control": true,
+     "start": "2026-06-29",
+     "end": null,
+     "vehicle": "Grasshopper Fussball AG (operating company); acquirer Bridge Football Group Switzerland AG",
+     "chain": [
+      {
+       "owner_name": "Bridge Football Group",
+       "owner_type": "mco_holding",
+       "hq_country": null,
+       "ubo_country": "CHN",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577",
+        "https://financefootball.com/en/2026/07/01/los-angeles-fc-sells-swiss-club-grasshopper-to-bridge-football-group/"
+       ],
+       "confidence": "C"
+      }
+     ],
+     "other_clubs": [
+      "Lower-tier clubs in the Netherlands, Italy and China (per AP; exact clubs not verified this session)"
+     ],
+     "sources": [
+      "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football",
+      "https://www.sportcal.com/news/lafc-sells-swiss-side-grasshopper-after-fan-protests-citing-consolidation/",
+      "https://fcbusiness.co.uk/news/lafc-sell-majority-stake-in-grasshopper-club-zurich/",
+      "https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/"
+     ],
+     "confidence": "B",
+     "note": "Bridge acquired LAFC's 96.47% stake in Grasshopper Fussball AG on 29 June 2026; financial terms not disclosed. Ultimate backers of Bridge Football Group reported as primarily China-based; no Grade A register of the group opened."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Champion Union HK Holding Limited",
+     "ubo_country": "CHN",
+     "start": "2020-04",
+     "end": "2024",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Zurich",
+      "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Los Angeles FC",
+     "ubo_country": "USA",
+     "start": "2024",
+     "end": "2026-06-29",
+     "sources": [
+      "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577",
+      "https://www.sportcal.com/news/lafc-sells-swiss-side-grasshopper-after-fan-protests-citing-consolidation/"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Bridge Football Group Switzerland AG",
+     "ubo_country": "CHN",
+     "start": "2026-06-29",
+     "end": null,
+     "sources": [
+      "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-04",
+     "buyer": "Champion Union HK Holding Limited",
+     "seller": null,
+     "stake_pct": 90,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Zurich"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2024",
+     "buyer": "Los Angeles FC",
+     "seller": "Champion Union HK / prior owners",
+     "stake_pct": 96.5,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
+     ],
+     "confidence": "C",
+     "note": "Exact date and price not disclosed in sources opened."
+    },
+    {
+     "date": "2026-06-29",
+     "buyer": "Bridge Football Group Switzerland AG",
+     "seller": "Los Angeles FC",
+     "stake_pct": 96.47,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Sale of LAFC's majority stake in Grasshopper Fussball AG",
+     "sources": [
+      "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football",
+      "https://fcbusiness.co.uk/news/lafc-sell-majority-stake-in-grasshopper-club-zurich/"
+     ],
+     "confidence": "B",
+     "note": "Financial terms not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "fc-lausanne-sport",
+   "name": "FC Lausanne-Sport",
+   "city": "Lausanne",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "INEOS (Jim Ratcliffe)",
+     "owner_type": "corporate",
+     "hq_country": "CHE",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2017-11-13",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Manchester United (INEOS minority stake)",
+      "OGC Nice (being sold per RMC, Oct 2026)"
+     ],
+     "sources": [
+      "https://www.lausanne-sport.ch/en/pages/organisation",
+      "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+      "https://www.nytimes.com/athletic/7723604/2026/10/26/ineos-jim-ratcliffe-lausanne-sport",
+      "https://www.sportcal.com/news/ineos-puts-fc-lausanne-sport-on-market-as-sports-downsizing-continues/"
+     ],
+     "confidence": "B",
+     "note": "Club's own website states that on 1 March 2026 legal ownership was transferred to an independent UK-based company under a blind trust agreement; INEOS regained 'the entirety of its participations' per an April 2026 club licence statement. On 26 October 2026 The Athletic reported INEOS has put the club up for sale (Alvarez & Marsal mandated). Stake percentage not sourced."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "INEOS (Jim Ratcliffe)",
+     "ubo_country": "GBR",
+     "start": "2017-11-13",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+      "https://www.rts.ch/sport/football/2026/article/lausanne-sport-le-groupe-ineos-cherche-un-repreneur-29397644.html"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-11-13",
+     "buyer": "INEOS (Jim Ratcliffe)",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lausanne-Sport"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-lugano",
+   "name": "FC Lugano",
+   "city": "Lugano",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Joe Mansueto",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2021-08-18",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Chicago Fire FC (MLS)"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lugano",
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html",
+      "https://www.lequipe.fr/Football/Actualites/Leader-de-c4-et-du-championnat-suisse-proprietaire-americain-et-nouveau-stade-lugano-les-ambitions-d-un-trouble-fete/1744660"
+     ],
+     "confidence": "B",
+     "note": "American billionaire Joe Mansueto (owner of Chicago Fire FC) bought the club from Angelo Renzetti, announced 18 August 2021. Stake percentage and price not sourced."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Angelo Renzetti",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": "2021-08-18",
+     "sources": [
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Joe Mansueto",
+     "ubo_country": "USA",
+     "start": "2021-08-18",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lugano"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-08-18",
+     "buyer": "Joe Mansueto",
+     "seller": "Angelo Renzetti",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-luzern",
+   "name": "FC Luzern",
+   "city": "Lucerne",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "FCL Holding AG",
+     "owner_type": "corporate",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": 71,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "FC Luzern-Innerschweiz AG",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Luzern",
+      "https://www.northdata.com/FC%20Luzern-Innerschweiz%20AG,%20Luzern/CHE-112.620.948"
+     ],
+     "confidence": "C",
+     "note": "FCL Holding AG holds 71% of FC Luzern-Innerschweiz AG; the remaining 29% and the shareholders above FCL Holding AG were not sourced this session."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "servette-fc",
+   "name": "Servette FC",
+   "city": "Geneva",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Fondation 1890",
+     "owner_type": "corporate",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2015-06",
+     "end": null,
+     "vehicle": "Servette Football Club 1890 SA",
+     "chain": [
+      {
+       "owner_name": "Fondation 1890 (Geneva foundation, funded mainly by Fondation Hans Wilsdorf / Rolex; chaired by Grégoire Pictet since 1 Jan 2026)",
+       "owner_type": "corporate",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.letemps.ch/sport/didier-fischer-quitte-la-presidence-de-la-fondation-1890-proprietaire-des-quatre-servette",
+        "https://www.letemps.ch/sport/football/la-fondation-1890-qui-chapeaute-les-equipes-de-servette-de-quatre-sports-va-changer-de-president"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [
+      "Servette FC Chênois Féminin (football)",
+      "Genève-Servette HC (ice hockey)",
+      "Servette Rugby Genève"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC",
+      "https://www.letemps.ch/sport/didier-fischer-quitte-la-presidence-de-la-fondation-1890-proprietaire-des-quatre-servette",
+      "https://servettefc.ch/communique-officiel-de-la-fondation-1890/"
+     ],
+     "confidence": "B",
+     "note": "Fondation 1890 has held 100% of SFC SA since June 2015; it is a private foundation supervised by the public supervisory authority and financed mainly by the Fondation Hans Wilsdorf (owner of Rolex). Foundation presidency passed from Didier Fischer to Grégoire Pictet on 1 January 2026."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Fondation 1890",
+     "ubo_country": "CHE",
+     "start": "2015-06",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-06",
+     "buyer": "Fondation 1890",
+     "seller": null,
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-sion",
+   "name": "FC Sion",
+   "city": "Sion",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Christian Constantin",
+     "owner_type": "individual",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2003",
+     "end": null,
+     "vehicle": "Christian Constantin SA (his architecture/property company, involved in club financing)",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.rts.ch/sport/football/2026/article/fc-sion-christian-constantin-vise-le-haut-du-tableau-29310737.html",
+      "https://www.cityam.com/former-balotelli-club-building-roller-coaster-in-420m-stadium-development/",
+      "https://www.lenouvelliste.ch/valais/christian-constantin-sa-en-litige-avec-le-fisc-genevois-sur-ses-deductions-pour-le-fc-sion-1523600"
+     ],
+     "confidence": "B",
+     "note": "Constantin has been president continuously since 2003 and is described as the club's owner; his company Christian Constantin SA is in a tax dispute with Geneva over deductions linked to FC Sion sponsorship. Exact stake percentage not sourced."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Christian Constantin",
+     "ubo_country": "CHE",
+     "start": "2003",
+     "end": null,
+     "sources": [
+      "https://www.rts.ch/sport/football/2026/article/fc-sion-christian-constantin-vise-le-haut-du-tableau-29310737.html"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "fc-st-gallen",
+   "name": "FC St. Gallen 1879",
+   "city": "St. Gallen",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Dispersed private shareholders (no controlling owner identified)",
+     "owner_type": "individual",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Fussballclub St. Gallen 1879 AG",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html",
+      "https://www.edgepedia.org/fc-st-gallen"
+     ],
+     "confidence": "C",
+     "note": "In May 2026 a shareholder dispute was resolved: president Matthias Hüppi stayed; Patrick Thoma (holder of 15%) and three other major shareholders (Roland Gutjahr, Martin Jäger, Ernst Eisenhut) sold their shares and left, shrinking the shareholder group from 10 to 6. No holder with 10%+ or control was verified after that reset; full current register not sourced."
+    }
+   ],
+   "history": [],
+   "deals": [
+    {
+     "date": "2026-05",
+     "buyer": null,
+     "seller": "Patrick Thoma and three other major shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Exit of four major shareholders incl. Thoma's 15% stake",
+     "sources": [
+      "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
+     ],
+     "confidence": "B",
+     "note": "Buyers and price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-thun",
+   "name": "FC Thun",
+   "city": "Thun",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Berner Oberland United AG",
+     "owner_type": "corporate",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": 58,
+     "control": true,
+     "start": "2026-10-20",
+     "end": null,
+     "vehicle": "FC Thun AG (via Berner Oberland United AG)",
+     "chain": [
+      {
+       "owner_name": "Alexander Lühr",
+       "owner_type": "individual",
+       "hq_country": "CHE",
+       "ubo_country": "CHE",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+        "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+      "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk",
+      "https://www.bluewin.ch/en/sport/football/dominik-albrecht-returns-to-fc-thun-as-director-of-sports-li.3642110"
+     ],
+     "confidence": "B",
+     "note": "Club statement (20 Oct 2026): Berner Oberland United AG, owned by Graubünden investor Alexander Lühr, bought Beat Fahrni's shares and holds 58% of FC Thun AG. Other holders: Pacific Media Group 8%, members' club (Verein FC Thun Berner Oberland) 4%, ~1,800 regional small shareholders 30%. Statutes cap any shareholder's voting rights at 35%."
+    },
+    {
+     "owner_name": "Pacific Media Group",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 8,
+     "control": false,
+     "start": "2015-11",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+      "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+     ],
+     "confidence": "B",
+     "note": "US-based investment group (Chien Lee and partners); entered in 2015 and kept 8% after the October 2026 change of control."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Beat Fahrni",
+     "ubo_country": "CHE",
+     "start": "2015-11",
+     "end": "2026-10-20",
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Thun",
+      "https://www.bbc.com/sport/football/articles/c0433176p6zo"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Alexander Lühr (Berner Oberland United AG) majority",
+     "ubo_country": "CHE",
+     "start": "2026-10-20",
+     "end": null,
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-11",
+     "buyer": "Pacific Media Group",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1000000,
+      "currency": "CHF"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Initial CHF 1m payment for ~5% of FC Thun Berner Oberland SA, with a further CHF 2.5m planned to reach ~20%",
+     "sources": [
+      "https://www.lematin.ch/story/non-le-fc-thoune-n-a-pas-vendu-son-ame-246585626824",
+      "https://en.wikipedia.org/wiki/FC_Thun"
+     ],
+     "confidence": "B",
+     "note": "Figures from Le Matin at the time of entry; whether the second tranche completed as planned not verified."
+    },
+    {
+     "date": "2026-10-20",
+     "buyer": "Berner Oberland United AG",
+     "seller": "Beat Fahrni",
+     "stake_pct": 58,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Purchase of Fahrni's shares giving Lühr's vehicle 58% of FC Thun AG (voting capped at 35%)",
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+      "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-vaduz",
+   "name": "FC Vaduz",
+   "city": "Vaduz",
+   "country": "LIE",
+   "league": "Super League Svizzera",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Rheinpark Stadion",
+    "capacity": 7584,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://alchetron.com/FC-Vaduz"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "House of Liechtenstein (per secondary sources)",
+     "owner_type": "family",
+     "hq_country": "LIE",
+     "ubo_country": "LIE",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://tifo.si/fc-vaduz",
+      "https://alchetron.com/FC-Vaduz",
+      "https://www.wikiwand.com/fr/articles/FC_Vaduz"
+     ],
+     "confidence": "C",
+     "note": "Only weak secondary sources (aggregators) name the Princely House of Liechtenstein as owner; no Grade A/B source opened confirms this. Chairman Ruth Ospelt. Requires verification."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "bsc-young-boys",
+   "name": "BSC Young Boys",
+   "city": "Bern",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Jöggi Rihs (Hans-Ueli Rihs) and family, with Stefan Rihs and Christoph Spycher as minority co-owners",
+     "owner_type": "family",
+     "hq_country": "CHE",
+     "ubo_country": "CHE",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "BSC Young Boys AG",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.bscyb.ch/news?nID=13988",
+      "https://www.forbes.com/profile/hans-ueli-rihs/",
+      "https://directoroffootball.com/directors/christoph-spycher/",
+      "https://www.northdata.com/BSC%20Young%20Boys%20AG,%20Bern/CHE-111.703.951"
+     ],
+     "confidence": "B",
+     "note": "Club statement (8 Feb 2024): majority shareholder Jöggi Rihs; his son Stefan Rihs took a substantial stake in 2022 as succession planning, and board delegate for sport Christoph Spycher acquired a minority stake from the Rihs family in Feb 2024. Forbes lists Rihs & family as owners of BSC Young Boys. Exact percentages not published in sources opened. In Nov 2026 Rihs transferred 66.7% of Swiss Casinos Holding (separate company) to a charitable foundation — no indication this affects YB."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Jöggi Rihs (Hans-Ueli Rihs) and family",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": null,
+     "sources": [
+      "https://www.bscyb.ch/news?nID=13988",
+      "https://www.forbes.com/profile/hans-ueli-rihs/"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-02-08",
+     "buyer": "Christoph Spycher",
+     "seller": "Rihs family",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority stake transferred from the Rihs family to board delegate Christoph Spycher",
+     "sources": [
+      "https://www.bscyb.ch/news?nID=13988"
+     ],
+     "confidence": "A",
+     "note": "Stake size and price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "fc-zurich",
+   "name": "FC Zürich",
+   "city": "Zurich",
+   "country": "CHE",
+   "league": "Super League Svizzera",
+   "ownership_model": null,
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "FC Zürich: no ownership source opened this session; the club's legal form (association vs AG) and any 10%+ holders remain unverified.",
+  "FC Vaduz: ownership by the House of Liechtenstein rests only on aggregator sources (Grade C); needs confirmation from a Liechtenstein register or club statement.",
+  "FC Luzern: holders of the remaining 29% of FC Luzern-Innerschweiz AG and the chain above FCL Holding AG not sourced.",
+  "FC St. Gallen: post-May 2026 shareholder register (after four major shareholders exited) not sourced; whether any holder now has 10%+ is unknown.",
+  "BSC Young Boys: exact percentage split between Jöggi Rihs, Stefan Rihs and Christoph Spycher not published.",
+  "FC Sion: Constantin's exact stake and the role of Christian Constantin SA in the club's capital not sourced.",
+  "Grasshopper: ultimate beneficial owners of Bridge Football Group (reported as primarily China-based backers) not verified from a register; exact identity of Bridge's other clubs not confirmed.",
+  "Lausanne-Sport: the 1 March 2026 blind-trust/UK company structure described on the club website is not fully explained (relationship to INEOS); stake percentage never disclosed.",
+  "Stadiums: only Basel's St. Jakob-Park is sourced this session; stadium name/capacity/ownership for the other 11 clubs (Wankdorf, Letzigrund, kybunpark, Tourbillon, etc.) left empty rather than filled from memory.",
+  "Pre-2020 ownership histories since 2000 (e.g. Basel before Burgener, Young Boys before Rihs, Sion before 2003, Servette before 2015) were not researched this session."
+ ]
+}

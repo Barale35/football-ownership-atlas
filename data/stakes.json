@@ -10541,5 +10541,442 @@
   "confidence": "A",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-fc-basel-holding-ag-None",
+  "owner": "fc-basel-holding-ag",
+  "target_type": "club",
+  "target": "fc-basel",
+  "pct": 75,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "FC Basel Holding AG → FC Basel 1893 AG (professional operations)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel",
+   "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432",
+   "https://www.edgepedia.org/fc-basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-holding-ag-david-degen",
+  "owner": "david-degen",
+  "target_type": "owner",
+  "target": "fc-basel-holding-ag",
+  "pct": 40,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-holding-ag-andreas-rey",
+  "owner": "andreas-rey",
+  "target_type": "owner",
+  "target": "fc-basel-holding-ag",
+  "pct": 18.41,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-holding-ag-ursula-rey-krayer",
+  "owner": "ursula-rey-krayer",
+  "target_type": "owner",
+  "target": "fc-basel-holding-ag",
+  "pct": 18.41,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-holding-ag-johannes-barth-marco-gadola-dani-buchi-dan-holzm",
+  "owner": "johannes-barth-marco-gadola-dani-buchi-dan-holzm",
+  "target_type": "owner",
+  "target": "fc-basel-holding-ag",
+  "pct": 15.14,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-holding-ag-manor-ag-j-safra-sarasin-novasearch-ag-mch-group",
+  "owner": "manor-ag-j-safra-sarasin-novasearch-ag-mch-group",
+  "target_type": "owner",
+  "target": "fc-basel-holding-ag",
+  "pct": 8.04,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-basel-bernhard-burgener-na",
+  "owner": "bernhard-burgener",
+  "target_type": "club",
+  "target": "fc-basel",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-05-11",
+  "vehicle": null,
+  "sources": [
+   "https://www.edgepedia.org/fc-basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grasshopper-club-zurich-bridge-football-group-switzerland-ag-2026-06-29",
+  "owner": "bridge-football-group-switzerland-ag",
+  "target_type": "club",
+  "target": "grasshopper-club-zurich",
+  "pct": 96.47,
+  "control": true,
+  "start": "2026-06-29",
+  "end": null,
+  "vehicle": "Grasshopper Fussball AG (operating company); acquirer Bridge Football Group Switzerland AG",
+  "sources": [
+   "https://fcbusiness.co.uk/news/lafc-sell-majority-stake-in-grasshopper-club-zurich/",
+   "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football",
+   "https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/",
+   "https://www.sportcal.com/news/lafc-sells-swiss-side-grasshopper-after-fan-protests-citing-consolidation/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bridge-football-group-switzerland-ag-bridge-football-group",
+  "owner": "bridge-football-group",
+  "target_type": "owner",
+  "target": "bridge-football-group-switzerland-ag",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577",
+   "https://financefootball.com/en/2026/07/01/los-angeles-fc-sells-swiss-club-grasshopper-to-bridge-football-group/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grasshopper-club-zurich-champion-union-hk-holding-limited-2020-04",
+  "owner": "champion-union-hk-holding-limited",
+  "target_type": "club",
+  "target": "grasshopper-club-zurich",
+  "pct": null,
+  "control": true,
+  "start": "2020-04",
+  "end": "2024",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grasshopper_Club_Zurich",
+   "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grasshopper-club-zurich-los-angeles-fc-2024",
+  "owner": "los-angeles-fc",
+  "target_type": "club",
+  "target": "grasshopper-club-zurich",
+  "pct": null,
+  "control": true,
+  "start": "2024",
+  "end": "2026-06-29",
+  "vehicle": null,
+  "sources": [
+   "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577",
+   "https://www.sportcal.com/news/lafc-sells-swiss-side-grasshopper-after-fan-protests-citing-consolidation/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-lausanne-sport-ineos-2017-11-13",
+  "owner": "ineos",
+  "target_type": "club",
+  "target": "fc-lausanne-sport",
+  "pct": null,
+  "control": true,
+  "start": "2017-11-13",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+   "https://www.lausanne-sport.ch/en/pages/organisation",
+   "https://www.nytimes.com/athletic/7723604/2026/10/26/ineos-jim-ratcliffe-lausanne-sport",
+   "https://www.sportcal.com/news/ineos-puts-fc-lausanne-sport-on-market-as-sports-downsizing-continues/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-lugano-joe-mansueto-2021-08-18",
+  "owner": "joe-mansueto",
+  "target_type": "club",
+  "target": "fc-lugano",
+  "pct": null,
+  "control": true,
+  "start": "2021-08-18",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lugano",
+   "https://www.lequipe.fr/Football/Actualites/Leader-de-c4-et-du-championnat-suisse-proprietaire-americain-et-nouveau-stade-lugano-les-ambitions-d-un-trouble-fete/1744660",
+   "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-lugano-angelo-renzetti-na",
+  "owner": "angelo-renzetti",
+  "target_type": "club",
+  "target": "fc-lugano",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-08-18",
+  "vehicle": null,
+  "sources": [
+   "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-luzern-fcl-holding-ag-None",
+  "owner": "fcl-holding-ag",
+  "target_type": "club",
+  "target": "fc-luzern",
+  "pct": 71,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "FC Luzern-Innerschweiz AG",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Luzern",
+   "https://www.northdata.com/FC%20Luzern-Innerschweiz%20AG,%20Luzern/CHE-112.620.948"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "servette-fc-fondation-1890-2015-06",
+  "owner": "fondation-1890",
+  "target_type": "club",
+  "target": "servette-fc",
+  "pct": 100,
+  "control": true,
+  "start": "2015-06",
+  "end": null,
+  "vehicle": "Servette Football Club 1890 SA",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Servette_FC",
+   "https://servettefc.ch/communique-officiel-de-la-fondation-1890/",
+   "https://www.letemps.ch/sport/didier-fischer-quitte-la-presidence-de-la-fondation-1890-proprietaire-des-quatre-servette"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sion-christian-constantin-2003",
+  "owner": "christian-constantin",
+  "target_type": "club",
+  "target": "fc-sion",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": null,
+  "vehicle": "Christian Constantin SA (his architecture/property company, involved in club financing)",
+  "sources": [
+   "https://www.cityam.com/former-balotelli-club-building-roller-coaster-in-420m-stadium-development/",
+   "https://www.lenouvelliste.ch/valais/christian-constantin-sa-en-litige-avec-le-fisc-genevois-sur-ses-deductions-pour-le-fc-sion-1523600",
+   "https://www.rts.ch/sport/football/2026/article/fc-sion-christian-constantin-vise-le-haut-du-tableau-29310737.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-st-gallen-dispersed-private-shareholders-no-controlling-ow-None",
+  "owner": "dispersed-private-shareholders-no-controlling-ow",
+  "target_type": "club",
+  "target": "fc-st-gallen",
+  "pct": null,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Fussballclub St. Gallen 1879 AG",
+  "sources": [
+   "https://www.edgepedia.org/fc-st-gallen",
+   "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-thun-berner-oberland-united-ag-2026-10-20",
+  "owner": "berner-oberland-united-ag",
+  "target_type": "club",
+  "target": "fc-thun",
+  "pct": 58,
+  "control": true,
+  "start": "2026-10-20",
+  "end": null,
+  "vehicle": "FC Thun AG (via Berner Oberland United AG)",
+  "sources": [
+   "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+   "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk",
+   "https://www.bluewin.ch/en/sport/football/dominik-albrecht-returns-to-fc-thun-as-director-of-sports-li.3642110"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "berner-oberland-united-ag-alexander-luhr",
+  "owner": "alexander-luhr",
+  "target_type": "owner",
+  "target": "berner-oberland-united-ag",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+   "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-thun-pacific-media-group-2015-11",
+  "owner": "pacific-media-group",
+  "target_type": "club",
+  "target": "fc-thun",
+  "pct": 8,
+  "control": false,
+  "start": "2015-11",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+   "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-thun-beat-fahrni-2015-11",
+  "owner": "beat-fahrni",
+  "target_type": "club",
+  "target": "fc-thun",
+  "pct": null,
+  "control": true,
+  "start": "2015-11",
+  "end": "2026-10-20",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Thun",
+   "https://www.bbc.com/sport/football/articles/c0433176p6zo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-vaduz-house-of-liechtenstein-per-secondary-sources-None",
+  "owner": "house-of-liechtenstein-per-secondary-sources",
+  "target_type": "club",
+  "target": "fc-vaduz",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://alchetron.com/FC-Vaduz",
+   "https://tifo.si/fc-vaduz",
+   "https://www.wikiwand.com/fr/articles/FC_Vaduz"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bsc-young-boys-joggi-rihs-hans-ueli-rihs-and-family-with-stefan-None",
+  "owner": "joggi-rihs-hans-ueli-rihs-and-family-with-stefan",
+  "target_type": "club",
+  "target": "bsc-young-boys",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "BSC Young Boys AG",
+  "sources": [
+   "https://directoroffootball.com/directors/christoph-spycher/",
+   "https://www.bscyb.ch/news?nID=13988",
+   "https://www.forbes.com/profile/hans-ueli-rihs/",
+   "https://www.northdata.com/BSC%20Young%20Boys%20AG,%20Bern/CHE-111.703.951"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

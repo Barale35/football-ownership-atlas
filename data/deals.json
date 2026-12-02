@@ -8079,5 +8079,316 @@
    "en": "The annual report confirms the resulting shareholding. The acquisition price and exact closing day were not disclosed in the opened sources.",
    "it": ""
   }
+ },
+ {
+  "id": "fc-basel-2021-05-11-0",
+  "date": "2021-05-11",
+  "club": "fc-basel",
+  "buyer": [
+   "david-degen"
+  ],
+  "seller": [
+   "Bernhard Burgener"
+  ],
+  "stake_pct": 91.96,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Out-of-court settlement; Degen took all of Burgener's shares in FC Basel Holding AG, committing to resell part within a Basel-based solution",
+  "sources": [
+   "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432",
+   "https://www.edgepedia.org/fc-basel"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grasshopper-club-zurich-2020-04-0",
+  "date": "2020-04",
+  "club": "grasshopper-club-zurich",
+  "buyer": [
+   "champion-union-hk-holding-limited"
+  ],
+  "seller": [],
+  "stake_pct": 90,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Grasshopper_Club_Zurich"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grasshopper-club-zurich-2024-1",
+  "date": "2024",
+  "club": "grasshopper-club-zurich",
+  "buyer": [
+   "los-angeles-fc"
+  ],
+  "seller": [
+   "Champion Union HK / prior owners"
+  ],
+  "stake_pct": 96.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Exact date and price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grasshopper-club-zurich-2026-06-29-2",
+  "date": "2026-06-29",
+  "club": "grasshopper-club-zurich",
+  "buyer": [
+   "bridge-football-group-switzerland-ag"
+  ],
+  "seller": [
+   "Los Angeles FC"
+  ],
+  "stake_pct": 96.47,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Sale of LAFC's majority stake in Grasshopper Fussball AG",
+  "sources": [
+   "https://fcbusiness.co.uk/news/lafc-sell-majority-stake-in-grasshopper-club-zurich/",
+   "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Financial terms not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-lausanne-sport-2017-11-13-0",
+  "date": "2017-11-13",
+  "club": "fc-lausanne-sport",
+  "buyer": [
+   "ineos"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Lausanne-Sport"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-lugano-2021-08-18-0",
+  "date": "2021-08-18",
+  "club": "fc-lugano",
+  "buyer": [
+   "joe-mansueto"
+  ],
+  "seller": [
+   "Angelo Renzetti"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "servette-fc-2015-06-0",
+  "date": "2015-06",
+  "club": "servette-fc",
+  "buyer": [
+   "fondation-1890"
+  ],
+  "seller": [],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Servette_FC"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-st-gallen-2026-05-0",
+  "date": "2026-05",
+  "club": "fc-st-gallen",
+  "buyer": [],
+  "seller": [
+   "Patrick Thoma and three other major shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Exit of four major shareholders incl. Thoma's 15% stake",
+  "sources": [
+   "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Buyers and price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-thun-2015-11-0",
+  "date": "2015-11",
+  "club": "fc-thun",
+  "buyer": [
+   "pacific-media-group"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1000000,
+   "currency": "CHF"
+  },
+  "includes_debt": null,
+  "structure": "Initial CHF 1m payment for ~5% of FC Thun Berner Oberland SA, with a further CHF 2.5m planned to reach ~20%",
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Thun",
+   "https://www.lematin.ch/story/non-le-fc-thoune-n-a-pas-vendu-son-ame-246585626824"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Figures from Le Matin at the time of entry; whether the second tranche completed as planned not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-thun-2026-10-20-1",
+  "date": "2026-10-20",
+  "club": "fc-thun",
+  "buyer": [
+   "berner-oberland-united-ag"
+  ],
+  "seller": [
+   "Beat Fahrni"
+  ],
+  "stake_pct": 58,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Purchase of Fahrni's shares giving Lühr's vehicle 58% of FC Thun AG (voting capped at 35%)",
+  "sources": [
+   "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+   "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bsc-young-boys-2024-02-08-0",
+  "date": "2024-02-08",
+  "club": "bsc-young-boys",
+  "buyer": [],
+  "seller": [
+   "Rihs family"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority stake transferred from the Rihs family to board delegate Christoph Spycher",
+  "sources": [
+   "https://www.bscyb.ch/news?nID=13988"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Stake size and price not disclosed.",
+   "it": ""
+  }
  }
 ]

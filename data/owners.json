@@ -6286,5 +6286,269 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "fc-basel-holding-ag",
+  "name": "FC Basel Holding AG",
+  "type": "corporate",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "Holding owns 75% of the professional company; members' association owns 25%. David Degen took 91.96% of the holding from Bernhard Burgener in May 2021, then resold shares so no single shareholder holds a majority; the split above reflects the announced post-resale distribution. Current exact register not re-verified from a Grade A source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-degen",
+  "name": "David Degen",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "andreas-rey",
+  "name": "Andreas Rey",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ursula-rey-krayer",
+  "name": "Ursula Rey-Krayer",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "johannes-barth-marco-gadola-dani-buchi-dan-holzm",
+  "name": "Johannes Barth, Marco Gadola, Dani Büchi, Dan Holzmann (group)",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "manor-ag-j-safra-sarasin-novasearch-ag-mch-group",
+  "name": "Manor AG, J. Safra Sarasin, Novasearch AG, MCH Group AG, Weitnauer Holding AG (group)",
+  "type": "corporate",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bernhard-burgener",
+  "name": "Bernhard Burgener",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bridge-football-group-switzerland-ag",
+  "name": "Bridge Football Group Switzerland AG",
+  "type": "mco_holding",
+  "hq_country": "CHE",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "Bridge acquired LAFC's 96.47% stake in Grasshopper Fussball AG on 29 June 2026; financial terms not disclosed. Ultimate backers of Bridge Football Group reported as primarily China-based; no Grade A register of the group opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bridge-football-group",
+  "name": "Bridge Football Group",
+  "type": "mco_holding",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "champion-union-hk-holding-limited",
+  "name": "Champion Union HK Holding Limited",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "los-angeles-fc",
+  "name": "Los Angeles FC",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "angelo-renzetti",
+  "name": "Angelo Renzetti",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fcl-holding-ag",
+  "name": "FCL Holding AG",
+  "type": "corporate",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "FCL Holding AG holds 71% of FC Luzern-Innerschweiz AG; the remaining 29% and the shareholders above FCL Holding AG were not sourced this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fondation-1890",
+  "name": "Fondation 1890",
+  "type": "corporate",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "Fondation 1890 has held 100% of SFC SA since June 2015; it is a private foundation supervised by the public supervisory authority and financed mainly by the Fondation Hans Wilsdorf (owner of Rolex). Foundation presidency passed from Didier Fischer to Grégoire Pictet on 1 January 2026.",
+   "it": ""
+  }
+ },
+ {
+  "id": "christian-constantin",
+  "name": "Christian Constantin",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "Constantin has been president continuously since 2003 and is described as the club's owner; his company Christian Constantin SA is in a tax dispute with Geneva over deductions linked to FC Sion sponsorship. Exact stake percentage not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dispersed-private-shareholders-no-controlling-ow",
+  "name": "Dispersed private shareholders (no controlling owner identified)",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "In May 2026 a shareholder dispute was resolved: president Matthias Hüppi stayed; Patrick Thoma (holder of 15%) and three other major shareholders (Roland Gutjahr, Martin Jäger, Ernst Eisenhut) sold their shares and left, shrinking the shareholder group from 10 to 6. No holder with 10%+ or control was verified after that reset; full current register not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "berner-oberland-united-ag",
+  "name": "Berner Oberland United AG",
+  "type": "corporate",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "Club statement (20 Oct 2026): Berner Oberland United AG, owned by Graubünden investor Alexander Lühr, bought Beat Fahrni's shares and holds 58% of FC Thun AG. Other holders: Pacific Media Group 8%, members' club (Verein FC Thun Berner Oberland) 4%, ~1,800 regional small shareholders 30%. Statutes cap any shareholder's voting rights at 35%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alexander-luhr",
+  "name": "Alexander Lühr",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pacific-media-group",
+  "name": "Pacific Media Group",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "US-based investment group (Chien Lee and partners); entered in 2015 and kept 8% after the October 2026 change of control.",
+   "it": ""
+  }
+ },
+ {
+  "id": "beat-fahrni",
+  "name": "Beat Fahrni",
+  "type": "individual",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "house-of-liechtenstein-per-secondary-sources",
+  "name": "House of Liechtenstein (per secondary sources)",
+  "type": "family",
+  "hq_country": "LIE",
+  "ubo_country": "LIE",
+  "state_link": null,
+  "note": {
+   "en": "Only weak secondary sources (aggregators) name the Princely House of Liechtenstein as owner; no Grade A/B source opened confirms this. Chairman Ruth Ospelt. Requires verification.",
+   "it": ""
+  }
+ },
+ {
+  "id": "joggi-rihs-hans-ueli-rihs-and-family-with-stefan",
+  "name": "Jöggi Rihs (Hans-Ueli Rihs) and family, with Stefan Rihs and Christoph Spycher as minority co-owners",
+  "type": "family",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "Club statement (8 Feb 2024): majority shareholder Jöggi Rihs; his son Stefan Rihs took a substantial stake in 2022 as succession planning, and board delegate for sport Christoph Spycher acquired a minority stake from the Rihs family in Feb 2024. Forbes lists Rihs & family as owners of BSC Young Boys. Exact percentages not published in sources opened. In Nov 2026 Rihs transferred 66.7% of Swiss Casinos Holding (separate company) to a charitable foundation — no indication this affects YB.",
+   "it": ""
+  }
  }
 ]

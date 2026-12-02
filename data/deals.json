@@ -7256,5 +7256,63 @@
    "en": "DKK 35 million is the maximum capital increase approved, not a confirmed completed subscription amount or a price paid for a controlling stake. Final allocations and post-issue ownership percentages were not established.",
    "it": ""
   }
+ },
+ {
+  "id": "hibernian-2024-02-bkfc",
+  "date": "2024-02",
+  "club": "hibernian",
+  "buyer": [
+   "foley"
+  ],
+  "seller": [
+   "Hibernian FC (new shares)"
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 6000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Minority equity investment approved at AGM; SFA capped the holding at 29.99%.",
+  "sources": [
+   "https://www.skysports.com/football/news/11792/13082422/bournemouth-owner-bill-foley-s-6m-hibernian-investment-approved-at-agm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "GBP 6m for 25%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hibernian-2025-11-bydand",
+  "date": "2025-11",
+  "club": "hibernian",
+  "buyer": [
+   "bydand-sports-llc"
+  ],
+  "seller": [
+   "Black Knight Football Club"
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 6000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Buy-back of Black Knight's 25% by the Gordon family's Bydand Sports, which rose to 85%.",
+  "sources": [
+   "https://news.stv.tv/sport/hibs-owners-buy-out-american-billionaire-bill-foleys-6m-stake-in-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported as around GBP 6m (STV); not an official figure.",
+   "it": ""
+  }
  }
 ]

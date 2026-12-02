@@ -7155,14 +7155,15 @@
   "owner": "bydand-sports-llc",
   "target_type": "club",
   "target": "hibernian",
-  "pct": 62.57,
+  "pct": 85,
   "control": true,
   "start": "2019-07-01",
   "end": null,
   "vehicle": null,
   "sources": [
    "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
-   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control",
+   "https://news.stv.tv/sport/hibs-owners-buy-out-american-billionaire-bill-foleys-6m-stake-in-club"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -7208,16 +7209,16 @@
   "owner": "foley",
   "target_type": "club",
   "target": "hibernian",
-  "pct": 22.96,
+  "pct": 25,
   "control": false,
-  "start": "",
-  "end": null,
+  "start": "2024-02",
+  "end": "2025-11",
   "vehicle": null,
   "sources": [
-   "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzUxMzE5ODIwMGFkaXF6a2N4/document#page=30",
-   "https://find-and-update.company-information.service.gov.uk/company/SC005323/persons-with-significant-control"
+   "https://www.skysports.com/football/news/11792/13082422/bournemouth-owner-bill-foley-s-6m-hibernian-investment-approved-at-agm",
+   "https://news.stv.tv/sport/hibs-owners-buy-out-american-billionaire-bill-foleys-6m-stake-in-club"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  },

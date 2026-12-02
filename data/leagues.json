@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ita-1",
+  "name": "Serie A",
+  "country": "ITA",
+  "tier": 1,
+  "coverage": "full"
+ },
+ {
+  "id": "ita-2",
+  "name": "Serie B",
+  "country": "ITA",
+  "tier": 2,
+  "coverage": "partial"
+ },
+ {
+  "id": "eng-1",
+  "name": "Premier League",
+  "country": "ENG",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
+  "id": "esp-1",
+  "name": "LaLiga",
+  "country": "ESP",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
+  "id": "fra-2",
+  "name": "Ligue 2",
+  "country": "FRA",
+  "tier": 2,
+  "coverage": "partial"
+ },
+ {
+  "id": "bel-2",
+  "name": "Challenger Pro League",
+  "country": "BEL",
+  "tier": 2,
+  "coverage": "partial"
+ },
+ {
+  "id": "usa-1",
+  "name": "MLS",
+  "country": "USA",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
+  "id": "outside",
+  "name": "Outside scope (CFG network)",
+  "country": null,
+  "tier": null,
+  "coverage": "partial"
+ }
+]

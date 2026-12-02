@@ -1,0 +1,47 @@
+[
+ {
+  "id": "frosinone-2026",
+  "date": "2026-07-01",
+  "club": "frosinone",
+  "buyer": [
+   "claravista"
+  ],
+  "seller": [
+   "stirpe"
+  ],
+  "stake_pct": 80,
+  "price_eur": 41500000,
+  "implied_value_eur": 51875000,
+  "structure": null,
+  "sources": [
+   "https://www.sportcal.com/newsletters/clara-vistas-deal-for-80-of-frosinone-adds-to-serie-as-us-owners-list",
+   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
+  ],
+  "confidence": "B",
+  "note": {
+   "en": "Reported price; implied value = price / stake.",
+   "it": "Prezzo riportato dalla stampa; valore implicito = prezzo / quota."
+  }
+ },
+ {
+  "id": "palermo-2022",
+  "date": "2022",
+  "club": "palermo",
+  "buyer": [
+   "cfg"
+  ],
+  "seller": [],
+  "stake_pct": 80,
+  "price_eur": 13000000,
+  "implied_value_eur": 16250000,
+  "structure": "plus bonuses",
+  "sources": [
+   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
+  ],
+  "confidence": "B",
+  "note": {
+   "en": "Initial 80% for €13m plus bonuses; stake later raised above 90%.",
+   "it": "80% iniziale per 13 milioni più bonus; quota poi salita oltre il 90%."
+  }
+ }
+]

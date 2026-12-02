@@ -1,0 +1,322 @@
+[
+ {
+  "id": "atalanta",
+  "name": "Atalanta",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Bergamo",
+  "stadium": "gewiss",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "bologna",
+  "name": "Bologna",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Bologna",
+  "stadium": "dallara",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "cagliari",
+  "name": "Cagliari",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Cagliari",
+  "stadium": "domus",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "como",
+  "name": "Como",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Como",
+  "stadium": "sinigaglia",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "fiorentina",
+  "name": "Fiorentina",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Florence",
+  "stadium": "franchi",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "frosinone",
+  "name": "Frosinone",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Frosinone",
+  "stadium": "stirpe_st",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "genoa",
+  "name": "Genoa",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Genoa",
+  "stadium": "ferraris",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "inter",
+  "name": "Inter",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Milan",
+  "stadium": "sansiro",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "juventus",
+  "name": "Juventus",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Turin",
+  "stadium": "allianz",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "lazio",
+  "name": "Lazio",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Rome",
+  "stadium": "olimpico",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "lecce",
+  "name": "Lecce",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Lecce",
+  "stadium": "viadelmare",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "milan",
+  "name": "AC Milan",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Milan",
+  "stadium": "sansiro",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "monza",
+  "name": "Monza",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Monza",
+  "stadium": "brianteo",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "napoli",
+  "name": "Napoli",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Naples",
+  "stadium": "maradona",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "parma",
+  "name": "Parma",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Parma",
+  "stadium": "tardini",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "roma",
+  "name": "Roma",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Rome",
+  "stadium": "olimpico",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sassuolo",
+  "name": "Sassuolo",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Sassuolo",
+  "stadium": "mapei_st",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "torino",
+  "name": "Torino",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Turin",
+  "stadium": "grandetorino",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "udinese",
+  "name": "Udinese",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Udine",
+  "stadium": "friuli",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "venezia",
+  "name": "Venezia",
+  "league": "ita-1",
+  "country": "ITA",
+  "city": "Venice",
+  "stadium": "penzo",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "palermo",
+  "name": "Palermo",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Palermo",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "mancity",
+  "name": "Manchester City",
+  "league": "eng-1",
+  "country": "ENG",
+  "city": "Manchester",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "girona",
+  "name": "Girona",
+  "league": "esp-1",
+  "country": "ESP",
+  "city": "Girona",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "troyes",
+  "name": "Troyes",
+  "league": "fra-2",
+  "country": "FRA",
+  "city": "Troyes",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "lommel",
+  "name": "Lommel SK",
+  "league": "bel-2",
+  "country": "BEL",
+  "city": "Lommel",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "nycfc",
+  "name": "New York City FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "New York",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "melbourne",
+  "name": "Melbourne City",
+  "league": "outside",
+  "country": "AUS",
+  "city": "Melbourne",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "torque",
+  "name": "Montevideo City Torque",
+  "league": "outside",
+  "country": "URY",
+  "city": "Montevideo",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "shenzhen",
+  "name": "Shenzhen Peng City",
+  "league": "outside",
+  "country": "CHN",
+  "city": "Shenzhen",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "bahia",
+  "name": "Bahia",
+  "league": "outside",
+  "country": "BRA",
+  "city": "Salvador",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "mumbai",
+  "name": "Mumbai City",
+  "league": "outside",
+  "country": "IND",
+  "city": "Mumbai",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ },
+ {
+  "id": "yokohama",
+  "name": "Yokohama F. Marinos",
+  "league": "outside",
+  "country": "JPN",
+  "city": "Yokohama",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "base"
+ }
+]

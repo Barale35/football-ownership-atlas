@@ -1,0 +1,272 @@
+[
+ {
+  "id": "gewiss",
+  "name": "New Balance Arena",
+  "city": "Bergamo",
+  "capacity": 23439,
+  "opened": 1928,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "Bought from the city in 2017.",
+   "it": "Acquistato dal Comune nel 2017."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "dallara",
+  "name": "Stadio Renato Dall'Ara",
+  "city": "Bologna",
+  "capacity": 38279,
+  "opened": 1927,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "domus",
+  "name": "Unipol Domus",
+  "city": "Cagliari",
+  "capacity": 16416,
+  "opened": 2017,
+  "club_owned": "partial",
+  "owner_type": "municipality",
+  "note": {
+   "en": "Temporary stadium built by the club on municipal land.",
+   "it": "Stadio temporaneo costruito dal club su terreno comunale."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sinigaglia",
+  "name": "Stadio Giuseppe Sinigaglia",
+  "city": "Como",
+  "capacity": 13602,
+  "opened": 1927,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "franchi",
+  "name": "Stadio Artemio Franchi",
+  "city": "Florence",
+  "capacity": 43118,
+  "opened": 1931,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "stirpe_st",
+  "name": "Stadio Benito Stirpe",
+  "city": "Frosinone",
+  "capacity": 16227,
+  "opened": 2017,
+  "club_owned": "partial",
+  "owner_type": "municipality",
+  "note": {
+   "en": "Built on municipal land; ownership terms not yet confirmed.",
+   "it": "Costruito su terreno comunale; termini non ancora confermati."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "ferraris",
+  "name": "Stadio Luigi Ferraris",
+  "city": "Genoa",
+  "capacity": 33205,
+  "opened": 1911,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sansiro",
+  "name": "San Siro (Stadio Giuseppe Meazza)",
+  "city": "Milan",
+  "capacity": 75710,
+  "opened": 1926,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "Sold by the City of Milan to AC Milan and Inter jointly (2025).",
+   "it": "Venduto dal Comune di Milano a Milan e Inter insieme (2025)."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "allianz",
+  "name": "Allianz Stadium",
+  "city": "Turin",
+  "capacity": 41507,
+  "opened": 2011,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "Built by the club; land held under a long-term surface right.",
+   "it": "Costruito dal club; terreno in diritto di superficie di lungo periodo."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "olimpico",
+  "name": "Stadio Olimpico",
+  "city": "Rome",
+  "capacity": 70634,
+  "opened": 1953,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "Owned by Sport e Salute (Italian state).",
+   "it": "Di proprietà di Sport e Salute (Stato italiano)."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "viadelmare",
+  "name": "Stadio Via del Mare",
+  "city": "Lecce",
+  "capacity": 30354,
+  "opened": 1966,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "brianteo",
+  "name": "U-Power Stadium (Brianteo)",
+  "city": "Monza",
+  "capacity": 17102,
+  "opened": 1988,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "maradona",
+  "name": "Stadio Diego Armando Maradona",
+  "city": "Naples",
+  "capacity": 54732,
+  "opened": 1959,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "tardini",
+  "name": "Stadio Ennio Tardini",
+  "city": "Parma",
+  "capacity": 22352,
+  "opened": 1923,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "mapei_st",
+  "name": "Mapei Stadium – Città del Tricolore",
+  "city": "Reggio Emilia",
+  "capacity": 21515,
+  "opened": 1995,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "Owned by Mapei, the owner's company.",
+   "it": "Di proprietà di Mapei, la società del proprietario."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "grandetorino",
+  "name": "Stadio Olimpico Grande Torino",
+  "city": "Turin",
+  "capacity": 28177,
+  "opened": 1933,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "friuli",
+  "name": "Bluenergy Stadium",
+  "city": "Udine",
+  "capacity": 25132,
+  "opened": 1976,
+  "club_owned": "partial",
+  "owner_type": "club",
+  "note": {
+   "en": "Long-term surface right granted to the club.",
+   "it": "Diritto di superficie di lungo periodo concesso al club."
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ },
+ {
+  "id": "penzo",
+  "name": "Stadio Pier Luigi Penzo",
+  "city": "Venice",
+  "capacity": 12048,
+  "opened": 1913,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Serie_A",
+  "verification": "to_verify"
+ }
+]

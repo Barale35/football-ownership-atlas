@@ -1,0 +1,70 @@
+import clubsJson from '@data/clubs.json'
+import ownersJson from '@data/owners.json'
+import stakesJson from '@data/stakes.json'
+import stadiumsJson from '@data/stadiums.json'
+import leaguesJson from '@data/leagues.json'
+import dealsJson from '@data/deals.json'
+
+export type L10n = { en: string; it: string }
+export type Club = { id: string; name: string; league: string; country: string; city: string; stadium: string | null; ownership_model: string; coverage: 'full' | 'base' }
+export type Owner = { id: string; name: string; type: string; hq_country: string; ubo_country: string; state_link: string | null; note: L10n }
+export type Stake = { id: string; owner: string; target_type: 'club' | 'owner'; target: string; pct: number | null; control: boolean; start: string | null; end: string | null; vehicle: string | null; sources: string[]; confidence: 'A' | 'B' | 'C'; verification: 'verified' | 'to_verify'; last_checked: string }
+export type Stadium = { id: string; name: string; city: string; capacity: number; opened: number; club_owned: string; owner_type: string; note: L10n; verification: string }
+export type League = { id: string; name: string; country: string | null; tier: number | null; coverage: string }
+export type Deal = { id: string; date: string; club: string; buyer: string[]; seller: string[]; stake_pct: number | null; price_eur: number | null; implied_value_eur: number | null; structure: string | null; sources: string[]; confidence: string; note: L10n }
+
+export const clubs = clubsJson as Club[]
+export const owners = ownersJson as Owner[]
+export const stakes = stakesJson as Stake[]
+export const stadiums = stadiumsJson as Stadium[]
+export const leagues = leaguesJson as League[]
+export const deals = dealsJson as Deal[]
+
+const byId = <T extends { id: string }>(xs: T[]) => Object.fromEntries(xs.map((x) => [x.id, x])) as Record<string, T>
+export const clubById = byId(clubs)
+export const ownerById = byId(owners)
+export const stadiumById = byId(stadiums)
+export const leagueById = byId(leagues)
+
+export const isCurrent = (s: Stake) => !s.end
+export const stakesOf = (type: 'club' | 'owner', id: string) => stakes.filter((s) => s.target_type === type && s.target === id)
+export const currentStakes = (type: 'club' | 'owner', id: string) => stakesOf(type, id).filter(isCurrent)
+export const controller = (clubId: string) => currentStakes('club', clubId).find((s) => s.control) ?? currentStakes('club', clubId).sort((a, b) => (b.pct ?? 0) - (a.pct ?? 0))[0]
+
+/** Walks up the ownership chain (owner owned by owner...) and returns the ultimate controlling owner. */
+export function ultimate(ownerId: string, depth = 0): Owner {
+  const up = currentStakes('owner', ownerId).find((s) => s.control)
+  if (!up || depth > 5) return ownerById[ownerId]
+  return ultimate(up.owner, depth + 1)
+}
+export function chain(ownerId: string): Owner[] {
+  const out = [ownerById[ownerId]]
+  let cur = ownerId
+  for (let i = 0; i < 5; i++) {
+    const up = currentStakes('owner', cur).find((s) => s.control)
+    if (!up) break
+    out.push(ownerById[up.owner]); cur = up.owner
+  }
+  return out
+}
+
+/** Current controlling party for a club, resolved to its ultimate owner. */
+export function clubProfile(c: Club) {
+  const s = controller(c.id)
+  const direct = s ? ownerById[s.owner] : undefined
+  const top = direct ? ultimate(direct.id) : undefined
+  return { stake: s, direct, top, origin: top?.ubo_country ?? null, foreign: top ? top.ubo_country !== c.country : false }
+}
+
+export const history = (clubId: string) =>
+  stakesOf('club', clubId).filter((s) => s.control || isCurrent(s)).sort((a, b) => (b.start ?? '').localeCompare(a.start ?? ''))
+
+export const portfolio = (ownerId: string) => stakes.filter((s) => s.owner === ownerId)
+
+export const recentChanges = (n = 6) =>
+  stakes.filter((s) => s.target_type === 'club' && s.control && s.start && s.start >= '2024').sort((a, b) => (b.start ?? '').localeCompare(a.start ?? '')).slice(0, n)
+
+export const sourceHost = (url: string) => { try { return new URL(url).hostname.replace('www.', '') } catch { return url } }
+export const fmtYear = (d: string | null) => (d ? d.slice(0, 7).replace('-', '/') : '—')
+export const fmtPct = (p: number | null) => (p == null ? 'n.d.' : `${p.toLocaleString('en', { maximumFractionDigits: 2 })}%`)
+export const fmtEur = (n: number | null) => (n == null ? 'n.d.' : `€${(n / 1e6).toLocaleString('en', { maximumFractionDigits: 1 })}m`)

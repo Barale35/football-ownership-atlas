@@ -1,0 +1,470 @@
+[
+ {
+  "id": "pagliuca",
+  "name": "Stephen Pagliuca (investor group, via La Dea Srl)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Co-chairman of Bain Capital; also part-owner of the Boston Celtics.",
+   "it": "Co-chairman di Bain Capital; socio anche dei Boston Celtics."
+  }
+ },
+ {
+  "id": "percassi",
+  "name": "Percassi family",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "saputo",
+  "name": "Joey Saputo (Saputo family)",
+  "type": "family",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giulini",
+  "name": "Tommaso Giulini (Fluorsid)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hartono",
+  "name": "Hartono family (Djarum, via SENT Entertainment)",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "IDN",
+  "state_link": null,
+  "note": {
+   "en": "Holding vehicle registered in London; ultimate owners are Indonesian.",
+   "it": "Veicolo registrato a Londra; i beneficiari finali sono indonesiani."
+  }
+ },
+ {
+  "id": "commisso",
+  "name": "Commisso family",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Rocco Commisso died in January 2026; presidency passed to his son Giuseppe.",
+   "it": "Rocco Commisso è morto a gennaio 2026; la presidenza è passata al figlio Giuseppe."
+  }
+ },
+ {
+  "id": "sucu",
+  "name": "Dan Șucu",
+  "type": "individual",
+  "hq_country": "ROU",
+  "ubo_country": "ROU",
+  "state_link": null,
+  "note": {
+   "en": "Also majority owner of Rapid Bucharest.",
+   "it": "Proprietario anche del Rapid Bucarest."
+  }
+ },
+ {
+  "id": "oaktree",
+  "name": "Oaktree Capital Management",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Took control after the Zhang family defaulted on a loan.",
+   "it": "Ha preso il controllo dopo il mancato rimborso di un prestito da parte della famiglia Zhang."
+  }
+ },
+ {
+  "id": "exor",
+  "name": "Agnelli family (Exor)",
+  "type": "family",
+  "hq_country": "NLD",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "Exor is Amsterdam-listed; Juventus is listed in Milan.",
+   "it": "Exor è quotata ad Amsterdam; la Juventus è quotata a Milano."
+  }
+ },
+ {
+  "id": "lotito",
+  "name": "Claudio Lotito",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sticchi",
+  "name": "Saverio Sticchi Damiani",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "redbird",
+  "name": "RedBird Capital Partners (Gerry Cardinale)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "filmauro",
+  "name": "Aurelio De Laurentiis (Filmauro)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "krause",
+  "name": "Krause Group (Kyle Krause)",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "friedkin",
+  "name": "The Friedkin Group (Dan Friedkin)",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Also owns Everton (Premier League).",
+   "it": "Possiede anche l'Everton (Premier League)."
+  }
+ },
+ {
+  "id": "mapei",
+  "name": "Squinzi family (Mapei)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cairo",
+  "name": "Urbano Cairo (Cairo Communication)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pozzo",
+  "name": "Pozzo family (Gesapar)",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "blv",
+  "name": "Beckett Layne Ventures",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "vfc",
+  "name": "VFC Newco 2020 LLC (North American investors)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "claravista",
+  "name": "Clara Vista",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Also majority shareholder of Ipswich Town.",
+   "it": "Socio di maggioranza anche dell'Ipswich Town."
+  }
+ },
+ {
+  "id": "stirpe",
+  "name": "Maurizio Stirpe",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "moratti",
+  "name": "Massimo Moratti",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "thohir",
+  "name": "Erick Thohir (International Sports Capital)",
+  "type": "individual",
+  "hq_country": "IDN",
+  "ubo_country": "IDN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "suning",
+  "name": "Suning Holdings (Zhang family)",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fininvest",
+  "name": "Fininvest (Berlusconi family)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "li",
+  "name": "Li Yonghong (Rossoneri Sport Investment Lux)",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "elliott",
+  "name": "Elliott Management",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pallotta",
+  "name": "James Pallotta (US investor group)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sensi",
+  "name": "Sensi family",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "dellavalle",
+  "name": "Della Valle family",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "preziosi",
+  "name": "Enrico Preziosi",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "777",
+  "name": "777 Partners",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tacopina",
+  "name": "Joe Tacopina (US investor group)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cfg",
+  "name": "City Football Group",
+  "type": "mco_holding",
+  "hq_country": "GBR",
+  "ubo_country": "ARE",
+  "state_link": null,
+  "note": {
+   "en": "Holding company of the largest multi-club network.",
+   "it": "Holding della più grande rete multi-club."
+  }
+ },
+ {
+  "id": "adug",
+  "name": "Abu Dhabi United Group (Sheikh Mansour bin Zayed Al Nahyan)",
+  "type": "state_linked",
+  "hq_country": "ARE",
+  "ubo_country": "ARE",
+  "state_link": "ruling_family",
+  "note": {
+   "en": "Owned by Sheikh Mansour, member of Abu Dhabi's ruling family and Vice President of the UAE.",
+   "it": "Di proprietà dello sceicco Mansour, membro della famiglia regnante di Abu Dhabi e vicepresidente degli Emirati."
+  }
+ },
+ {
+  "id": "silverlake",
+  "name": "Silver Lake",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cmc",
+  "name": "China Media Capital & CITIC Capital",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nissan",
+  "name": "Nissan Motor",
+  "type": "corporate",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ }
+]

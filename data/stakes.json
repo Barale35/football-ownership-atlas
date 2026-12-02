@@ -9369,5 +9369,552 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "anderlecht-marc-coucke-and-co-shareholders-joris-ide-mauvea-2018-03-01",
+  "owner": "marc-coucke-and-co-shareholders-joris-ide-mauvea",
+  "target_type": "club",
+  "target": "anderlecht",
+  "pct": null,
+  "control": true,
+  "start": "2018-03-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht",
+   "https://www.lavenir.net/actu/discover/2026/12/02/une-perte-de-plus-de-13-millions-deuros-pour-le-sporting-anderlecht-les-actionnaires-vont-mettre-la-main-a-la-poche-DXF5C5G2AFASJBSSCGRDG2ZDBU/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "royal-antwerp-fc-consortium-of-antwerp-based-investors-led-by-wou-2026-07-24",
+  "owner": "consortium-of-antwerp-based-investors-led-by-wou",
+  "target_type": "club",
+  "target": "royal-antwerp-fc",
+  "pct": null,
+  "control": true,
+  "start": "2026-07-24",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+   "https://www.edgepedia.org/royal-antwerp-f-c",
+   "https://www.lalibre.be/sports/football/2026/07/17/lantwerp-rachete-par-plusieurs-entrepreneurs-dont-une-ancienne-legende-des-diables-rouges-VR3DKXIM7RDKPLECQLFBK36U4U"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "royal-antwerp-fc-paul-gheysens-gheysens-family-2017",
+  "owner": "paul-gheysens-gheysens-family",
+  "target_type": "club",
+  "target": "royal-antwerp-fc",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": "2026-07-24",
+  "vehicle": null,
+  "sources": [
+   "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+   "https://www.edgepedia.org/royal-antwerp-f-c"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sk-beveren-global-football-holdings-lp-2020-09",
+  "owner": "global-football-holdings-lp",
+  "target_type": "club",
+  "target": "sk-beveren",
+  "pct": 97,
+  "control": true,
+  "start": "2020-09",
+  "end": null,
+  "vehicle": "Global Football Holdings",
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Beveren",
+   "https://www.lalibre.be/dernieres-depeches/2026/07/14/jupiler-pro-league-le-sk-beveren-reste-entre-des-mains-americaines-apres-lechec-des-negociations-de-rachat-XRRSM6GZVJEWHFTTT2OFZWXPY4",
+   "https://www.skbeveren.be/2026/07/club-ownership-statement"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cercle-brugge-as-monaco-fc-dmitry-rybolovlev-2017-05",
+  "owner": "as-monaco-fc-dmitry-rybolovlev",
+  "target_type": "club",
+  "target": "cercle-brugge",
+  "pct": null,
+  "control": true,
+  "start": "2017-05",
+  "end": null,
+  "vehicle": "AS Monaco Football Club SA",
+  "sources": [
+   "https://db.marising.com/clubs/be-cercle-brugge",
+   "https://db.marising.com/groups/as-monaco-rybolovlev",
+   "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "as-monaco-fc-dmitry-rybolovlev-dmitry-rybolovlev",
+  "owner": "dmitry-rybolovlev",
+  "target_type": "owner",
+  "target": "as-monaco-fc-dmitry-rybolovlev",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://db.marising.com/groups/as-monaco-rybolovlev"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sporting-charleroi-fabien-debecq-and-mehdi-bayat-2023-12",
+  "owner": "fabien-debecq-and-mehdi-bayat",
+  "target_type": "club",
+  "target": "sporting-charleroi",
+  "pct": null,
+  "control": true,
+  "start": "2023-12",
+  "end": null,
+  "vehicle": "SA Sporting du Pays de Charleroi",
+  "sources": [
+   "https://www.dhnet.be/sports/football/division-1a/charleroi/2026/04/04/finances-stade-resultats-fabien-debecq-sort-de-lombre-a-charleroi-de-grandes-chances-que-nous-revenions-dans-le-vert-6VB4LOKFINBVPL7NJMHKXG4BBQ",
+   "https://www.lesoir.be/784744/article/2026-11-25/les-dessous-de-la-prolongation-de-contrat-de-mehdi-bayat-charleroi-jusquen-2029",
+   "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sporting-charleroi-david-helmer-2023-12",
+  "owner": "david-helmer",
+  "target_type": "club",
+  "target": "sporting-charleroi",
+  "pct": null,
+  "control": false,
+  "start": "2023-12",
+  "end": null,
+  "vehicle": "Catalytik",
+  "sources": [
+   "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "club-brugge-grizzly-sports-bart-verhaeghe-peter-vanhecke-jan-None",
+  "owner": "grizzly-sports-bart-verhaeghe-peter-vanhecke-jan",
+  "target_type": "club",
+  "target": "club-brugge",
+  "pct": 71.89,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Grizzly Sports",
+  "sources": [
+   "https://www.edgepedia.org/club-brugge-kv"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grizzly-sports-bart-verhaeghe-peter-vanhecke-jan-bart-verhaeghe-peter-vanhecke-jan-boone",
+  "owner": "bart-verhaeghe-peter-vanhecke-jan-boone",
+  "target_type": "owner",
+  "target": "grizzly-sports-bart-verhaeghe-peter-vanhecke-jan",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.edgepedia.org/club-brugge-kv"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "club-brugge-orkila-capital-2021",
+  "owner": "orkila-capital",
+  "target_type": "club",
+  "target": "club-brugge",
+  "pct": null,
+  "control": false,
+  "start": "2021",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.edgepedia.org/club-brugge-kv"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "krc-genk-krc-genk-n-v-shareholders-local-shareholder-base-None",
+  "owner": "krc-genk-n-v-shareholders-local-shareholder-base",
+  "target_type": "club",
+  "target": "krc-genk",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "KRC Genk N.V. (football company created early 2026)",
+  "sources": [
+   "https://www.brusselstimes.com/belgium/2166853/thibaut-courtois-invests-in-krc-genk/",
+   "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay",
+   "https://www.lavenir.net/sports/football/d1a/2026/06/01/thibaut-courtois-investit-a-genk-il-contribuera-a-valoriser-la-dimension-internationale-SGTUH3TQ5BGWXGWHGPBIYEYOWM"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kaa-gent-krospoint-2023-07-20",
+  "owner": "krospoint",
+  "target_type": "club",
+  "target": "kaa-gent",
+  "pct": 99,
+  "control": true,
+  "start": "2023-07-20",
+  "end": null,
+  "vehicle": "KrosPoint (Baro's company)",
+  "sources": [
+   "https://gentnews.info/en/",
+   "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent",
+   "https://m.dongqiudi.com/en/news/272697",
+   "https://www.edgepedia.org/k-a-a-gent"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "krospoint-sam-baro",
+  "owner": "sam-baro",
+  "target_type": "owner",
+  "target": "krospoint",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://m.dongqiudi.com/en/news/272697"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kv-kortrijk-vincent-tan-2015-05-12",
+  "owner": "vincent-tan",
+  "target_type": "club",
+  "target": "kv-kortrijk",
+  "pct": null,
+  "control": true,
+  "start": "2015-05-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/KV_Kortrijk",
+   "https://thesun.my/sports/kortrijks-red-and-white-redemption-kerels-secure-historic-return-to-jupiler-pro-league/",
+   "https://www.transfermarkt.fr/kv-kortrijk/mitarbeiter/verein/601"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "raal-la-louviere-salvatore-curaba-with-300-supporter-shareholders-2017-02",
+  "owner": "salvatore-curaba-with-300-supporter-shareholders",
+  "target_type": "club",
+  "target": "raal-la-louviere",
+  "pct": 70,
+  "control": true,
+  "start": "2017-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_",
+   "https://www.lavenir.net/sports/football/d1a/2025/08/09/le-projet-raal-est-bien-lance-mais-son-president-salvatore-curaba-ne-va-pas-sarreter-H47ET7GD45D7JCI3FZMUEXGBQBI/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kv-mechelen-philippe-van-esch-None",
+  "owner": "philippe-van-esch",
+  "target_type": "club",
+  "target": "kv-mechelen",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://salarysport.com/football/belgian-pro-league/kv-mechelen/staff/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "oh-leuven-king-power-international-co-ltd-2017",
+  "owner": "king-power-international-co-ltd",
+  "target_type": "club",
+  "target": "oh-leuven",
+  "pct": 95.43,
+  "control": true,
+  "start": "2017",
+  "end": null,
+  "vehicle": "King Power International Co Ltd",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven",
+   "https://m.dongqiudi.com/en/news/270012",
+   "https://sports.yahoo.com/soccer/articles/leicester-city-owners-announce-belgian-141500407.html",
+   "https://www.pappers.be/fr/company/oh-leuven-0668426703"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "king-power-international-co-ltd-kingpower",
+  "owner": "kingpower",
+  "target_type": "owner",
+  "target": "king-power-international-co-ltd",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.pappers.be/fr/company/oh-leuven-0668426703",
+   "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sint-truidense-vv-dmm-com-2017-11-15",
+  "owner": "dmm-com",
+  "target_type": "club",
+  "target": "sint-truidense-vv",
+  "pct": null,
+  "control": true,
+  "start": "2017-11-15",
+  "end": null,
+  "vehicle": "DMM.com (via DMM Sports?)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sint-Truidense_VV",
+   "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-sdl-holding-2025-06-06",
+  "owner": "sdl-holding",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": 100,
+  "control": true,
+  "start": "2025-06-06",
+  "end": null,
+  "vehicle": "SDL Holding",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge",
+   "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+   "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sdl-holding-giacomo-angelini",
+  "owner": "giacomo-angelini",
+  "target_type": "owner",
+  "target": "sdl-holding",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+   "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-bruno-venanzi-na",
+  "owner": "bruno-venanzi",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-04-19",
+  "vehicle": null,
+  "sources": [
+   "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+   "https://www.rtl.be/sport/football/football-belgique/jai-sous-estime-limpact-mediatique-et-emotionnel-bruno-venanzi-revient-sur-sa/2026-11-27/article/807972"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-777-2022-04-19",
+  "owner": "777",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": null,
+  "control": true,
+  "start": "2022-04-19",
+  "end": "2024",
+  "vehicle": null,
+  "sources": [
+   "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+   "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777",
+   "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-advantage-capital-holdings-a-cap-2024-09-01",
+  "owner": "advantage-capital-holdings-a-cap",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": null,
+  "control": true,
+  "start": "2024-09-01",
+  "end": "2025-06-06",
+  "vehicle": null,
+  "sources": [
+   "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches",
+   "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "union-saint-gilloise-langford-holdings-limited-2018-05",
+  "owner": "langford-holdings-limited",
+  "target_type": "club",
+  "target": "union-saint-gilloise",
+  "pct": 99.44,
+  "control": true,
+  "start": "2018-05",
+  "end": null,
+  "vehicle": "Langford Holdings Limited (UK)",
+  "sources": [
+   "https://directoroffootball.com/directors/alex-muzio/",
+   "https://rusg.brussels/en/club/board",
+   "https://rusg.brussels/fr/club/la-gestion-du-club",
+   "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "langford-holdings-limited-alex-muzio",
+  "owner": "alex-muzio",
+  "target_type": "owner",
+  "target": "langford-holdings-limited",
+  "pct": 75,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://rusg.brussels/en/club/board",
+   "https://directoroffootball.com/directors/alex-muzio/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "langford-holdings-limited-bloom",
+  "owner": "bloom",
+  "target_type": "owner",
+  "target": "langford-holdings-limited",
+  "pct": 25,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://rusg.brussels/en/club/board",
+   "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kvc-westerlo-oktay-ercan-2019-06-18",
+  "owner": "oktay-ercan",
+  "target_type": "club",
+  "target": "kvc-westerlo",
+  "pct": null,
+  "control": true,
+  "start": "2019-06-18",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/KVC_Westerlo",
+   "https://salarysport.com/football/belgian-pro-league/kvc-westerlo/staff/",
+   "https://www.walfoot.be/news/2026-04-18/un-club-de-pro-league-a-vendre--les-proprietaires-sexpriment-clairement"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sv-zulte-waregem-tony-beeuwsaert-None",
+  "owner": "tony-beeuwsaert",
+  "target_type": "club",
+  "target": "sv-zulte-waregem",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.levif.be/sport/foot/zulte-waregem-saison-2025-2026-la-presentation"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

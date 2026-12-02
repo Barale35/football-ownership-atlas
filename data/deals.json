@@ -4677,37 +4677,6 @@
   }
  },
  {
-  "id": "lommel-2020-05-0",
-  "date": "2020-05",
-  "club": "lommel",
-  "buyer": [
-   "cfg"
-  ],
-  "seller": [
-   "Udi Shochatovitch e fondazione proprietaria precedente"
-  ],
-  "stake_pct": null,
-  "price_eur": null,
-  "implied_value_eur": null,
-  "price_original": {
-   "amount": null,
-   "currency": null
-  },
-  "includes_debt": null,
-  "structure": "Acquisizione della maggioranza delle azioni del club dopo il rinnovo della licenza professionistica. Paul Kerkhofs, presidente della fondazione, è rimasto nel consiglio di amministrazione.",
-  "sources": [
-   "https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk",
-   "https://www.lommelsk.be/nl/nieuws.php?nieuwsId=851",
-   "https://www.skysports.com/football/news/11986441/manchester-city-owner-city-football-group-buys-belgian-side-lommel-sk"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "note": {
-   "en": "[external AI research] Il prezzo non è stato divulgato.",
-   "it": ""
-  }
- },
- {
   "id": "troyes-2020-09-0",
   "date": "2020-09",
   "club": "troyes",
@@ -7312,6 +7281,540 @@
   "verification": "to_verify",
   "note": {
    "en": "Reported as around GBP 6m (STV); not an official figure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "anderlecht-2018-03-01-0",
+  "date": "2018-03-01",
+  "club": "anderlecht",
+  "buyer": [],
+  "seller": [
+   "Prior shareholder group (incl. Wouter Vandenhaute / Geert Duyck)"
+  ],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "royal-antwerp-fc-2026-07-24-0",
+  "date": "2026-07-24",
+  "club": "royal-antwerp-fc",
+  "buyer": [
+   "consortium-of-antwerp-based-investors-led-by-wou"
+  ],
+  "seller": [
+   "Gheysens family"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 10000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Full acquisition of shares by local consortium",
+  "sources": [
+   "https://www.edgepedia.org/royal-antwerp-f-c",
+   "https://www.footballbusinessjournal.com/post/local-consortium-completes-royal-antwerp-fc-takeover-setting-out-long-term-ownership-strategy"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "€10m figure reported as the consortium's investment at takeover (aggregator source); purchase price itself not confirmed by Grade A/B source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sk-beveren-2020-09-0",
+  "date": "2020-09",
+  "club": "sk-beveren",
+  "buyer": [
+   "global-football-holdings-lp"
+  ],
+  "seller": [
+   "Prior owners of Waasland-Beveren"
+  ],
+  "stake_pct": 97,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/SK_Beveren"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cercle-brugge-2017-05-0",
+  "date": "2017-05",
+  "club": "cercle-brugge",
+  "buyer": [
+   "as-monaco-fc-dmitry-rybolovlev"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-charleroi-2023-12-0",
+  "date": "2023-12",
+  "club": "sporting-charleroi",
+  "buyer": [
+   "david-helmer"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority stake via existing shares plus capital increase (Catalytik vehicle)",
+  "sources": [
+   "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "club-brugge-2021-0",
+  "date": "2021",
+  "club": "club-brugge",
+  "buyer": [
+   "orkila-capital"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority investment within €20m capital increase",
+  "sources": [
+   "https://www.edgepedia.org/club-brugge-kv"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Orkila's individual ticket size not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "krc-genk-2026-06-01-0",
+  "date": "2026-06-01",
+  "club": "krc-genk",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority investment with board seat; initiative could generate up to €60m for the club over coming years",
+  "sources": [
+   "https://www.brusselstimes.com/belgium/2166853/thibaut-courtois-invests-in-krc-genk/",
+   "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Stake size and ticket price not disclosed; €60m is a potential multi-year figure, not a purchase price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kaa-gent-2026-11-27-0",
+  "date": "2026-11-27",
+  "club": "kaa-gent",
+  "buyer": [
+   "krospoint"
+  ],
+  "seller": [
+   "VDK Bank"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 400000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Share transfer in exchange for a €400,000 investment in the KAA Gent Foundation",
+  "sources": [
+   "https://gentnews.info/en/",
+   "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "€400,000 is the Foundation consideration, not a share price; no share price disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kv-kortrijk-2015-05-12-0",
+  "date": "2015-05-12",
+  "club": "kv-kortrijk",
+  "buyer": [
+   "vincent-tan"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": 5000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/KV_Kortrijk"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "€5m purchase figure from Wikipedia; original source not opened this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lommel-2020-05-0",
+  "date": "2020-05",
+  "club": "lommel",
+  "buyer": [
+   "cfg"
+  ],
+  "seller": [],
+  "stake_pct": 99,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://coyneconsultancy.substack.com/p/the-belgian-branch-of-the-city-football",
+   "https://en.wikipedia.org/wiki/Lommel_SK"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Purchase price described as 'minimal' in secondary sources; no figure disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lommel-2026-10-27-1",
+  "date": "2026-10-27",
+  "club": "lommel",
+  "buyer": [
+   "cfg"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": 23000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 23000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Capital increase (not a change of control)",
+  "sources": [
+   "https://getfootballnewsbene.com/pro-league/lommel-sk/",
+   "https://nutmegpress.com/lommel-sk-city-football-group-project/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "€23m capital injection reported by local outlet Internetgazet; not a control transaction.",
+   "it": ""
+  }
+ },
+ {
+  "id": "oh-leuven-2017-0",
+  "date": "2017",
+  "club": "oh-leuven",
+  "buyer": [
+   "kingpower"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sint-truidense-vv-2025-07-0",
+  "date": "2025-07",
+  "club": "sint-truidense-vv",
+  "buyer": [],
+  "seller": [
+   "DMM.com"
+  ],
+  "stake_pct": 19.9,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority stake sale",
+  "sources": [
+   "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "standard-liege-2022-03-11-0",
+  "date": "2022-03-11",
+  "club": "standard-liege",
+  "buyer": [
+   "777"
+  ],
+  "seller": [
+   "Bruno Venanzi"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "100% share purchase; closing 19 April 2022",
+  "sources": [
+   "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777",
+   "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "standard-liege-2024-09-01-1",
+  "date": "2024-09-01",
+  "club": "standard-liege",
+  "buyer": [
+   "advantage-capital-holdings-a-cap"
+  ],
+  "seller": [
+   "777 Partners (as bankrupt/creditor-in-control)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer to 777's creditor after 777 bankruptcy (London court, Oct 2024)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge",
+   "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Exact mechanics and price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "standard-liege-2025-06-06-2",
+  "date": "2025-06-06",
+  "club": "standard-liege",
+  "buyer": [
+   "sdl-holding"
+  ],
+  "seller": [
+   "A-CAP"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Share transfer plus €28.7m capital increase",
+  "sources": [
+   "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+   "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "€28.7m is a capital increase, not a purchase price; purchase price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "union-saint-gilloise-2018-05-0",
+  "date": "2018-05",
+  "club": "union-saint-gilloise",
+  "buyer": [
+   "langford-holdings-limited"
+  ],
+  "seller": [],
+  "stake_pct": 94.08,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "union-saint-gilloise-2023-06-15-1",
+  "date": "2023-06-15",
+  "club": "union-saint-gilloise",
+  "buyer": [
+   "alex-muzio"
+  ],
+  "seller": [
+   "Tony Bloom"
+  ],
+  "stake_pct": 75,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Sale of 75% of Langford Holdings (the club's parent) to Muzio for UEFA multi-club compliance",
+  "sources": [
+   "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2023/11/29/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-WOPO5WSFGVCHZM5XHPJO3Q5IIE/",
+   "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; Muzio became majority owner of Union as a result.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kvc-westerlo-2019-06-18-0",
+  "date": "2019-06-18",
+  "club": "kvc-westerlo",
+  "buyer": [
+   "oktay-ercan"
+  ],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/KVC_Westerlo"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed in sources opened.",
    "it": ""
   }
  }

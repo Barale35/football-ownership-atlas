@@ -242,7 +242,7 @@
  {
   "id": "lommel",
   "name": "Lommel SK",
-  "league": "bel-2",
+  "league": "bel-1",
   "country": "BEL",
   "city": "Lommel",
   "stadium": "lommel-stadium",
@@ -2196,6 +2196,176 @@
   "country": "DNK",
   "city": "Viborg",
   "stadium": "viborg-ff-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "anderlecht",
+  "name": "RSC Anderlecht",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Anderlecht (Brussels)",
+  "stadium": "anderlecht-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "royal-antwerp-fc",
+  "name": "Royal Antwerp FC",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Antwerp",
+  "stadium": "royal-antwerp-fc-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sk-beveren",
+  "name": "SK Beveren",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Beveren",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "cercle-brugge",
+  "name": "Cercle Brugge KSV",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Bruges",
+  "stadium": "cercle-brugge-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sporting-charleroi",
+  "name": "Royal Charleroi Sporting Club",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Charleroi",
+  "stadium": "sporting-charleroi-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "club-brugge",
+  "name": "Club Brugge KV",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Bruges",
+  "stadium": "club-brugge-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "krc-genk",
+  "name": "KRC Genk",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Genk",
+  "stadium": "krc-genk-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "kaa-gent",
+  "name": "KAA Gent",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Ghent",
+  "stadium": "kaa-gent-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "kv-kortrijk",
+  "name": "KV Kortrijk",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Kortrijk",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "raal-la-louviere",
+  "name": "RAAL La Louvière",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "La Louvière",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "kv-mechelen",
+  "name": "Yellow Red KV Mechelen",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Mechelen",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "oh-leuven",
+  "name": "Oud-Heverlee Leuven",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Leuven",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sint-truidense-vv",
+  "name": "Sint-Truidense VV (STVV)",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Sint-Truiden",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "standard-liege",
+  "name": "Standard Liège",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Liège",
+  "stadium": "standard-liege-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "union-saint-gilloise",
+  "name": "Royale Union Saint-Gilloise",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Saint-Gilles (Brussels)",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "kvc-westerlo",
+  "name": "KVC Westerlo",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Westerlo",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sv-zulte-waregem",
+  "name": "SV Zulte Waregem",
+  "league": "bel-1",
+  "country": "BEL",
+  "city": "Waregem",
+  "stadium": null,
   "ownership_model": "private",
   "coverage": "full"
  }

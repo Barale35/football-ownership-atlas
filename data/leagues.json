@@ -35,13 +35,6 @@
   "coverage": "partial"
  },
  {
-  "id": "bel-2",
-  "name": "Challenger Pro League",
-  "country": "BEL",
-  "tier": 2,
-  "coverage": "partial"
- },
- {
   "id": "sco-1",
   "name": "Scottish Premiership",
   "country": "SCO",
@@ -59,6 +52,13 @@
   "id": "dnk-1",
   "name": "Danish Superliga",
   "country": "DNK",
+  "tier": 1,
+  "coverage": "partial"
+ },
+ {
+  "id": "bel-1",
+  "name": "Belgian Pro League",
+  "country": "BEL",
   "tier": 1,
   "coverage": "partial"
  },

@@ -1,0 +1,1522 @@
+{
+ "scope": "Jupiler Pro League (Belgium) — all 18 clubs of the 2026-27 season",
+ "researched_on": "2026-12-03",
+ "researched_by": "Perplexity",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "anderlecht",
+   "name": "RSC Anderlecht",
+   "city": "Anderlecht (Brussels)",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Lotto Park (Constant Vanden Stock Stadium)",
+    "capacity": 21500,
+    "opened": 1917,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium",
+     "https://www.thesportsdb.com/venue/17664-lotto-park"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Marc Coucke and co-shareholders (Joris Ide, Mauveavie, Michael Verschueren, Hans Beerlandt, Étienne Davignon)",
+     "owner_type": "individual",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2018-03-01",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht",
+      "https://www.lavenir.net/actu/discover/2026/12/02/une-perte-de-plus-de-13-millions-deuros-pour-le-sporting-anderlecht-les-actionnaires-vont-mettre-la-main-a-la-poche-DXF5C5G2AFASJBSSCGRDG2ZDBU/"
+     ],
+     "confidence": "B",
+     "note": "French Wikipedia lists Coucke at 70% since 1 March 2018 alongside minority shareholders; exact current percentages not verified from a Grade A source. Coucke described as major shareholder; Michael Verschueren chairman since 2025."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Marc Coucke (majority)",
+     "ubo_country": "BEL",
+     "start": "2018-03-01",
+     "end": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-03-01",
+     "buyer": "Marc Coucke",
+     "seller": "Prior shareholder group (incl. Wouter Vandenhaute / Geert Duyck)",
+     "stake_pct": 70,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened this session."
+    }
+   ]
+  },
+  {
+   "id": "royal-antwerp-fc",
+   "name": "Royal Antwerp FC",
+   "city": "Antwerp",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Bosuilstadion",
+    "capacity": 16144,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Consortium of Antwerp-based investors led by Wouter Vandenhaute (incl. Toby Alderweireld, Jacques Vandermeiren)",
+     "owner_type": "individual",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2026-07-24",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+      "https://www.lalibre.be/sports/football/2026/07/17/lantwerp-rachete-par-plusieurs-entrepreneurs-dont-une-ancienne-legende-des-diables-rouges-VR3DKXIM7RDKPLECQLFBK36U4U",
+      "https://www.edgepedia.org/royal-antwerp-f-c"
+     ],
+     "confidence": "B",
+     "note": "Takeover completed 24 July 2026. Vandenhaute is main shareholder; Vandermeiren chairman. Individual stakes within the consortium not disclosed in sources opened."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Paul Gheysens / Gheysens family",
+     "ubo_country": "BEL",
+     "start": "2017",
+     "end": "2026-07-24",
+     "sources": [
+      "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+      "https://www.edgepedia.org/royal-antwerp-f-c"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Vandenhaute-led consortium",
+     "ubo_country": "BEL",
+     "start": "2026-07-24",
+     "end": null,
+     "sources": [
+      "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Consortium of Antwerp-based investors led by Wouter Vandenhaute (incl. Toby Alderweireld, Jacques Vandermeiren)",
+     "seller": "Gheysens family",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 10000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Full acquisition of shares by local consortium",
+     "sources": [
+      "https://www.edgepedia.org/royal-antwerp-f-c",
+      "https://www.footballbusinessjournal.com/post/local-consortium-completes-royal-antwerp-fc-takeover-setting-out-long-term-ownership-strategy"
+     ],
+     "confidence": "C",
+     "note": "€10m figure reported as the consortium's investment at takeover (aggregator source); purchase price itself not confirmed by Grade A/B source."
+    }
+   ]
+  },
+  {
+   "id": "sk-beveren",
+   "name": "SK Beveren",
+   "city": "Beveren",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Global Football Holdings LP",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 97,
+     "control": true,
+     "start": "2020-09",
+     "end": null,
+     "vehicle": "Global Football Holdings",
+     "chain": [],
+     "other_clubs": [
+      "Crystal Palace (Blitzer minority)",
+      "Other Blitzer/Najafi US sports holdings (not verified this session)"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/SK_Beveren",
+      "https://www.skbeveren.be/2026/07/club-ownership-statement",
+      "https://www.lalibre.be/dernieres-depeches/2026/07/14/jupiler-pro-league-le-sk-beveren-reste-entre-des-mains-americaines-apres-lechec-des-negociations-de-rachat-XRRSM6GZVJEWHFTTT2OFZWXPY4"
+     ],
+     "confidence": "B",
+     "note": "GFH bought 97% in September 2020 (of Waasland-Beveren, renamed SK Beveren in 2022). July 2026: GFH announced sale talks with a third-party buyer concluded without a transaction; club remains GFH-owned."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Global Football Holdings (Blitzer/Najafi/Moorad)",
+     "ubo_country": "USA",
+     "start": "2020-09",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/SK_Beveren"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-09",
+     "buyer": "Global Football Holdings LP",
+     "seller": "Prior owners of Waasland-Beveren",
+     "stake_pct": 97,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/SK_Beveren"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "cercle-brugge",
+   "name": "Cercle Brugge KSV",
+   "city": "Bruges",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Jan Breydelstadion",
+    "capacity": 29042,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.transfermarkt.com/stadion/stadion/verein/520/saison_id/2026",
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "AS Monaco FC (Dmitry Rybolovlev)",
+     "owner_type": "mco_holding",
+     "hq_country": "MCO",
+     "ubo_country": "RUS",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2017-05",
+     "end": null,
+     "vehicle": "AS Monaco Football Club SA",
+     "chain": [
+      {
+       "owner_name": "Dmitry Rybolovlev",
+       "owner_type": "individual",
+       "hq_country": "MCO",
+       "ubo_country": "RUS",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://db.marising.com/groups/as-monaco-rybolovlev"
+       ],
+       "confidence": "C"
+      }
+     ],
+     "other_clubs": [
+      "AS Monaco (Ligue 1)"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV",
+      "https://db.marising.com/clubs/be-cercle-brugge",
+      "https://db.marising.com/groups/as-monaco-rybolovlev"
+     ],
+     "confidence": "C",
+     "note": "Majority owned by AS Monaco since May 2017. Stake size conflicting across sources: one aggregator says 60%, another says Rybolovlev holds around 97%. Exact percentage not verified from a Grade A/B source."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "AS Monaco / Dmitry Rybolovlev",
+     "ubo_country": "RUS",
+     "start": "2017-05",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-05",
+     "buyer": "AS Monaco FC (Dmitry Rybolovlev)",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sporting-charleroi",
+   "name": "Royal Charleroi Sporting Club",
+   "city": "Charleroi",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade du Pays de Charleroi",
+    "capacity": 14000,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Fabien Debecq and Mehdi Bayat",
+     "owner_type": "individual",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2023-12",
+     "end": null,
+     "vehicle": "SA Sporting du Pays de Charleroi",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.dhnet.be/sports/football/division-1a/charleroi/2026/04/04/finances-stade-resultats-fabien-debecq-sort-de-lombre-a-charleroi-de-grandes-chances-que-nous-revenions-dans-le-vert-6VB4LOKFINBVPL7NJMHKXG4BBQ",
+      "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/",
+      "https://www.lesoir.be/784744/article/2026-11-25/les-dessous-de-la-prolongation-de-contrat-de-mehdi-bayat-charleroi-jusquen-2029"
+     ],
+     "confidence": "B",
+     "note": "Debecq and Bayat are the historical Belgian shareholders; US entrepreneur David Helmer took a minority stake in December 2023 (club statement). Individual percentages not disclosed in sources opened."
+    },
+    {
+     "owner_name": "David Helmer",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2023-12",
+     "end": null,
+     "vehicle": "Catalytik",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+     ],
+     "confidence": "B",
+     "note": "US entrepreneur; minority stake since December 2023 via existing shares plus a capital increase (club statement). Percentage not disclosed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Fabien Debecq / Mehdi Bayat group",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": null,
+     "sources": [],
+     "confidence": "C"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-12",
+     "buyer": "David Helmer",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority stake via existing shares plus capital increase (Catalytik vehicle)",
+     "sources": [
+      "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "club-brugge",
+   "name": "Club Brugge KV",
+   "city": "Bruges",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Jan Breydelstadion",
+    "capacity": 29042,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+     "https://www.transfermarkt.com/stadion/stadion/verein/520/saison_id/2026"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Grizzly Sports (Bart Verhaeghe, Peter Vanhecke, Jan Boone)",
+     "owner_type": "corporate",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": 71.89,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Grizzly Sports",
+     "chain": [
+      {
+       "owner_name": "Bart Verhaeghe, Peter Vanhecke, Jan Boone",
+       "owner_type": "individual",
+       "hq_country": "BEL",
+       "ubo_country": "BEL",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.edgepedia.org/club-brugge-kv"
+       ],
+       "confidence": "C"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.edgepedia.org/club-brugge-kv"
+     ],
+     "confidence": "C",
+     "note": "Grizzly Sports holds 71.89%; Orkila Capital (Jesse Du Bey, USA) has been a minority shareholder since 2021 (participated in €20m capital increase in FY2021). Orkila's exact stake not sourced. Internal split of Grizzly not sourced."
+    },
+    {
+     "owner_name": "Orkila Capital",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2021",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "sources": [
+      "https://www.edgepedia.org/club-brugge-kv"
+     ],
+     "confidence": "C",
+     "note": "US fund (Jesse Du Bey); minority shareholder since the 2021 capital increase. Stake not disclosed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Grizzly Sports / Bart Verhaeghe group",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": null,
+     "sources": [],
+     "confidence": "C"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021",
+     "buyer": "Orkila Capital",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority investment within €20m capital increase",
+     "sources": [
+      "https://www.edgepedia.org/club-brugge-kv"
+     ],
+     "confidence": "C",
+     "note": "Orkila's individual ticket size not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "krc-genk",
+   "name": "KRC Genk",
+   "city": "Genk",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Cegeka Arena",
+    "capacity": 24956,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "KRC Genk N.V. shareholders (local shareholder base) plus NXTPLAY (Thibaut Courtois and partners, minority)",
+     "owner_type": "corporate",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "KRC Genk N.V. (football company created early 2026)",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay",
+      "https://www.brusselstimes.com/belgium/2166853/thibaut-courtois-invests-in-krc-genk/",
+      "https://www.lavenir.net/sports/football/d1a/2026/06/01/thibaut-courtois-investit-a-genk-il-contribuera-a-valoriser-la-dimension-internationale-SGTUH3TQ5BGWXGWHGPBIYEYOWM"
+     ],
+     "confidence": "B",
+     "note": "Football operations were transferred into a separate company (SA) open to investors in early 2026. NXTPLAY (Courtois co-founded, Madrid-based) took a minority stake and a board seat on 1 June 2026 — the first external investor in the new structure. Majority shareholder(s) of the new company not identified in sources opened."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Local shareholder base (KRC Genk)",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": null,
+     "sources": [],
+     "confidence": "C"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-01",
+     "buyer": "NXTPLAY",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority investment with board seat; initiative could generate up to €60m for the club over coming years",
+     "sources": [
+      "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay",
+      "https://www.brusselstimes.com/belgium/2166853/thibaut-courtois-invests-in-krc-genk/"
+     ],
+     "confidence": "B",
+     "note": "Stake size and ticket price not disclosed; €60m is a potential multi-year figure, not a purchase price."
+    }
+   ]
+  },
+  {
+   "id": "kaa-gent",
+   "name": "KAA Gent",
+   "city": "Ghent",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Planet Group Arena (Ghelamco Arena)",
+    "capacity": 20000,
+    "opened": 2013,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+     "https://www.besoccer.com/Competition/info/pro_league_belgium/2027"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "KrosPoint",
+     "owner_type": "corporate",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": 99,
+     "control": true,
+     "start": "2023-07-20",
+     "end": null,
+     "vehicle": "KrosPoint (Baro's company)",
+     "chain": [
+      {
+       "owner_name": "Sam Baro",
+       "owner_type": "individual",
+       "hq_country": "BEL",
+       "ubo_country": "BEL",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://m.dongqiudi.com/en/news/272697"
+       ],
+       "confidence": "C"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://gentnews.info/en/",
+      "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent",
+      "https://m.dongqiudi.com/en/news/272697",
+      "https://www.edgepedia.org/k-a-a-gent"
+     ],
+     "confidence": "B",
+     "note": "Baro's takeover ratified 20 July 2023. In November 2026 VDK Bank transferred its remaining shares to Baro's KrosPoint, taking him to just under 99%; the City of Ghent and two small shareholders retain minor stakes. Exact percentage is 'just under 99%', not a precise figure."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Sam Baro (majority from 2023; ~99% from Nov 2026)",
+     "ubo_country": "BEL",
+     "start": "2023-07-20",
+     "end": null,
+     "sources": [
+      "https://www.edgepedia.org/k-a-a-gent",
+      "https://gentnews.info/en/"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-11-27",
+     "buyer": "KrosPoint",
+     "seller": "VDK Bank",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 400000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Share transfer in exchange for a €400,000 investment in the KAA Gent Foundation",
+     "sources": [
+      "https://gentnews.info/en/",
+      "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent"
+     ],
+     "confidence": "B",
+     "note": "€400,000 is the Foundation consideration, not a share price; no share price disclosed."
+    }
+   ]
+  },
+  {
+   "id": "kv-kortrijk",
+   "name": "KV Kortrijk",
+   "city": "Kortrijk",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Vincent Tan",
+     "owner_type": "individual",
+     "hq_country": "MYS",
+     "ubo_country": "MYS",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2015-05-12",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [
+      "Cardiff City (not verified this session)"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/KV_Kortrijk",
+      "https://www.transfermarkt.fr/kv-kortrijk/mitarbeiter/verein/601",
+      "https://thesun.my/sports/kortrijks-red-and-white-redemption-kerels-secure-historic-return-to-jupiler-pro-league/"
+     ],
+     "confidence": "B",
+     "note": "Malaysian businessman Vincent Tan bought the club on 12 May 2015 and remains owner through the 2026 promotion."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Vincent Tan",
+     "ubo_country": "MYS",
+     "start": "2015-05-12",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KV_Kortrijk"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-05-12",
+     "buyer": "Vincent Tan",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 5000000,
+     "price_original": {
+      "amount": 5000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KV_Kortrijk"
+     ],
+     "confidence": "C",
+     "note": "€5m purchase figure from Wikipedia; original source not opened this session."
+    }
+   ]
+  },
+  {
+   "id": "raal-la-louviere",
+   "name": "RAAL La Louvière",
+   "city": "La Louvière",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Salvatore Curaba (with ~300 supporter-shareholders)",
+     "owner_type": "individual",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": 70,
+     "control": true,
+     "start": "2017-02",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_",
+      "https://www.lavenir.net/sports/football/d1a/2025/08/09/le-projet-raal-est-bien-lance-mais-son-president-salvatore-curaba-ne-va-pas-sarreter-H47ET7GD45D7JCI3FZMUEXGBQBI/"
+     ],
+     "confidence": "B",
+     "note": "Curaba stated in August 2025 he holds 70% and wishes to go below 50% via the club's popular shareholding scheme (~300 subscriber-shareholders). Current exact split not verified."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Salvatore Curaba",
+     "ubo_country": "BEL",
+     "start": "2017-02",
+     "end": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "lommel",
+   "name": "Lommel SK",
+   "city": "Lommel",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [
+    {
+     "date": "2020-05",
+     "buyer": "City Football Group",
+     "seller": null,
+     "stake_pct": 99,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Lommel_SK",
+      "https://coyneconsultancy.substack.com/p/the-belgian-branch-of-the-city-football"
+     ],
+     "confidence": "C",
+     "note": "Purchase price described as 'minimal' in secondary sources; no figure disclosed."
+    },
+    {
+     "date": "2026-10-27",
+     "buyer": "City Football Group",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 23000000,
+     "price_original": {
+      "amount": 23000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Capital increase (not a change of control)",
+     "sources": [
+      "https://nutmegpress.com/lommel-sk-city-football-group-project/",
+      "https://getfootballnewsbene.com/pro-league/lommel-sk/"
+     ],
+     "confidence": "C",
+     "note": "€23m capital injection reported by local outlet Internetgazet; not a control transaction."
+    }
+   ]
+  },
+  {
+   "id": "kv-mechelen",
+   "name": "Yellow Red KV Mechelen",
+   "city": "Mechelen",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Philippe van Esch",
+     "owner_type": "individual",
+     "hq_country": "NLD",
+     "ubo_country": "NLD",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://salarysport.com/football/belgian-pro-league/kv-mechelen/staff/"
+     ],
+     "confidence": "C",
+     "note": "Only a single aggregator source opened; stake size and start date not sourced. Requires verification against company register."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "oh-leuven",
+   "name": "Oud-Heverlee Leuven",
+   "city": "Leuven",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "King Power International Co Ltd",
+     "owner_type": "mco_holding",
+     "hq_country": "THA",
+     "ubo_country": "THA",
+     "state_link": null,
+     "pct": 95.43,
+     "control": true,
+     "start": "2017",
+     "end": null,
+     "vehicle": "King Power International Co Ltd",
+     "chain": [
+      {
+       "owner_name": "Srivaddhanaprabha family (King Power)",
+       "owner_type": "family",
+       "hq_country": "THA",
+       "ubo_country": "THA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.pappers.be/fr/company/oh-leuven-0668426703",
+        "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [
+      "Leicester City FC"
+     ],
+     "sources": [
+      "https://www.pappers.be/fr/company/oh-leuven-0668426703",
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven",
+      "https://sports.yahoo.com/soccer/articles/leicester-city-owners-announce-belgian-141500407.html",
+      "https://m.dongqiudi.com/en/news/270012"
+     ],
+     "confidence": "B",
+     "note": "Company register (Pappers/Belgian CBE) shows King Power International 95.43%, Aiyawatt Srivaddhanaprabha 4.1%, Oud-Heverlee VZW 0.47%. King Power ended its sale process in November 2026 and retains the club."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "King Power (Vichai, later Aiyawatt Srivaddhanaprabha)",
+     "ubo_country": "THA",
+     "start": "2017",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017",
+     "buyer": "Srivaddhanaprabha family (King Power)",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sint-truidense-vv",
+   "name": "Sint-Truidense VV (STVV)",
+   "city": "Sint-Truiden",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "DMM.com",
+     "owner_type": "corporate",
+     "hq_country": "JPN",
+     "ubo_country": "JPN",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2017-11-15",
+     "end": null,
+     "vehicle": "DMM.com (via DMM Sports?)",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sint-Truidense_VV",
+      "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+     ],
+     "confidence": "B",
+     "note": "DMM.com acquired the club (99%) on 15 November 2017 and remains controlling shareholder. Japanet Holdings acquired a 19.9% stake from DMM in July 2025, becoming second-largest shareholder; control unchanged. Current exact DMM percentage after that sale not sourced."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "DMM.com",
+     "ubo_country": "JPN",
+     "start": "2017-11-15",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sint-Truidense_VV"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-07",
+     "buyer": "Japanet Holdings",
+     "seller": "DMM.com",
+     "stake_pct": 19.9,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Minority stake sale",
+     "sources": [
+      "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "standard-liege",
+   "name": "Standard Liège",
+   "city": "Liège",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade Maurice Dufrasne",
+    "capacity": null,
+    "opened": 1909,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.besoccer.com/Competition/info/pro_league_belgium/2027"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "SDL Holding",
+     "owner_type": "corporate",
+     "hq_country": "BEL",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2025-06-06",
+     "end": null,
+     "vehicle": "SDL Holding",
+     "chain": [
+      {
+       "owner_name": "Giacomo Angelini",
+       "owner_type": "individual",
+       "hq_country": "BEL",
+       "ubo_country": "ITA",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+        "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase",
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+     ],
+     "confidence": "A",
+     "note": "Club statement (6 June 2025): A-CAP is no longer shareholder of SA Standard de Liège; all shares taken over by Giacomo Angelini via his newly created holding. Share transfer plus €28.7m capital increase completed June 2025 (Brussels Times)."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Bruno Venanzi",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": "2022-04-19",
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+      "https://www.rtl.be/sport/football/football-belgique/jai-sous-estime-limpact-mediatique-et-emotionnel-bruno-venanzi-revient-sur-sa/2026-11-27/article/807972"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "777 Partners",
+     "ubo_country": "USA",
+     "start": "2022-04-19",
+     "end": "2024",
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+      "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777",
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Advantage Capital Holdings (A-CAP)",
+     "ubo_country": "USA",
+     "start": "2024-09-01",
+     "end": "2025-06-06",
+     "sources": [
+      "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Giacomo Angelini (SDL Holding)",
+     "ubo_country": "ITA",
+     "start": "2025-06-06",
+     "end": null,
+     "sources": [
+      "https://standard.be/fr/news/communique-du-standard-de-liege-3"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-03-11",
+     "buyer": "777 Partners",
+     "seller": "Bruno Venanzi",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "100% share purchase; closing 19 April 2022",
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+      "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2024-09-01",
+     "buyer": "Advantage Capital Holdings (A-CAP)",
+     "seller": "777 Partners (as bankrupt/creditor-in-control)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer to 777's creditor after 777 bankruptcy (London court, Oct 2024)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge",
+      "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches"
+     ],
+     "confidence": "B",
+     "note": "Exact mechanics and price not disclosed in sources opened."
+    },
+    {
+     "date": "2025-06-06",
+     "buyer": "SDL Holding",
+     "seller": "A-CAP",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Share transfer plus €28.7m capital increase",
+     "sources": [
+      "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+     ],
+     "confidence": "A",
+     "note": "€28.7m is a capital increase, not a purchase price; purchase price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "union-saint-gilloise",
+   "name": "Royale Union Saint-Gilloise",
+   "city": "Saint-Gilles (Brussels)",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Langford Holdings Limited",
+     "owner_type": "corporate",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 99.44,
+     "control": true,
+     "start": "2018-05",
+     "end": null,
+     "vehicle": "Langford Holdings Limited (UK)",
+     "chain": [
+      {
+       "owner_name": "Alex Muzio",
+       "owner_type": "individual",
+       "hq_country": "GBR",
+       "ubo_country": "GBR",
+       "pct_of_layer_below": 75,
+       "control": true,
+       "sources": [
+        "https://rusg.brussels/en/club/board",
+        "https://directoroffootball.com/directors/alex-muzio/"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Tony Bloom",
+       "owner_type": "individual",
+       "hq_country": "GBR",
+       "ubo_country": "GBR",
+       "pct_of_layer_below": 25,
+       "control": false,
+       "sources": [
+        "https://rusg.brussels/en/club/board",
+        "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+       ],
+       "confidence": "B",
+       "of": "Langford Holdings Limited"
+      }
+     ],
+     "other_clubs": [
+      "Brighton & Hove Albion (Bloom)"
+     ],
+     "sources": [
+      "https://rusg.brussels/en/club/board",
+      "https://rusg.brussels/fr/club/la-gestion-du-club",
+      "https://directoroffootball.com/directors/alex-muzio/",
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+     ],
+     "confidence": "A",
+     "note": "Club's own website: Langford Holdings owns 99.44% of Union SG SRL; Muzio holds 75% of Langford and is its only voting-rights holder; Bloom holds the remaining ~25% (beneficial stake in Union ~24.86% per The Athletic). Structure adjusted July 2023 for UEFA multi-club rules."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Langford Holdings Limited",
+     "ubo_country": "GBR",
+     "start": "2018-05",
+     "end": "2023-07",
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/",
+      "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2023/05/19/pourquoi-lunion-est-sure-que-ses-liens-avec-brighton-ne-poseront-pas-probleme-a-luefa-pour-jouer-leurope-on-a-prevu-cela-depuis-le-debut-ERHVAP7BPVCSJCFGNS4GSX2ZJY/"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Alex Muzio (majority via Langford)",
+     "ubo_country": "GBR",
+     "start": "2023-07",
+     "end": null,
+     "sources": [
+      "https://rusg.brussels/en/club/board",
+      "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2023/11/29/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-WOPO5WSFGVCHZM5XHPJO3Q5IIE/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-05",
+     "buyer": "Langford Holdings Limited",
+     "seller": null,
+     "stake_pct": 94.08,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2023-06-15",
+     "buyer": "Alex Muzio",
+     "seller": "Tony Bloom",
+     "stake_pct": 75,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Sale of 75% of Langford Holdings (the club's parent) to Muzio for UEFA multi-club compliance",
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/",
+      "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2023/11/29/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-WOPO5WSFGVCHZM5XHPJO3Q5IIE/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed; Muzio became majority owner of Union as a result."
+    }
+   ]
+  },
+  {
+   "id": "kvc-westerlo",
+   "name": "KVC Westerlo",
+   "city": "Westerlo",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Oktay Ercan",
+     "owner_type": "individual",
+     "hq_country": "TUR",
+     "ubo_country": "TUR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2019-06-18",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://en.wikipedia.org/wiki/KVC_Westerlo",
+      "https://www.walfoot.be/news/2026-04-18/un-club-de-pro-league-a-vendre--les-proprietaires-sexpriment-clairement",
+      "https://salarysport.com/football/belgian-pro-league/kvc-westerlo/staff/"
+     ],
+     "confidence": "B",
+     "note": "Turkish businessman Oktay Ercan took over on 18 June 2019 and remains in control (April 2026 reports dismissed Turkish-media sale rumours). Exact stake not sourced."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Oktay Ercan",
+     "ubo_country": "TUR",
+     "start": "2019-06-18",
+     "end": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KVC_Westerlo"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-06-18",
+     "buyer": "Oktay Ercan",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KVC_Westerlo"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sv-zulte-waregem",
+   "name": "SV Zulte Waregem",
+   "city": "Waregem",
+   "country": "BEL",
+   "league": "Jupiler Pro League",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Tony Beeuwsaert",
+     "owner_type": "individual",
+     "hq_country": "BEL",
+     "ubo_country": "BEL",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.levif.be/sport/foot/zulte-waregem-saison-2025-2026-la-presentation"
+     ],
+     "confidence": "B",
+     "note": "Tony Beeuwsaert is majority shareholder/owner; his son Michiel Beeuwsaert is CEO. Exact stake and start date not sourced."
+    }
+   ],
+   "history": [],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "Anderlecht: exact current percentage breakdown among Coucke, Joris Ide, Mauveavie, Verschueren and other shareholders not verified from a Grade A source; price of Coucke's 2018 takeover not sourced.",
+  "Antwerp: internal stake split within the July 2026 Vandenhaute consortium not disclosed; €10m investment figure only from aggregator sources.",
+  "SK Beveren: stadium details and price of GFH's 2020 acquisition not sourced; identity of the failed 2026 buyer not disclosed.",
+  "Cercle Brugge: conflicting stake figures for AS Monaco (60% vs ~97%); no Grade A source opened; stadium opening year not sourced.",
+  "Charleroi: individual stakes of Debecq, Bayat and Helmer not disclosed; pre-2023 ownership history not researched this session.",
+  "Club Brugge: Orkila Capital's exact minority stake and the start date of Grizzly Sports' control not sourced from Grade A/B sources.",
+  "Genk: majority shareholder(s) of the new KRC Genk N.V. football company (created early 2026) not identified; NXTPLAY stake size not disclosed.",
+  "KAA Gent: precise Baro percentage ('just under 99%') and the identity/size of the two remaining small shareholders not confirmed.",
+  "KV Kortrijk: stadium details not sourced; €5m purchase price only via Wikipedia (original source not opened).",
+  "RAAL La Louvière: current stake below/around 70% after fan-shareholder capital raises not verified; stadium (new Tivoli stadium) details not sourced.",
+  "Lommel SK: identity of the 1% local minority holder not sourced; stadium details not sourced.",
+  "KV Mechelen: van Esch ownership rests on a single aggregator source; stake, start date and any chain not sourced.",
+  "OH Leuven: stadium details not sourced; date precision of the 2017 King Power takeover not established.",
+  "STVV: current DMM.com percentage after the July 2025 Japanet 19.9% sale not sourced; stadium (Stayen) details not sourced.",
+  "Standard Liège: capacity of Stade Maurice Dufrasne not sourced this session; price of the 2022 777 Partners purchase not disclosed.",
+  "Union SG: stadium (Stade Joseph Marien / new arena project) details not sourced; price of the 2018 Bloom takeover not disclosed.",
+  "Westerlo: Ercan's exact stake and stadium (Het Kuipje) details not sourced.",
+  "Zulte Waregem: Beeuwsaert stake percentage, acquisition date and stadium (Regenboogstadion) details not sourced.",
+  "General: full controlling-owner histories since 2000 (pre-2017/2018 eras) were not researched for most clubs this session; several history and deals arrays are therefore incomplete rather than exhaustive."
+ ]
+}

@@ -2548,5 +2548,125 @@
   },
   "capacity_source": "https://www.vff.dk/stadionmobil",
   "verification": "to_verify"
+ },
+ {
+  "id": "anderlecht-stadium",
+  "name": "Lotto Park (Constant Vanden Stock Stadium)",
+  "city": "Anderlecht (Brussels)",
+  "capacity": 21500,
+  "opened": 1917,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/Constant_Vanden_Stock_Stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "royal-antwerp-fc-stadium",
+  "name": "Bosuilstadion",
+  "city": "Antwerp",
+  "capacity": 16144,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cercle-brugge-stadium",
+  "name": "Jan Breydelstadion",
+  "city": "Bruges",
+  "capacity": 29042,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.transfermarkt.com/stadion/stadion/verein/520/saison_id/2026",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sporting-charleroi-stadium",
+  "name": "Stade du Pays de Charleroi",
+  "city": "Charleroi",
+  "capacity": 14000,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+  "verification": "to_verify"
+ },
+ {
+  "id": "club-brugge-stadium",
+  "name": "Jan Breydelstadion",
+  "city": "Bruges",
+  "capacity": 29042,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+  "verification": "to_verify"
+ },
+ {
+  "id": "krc-genk-stadium",
+  "name": "Cegeka Arena",
+  "city": "Genk",
+  "capacity": 24956,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+  "verification": "to_verify"
+ },
+ {
+  "id": "kaa-gent-stadium",
+  "name": "Planet Group Arena (Ghelamco Arena)",
+  "city": "Ghent",
+  "capacity": 20000,
+  "opened": 2013,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Belgian_Pro_League",
+  "verification": "to_verify"
+ },
+ {
+  "id": "standard-liege-stadium",
+  "name": "Stade Maurice Dufrasne",
+  "city": "Liège",
+  "capacity": null,
+  "opened": 1909,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.besoccer.com/Competition/info/pro_league_belgium/2027",
+  "verification": "to_verify"
  }
 ]

@@ -5578,5 +5578,293 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "marc-coucke-and-co-shareholders-joris-ide-mauvea",
+  "name": "Marc Coucke and co-shareholders (Joris Ide, Mauveavie, Michael Verschueren, Hans Beerlandt, Étienne Davignon)",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "French Wikipedia lists Coucke at 70% since 1 March 2018 alongside minority shareholders; exact current percentages not verified from a Grade A source. Coucke described as major shareholder; Michael Verschueren chairman since 2025.",
+   "it": ""
+  }
+ },
+ {
+  "id": "consortium-of-antwerp-based-investors-led-by-wou",
+  "name": "Consortium of Antwerp-based investors led by Wouter Vandenhaute (incl. Toby Alderweireld, Jacques Vandermeiren)",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Takeover completed 24 July 2026. Vandenhaute is main shareholder; Vandermeiren chairman. Individual stakes within the consortium not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "paul-gheysens-gheysens-family",
+  "name": "Paul Gheysens / Gheysens family",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "as-monaco-fc-dmitry-rybolovlev",
+  "name": "AS Monaco FC (Dmitry Rybolovlev)",
+  "type": "mco_holding",
+  "hq_country": "MCO",
+  "ubo_country": "RUS",
+  "state_link": null,
+  "note": {
+   "en": "Majority owned by AS Monaco since May 2017. Stake size conflicting across sources: one aggregator says 60%, another says Rybolovlev holds around 97%. Exact percentage not verified from a Grade A/B source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fabien-debecq-and-mehdi-bayat",
+  "name": "Fabien Debecq and Mehdi Bayat",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Debecq and Bayat are the historical Belgian shareholders; US entrepreneur David Helmer took a minority stake in December 2023 (club statement). Individual percentages not disclosed in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-helmer",
+  "name": "David Helmer",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "US entrepreneur; minority stake since December 2023 via existing shares plus a capital increase (club statement). Percentage not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grizzly-sports-bart-verhaeghe-peter-vanhecke-jan",
+  "name": "Grizzly Sports (Bart Verhaeghe, Peter Vanhecke, Jan Boone)",
+  "type": "corporate",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Grizzly Sports holds 71.89%; Orkila Capital (Jesse Du Bey, USA) has been a minority shareholder since 2021 (participated in €20m capital increase in FY2021). Orkila's exact stake not sourced. Internal split of Grizzly not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bart-verhaeghe-peter-vanhecke-jan-boone",
+  "name": "Bart Verhaeghe, Peter Vanhecke, Jan Boone",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "orkila-capital",
+  "name": "Orkila Capital",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "US fund (Jesse Du Bey); minority shareholder since the 2021 capital increase. Stake not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "krc-genk-n-v-shareholders-local-shareholder-base",
+  "name": "KRC Genk N.V. shareholders (local shareholder base) plus NXTPLAY (Thibaut Courtois and partners, minority)",
+  "type": "corporate",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Football operations were transferred into a separate company (SA) open to investors in early 2026. NXTPLAY (Courtois co-founded, Madrid-based) took a minority stake and a board seat on 1 June 2026 — the first external investor in the new structure. Majority shareholder(s) of the new company not identified in sources opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "krospoint",
+  "name": "KrosPoint",
+  "type": "corporate",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Baro's takeover ratified 20 July 2023. In November 2026 VDK Bank transferred its remaining shares to Baro's KrosPoint, taking him to just under 99%; the City of Ghent and two small shareholders retain minor stakes. Exact percentage is 'just under 99%', not a precise figure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sam-baro",
+  "name": "Sam Baro",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "salvatore-curaba-with-300-supporter-shareholders",
+  "name": "Salvatore Curaba (with ~300 supporter-shareholders)",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Curaba stated in August 2025 he holds 70% and wishes to go below 50% via the club's popular shareholding scheme (~300 subscriber-shareholders). Current exact split not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "philippe-van-esch",
+  "name": "Philippe van Esch",
+  "type": "individual",
+  "hq_country": "NLD",
+  "ubo_country": "NLD",
+  "state_link": null,
+  "note": {
+   "en": "Only a single aggregator source opened; stake size and start date not sourced. Requires verification against company register.",
+   "it": ""
+  }
+ },
+ {
+  "id": "king-power-international-co-ltd",
+  "name": "King Power International Co Ltd",
+  "type": "mco_holding",
+  "hq_country": "THA",
+  "ubo_country": "THA",
+  "state_link": null,
+  "note": {
+   "en": "Company register (Pappers/Belgian CBE) shows King Power International 95.43%, Aiyawatt Srivaddhanaprabha 4.1%, Oud-Heverlee VZW 0.47%. King Power ended its sale process in November 2026 and retains the club.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dmm-com",
+  "name": "DMM.com",
+  "type": "corporate",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": null,
+  "note": {
+   "en": "DMM.com acquired the club (99%) on 15 November 2017 and remains controlling shareholder. Japanet Holdings acquired a 19.9% stake from DMM in July 2025, becoming second-largest shareholder; control unchanged. Current exact DMM percentage after that sale not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sdl-holding",
+  "name": "SDL Holding",
+  "type": "corporate",
+  "hq_country": "BEL",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "Club statement (6 June 2025): A-CAP is no longer shareholder of SA Standard de Liège; all shares taken over by Giacomo Angelini via his newly created holding. Share transfer plus €28.7m capital increase completed June 2025 (Brussels Times).",
+   "it": ""
+  }
+ },
+ {
+  "id": "giacomo-angelini",
+  "name": "Giacomo Angelini",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bruno-venanzi",
+  "name": "Bruno Venanzi",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "advantage-capital-holdings-a-cap",
+  "name": "Advantage Capital Holdings (A-CAP)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "langford-holdings-limited",
+  "name": "Langford Holdings Limited",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "Club's own website: Langford Holdings owns 99.44% of Union SG SRL; Muzio holds 75% of Langford and is its only voting-rights holder; Bloom holds the remaining ~25% (beneficial stake in Union ~24.86% per The Athletic). Structure adjusted July 2023 for UEFA multi-club rules.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alex-muzio",
+  "name": "Alex Muzio",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "oktay-ercan",
+  "name": "Oktay Ercan",
+  "type": "individual",
+  "hq_country": "TUR",
+  "ubo_country": "TUR",
+  "state_link": null,
+  "note": {
+   "en": "Turkish businessman Oktay Ercan took over on 18 June 2019 and remains in control (April 2026 reports dismissed Turkish-media sale rumours). Exact stake not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tony-beeuwsaert",
+  "name": "Tony Beeuwsaert",
+  "type": "individual",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "Tony Beeuwsaert is majority shareholder/owner; his son Michiel Beeuwsaert is CEO. Exact stake and start date not sourced.",
+   "it": ""
+  }
  }
 ]

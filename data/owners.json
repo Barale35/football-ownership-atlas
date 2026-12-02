@@ -624,18 +624,6 @@
   }
  },
  {
-  "id": "redbull",
-  "name": "Red Bull",
-  "type": "corporate",
-  "hq_country": "AUT",
-  "ubo_country": "AUT",
-  "state_link": null,
-  "note": {
-   "en": "",
-   "it": ""
-  }
- },
- {
   "id": "fsg",
   "name": "Fenway Sports Group (John W. Henry, Tom Werner)",
   "type": "us_sports_group",
@@ -1388,6 +1376,1266 @@
   "state_link": null,
   "note": {
    "en": "Acquired 63.45% in a 2011 capital increase funded by EUR 14m of loans guaranteed by the regional IVF (EU Commission Decision 2017/365); it was then the only shareholder above 10%. The end date and every later owner are NOT sourced in this session; see open_questions.",
+   "it": ""
+  }
+ },
+ {
+  "id": "clara-vista-investment-partners",
+  "name": "Clara Vista Investment Partners",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Binding offer accepted 15 June 2026, contract signed 1 July 2026; closing was expected end of July 2026 (Sidley release of 6 July 2026 says the stake was acquired). Also takes 51% of the company managing the stadium and facilities.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tether",
+  "name": "Tether",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "11.527% of capital, 7.297% of votes (31 Dec 2025). Entry date and HQ country not verified in this pass.",
+   "it": ""
+  }
+ },
+ {
+  "id": "randy-lerner",
+  "name": "Randy Lerner",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Added (missing from dataset). Takeover agreed Aug 2006 from Doug Ellis (chairman 24 years); completion month not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "maxim-demin",
+  "name": "Maxim Demin",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Added (missing from dataset). Start derived from \"departs after 11 years as owner\"; nationality/UBO country not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "qatar-sports-investments-qsi",
+  "name": "Qatar Sports Investments (QSI)",
+  "type": "state_linked",
+  "hq_country": "QAT",
+  "ubo_country": "QAT",
+  "state_link": "Qatar (QSI)",
+  "note": {
+   "en": "70% in May 2011, remaining 30% from Colony in Mar 2012 (100%), then 12.5% sold to Arctos in Dec 2023, so 87.5% is derived from the two disclosed stakes. Reuters/Yahoo: QSI keeps full control. Sources name QSI only; state_link not stated on the opened pages (QSI is widely described as an arm of Qatar's sovereign fund - to be verified).",
+   "it": ""
+  }
+ },
+ {
+  "id": "arctos-partners",
+  "name": "Arctos Partners",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Minority common equity stake; 12.5% per FT/Bloomberg.",
+   "it": ""
+  }
+ },
+ {
+  "id": "colony-capital-with-butler-capital-partners",
+  "name": "Colony Capital (with Butler Capital Partners)",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Colony and Butler bought PSG from Canal+ in 2006. Butler fully exited in May 2011; Colony kept 30% as minority until Mar 2012. Individual split between Colony and Butler not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "canal",
+  "name": "Canal+",
+  "type": "corporate",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Owner before 2006 (controlling since before 2000; start date not sourced).",
+   "it": ""
+  }
+ },
+ {
+  "id": "frank-mccourt-mccourt-global",
+  "name": "Frank McCourt (McCourt Global)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Still owner as of Mar 2026 (Maxifoot citing La Provence: not officially a seller, reportedly ~EUR 1.2bn asking price for a full sale, open to new investors). Stake percentage not stated in sources; vehicle not confirmed in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "margarita-louis-dreyfus",
+  "name": "Margarita Louis-Dreyfus",
+  "type": "family",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Took over after Robert Louis-Dreyfus's death in 2009 (AFP).",
+   "it": ""
+  }
+ },
+ {
+  "id": "robert-louis-dreyfus",
+  "name": "Robert Louis-Dreyfus",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Owner from 1996 until his death in 2009 (AFP).",
+   "it": ""
+  }
+ },
+ {
+  "id": "dmitry-rybolovlev",
+  "name": "Dmitry Rybolovlev",
+  "type": "individual",
+  "hq_country": "MCO",
+  "ubo_country": "RUS",
+  "state_link": null,
+  "note": {
+   "en": "Via Monaco Sports Investment (MSI). Sale explored from Jan 2024 (Les Échos via GFFN) but put on ice (Nov 2024); still owner as of Jul 2026 (Voetbal International). hq_country = vehicle location assumed Monaco - vehicle domicile not stated in sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "as-monaco-football-club-association-principality",
+  "name": "AS Monaco Football Club association (Principality of Monaco interests)",
+  "type": "state_linked",
+  "hq_country": "MCO",
+  "ubo_country": "MCO",
+  "state_link": "Principality of Monaco",
+  "note": {
+   "en": "Remaining ~33% held by the AS Monaco FC sport association, which 'represents the principality's interests' (IWF 2011); GFFN (Nov 2024) describes it as the Principality's 33% minority share.",
+   "it": ""
+  }
+ },
+ {
+  "id": "michele-kang-olympe-bidco-sas-via-ymk-holdings-l",
+  "name": "Michele Kang (Olympe Bidco SAS, via YMK Holdings LLC)",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "AMF notice (3 Jul 2026): Olympe Bidco, wholly owned by YMK Holdings LLC controlled by Michele Kang, holds 154,382,133 shares = 87.78% of capital / 85.34% of voting rights of Eagle Football Group (threshold crossed 26 Jun 2026); states it acts alone and controls the company. Mandatory tender offer for remaining shares not yet filed as of 19-21 Oct 2026 (expected after annual accounts). Listed company: Eagle Football Group renamed Olympique Lyonnais Groupe (AGM 16 Oct 2026), moving from Euronext Paris to Euronext Growth. Owner type could also be 'us_sports_group' (Kang owns Washington Spirit, London City Lionesses).",
+   "it": ""
+  }
+ },
+ {
+  "id": "ares-management",
+  "name": "Ares Management",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "DISAGREEMENT: Autorité de la concurrence decision 26-DCC-138 (24 Jun 2026) cleared the JOINT acquisition of control of Eagle Football Group by Ares Management with YMK Holdings LLC. The AMF filing shows Olympe Bidco 100% owned by YMK and acting alone; Front Office Sports says Ares keeps a noteholder interest with no direct stake or board seat. Equity stake: none disclosed. Control flag left null pending clarification.",
+   "it": ""
+  }
+ },
+ {
+  "id": "eagle-football-holdings-bidco-john-textor",
+  "name": "Eagle Football Holdings Bidco (John Textor)",
+  "type": "mco_holding",
+  "hq_country": "GBR",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "77.49% of capital after the 19 Dec 2022 transactions (AMF); stake was 87.78% at the time of the 2026 sale. Eagle Bidco placed in administration (Cork Gully, at Ares' request) in Mar 2026, removing Textor. hq_country GBR inferred from 'Limited' entity name - not stated explicitly.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jean-michel-aulas-holnest-in-concert-with-pathe",
+  "name": "Jean-Michel Aulas (Holnest) in concert with Pathé",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Textor succeeded Aulas as majority owner in Dec 2022 (AFP/theScore). Pre-2022 stakes and concert structure (Holnest, Pathé, IDG Capital as sellers) per AMF 2022; exact pre-2022 percentages and start date (pre-2000) not sourced in opened pages.",
+   "it": ""
+  }
+ },
+ {
+  "id": "merlyn-partners-via-callisto-sporting",
+  "name": "Merlyn Partners (via Callisto Sporting)",
+  "type": "private_equity",
+  "hq_country": "LUX",
+  "ubo_country": "LUX",
+  "state_link": null,
+  "note": {
+   "en": "Luxembourg-based fund; head Alessandro Barnaba said in late 2024 a sale was possible, Létang denied the club was for sale (Nov 2024). No 2025-26 ownership change found, but no 2026 source explicitly confirming the shareholder was opened. Stake % and UBO not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gerard-lopez",
+  "name": "Gérard Lopez",
+  "type": "individual",
+  "hq_country": "LUX",
+  "ubo_country": "LUX",
+  "state_link": null,
+  "note": {
+   "en": "Bought from Michel Seydoux in Jan 2017 (AFP); described as Spanish-Luxembourgish; financed with >EUR 225m borrowed from Elliott Management.",
+   "it": ""
+  }
+ },
+ {
+  "id": "michel-seydoux",
+  "name": "Michel Seydoux",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Seller to Lopez in 2017; start of his control not sourced in opened pages.",
+   "it": ""
+  }
+ },
+ {
+  "id": "joseph-oughourlian-solferino-j4a-holdings-ii",
+  "name": "Joseph Oughourlian (Solferino / J4A Holdings II)",
+  "type": "individual",
+  "hq_country": "LUX",
+  "ubo_country": "LUX",
+  "state_link": null,
+  "note": {
+   "en": "Solferino (Luxembourg) controlled by J4A Holdings II SARL, owned by Oughourlian; 65% in May 2016, sole control after buying Atlético's 34.6% in Dec 2017; 69.10% as of 1 Sep 2026. UBO nationality not stated in sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "entrepreneur-equity-partners",
+  "name": "Entrepreneur Equity Partners",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "US fund specialised in sports infrastructure. Other new holders: Jean-Paul Lempereur 2.79%, Seko Fofana 0.62%. Side Invest held 13.56% three years earlier - current stake not stated (listed stakes sum to ~86.4%).",
+   "it": ""
+  }
+ },
+ {
+  "id": "atletico-de-madrid",
+  "name": "Atlético de Madrid",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "Past minority holder (34.6%; 35% in May 2016 reports).",
+   "it": ""
+  }
+ },
+ {
+  "id": "hafiz-mammadov",
+  "name": "Hafiz Mammadov",
+  "type": "individual",
+  "hq_country": "AZE",
+  "ubo_country": "AZE",
+  "state_link": null,
+  "note": {
+   "en": "Azerbaijani businessman holding 99.9% since 2013 (RTBF/Belga).",
+   "it": ""
+  }
+ },
+ {
+  "id": "chien-lee-alex-zheng-consortium-ogc-nice-investm",
+  "name": "Chien Lee & Alex Zheng consortium (OGC Nice Investment Company Ltd / NewCity Capital, Plateno)",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "Chinese-American investors (Zheng - Plateno Group; Lee - NewCity Capital; partners Paul Conway/Pacific Media Group, Elliot Hayes). 80% from Jun 2016, 100% after buying the remaining 20% (agreed Jan 2019, effective end of 2018-19 season). Mixed CHN/USA ownership - countries left null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "marc-keller-and-partner-shareholders",
+  "name": "Marc Keller and partner shareholders",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Keller became president in June 2012 with 'shareholder friends' when the club was near liquidation; individual stakes not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "olivier-sadran",
+  "name": "Olivier Sadran",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Retained 15% in 2020; still 15% as of Jun 2025 (Foot01).",
+   "it": ""
+  }
+ },
+ {
+  "id": "pinault-family-francois-pinault",
+  "name": "Pinault family (François Pinault)",
+  "type": "family",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Pinault father and son in the owner's box since 1998; holding vehicle (commonly cited as Artémis) not confirmed in opened sources; stake % not stated. No 2025-26 change found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "le-saint-family-gerard-and-denis-le-saint",
+  "name": "Le Saint family (Gérard and Denis Le Saint)",
+  "type": "family",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Named co-owners (2023). May 2026: president Denis Le Saint says the club is not for sale but open to a capital change/multi-club partner; nothing agreed. Stakes and start date not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "black-knight-football-club-bill-foley",
+  "name": "Black Knight Football Club (Bill Foley)",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Sole shareholder from Jan 2026 (AP, 28 Jan 2026); minority holder since Jan 2023. Loïc Féry folded his stake into BKFC and became a BKFC shareholder behind Foley. BKFC also owns AFC Bournemouth, Moreirense, Auckland FC.",
+   "it": ""
+  }
+ },
+ {
+  "id": "loic-fery",
+  "name": "Loïc Féry",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "President and owner since 2009 (BKFC release, Jan 2023).",
+   "it": ""
+  }
+ },
+ {
+  "id": "outfield-brazilian-investment-fund",
+  "name": "OutField (Brazilian investment fund)",
+  "type": "private_equity",
+  "hq_country": "BRA",
+  "ubo_country": "BRA",
+  "state_link": null,
+  "note": {
+   "en": "LFP site: club taken over by Brazilian fund OutField. Flashscore (Aug 2026): Thierry Gomez handed control to OutField 'mid-June' (year inferred as 2026 from article context); investors include Novak Djokovic and Thibaut Courtois; new president Pedro Oliveira. Stakes not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "thierry-gomez",
+  "name": "Thierry Gomez",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "Handed control to OutField in mid-June; start of his control and stake not sourced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-bayern-munchen-e-v",
+  "name": "FC Bayern München e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Members' association; holds 70% of FC Bayern München AG after the Viessmann capital increase announced 22 Oct 2026 (club: 70% must remain with the e.V. under the statutes). Was 75% after the Feb 2014 Allianz capital increase (club press release). The AG was set up in 2002 to receive the adidas stake (Tagesspiegel 2001: conversion planned for mid-2002); earlier e.V. percentages (90% after adidas, c.82% after Audi) are not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "adidas-ag",
+  "name": "adidas AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "10% stake agreed Sept 2001 via share swap, effective 2002. Diluted to 8.33% (stated in Feb 2014 Allianz release) and to 'slightly less than 7.8%' after the Oct 2026 capital increase (club release does not name the three shareholders individually; Inside World Football names adidas, Audi, Allianz). pct is approximate as stated. Listed company; ubo_country set to HQ country (widely held).",
+   "it": ""
+  }
+ },
+ {
+  "id": "audi-ag",
+  "name": "Audi AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Acquired 9.09% in three steps between March 2010 and July 2011 (club, Nov 2009). 8.33% after Feb 2014; 'slightly less than 7.8%' after Oct 2026 capital increase (approximate). Audi is a Volkswagen Group subsidiary.",
+   "it": ""
+  }
+ },
+ {
+  "id": "allianz-se",
+  "name": "Allianz SE",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "8.33% via capital increase (Feb 2014); 'slightly less than 7.8%' after Oct 2026 capital increase (approximate). Listed company; ubo_country set to HQ country (widely held).",
+   "it": ""
+  }
+ },
+ {
+  "id": "viessmann-generations-group",
+  "name": "Viessmann Generations Group",
+  "type": "family",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Announced 22 Oct 2026: acquires the 'last available' package of originally 5%, about 6.7% after the capital increase; effective on entry in the commercial register (not confirmed as registered as of research date). Headed by Max Viessmann, who joins the supervisory board (9 to 10 members). Family group (Viessmann family).",
+   "it": ""
+  }
+ },
+ {
+  "id": "ballspielverein-borussia-09-e-v-dortmund",
+  "name": "Ballspielverein Borussia 09 e.V. Dortmund",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Borussia Dortmund GmbH & Co. KGaA is listed (IPO Oct 2000). Control does not come from equity: the e.V. is sole shareholder of the general partner, Borussia Dortmund Geschäftsführungs-GmbH, which manages and represents the KGaA; the KGaA supervisory board cannot appoint or dismiss its managing directors (factsheet). e.V. holds 5.9% of share capital as of 1 Dec 2026 (5.45% at 30 Jun 2025). 2026 statute proposal: e.V. must hold all GmbH shares; any disposal needs 3/4 of members' votes. A 2014 voting-rights notification attributed 12.77% to the e.V. and Bernd Geske jointly (pooling).",
+   "it": ""
+  }
+ },
+ {
+  "id": "bernd-geske",
+  "name": "Bernd Geske",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "8.65% as of 1 Dec 2026 (8.30% at 30 Jun 2025). Sept 2014 notification: 7.94% direct; voting rights attributed jointly with the e.V. Start year = first notification found, not necessarily first purchase.",
+   "it": ""
+  }
+ },
+ {
+  "id": "evonik-industries-ag",
+  "name": "Evonik Industries AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "8.2% as of 1 Dec 2026. Voting rights attributed to RAG-Stiftung (Evonik's parent) per 2020 notification (9.83% then). Main shirt sponsor.",
+   "it": ""
+  }
+ },
+ {
+  "id": "signal-iduna-allgemeine-versicherung-ag",
+  "name": "SIGNAL IDUNA (Allgemeine Versicherung AG)",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "5.98% as of 1 Dec 2026; 5.43% (5,000,000 shares) notified Sept 2014. Mutual insurance group; stadium naming-rights holder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "puma-se",
+  "name": "PUMA SE",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "5.00% notified 16 Sept 2014; 5.32% since Oct 2021 notification. Listed; ubo_country set to HQ country.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ralph-dommermuth",
+  "name": "Ralph Dommermuth",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "5.03% (5,550,000 shares) notified 3 Mar 2022.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rasenballsport-leipzig-e-v",
+  "name": "RasenBallsport Leipzig e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Holds 1% of RasenBallsport Leipzig GmbH but the voting majority required by 50+1 (Clifford Chance 2025; Bonner Rechtsjournal 2018). Voting membership is restricted: 23 voting members per Clifford Chance (2025), 17 per BRJ (2018), 20 per rblive; described as Red Bull employees or closely related, while 1,000+ supporting members have no vote. Spin-off approved Dec 2014 by 14 voting members present (taz). control=true reflects the formal voting majority only; see Red Bull row for de facto control. Bundeskartellamt final statement (Aug 2026) questions the closed membership; Leipzig appears to need to admit more voting members; DFL reform steps planned Dec 2026 / H1 2027.",
+   "it": ""
+  }
+ },
+ {
+  "id": "red-bull-gmbh",
+  "name": "Red Bull GmbH",
+  "type": "corporate",
+  "hq_country": "AUT",
+  "ubo_country": "AUT",
+  "state_link": null,
+  "note": {
+   "en": "De facto controller of RB Leipzig: the members' association formally holds the voting majority under 50+1, but its few voting members are linked to Red Bull. Also a minority investor in Leeds United.",
+   "it": "Controlla di fatto l'RB Lipsia: l'associazione dei soci ha formalmente la maggioranza dei voti (regola del 50+1), ma i suoi pochi soci con diritto di voto sono legati a Red Bull. Socio di minoranza anche del Leeds United."
+  }
+ },
+ {
+  "id": "bayer-ag",
+  "name": "Bayer AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "'Bayer 04 Leverkusen Fußball GmbH is a wholly-owned subsidiary of Bayer AG' (club). Operates under the DFL 'Förderausnahme' (sponsor support >20 years) exemption from 50+1. Bundeskartellamt final, non-binding statement (12 Aug 2026) says the grandfathering must end; Bayer is 'keeping all options open' (Bayer press release 12 Aug 2026). Start year 1999 = spin-off year, not confirmed in opened sources. Listed company; ubo_country set to HQ country.",
+   "it": ""
+  }
+ },
+ {
+  "id": "parent-club-e-v-bayer-04-leverkusen",
+  "name": "Parent club e.V. (Bayer 04 Leverkusen)",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "No shareholding: the football GmbH is 100% Bayer AG. Members' role may change if the 50+1 exemption is withdrawn after the Aug 2026 Bundeskartellamt statement. Exact name of parent club not verified in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "borussia-vfl-1900-monchengladbach-e-v",
+  "name": "Borussia VfL 1900 Mönchengladbach e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football is run by Borussia VfL 1900 Mönchengladbach GmbH (blog source, Oct 2025). No outside investor found; the e.V.'s percentage of the GmbH was not confirmed in an opened source, so pct is null. June 2026: MD Stefan Stegemann said the club is considering options, citing cooperative (Genossenschaft) models, which would need a members' meeting vote.",
+   "it": ""
+  }
+ },
+ {
+  "id": "eintracht-frankfurt-e-v",
+  "name": "Eintracht Frankfurt e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Eintracht Frankfurt Fußball AG founded 1 Jul 2000. e.V. 67.89% (Apr 2021); in Feb 2025 club said the stake would be 67.89% after step one and is intended to rise to 75.1% over time. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "freunde-des-adlers-gmbh",
+  "name": "Freunde des Adlers GmbH",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Second-largest shareholder; Börsen-Zeitung (Dec 2024) names Philip Holzer and Stephen Orenstein as the 'Freunde des Adlers'. ubo_country not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "freunde-der-eintracht-frankfurt-ag",
+  "name": "Freunde der Eintracht Frankfurt AG",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Owner type and ultimate owners not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "herzschlag-eintracht-gmbh",
+  "name": "Herzschlag Eintracht GmbH",
+  "type": "corporate",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Entered via April 2021 capital increase; represented on supervisory board by Sven Janssen. Backers not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wolfgang-steubing",
+  "name": "Wolfgang Steubing",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Honorary chairman of the supervisory board (chair 2015-2020). Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gude-eintracht-gmbh",
+  "name": "Gude Eintracht GmbH",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Newly founded vehicle pooling private members of the Eintracht community; subscribed to the May 2025 capital increase together with the e.V. Stake not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-augsburg-1907-e-v",
+  "name": "FC Augsburg 1907 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football is in FC Augsburg 1907 GmbH & Co. KGaA (blog Oct 2025; law-firm overview). In a KGaA, 50+1 is normally met via the e.V. owning the general partner; outside shareholders (reported US investor group) could NOT be sourced in this session - see open_questions. pct unknown.",
+   "it": ""
+  }
+ },
+ {
+  "id": "1-fc-koln-e-v",
+  "name": "1. FC Köln e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; selling more than 25% of KGaA shares needs a simple members' majority, 50% or more needs 3/4. No outside shareholder found; e.V.'s % of KGaA capital not confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "1-fsv-mainz-05-e-v",
+  "name": "1. FSV Mainz 05 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football not spun off; run within the registered association (blog Oct 2025; KSC 2018 slides show e.V. governance). pct=100 denotes no separate company/no investors.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hamburger-sport-verein-e-v",
+  "name": "Hamburger Sport-Verein e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football spun off after a May 2014 members' vote (blog, Oct 2025; blog gives inconsistent dates and describes current form as 'HSV Fußball AG & Co. KGaA' with HSV Fußball Management AG). Outside shareholders (Klaus-Michael Kühne and others) and the e.V. % could NOT be sourced in this session - see open_questions. Stadium opening year conflicts in bundesliga.com (1953 vs 1963; rebuilt 2000).",
+   "it": ""
+  }
+ },
+ {
+  "id": "sport-club-freiburg-e-v",
+  "name": "Sport-Club Freiburg e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football not spun off; no investors (blog Oct 2025). pct=100 denotes no separate company.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sc-paderborn-07-e-v",
+  "name": "SC Paderborn 07 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football in a GmbH & Co. KGaA (blog Oct 2025). Shareholders and e.V. % not sourced. Promoted via play-off win over VfL Wolfsburg (May 2026).",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-gelsenkirchen-schalke-04-e-v",
+  "name": "FC Gelsenkirchen-Schalke 04 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football not spun off as of Oct 2025 (blog; law-firm overview). A June 2026 remark by Gladbach's MD cites a Schalke cooperative (Genossenschaft) model - details and any change since Oct 2025 not verified. pct=100 denotes no separate company.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sv-07-elversberg-e-v",
+  "name": "SV 07 Elversberg e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Listed as not spun off (e.V.) in Oct 2025 blog; status after 2026 promotion not verified. Stadium capacity being expanded to 15,500 during 2026-27; 'opened' = year club has played there per bundesliga.com.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tsg-1899-hoffenheim-e-v",
+  "name": "TSG 1899 Hoffenheim e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Dietmar Hopp returned the voting majority to the club in summer 2023 (Börsen-Zeitung, Aug 2026); exemption from 50+1 ran 2015-2023 (blog). Equity % of the e.V. not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dietmar-hopp",
+  "name": "Dietmar Hopp",
+  "type": "individual",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Held 96% of TSG Hoffenheim GmbH (dpa-AFX via Der Aktionär, May 2021) and voting control under the DFL long-term-support exemption from 2015 (blog). Control ended when he returned the voting majority in summer 2023.",
+   "it": ""
+  }
+ },
+ {
+  "id": "1-fc-union-berlin-e-v",
+  "name": "1. FC Union Berlin e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football not spun off; no investors (blog Oct 2025; law-firm overview). Stadium ownership structure (stadium operating AG with fan shareholders) not verified. Expansion to over 34,000 planned.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vfb-stuttgart-1893-e-v",
+  "name": "VfB Stuttgart 1893 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Professional football spun off into VfB Stuttgart 1893 AG in 2017 (blog). The e.V. holds 'more than three quarters' of the AG's shares (Scheuch/Fischer, Bonner Rechtsjournal 2024). Exact % and the outside shareholders (reported: Mercedes-Benz, Porsche) could NOT be sourced in this session - see open_questions.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sv-werder-bremen-von-1899-e-v",
+  "name": "SV Werder Bremen von 1899 e.V.",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; the KGaA supervisory board lapses if the e.V. holds less than 50% plus one share of KGaA capital. Current e.V. % and outside shareholders (reported regional investor group) could NOT be sourced in this session - see open_questions.",
+   "it": ""
+  }
+ },
+ {
+  "id": "arthur-blank-amb-sports-entertainment",
+  "name": "Arthur Blank (AMB Sports & Entertainment)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Blank (owner of NFL Atlanta Falcons) was awarded the Atlanta expansion team on 16 Apr 2014; first season 2017. Operating vehicle name (AMB Sports & Entertainment) not confirmed by an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "anthony-precourt-two-oak-ventures",
+  "name": "Anthony Precourt (Two Oak Ventures)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Franchise announced 15 Jan 2019 as owned by Precourt Sports Ventures; Two Oak Ventures later formally replaced PSV as parent, Precourt chairman/CEO and 'majority partner'. Minority partners added Aug 2019 include Matthew McConaughey, Eddie Margain, Marius Haas, Bryan Sheffield (stakes not disclosed).",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-tepper-tepper-sports-entertainment",
+  "name": "David Tepper (Tepper Sports & Entertainment)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Tepper (owner of NFL Carolina Panthers) awarded expansion team 17 Dec 2019; first season 2022 (originally planned 2021). Stadium owned by TSE per City of Charlotte FAQ (Jun 2024); capacity is the reduced MLS configuration (~38,000) per SI, full capacity 75,412.",
+   "it": ""
+  }
+ },
+ {
+  "id": "anschutz-entertainment-group-philip-anschutz",
+  "name": "Anschutz Entertainment Group (Philip Anschutz)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette Sports Facility Report (2000) lists Philip F. Anschutz as owner (operating rights bought for $5M in 1997); AP says Hauptman bought the Fire from AEG in 2007.",
+   "it": ""
+  }
+ },
+ {
+  "id": "andrew-hauptman-andell-holdings",
+  "name": "Andrew Hauptman (Andell Holdings)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Remained majority shareholder after selling 49% to Mansueto in Jul 2018; sold remaining shares Sep 2019. Vehicle name Andell not confirmed by an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "joe-mansueto",
+  "name": "Joe Mansueto",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Minority 49% from Jul 2018, sole owner from 13 Sep 2019.",
+   "it": ""
+  }
+ },
+ {
+  "id": "carl-h-lindner-iii-and-lindner-family",
+  "name": "Carl H. Lindner III and Lindner family",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Lindner named managing owner when expansion awarded 29 May 2018; partners include Scott Farmer (Cintas) and George Joseph. Stake split not disclosed. Stadium privately funded ($250M) but real estate held by the Port of Greater Cincinnati Development Authority (public port authority) and leased to the club (WCPO, Jun 2019).",
+   "it": ""
+  }
+ },
+ {
+  "id": "hunt-sports-group-hunt-family",
+  "name": "Hunt Sports Group (Hunt family)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Charter club founded 1996 by Lamar Hunt; family held operating rights until July 2013.",
+   "it": ""
+  }
+ },
+ {
+  "id": "precourt-sports-ventures-anthony-precourt",
+  "name": "Precourt Sports Ventures (Anthony Precourt)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "haslam-sports-group-jimmy-dee-haslam",
+  "name": "Haslam Sports Group (Jimmy & Dee Haslam)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Agreement in principle Dec 2018, operating from Jan 2019. 70% after selling 10% to the Edwards family (Sportico via Field Level Media, Jul 2025). HSG also owns NFL Cleveland Browns.",
+   "it": ""
+  }
+ },
+ {
+  "id": "edwards-family-dr-pete-edwards",
+  "name": "Edwards family (Dr. Pete Edwards)",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Co-operator with Haslams since 2019; 30% after buying 10% in 2025 (pre-deal stake not reported).",
+   "it": ""
+  }
+ },
+ {
+  "id": "victor-b-macfarlane-macfarlane-chang-d-c-soccer-",
+  "name": "Victor B. MacFarlane (MacFarlane-Chang D.C. Soccer LLC)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Majority owner; co-owners Will Chang, Brian Davis, Christian Laettner.",
+   "it": ""
+  }
+ },
+ {
+  "id": "william-h-c-will-chang",
+  "name": "William H.C. (Will) Chang",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Sole owner from May 2009; retained a minority stake after July 2012 and later sold it to Thohir/Levien (date of that sale not confirmed).",
+   "it": ""
+  }
+ },
+ {
+  "id": "jason-levien-and-stephen-kaplan",
+  "name": "Jason Levien and Stephen Kaplan",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Entity controlled by Levien acquired Thohir's interest (announced Aug 2018); Kaplan joined as co-chairman. Both still lead the group in Sept 2025. Levien and Kaplan also co-control Swansea City (multi-club link not verified in this session). Stake percentages not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "major-league-soccer-league-operated-dallas-burn",
+  "name": "Major League Soccer (league-operated Dallas Burn)",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Dallas Burn as league-operated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gabriel-brener",
+  "name": "Gabriel Brener",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "Mexican-American businessman; 25% from Feb 2008; led group (with Ben Guill, Jake Silverstein) that bought AEG's remaining 50% in Dec 2015; minority after Jun 2021; bought out Aug 2022.",
+   "it": ""
+  }
+ },
+ {
+  "id": "oscar-de-la-hoya",
+  "name": "Oscar De La Hoya",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "25% bought from AEG in Feb 2008; later stake not reported; bought out by Segal Aug 2022.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ted-segal-ejs-group",
+  "name": "Ted Segal (EJS Group)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Majority owner and chairman since Jun 2021 (also NWSL Houston Dash and stadium lease rights). Bought out Brener, De La Hoya and Guill (Aug 2022). Minority: James Harden, Lyle Ayes (stakes not disclosed).",
+   "it": ""
+  }
+ },
+ {
+  "id": "jorge-mas-jose-mas-and-david-beckham",
+  "name": "Jorge Mas, Jose Mas and David Beckham",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Beckham exercised his MLS expansion option for Miami in Feb 2014; club officially awarded 29 Jan 2018 to Beckham, the Mas brothers and others. After buying out Marcelo Claure and Masayoshi Son (Sep 2021) the Mas brothers and Beckham are co-owners; individual splits not disclosed. Beckham is British (GBR). ESPN (Apr 2026): Messi's contract includes a clause making him part of ownership upon retiring. Ares Management holds preferred equity (not common control).",
+   "it": ""
+  }
+ },
+ {
+  "id": "marcelo-claure",
+  "name": "Marcelo Claure",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Original co-owner; stake not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "masayoshi-son",
+  "name": "Masayoshi Son",
+  "type": "individual",
+  "hq_country": "JPN",
+  "ubo_country": "JPN",
+  "state_link": null,
+  "note": {
+   "en": "Original co-owner; stake not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "henry-nguyen-managing-partner-and-founding-group",
+  "name": "Henry Nguyen (managing partner) and founding group",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Founding group led by Henry Nguyen, Peter Guber and Tom Penn (announced 30 Oct 2014).",
+   "it": ""
+  }
+ },
+ {
+  "id": "larry-berg-lead-managing-owner",
+  "name": "Larry Berg (lead managing owner)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "With co-managing owners Brandon Beck and Bennett Rosenthal; replaced as governor by Rosenthal (Jan 2023).",
+   "it": ""
+  }
+ },
+ {
+  "id": "bennett-rosenthal-lead-managing-owner-with-brand",
+  "name": "Bennett Rosenthal (lead managing owner) with Brandon Beck (co-managing owner)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Ares Management co-founder; ownership is widely held (28 listed owners incl. Peter Guber, Magic Johnson, Will Ferrell, Mia Hamm). Foreign minority owners include Ruben Gnanalingam (MYS) and Juan Domingo Beckmann Legorreta (MEX); stakes not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vincent-tan",
+  "name": "Vincent Tan",
+  "type": "individual",
+  "hq_country": "MYS",
+  "ubo_country": "MYS",
+  "state_link": null,
+  "note": {
+   "en": "Malaysian (Cardiff City owner). Held 20%, sold half (10%) in Feb 2020; remaining stake later bought out by other owners (FOS, 2021). No longer on the club's owner list.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dr-bill-mcguire",
+  "name": "Dr. Bill McGuire",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Group led by McGuire awarded expansion 25 Mar 2015 (play from 2017/2018); investors incl. Pohlad family, Glen Taylor, Wendy Carlson Nelson. Stakes not disclosed. Allianz Field privately funded (~$200M).",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-r-ingram-nashville-soccer-holdings-llc",
+  "name": "John R. Ingram (Nashville Soccer Holdings LLC)",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Awarded 20 Dec 2017; partners Mark, Zygi and Leonard Wilf and the Turner family. The Wilfs acquired Orlando City in 2021; whether/when they exited Nashville was not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kraft-family-the-kraft-group",
+  "name": "Kraft family (The Kraft Group)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Kraft family as owner with rights bought for $5M in 1995. Continued ownership to 2026 not re-verified in this session (no change known). Revolution games usually use a reduced ~20,000 configuration (SI).",
+   "it": ""
+  }
+ },
+ {
+  "id": "yankee-global-enterprises",
+  "name": "Yankee Global Enterprises",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Founding partner; ~10% after the Sep 2024 Claure deal (pre-deal stake ~20% implied, not stated in opened sources).",
+   "it": ""
+  }
+ },
+ {
+  "id": "flavio-augusto-da-silva",
+  "name": "Flávio Augusto da Silva",
+  "type": "individual",
+  "hq_country": "BRA",
+  "ubo_country": "BRA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Brazilian majority owner until the 2021 sale; start of his control not verified in this session.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wilf-family-mark-zygi-leonard-wilf",
+  "name": "Wilf family (Mark, Zygi, Leonard Wilf)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Majority owners from 21 Jul 2021 (also NFL Minnesota Vikings); DeVos family joined as limited partner (stake not disclosed). Deal included Orlando Pride, the stadium and training facilities.",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-fisher-and-lew-wolff",
+  "name": "John Fisher and Lew Wolff",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Current franchise is a 2007 expansion club (original Earthquakes moved to Houston after 2005). Fisher (also MLB Athletics owner) privately financed PayPal Park; Wolff's later role not verified. Original 1996-2005 franchise history (SVS&E per Marquette 2000) belongs to Houston's lineage.",
+   "it": ""
+  }
+ },
+ {
+  "id": "heath-freeman",
+  "name": "Heath Freeman",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Alden Global Capital co-founder; sale unanimously approved by MLS Board of Governors (Nov 2026).",
+   "it": ""
+  }
+ },
+ {
+  "id": "hunt-family-kansas-city-wizards",
+  "name": "Hunt family (Kansas City Wizards)",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Hunt family as Wizards owner; sold to OnGoal in 2006.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ongoal-llc-illig-family-lead-neal-patterson-pat-",
+  "name": "OnGoal LLC (Illig family lead; Neal Patterson, Pat Curran, Greg Maday, Robb Heineman)",
+  "type": "family",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Illig family held 71% before the 2026 sale; remains under 10% and continues to manage the club day to day.",
+   "it": ""
+  }
+ },
+ {
+  "id": "peter-mallouk",
+  "name": "Peter Mallouk",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Creative Planning CEO and Kansas City Royals minority owner; was already a minority owner; club confirmed 'Peter Mallouk is now the majority shareholder'.",
+   "it": ""
+  }
+ },
+ {
+  "id": "greg-kerfoot-steve-luczo-jeff-mallett-steve-nash",
+  "name": "Greg Kerfoot, Steve Luczo, Jeff Mallett, Steve Nash",
+  "type": "individual",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": null,
+  "note": {
+   "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Owners put the club up for sale in Dec 2024 (Goldman Sachs advising). As of 23 Sep 2026 no sale completed (TSN/CP); a Las Vegas-relocation group (Grant Gustavson) came forward Apr 2026 (AP) and an Arthur Griffiths-led group made an offer Jul 2026 (Sportsnet via Daily Hive). Luczo is US-based - nationalities of individual owners not verified; hq/ubo CAN is an approximation. Club leases BC Place (lease ending end-2025 per AP); start year = 2009 MLS award (not verified by an opened source).",
    "it": ""
   }
  }

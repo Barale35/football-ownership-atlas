@@ -75,5 +75,12 @@
   "country": "FRA",
   "tier": 1,
   "coverage": "full"
+ },
+ {
+  "id": "esp-2",
+  "name": "LaLiga Hypermotion",
+  "country": "ESP",
+  "tier": 2,
+  "coverage": "partial"
  }
 ]

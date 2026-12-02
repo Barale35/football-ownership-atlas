@@ -20,6 +20,9 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
 
 def ok(x):
+    # Records without any source are never published.
+    if not x.get("sources"):
+        return False
     # Not yet fact-checked: publish, flagged as to_verify. Checked: only confirmed / corrected.
     return "check" not in x or (x.get("check") or {}).get("verdict") in OK
 
@@ -33,7 +36,10 @@ def main(path, league, replace):
     src = json.load(open(path))
     clubs, owners, stakes, stadiums, deals = (load(n) for n in ("clubs", "owners", "stakes", "stadiums", "deals"))
     club_ids = {c["id"] for c in clubs}
-    by_name = {slug(o["name"]): o["id"] for o in owners}
+    short = lambda n: slug(re.split(r"[(,]", n)[0])
+    by_name = {}
+    for o in owners:
+        by_name[slug(o["name"])] = o["id"]; by_name.setdefault(short(o["name"]), o["id"])
     owner_ids = {o["id"] for o in owners}
     checked_on = src.get("researched_on", "")
     stats = {"clubs": 0, "stakes": 0, "deals": 0, "stadiums": 0, "skipped": 0}
@@ -42,6 +48,7 @@ def main(path, league, replace):
         name = r["owner_name"] if "owner_name" in r else r
         k = slug(name)
         if k in by_name: return by_name[k]
+        if short(name) in by_name: return by_name[short(name)]
         oid = k if k not in owner_ids else f"{k}-2"
         if isinstance(r, dict):
             owners.append({"id": oid, "name": name, "type": r.get("owner_type") or "individual",
@@ -49,7 +56,7 @@ def main(path, league, replace):
                            "state_link": r.get("state_link"), "note": {"en": r.get("note") or "", "it": ""}})
         else:
             return None
-        by_name[k] = oid; owner_ids.add(oid)
+        by_name[k] = oid; by_name.setdefault(short(name), oid); owner_ids.add(oid)
         return oid
 
     for c in src["clubs"]:

@@ -1,29 +1,5 @@
 [
  {
-  "id": "frosinone-2026",
-  "date": "2026-07-01",
-  "club": "frosinone",
-  "buyer": [
-   "claravista"
-  ],
-  "seller": [
-   "stirpe"
-  ],
-  "stake_pct": 80,
-  "price_eur": 41500000,
-  "implied_value_eur": 51875000,
-  "structure": null,
-  "sources": [
-   "https://www.sportcal.com/newsletters/clara-vistas-deal-for-80-of-frosinone-adds-to-serie-as-us-owners-list",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "note": {
-   "en": "Reported price; implied value = price / stake.",
-   "it": "Prezzo riportato dalla stampa; valore implicito = prezzo / quota."
-  }
- },
- {
   "id": "palermo-2022",
   "date": "2022",
   "club": "palermo",
@@ -475,6 +451,3249 @@
   "verification": "to_verify",
   "note": {
    "en": "IVF guarantee dated 17 Feb 2011. Subscription amount not stated separately from the EUR 14m of loans, so price_eur is null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "atalanta-2010-06-0",
+  "date": "2010-06",
+  "club": "atalanta",
+  "buyer": [
+   "percassi"
+  ],
+  "seller": [
+   "Ruggeri family"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://archivio.blitzquotidiano.it/sport/atalanta-ruggeri-percassi-408386/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Signing late on 3 June 2010, board ratification 4 June. Stake and price not disclosed in the source opened.",
+   "it": ""
+  }
+ },
+ {
+  "id": "atalanta-2022-02-1",
+  "date": "2022-02",
+  "club": "atalanta",
+  "buyer": [],
+  "seller": [
+   "Percassi family (La Dea Srl)"
+  ],
+  "stake_pct": 55,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Purchase of 55% of the holding La Dea Srl, which then held about 86% of Atalanta",
+  "sources": [
+   "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced 19 Feb 2022; price not disclosed. Look-through stake in Atalanta at the time about 47% (55% x 86%), not stated by the source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "atalanta-2025-01-2",
+  "date": "2025-01",
+  "club": "atalanta",
+  "buyer": [],
+  "seller": [
+   "n/a (recapitalisation)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 72000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase of 72m at La Dea H (67m US group, 5m Percassi); US group to 62%, Percassi to 38%; La Dea H buys out minorities to 100% of Atalanta",
+  "sources": [
+   "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Not a change of control; 72m is the recapitalisation amount, not a purchase price. Headline cites 70m.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bologna-2014-10-0",
+  "date": "2014-10",
+  "club": "bologna",
+  "buyer": [],
+  "seller": [
+   "Board shareholders led by Albano Guaraldi"
+  ],
+  "stake_pct": 99,
+  "price_eur": 6000000,
+  "implied_value_eur": 6060606,
+  "price_original": {
+   "amount": 6000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Share purchase of 99% for 6m plus a 12m capital increase (6m paid immediately to cover debts)",
+  "sources": [
+   "https://www.ilpost.it/2014/10/14/bologna-tacopina-saputo/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Completed evening of 13 Oct 2014. Implied value = 6m / 99% (equity only, before the capital increase). Remaining 1% with a fan association.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cagliari-2014-06-0",
+  "date": "2014-06",
+  "club": "cagliari",
+  "buyer": [],
+  "seller": [
+   "Massimo Cellino"
+  ],
+  "stake_pct": 100,
+  "price_eur": 48000000,
+  "implied_value_eur": 48000000,
+  "price_original": {
+   "amount": 48000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=3700"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Debt treatment not stated in the source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "como-2019-04-0",
+  "date": "2019-04",
+  "club": "como",
+  "buyer": [],
+  "seller": [
+   "Massimo Nicastro (implied)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=44650"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price and stake not disclosed. Seller named only implicitly (\"ormai ex patron\").",
+   "it": ""
+  }
+ },
+ {
+  "id": "fiorentina-2019-06-0",
+  "date": "2019-06",
+  "club": "fiorentina",
+  "buyer": [],
+  "seller": [
+   "Della Valle family"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price estimated at 160-170m (range, not disclosed officially), covering players, corporate structures and brand. Stake not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "frosinone-2026-07-0",
+  "date": "2026-07",
+  "club": "frosinone",
+  "buyer": [
+   "clara-vista-investment-partners"
+  ],
+  "seller": [
+   "Maurizio Stirpe"
+  ],
+  "stake_pct": 80,
+  "price_eur": 41500000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 41500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Mostly primary capital: 35m injected into the club plus 6.5m to settle the shareholder's outstanding liabilities; includes 51% of the stadium/facilities company",
+  "sources": [
+   "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD",
+   "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/",
+   "https://www.twtd.co.uk/ipswich-town-news/52292/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Total deal value 41.5m (Il Sole 24 Ore; also TWTD). Calcio e Finanza reports the price as undisclosed. Implied value left null: the 41.5m is mostly new money into the club, so price/stake (51.9m, as in data/deals.json) is not a like-for-like equity valuation. Exact closing date not confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "genoa-2021-09-0",
+  "date": "2021-09",
+  "club": "genoa",
+  "buyer": [
+   "777"
+  ],
+  "seller": [
+   "Enrico Preziosi"
+  ],
+  "stake_pct": 99.9,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 175000000,
+   "currency": "USD"
+  },
+  "includes_debt": true,
+  "structure": "Share purchase plus new capital and assumption of certain liabilities",
+  "sources": [
+   "https://ca.sports.yahoo.com/777-partners-acquires-serie-genoa-094523645.html",
+   "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news",
+   "https://www.cbssports.com/soccer/news/serie-as-genoa-are-now-under-american-ownership-after-miami-based-777-partners-completes-takeover"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced 23 Sept 2021. 175m USD is an \"enterprise value\" from unnamed sources (Yahoo, corrected from 150m); not officially disclosed, no EUR figure given.",
+   "it": ""
+  }
+ },
+ {
+  "id": "genoa-2024-12-1",
+  "date": "2024-12",
+  "club": "genoa",
+  "buyer": [
+   "sucu"
+  ],
+  "seller": [
+   "n/a (capital increase; 777 Partners diluted)"
+  ],
+  "stake_pct": 77,
+  "price_eur": 40000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 40000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Reserved capital increase of 45,356,262 EUR, of which 40m paid and 5,356,262 free; subscribed entirely by Șucu",
+  "sources": [
+   "https://www.calcioefinanza.it/?p=174797"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Board approval 18 Dec 2024. Stake \"around 77%\". A-CAP (777's main creditor) contested the operation; the Tribunale di Genova rejected its precautionary appeal in July 2025, merits hearing pending.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-2013-11-0",
+  "date": "2013-11",
+  "club": "inter",
+  "buyer": [],
+  "seller": [
+   "Internazionale Holding (Moratti) - no shares sold"
+  ],
+  "stake_pct": 70,
+  "price_eur": 250000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 250000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Reserved capital increase; Moratti received nothing",
+  "sources": [
+   "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente",
+   "https://www.calcioefinanza.it/?p=1212"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Calcio e Finanza: club valued about 350m \"including debts\" (~200m), but also says 70% \"is worth about 250m\" - internally inconsistent, so implied value left null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-2016-06-1",
+  "date": "2016-06",
+  "club": "inter",
+  "buyer": [],
+  "seller": [
+   "International Sports Capital (Thohir) and Internazionale Holding (Moratti)"
+  ],
+  "stake_pct": 68.55,
+  "price_eur": 270000000,
+  "implied_value_eur": 393873085,
+  "price_original": {
+   "amount": 270000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Mix of share purchase and reserved capital increase; Suning also took on a substantial part of club debts (per Reuters, cited by Calcio e Finanza)",
+  "sources": [
+   "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced 6 June 2016, ratified at shareholders' meeting 28 June 2016. Implied value = 270m / 68.55% (mechanical; ignores the primary/secondary mix and debt).",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-2019-01-2",
+  "date": "2019-01",
+  "club": "inter",
+  "buyer": [],
+  "seller": [
+   "International Sports Capital HK Ltd (Thohir)"
+  ],
+  "stake_pct": 31.05,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://inter.it/en/news/2019-01-25-lionrock-capital-acquires-3105percent-of-fc-internazionale-milano-spa"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Minority stake, price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-2024-05-3",
+  "date": "2024-05",
+  "club": "inter",
+  "buyer": [],
+  "seller": [
+   "Suning / Zhang family (Great Horizon S.à r.l.)"
+  ],
+  "stake_pct": 99.6,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Enforcement of pledge on Great Horizon S.à r.l. shares by Security Agent GLAS Trust after non-repayment of a 3-year loan (275m at 12%, May 2021) maturing 21 May 2024, with ~395m outstanding",
+  "sources": [
+   "https://inter.it/en/news/corporate-communication-05-23-2024",
+   "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/",
+   "https://www.calcioefinanza.it/?p=153630",
+   "https://www.cbssports.com/soccer/news/inter-sale-what-takeover-by-american-fund-oaktree-means-for-the-serie-a-champions"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "No cash price: debt-for-control enforcement. 395m is the outstanding loan, not a valuation.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lazio-2004-07-0",
+  "date": "2004-07",
+  "club": "lazio",
+  "buyer": [
+   "lotito"
+  ],
+  "seller": [
+   "Not stated (post-Cragnotti crisis)"
+  ],
+  "stake_pct": 26.9,
+  "price_eur": 18200000,
+  "implied_value_eur": 67657993,
+  "price_original": {
+   "amount": 18200000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=158996"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "18,268,506 shares. Implied value = 18.2m / 26.9%. Lotito spent about 29m more on shares 2004-2010 (incl. a 2006 tender offer that was not completed).",
+   "it": ""
+  }
+ },
+ {
+  "id": "milan-2017-04-0",
+  "date": "2017-04",
+  "club": "milan",
+  "buyer": [],
+  "seller": [
+   "Fininvest"
+  ],
+  "stake_pct": 99.93,
+  "price_eur": 740000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 740000000,
+   "currency": "EUR"
+  },
+  "includes_debt": true,
+  "structure": "Total valuation 740m including ~220m debt (at 30 June 2016); plus 90m to repay Fininvest's capital contributions since 1 July 2016; final payment 270m at closing. Financed in part by an Elliott loan (180m to the vehicle plus 123m of club bonds = 303m)",
+  "sources": [
+   "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+   "https://www.football-italia.net/124293/official-elliott-now-own-milan",
+   "https://www.ilpost.it/2017/04/13/milan-closing-vendita/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Closed 13 April 2017. Implied value left null because the price is an enterprise value.",
+   "it": ""
+  }
+ },
+ {
+  "id": "milan-2018-07-1",
+  "date": "2018-07",
+  "club": "milan",
+  "buyer": [
+   "elliott"
+  ],
+  "seller": [
+   "Li Yonghong (Rossoneri Sport Investment Lux)"
+  ],
+  "stake_pct": 99.93,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Debt default / enforcement of pledge over shares after Li failed to repay a 32m advance for a capital increase; total exposure 303m loan+bonds",
+  "sources": [
+   "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+   "https://www.football-italia.net/124293/official-elliott-now-own-milan",
+   "https://www.insideworldfootball.com/2018/07/12/elliott-takes-control-ac-milan-throws-club-another-e50m/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "No price. Elliott then injected ~50m immediately and about 538m in total.",
+   "it": ""
+  }
+ },
+ {
+  "id": "milan-2022-08-2",
+  "date": "2022-08",
+  "club": "milan",
+  "buyer": [
+   "redbird"
+  ],
+  "seller": [
+   "Elliott Management"
+  ],
+  "stake_pct": 99.93,
+  "price_eur": 1200000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1200000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Equity ~650m from RedBird fund subscribers plus a 550m vendor loan from Elliott (8%, due 31 Aug 2025, secured on Milan shares); 170m repaid and maturity extended to July 2028 in Dec 2024; refinanced with Comvest for ~550m in Jan 2026",
+  "sources": [
+   "https://en.ilsole24ore.com/art/milan-redbird-pays-170-million-and-reduces-debt-AGfKnTtB",
+   "https://www.acmilan.com/en/news/articles/club/2026-01-30/redbird-capital-partners-completes-refinancing-of-ac-milan",
+   "https://www.acmilan.com/it/news/articoli/club/2022-08-31/redbird-capital-partners-completa-l-acquisizione-di-ac-milan",
+   "https://www.calcioefinanza.it/2026/01/30/redbird-cifre-del-nuovo-finanziamento-da-comvest-per-il-milan/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Closed 31 Aug 2022. 1.2bn is the reported valuation of the club; Calcio e Finanza says Elliott collected 1.16bn and puts the vendor loan at 560m (vs 550m in Il Sole 24 Ore). Whether 1.2bn includes debt not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "monza-2018-09-0",
+  "date": "2018-09",
+  "club": "monza",
+  "buyer": [
+   "fininvest"
+  ],
+  "seller": [
+   "Nicola Colombo"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.calcioefinanza.it/2018/09/25/berlusconi-compra-il-monza-fininvest/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Valuation estimated between 2.5m and 3m (range; headline says 2-3m); final price to be set after 2017-18 accounts.",
+   "it": ""
+  }
+ },
+ {
+  "id": "monza-2025-09-1",
+  "date": "2025-09",
+  "club": "monza",
+  "buyer": [
+   "blv"
+  ],
+  "seller": [
+   "Fininvest"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": true,
+  "structure": "Two-step sale of 100%: 80% at first closing 25 Sept 2025, 20% by June 2026",
+  "sources": [
+   "https://en.ilsole24ore.com/art/monza-officially-passes-us-fund-beckett-layne-ventures-AH887MpC",
+   "https://www.calcioefinanza.it/?p=204212",
+   "https://www.calciomercato.com/notizie/monza-ufficiale-la-cessione-del-100-delle-quote-del-club-il-comunicato/blt5e0047dffbb84a7f"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Il Sole 24 Ore: deal based on an enterprise value of approximately 45m and equity value of 30m for 100% (\"approximately\"); price for the 80% not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "napoli-2004-09-0",
+  "date": "2004-09",
+  "club": "napoli",
+  "buyer": [
+   "filmauro"
+  ],
+  "seller": [
+   "n/a (new company after bankruptcy of SSC Napoli)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.ilsole24ore.com/art/napoli-de-laurentiis-20-years-of-financial-success-in-italian-football-AHw9LNv",
+   "https://www.uefa.com/news-media/news/01a1-0f8ee0761708-0380e6ed64ff-1000--new-beginning-for-napoli"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not stated; Il Sole 24 Ore mentions a 32m UniCredit loan and 16.6m capital in Serie C as financing, not a purchase price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "parma-2020-09-0",
+  "date": "2020-09",
+  "club": "parma",
+  "buyer": [
+   "krause"
+  ],
+  "seller": [
+   "Nuovo Inizio (Parma entrepreneurs)"
+  ],
+  "stake_pct": 90,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Also 99% of Progetto Stadio Parma srl",
+  "sources": [
+   "https://www.calcioefinanza.it/2020/09/18/ufficiale-krause-e-il-nuovo-proprietario-del-parma/",
+   "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Deed signed 18 Sept 2020. Price not disclosed; a 2024 article refers to \"about 100m\" in connection with the 2020 transaction without saying whether it is price or total commitment.",
+   "it": ""
+  }
+ },
+ {
+  "id": "parma-2024-10-1",
+  "date": "2024-10",
+  "club": "parma",
+  "buyer": [],
+  "seller": [
+   "Nuovo Inizio"
+  ],
+  "stake_pct": 9,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Execution of 2020 agreements",
+  "sources": [
+   "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "roma-2011-08-0",
+  "date": "2011-08",
+  "club": "roma",
+  "buyer": [],
+  "seller": [
+   "Roma 2000 (Sensi family / UniCredit)"
+  ],
+  "stake_pct": 67.097,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 100000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "Also acquired 100% of ASR Real Estate and Brand Management; mandatory tender offer at 0.6781 EUR/share for remaining 32.1%",
+  "sources": [
+   "https://borsaitaliana.it/eurotlx/notices/4e3a6a03ed7cb.pdf",
+   "https://borsaitaliana.it/eurotlx/notices/4e3b91f9cc915.pdf",
+   "https://www.espn.com/sports/soccer/news/_/id/6873119/group-led-thomas-dibenedetto-buys-italian-club-roma",
+   "https://www.finanzaonline.com/notizie/roma-di-benedettounicredit-lanciano-opa-obbligatoria-06781-euro-azione-344611"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Closed 18 Aug 2011. Price not disclosed in the official notices; ESPN/AP reports \"about $100 million\".",
+   "it": ""
+  }
+ },
+ {
+  "id": "roma-2014-08-1",
+  "date": "2014-08",
+  "club": "roma",
+  "buyer": [],
+  "seller": [
+   "UniCredit"
+  ],
+  "stake_pct": null,
+  "price_eur": 33000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 33000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Purchase of UniCredit's entire stake in NEEP Roma Holding",
+  "sources": [
+   "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2014/unicredit-cede-ad-as-roma-spv--llc-lintera-partecipazione-aziona.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "UniCredit release 11 Aug 2014; consideration 33m paid at closing. Percentage of NEEP not stated in release.",
+   "it": ""
+  }
+ },
+ {
+  "id": "roma-2020-08-2",
+  "date": "2020-08",
+  "club": "roma",
+  "buyer": [
+   "friedkin"
+  ],
+  "seller": [
+   "AS Roma SPV LLC (Pallotta group)"
+  ],
+  "stake_pct": 86.6,
+  "price_eur": 63414047,
+  "implied_value_eur": 73226382,
+  "price_original": {
+   "amount": 63414047,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Purchase of shares at 0.1165 EUR/share plus certain other assets and liabilities (incl. funds advanced by the SPV); mandatory tender offer for remaining 13.4%",
+  "sources": [
+   "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf",
+   "https://www.asroma.com/en/news/58441/official-statement-regarding-the-ownership-of-as-roma"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Completed 17 Aug 2020. Club statement: transaction valued at approximately 591m (EV, breakdown not given). Implied value = equity price / 86.6% and excludes the liabilities assumed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "venezia-2020-02-0",
+  "date": "2020-02",
+  "club": "venezia",
+  "buyer": [
+   "vfc"
+  ],
+  "seller": [
+   "Tacopina-era shareholders"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=56742"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "venezia-2026-05-1",
+  "date": "2026-05",
+  "club": "venezia",
+  "buyer": [],
+  "seller": [
+   "n/a (fund raise)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Minority investment within a 100m fund raise by the VFC Operating Committee during 2025-26",
+  "sources": [
+   "https://veneziafc.it/en/news/drake-brings-together-new-ownership-as-venezia-fc-announces-strategic-investment-from-tim-leiweke-and-francesca-bodie-as-part-of-eur100-million-fund-raise-during-2025-26-season",
+   "https://www.businesswire.com/news/home/20260506538467/en/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Not a change of control per the release.",
+   "it": ""
+  }
+ },
+ {
+  "id": "arsenal-2011-04-0",
+  "date": "2011-04",
+  "club": "arsenal",
+  "buyer": [],
+  "seller": [
+   "Danny Fiszman; Lady Nina Bracewell-Smith; ~1% board family and friends"
+  ],
+  "stake_pct": 32.01,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 234000000,
+   "currency": "GBP"
+  },
+  "includes_debt": false,
+  "structure": "Share purchase at about £11,750/share, triggering mandatory cash offer",
+  "sources": [
+   "https://m.washingtontimes.com/news/2011/apr/11/kroenke-mounts-full-takeover-bid-for-arsenal/",
+   "https://sportingintelligence832.substack.com/p/kroenke-takes-majority-control-at-arsenal-but-business-as-usual-at-emirates-110401"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Fiszman 16.11% + Bracewell-Smith 15.9%. Sporting Intelligence: implied valuation about £731m (AP: about $1.2bn). No EUR figure given.",
+   "it": ""
+  }
+ },
+ {
+  "id": "arsenal-2018-08-1",
+  "date": "2018-08",
+  "club": "arsenal",
+  "buyer": [],
+  "seller": [
+   "Red and White Securities (Alisher Usmanov)"
+  ],
+  "stake_pct": 30.05,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 550000000,
+   "currency": "GBP"
+  },
+  "includes_debt": false,
+  "structure": "Cash at £29,419.64/share; offer extended to all remaining shares",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2018-08-07/arsenal-owner-kroenke-agrees-to-buy-usmanov-stake-in-soccer-club",
+   "https://www.skysports.com/football/news/11670/11464420/alisher-usmanov-agrees-to-sell-arsenal-shares-to-stan-kroenke"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Agreed 7 Aug 2018; Usmanov stake \"just over £550m\". Bloomberg: club valued about £1.8bn and quotes £602.4m (apparently the value of all shares not already owned). No EUR figure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "astonvilla-2006-0",
+  "date": "2006",
+  "club": "astonvilla",
+  "buyer": [
+   "randy-lerner"
+  ],
+  "seller": [
+   "Doug Ellis and other shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 62600000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://irishtimes.com/news/lerner-to-buy-aston-villa-for-63-million-1.794001"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Takeover \"values the club at £62.6m\" (Irish Times, 14 Aug 2006). Treated as a 100% valuation; stake not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "astonvilla-2016-06-1",
+  "date": "2016-06",
+  "club": "astonvilla",
+  "buyer": [],
+  "seller": [
+   "Randy Lerner"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 75000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.cityam.com/?p=2171607",
+   "https://www.expressandstar.com/sport/football/aston-villa/2016/06/14/tony-xia-completes-75m-villa-takeover",
+   "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Completed 14 June 2016. Express & Star: £75m; City AM: £76m. No EUR figure disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "astonvilla-2018-07-2",
+  "date": "2018-07",
+  "club": "astonvilla",
+  "buyer": [],
+  "seller": [
+   "Tony Xia (Recon Group)"
+  ],
+  "stake_pct": 55,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 30000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Purchase of stake plus immediate capital injection",
+  "sources": [
+   "https://www.cityam.com/?p=2171607",
+   "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "55% and £30m are reported, not officially confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bournemouth-2022-12-0",
+  "date": "2022-12",
+  "club": "bournemouth",
+  "buyer": [],
+  "seller": [
+   "Maxim Demin"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 100000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "\"In excess of £100m\" per Sky Sports News; not officially confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "brentford-2012-06-0",
+  "date": "2012-06",
+  "club": "brentford",
+  "buyer": [
+   "benham"
+  ],
+  "seller": [
+   "Bees United"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Share transfer plus conversion of Benham's loans into equity",
+  "sources": [
+   "https://www.beesunited.org.uk/heritage/the-day-bu-handed-brentford-over-to-matthew-benham/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "chelsea-2003-07-0",
+  "date": "2003-07",
+  "club": "chelsea",
+  "buyer": [
+   "abramovich"
+  ],
+  "seller": [
+   "Ken Bates and Chelsea Village shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 59300000,
+   "currency": "GBP"
+  },
+  "includes_debt": false,
+  "structure": "Takeover of listed Chelsea Village at 35p/share",
+  "sources": [
+   "https://citywire.com/wealth-manager/news/chelsea-sold-to-russian-businessman-for-59-million/a249479",
+   "https://www.espn.co.uk/football/story/_/id/37350698/roman-abramovich-decade-dominance-chelsea-owner"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Equity £59.3m; ESPN cites about £80m of debt taken on. Stake not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "chelsea-2022-05-1",
+  "date": "2022-05",
+  "club": "chelsea",
+  "buyer": [],
+  "seller": [
+   "Roman Abramovich"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 2500000000,
+   "currency": "GBP"
+  },
+  "includes_debt": false,
+  "structure": "£2.5bn for shares paid into a frozen UK account for Ukraine-related humanitarian causes, plus £1.75bn committed investment (total £4.25bn); Abramovich did not seek repayment of loans to club affiliates",
+  "sources": [
+   "https://global.espn.com/football/story/_/id/37628834/todd-boehly-completes-chelsea-takeover-deal-worth-425bn",
+   "https://www.bloomberg.com/news/articles/2022-05-30/todd-boehly-completes-takeover-of-uk-s-chelsea-football-club",
+   "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit",
+   "https://www.skysports.com/football/news/11668/12620985/chelsea-takeover-todd-boehly-completes-4-25bn-takeover-as-roman-abramovich-era-ends"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Completion 30 May 2022 (expected per club statement; Bloomberg reports completion that Monday). The £2.5bn split is reported by ESPN as the asking price; Bloomberg/Sky give only the £4.25bn total.",
+   "it": ""
+  }
+ },
+ {
+  "id": "coventry-2023-01-1",
+  "date": "2023-01",
+  "club": "coventry",
+  "buyer": [
+   "king"
+  ],
+  "seller": [
+   "SISU Capital Ltd (Otium Entertainment Group)"
+  ],
+  "stake_pct": 15,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://itv.com/news/central/2023-01-27/doug-king-becomes-full-owner-of-coventry-city-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Completed 27 Jan 2023; price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "psg-2006-0",
+  "date": "2006",
+  "club": "psg",
+  "buyer": [
+   "colony-capital-with-butler-capital-partners"
+  ],
+  "seller": [
+   "Canal+"
+  ],
+  "stake_pct": null,
+  "price_eur": 41000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 41000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price EUR 41m per unquote; split between Colony and Butler not given; month not given.",
+   "it": ""
+  }
+ },
+ {
+  "id": "psg-2011-05-1",
+  "date": "2011-05",
+  "club": "psg",
+  "buyer": [
+   "qatar-sports-investments-qsi"
+  ],
+  "seller": [
+   "Colony Capital, Butler Capital Partners"
+  ],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://insideworldfootball.com/?p=10471",
+   "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not officially disclosed and sources disagree: Bloomberg (2023) says QSI bought 70% 'for EUR 70 million'; Inside World Football reports an estimate of EUR 30-40m; unquote says the deal valued PSG at around EUR 50m. price_eur left null. Inside World Football dates it 'summer' (June) 2011, unquote May 2011.",
+   "it": ""
+  }
+ },
+ {
+  "id": "psg-2012-03-2",
+  "date": "2012-03",
+  "club": "psg",
+  "buyer": [
+   "qatar-sports-investments-qsi"
+  ],
+  "seller": [
+   "Colony Capital"
+  ],
+  "stake_pct": 30,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition of remaining shares",
+  "sources": [
+   "https://insideworldfootball.com/?p=10471",
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; unquote says the deal reportedly valued the club at EUR 100m.",
+   "it": ""
+  }
+ },
+ {
+  "id": "psg-2023-12-3",
+  "date": "2023-12",
+  "club": "psg",
+  "buyer": [
+   "arctos-partners"
+  ],
+  "seller": [
+   "Qatar Sports Investments"
+  ],
+  "stake_pct": 12.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "minority sale",
+  "sources": [
+   "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html",
+   "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. Reported valuation about EUR 4bn (FT/Bloomberg, people familiar). Announced 7 Dec 2023.",
+   "it": ""
+  }
+ },
+ {
+  "id": "marseille-2016-10-0",
+  "date": "2016-10",
+  "club": "marseille",
+  "buyer": [
+   "frank-mccourt-mccourt-global"
+  ],
+  "seller": [
+   "Margarita Louis-Dreyfus"
+  ],
+  "stake_pct": null,
+  "price_eur": 45000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 45000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://www.maxifoot.fr/om/ce-que-demande-mccourt-pour-vendre-foot-451196.htm",
+   "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price NOT officially disclosed: AFP says EUR 45m 'a beaucoup circulé' (widely reported); both parties declined to confirm. Closing 17 Oct 2016.",
+   "it": ""
+  }
+ },
+ {
+  "id": "monaco-2011-12-0",
+  "date": "2011-12",
+  "club": "monaco",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": 66.67,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition of majority stake",
+  "sources": [
+   "https://mg.co.za/2011-12-24-russian-billionaire-completes-monaco-takeover/",
+   "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. Commitment to invest at least EUR 100m over four years (IWF). Seller not named in sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lyon-2022-12-0",
+  "date": "2022-12",
+  "club": "lyon",
+  "buyer": [
+   "eagle-football-holdings-bidco-john-textor"
+  ],
+  "seller": [
+   "Pathé (SOJER, OJEJ), IDG European Sports Investment, Holnest (Aulas)"
+  ],
+  "stake_pct": 77.49,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "secondary purchase of 39,201,514 shares + OSRANEs at EUR 3.00/share plus reserved capital increase of EUR 85,999,998",
+  "sources": [
+   "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Per-share price EUR 3.00 disclosed; the filing does not state a total consideration, so price_eur left null. stake_pct is the resulting holding (77.49% of capital, 75.54% of voting rights), not the block acquired.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lyon-2026-06-1",
+  "date": "2026-06",
+  "club": "lyon",
+  "buyer": [],
+  "seller": [
+   "Eagle Football Holdings Bidco (in administration)"
+  ],
+  "stake_pct": 87.78,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 30000000,
+   "currency": "USD"
+  },
+  "includes_debt": false,
+  "structure": "acquisition in English administration process; release of intra-group debts; OL SASU senior debt restructuring; new shareholder loan EUR 31m (up to EUR 71m over two seasons)",
+  "sources": [
+   "https://bdif.amf-france.org/back/api/v1/documents/2026/226C0969/08310162CA08B7F8FFB52307E8F2F05EE64D61909F89CFB08B5FE759E79930BA.pdf",
+   "https://www.boursedirect.fr/fr/actualites/categorie/accords/eagle-football-group-realisation-des-operations-avec-olympe-bidco-de-michele-kang-boursier-1396c383c54dfe88aa2d98472c1f91e1dad3f965",
+   "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "USD 30m for the block (~USD 0.1943/share), agreed 23 Jun, completed 26 Jun 2026. Price is for shares; intercompany debts owed to Eagle affiliates were released separately - Kang says >EUR 230m written off (AFP), OL Groupe accounts give EUR 128.2m of debts extinguished (Boursier 21 Oct 2026). No EUR equivalent given in sources. Mandatory tender offer at same price to follow.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lille-2017-01-0",
+  "date": "2017-01",
+  "club": "lille",
+  "buyer": [
+   "gerard-lopez"
+  ],
+  "seller": [
+   "Michel Seydoux"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://global.espn.com/football/nice/story/3910120/sources-nice-sale-to-uk-tycoon-surpasses-psg",
+   "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not in AFP piece. ESPN (2019) lists 'Lille (EUR 80m)' in a comparison of French club sale prices without detail - single weak mention, so price_eur left null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lille-2020-12-1",
+  "date": "2020-12",
+  "club": "lille",
+  "buyer": [],
+  "seller": [
+   "Gérard Lopez"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://sportbusiness.com/news/luxembourg-based-investment-fund-acquires-ligue-1-leaders-lille",
+   "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; Merlyn said Lille's outstanding debt would be significantly reduced.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lens-2016-05-0",
+  "date": "2016-05",
+  "club": "lens",
+  "buyer": [],
+  "seller": [
+   "Hafiz Mammadov"
+  ],
+  "stake_pct": 100,
+  "price_eur": 660000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 660000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "court-approved takeover; EUR 5.6m total injection incl. capital increase",
+  "sources": [
+   "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/",
+   "https://www.maxifoot.fr/info-239434_160523/football.php",
+   "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Sale price EUR 660,000 for Mammadov's shares; new owners said they injected EUR 5.6m in total, the rest as capital increase. Approved by Paris commercial court 23 May 2016, subject to DNCG. Club was under court administration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lens-2017-12-1",
+  "date": "2017-12",
+  "club": "lens",
+  "buyer": [],
+  "seller": [
+   "Atlético de Madrid"
+  ],
+  "stake_pct": 34.6,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition of minority stake",
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37541278/atletico-madrid-sell-stake-lens-year-their-investment"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. ESPN notes Atlético had originally invested EUR 5.6m in 2016 (RTBF gives EUR 5.6m as the new owners' total injection in 2016).",
+   "it": ""
+  }
+ },
+ {
+  "id": "lens-2026-09-2",
+  "date": "2026-09",
+  "club": "lens",
+  "buyer": [
+   "entrepreneur-equity-partners"
+  ],
+  "seller": [],
+  "stake_pct": 13.93,
+  "price_eur": 30000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 30000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "entry into capital alongside Jean-Paul Lempereur (2.79%) and Seko Fofana (0.62%)",
+  "sources": [
+   "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "La Gazette France: the fund's entry 'corresponds to a contribution of EUR 30m', earmarked for works around Bollaert. Unclear whether primary (capital increase) or secondary and whether the EUR 30m buys exactly the 13.93%; implied value therefore left null. Single source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "nice-2016-06-0",
+  "date": "2016-06",
+  "club": "nice",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition of majority stake",
+  "sources": [
+   "https://www.sbs.com.au/news/article/chinese-u-s-investors-buy-80-percent-of-french-football-club-nice/1rezxoedr"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. Seller not named; president Jean-Pierre Rivère kept 20%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "nice-2019-01-1",
+  "date": "2019-01",
+  "club": "nice",
+  "buyer": [],
+  "seller": [
+   "Jean-Pierre Rivère, Julien Fournier"
+  ],
+  "stake_pct": 20,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "buyout of remaining minority",
+  "sources": [
+   "https://worldsoccertalk.com/afp/chinese-american-group-set-for-full-nice-ownership-20190111-CMS-261207.html/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced 11 Jan 2019, effective at end of season. Price not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "nice-2019-08-2",
+  "date": "2019-08",
+  "club": "nice",
+  "buyer": [
+   "ineos"
+  ],
+  "seller": [
+   "Chien Lee, Alex Zheng consortium"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition",
+  "sources": [
+   "https://global.espn.com/football/nice/story/3910120/sources-nice-sale-to-uk-tycoon-surpasses-psg",
+   "https://www.ogcnice.com/en/article/34317/ineos-completes-deal-to-acquire-ogc-nice.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not officially disclosed; ESPN sources (31 Jul 2019) said 'just over EUR 100 million' - approximate, so price_eur left null. Completed 26 Aug 2019 with French Competition Authority approval.",
+   "it": ""
+  }
+ },
+ {
+  "id": "strasbourg-2023-06-0",
+  "date": "2023-06",
+  "club": "strasbourg",
+  "buyer": [
+   "blueco"
+  ],
+  "seller": [
+   "Marc Keller and existing shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": 75000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 75000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "acquisition of majority stake",
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37899403/chelsea-owners-buy-majority-stake-ligue-1-club-strasbourg",
+   "https://www.insideworldfootball.com/2023/06/23/chelsea-owners-blueco-start-multi-club-ownership-racing-strasbourg-buy/",
+   "https://www.rcstrasbourgalsace.fr/?p=123610"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "EUR 75m per ESPN and 'reports in France' (IWF) - not officially disclosed. Stake: majority, 'nearly 100%' per ESPN sources. Agreement announced by club 22 Jun 2023, subject to DNCG.",
+   "it": ""
+  }
+ },
+ {
+  "id": "toulouse-2020-07-0",
+  "date": "2020-07",
+  "club": "toulouse",
+  "buyer": [
+   "redbird"
+  ],
+  "seller": [
+   "Olivier Sadran"
+  ],
+  "stake_pct": 85,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "acquisition of majority stake",
+  "sources": [
+   "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html",
+   "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; L'Équipe had previously reported EUR 20m (cited by AFP) - unconfirmed, so price_eur left null. Announced 20 Jul 2020.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lorient-2023-01-0",
+  "date": "2023-01",
+  "club": "lorient",
+  "buyer": [
+   "black-knight-football-club-bill-foley"
+  ],
+  "seller": [
+   "Loïc Féry"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "significant minority stake with option to invest further",
+  "sources": [
+   "https://www.nhl.com/goldenknights/news/black-knight-football-club-fc-lorient-announce-strategic-partnership-339887390"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced 12 Jan 2023; percentage and price not disclosed. Seller inferred (Féry was owner) - release does not name a seller.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lorient-2026-01-1",
+  "date": "2026-01",
+  "club": "lorient",
+  "buyer": [
+   "black-knight-football-club-bill-foley"
+  ],
+  "seller": [
+   "Loïc Féry"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "contribution of Féry's stake into BKFC in exchange for BKFC shares (reported intent)",
+  "sources": [
+   "https://www.foxsports.com/articles/soccer/black-knight-becomes-sole-shareholder-of-ligue-1-lorient-as-part-of-multiclub-ownership-strategy",
+   "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. BKFC becomes 100% owner; Féry becomes BKFC shareholder. Exact share-swap mechanics not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "le-mans-2026-06-0",
+  "date": "2026-06",
+  "club": "le-mans",
+  "buyer": [
+   "outfield-brazilian-investment-fund"
+  ],
+  "seller": [
+   "Thierry Gomez"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "change of control",
+  "sources": [
+   "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Terms undisclosed; month and year inferred from 'mi-juin' in an Aug 2026 article. Earlier OutField minority entry (Djokovic co-ownership reported Aug 2025) not verified from an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bayern-2002-0",
+  "date": "2002",
+  "club": "bayern",
+  "buyer": [],
+  "seller": [
+   "FC Bayern München (e.V. / new AG)"
+  ],
+  "stake_pct": 10,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 150000000,
+   "currency": "DEM"
+  },
+  "includes_debt": false,
+  "structure": "Share swap: adidas issued new shares (c.2% of adidas) exchanged in mid-2002 for 10% of the new FC Bayern AG",
+  "sources": [
+   "https://www.irishtimes.com/news/adidas-buys-10-of-bayern-munich-1.383261",
+   "https://www.tagesspiegel.de/wirtschaft/adidas-der-sportartikelhersteller-wird-aktionar-beim-fc-bayern-munchen-834271.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Agreed Sept 2001. Value 'about 150 million marks' per adidas CEO Herbert Hainer (Tagesspiegel); Bild had suggested the same figure in May 2001 (Irish Times). Approximate value of a share swap, not cash; no EUR figure in sources. Shares intended to help finance the new stadium.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bayern-2010-1",
+  "date": "2010",
+  "club": "bayern",
+  "buyer": [
+   "audi-ag"
+  ],
+  "seller": [
+   "FC Bayern München AG"
+  ],
+  "stake_pct": 9.09,
+  "price_eur": 90000000,
+  "implied_value_eur": 990099010,
+  "price_original": {
+   "amount": 90000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "2.5 million shares acquired in three steps, March 2010 to July 2011",
+  "sources": [
+   "https://fcbayern.com/en/news/2009/11/audi-takes-stake-in-fc-bayern-munchen-ag"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Announced Nov 2009. implied_value = 90m / 9.09%. Club release does not say whether new or existing shares; date is first step.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bayern-2014-02-2",
+  "date": "2014-02",
+  "club": "bayern",
+  "buyer": [
+   "allianz-se"
+  ],
+  "seller": [
+   "FC Bayern München AG"
+  ],
+  "stake_pct": 8.33,
+  "price_eur": 110000000,
+  "implied_value_eur": 1320528211,
+  "price_original": {
+   "amount": 110000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase",
+  "sources": [
+   "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Proceeds to repay remaining Allianz Arena obligations and fund youth academy. implied_value = 110m / 8.33% (post-money).",
+   "it": ""
+  }
+ },
+ {
+  "id": "bayern-2026-10-3",
+  "date": "2026-10",
+  "club": "bayern",
+  "buyer": [
+   "viessmann-generations-group"
+  ],
+  "seller": [
+   "FC Bayern München AG"
+  ],
+  "stake_pct": 6.7,
+  "price_eur": 250000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 250000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase",
+  "sources": [
+   "https://bulinews.com/bayern-munich-confirm-new-investor-major-ownership-shake",
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price NOT disclosed by the club; 'about EUR 250m' reported by German media (Bild via Bulinews; Inside World Football). Inside World Football cites an implied post-money equity value of around EUR 3.7bn. Stake 'about 6.7%' (approximate) - implied_value left null. Effective on commercial-register entry.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dortmund-2000-10-0",
+  "date": "2000-10",
+  "club": "dortmund",
+  "buyer": [],
+  "seller": [
+   "Borussia Dortmund GmbH & Co. KGaA"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "IPO, Frankfurt Stock Exchange",
+  "sources": [
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "First German football club to go public. IPO price/proceeds not given in opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dortmund-2014-06-1",
+  "date": "2014-06",
+  "club": "dortmund",
+  "buyer": [
+   "evonik-industries-ag"
+  ],
+  "seller": [
+   "Borussia Dortmund GmbH & Co. KGaA"
+  ],
+  "stake_pct": null,
+  "price_eur": 27000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 27000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase: 6.12 million new shares at EUR 4.37",
+  "sources": [
+   "https://chemanager-online.com/de/news/hauptsponsor-evonik-steigt-bei-borussia-dortmund-ein",
+   "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Stake 'about 9%'; amount 'about EUR 27m' as reported. Article cites implied club valuation of about EUR 300m. stake_pct left null because only approximate.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dortmund-2014-09-2",
+  "date": "2014-09",
+  "club": "dortmund",
+  "buyer": [
+   "puma-se"
+  ],
+  "seller": [
+   "Borussia Dortmund GmbH & Co. KGaA"
+  ],
+  "stake_pct": 5.0,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "Capital increase (private placement): 4.6 million new shares at subscription price EUR 4.66",
+  "sources": [
+   "https://about.puma.com/en/newsroom/news/puma-acquires-5-voting-rights-borussia-dortmund",
+   "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html",
+   "https://www.horizont.net/marketing/nachrichten/Offiziell-Puma-und-Signal-Iduna-steigen-bei-Borussia-Dortmund-ein-121931"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Total paid not stated in sources (only share count and per-share subscription price). Part of c.EUR 114m capital increase with Evonik and Signal Iduna taking 17.6m of 24.5m new shares combined.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dortmund-2014-09-3",
+  "date": "2014-09",
+  "club": "dortmund",
+  "buyer": [
+   "signal-iduna-allgemeine-versicherung-ag"
+  ],
+  "seller": [
+   "Borussia Dortmund GmbH & Co. KGaA"
+  ],
+  "stake_pct": 5.43,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "Capital increase (private placement) at EUR 4.66 per share",
+  "sources": [
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html",
+   "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html",
+   "https://www.horizont.net/marketing/nachrichten/Offiziell-Puma-und-Signal-Iduna-steigen-bei-Borussia-Dortmund-ein-121931"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "5,000,000 shares notified 15 Sept 2014. Total paid not stated. Naming rights extended to 2026 at the same time.",
+   "it": ""
+  }
+ },
+ {
+  "id": "frankfurt-2021-04-0",
+  "date": "2021-04",
+  "club": "frankfurt",
+  "buyer": [
+   "herzschlag-eintracht-gmbh"
+  ],
+  "seller": [
+   "Eintracht Frankfurt Fußball AG"
+  ],
+  "stake_pct": 5.0,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 22000000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase",
+  "sources": [
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Club: EUR 22m new equity; Herzschlag Eintracht GmbH holds 5.00% afterwards. Source does not say the whole EUR 22m came from Herzschlag, so price_eur and implied value left null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "frankfurt-2025-05-1",
+  "date": "2025-05",
+  "club": "frankfurt",
+  "buyer": [],
+  "seller": [
+   "Eintracht Frankfurt Fußball AG"
+  ],
+  "stake_pct": null,
+  "price_eur": 25700000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 25700000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Capital increase: 143,439 new shares at EUR 179.41",
+  "sources": [
+   "https://boersen-zeitung.de/english/eintracht-frankfurt-outlines-plans-for-capital-increase",
+   "https://en.eintracht.de/news/kapitalerhoehung-beschlossen-168924",
+   "https://www.boersen-zeitung.de/unternehmen-branchen/eintracht-frankfurt-zieht-kapitalspritze-auf",
+   "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/mitglieder-von-eintracht-frankfurt-stimmen-fuer-kapitalerhoehung-paradigmenwechsel-v1%2Ceintracht-mitgliederversammlung-kapitalerhoehung-100.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "About EUR 25.7m (club). First step of up to EUR 66m authorised (Dec 2024 AGM; members approved 17 Feb 2025 with 78.48%). Issue price based on Nomura fairness view implying an equity value of about EUR 503m (Börsen-Zeitung). Split between subscribers not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "atlanta-united-2014-04-0",
+  "date": "2014-04",
+  "club": "atlanta-united",
+  "buyer": [
+   "arthur-blank-amb-sports-entertainment"
+  ],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.atlutd.com/news/major-league-soccer-awards-expansion-team-atlanta",
+   "https://www.foxsports.com/stories/other/everything-you-need-to-know-about-mls-to-atlanta"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Fee not disclosed; FOX Sports (16 Apr 2014) reported Blank would pay 'an expansion fee in the high eight figures'. No exact amount found in an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "austin-fc-2019-01-0",
+  "date": "2019-01",
+  "club": "austin-fc",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion franchise linked to Precourt giving up Columbus Crew operating rights (Haslam/Edwards takeover)",
+  "sources": [
+   "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+   "https://www.kut.org/sports/2018-12-19/major-league-soccer-and-precourt-sports-sign-lease-for-stadium-site-in-north-austin"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "No expansion fee or price found in an opened source; KUT (19 Dec 2018) says Haslam bought the Crew's stake in the league and kept it in Columbus while PSV signed the Austin stadium-site lease.",
+   "it": ""
+  }
+ },
+ {
+  "id": "charlotte-fc-2019-12-0",
+  "date": "2019-12",
+  "club": "charlotte-fc",
+  "buyer": [
+   "david-tepper-tepper-sports-entertainment"
+  ],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 325000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.si.com/soccer/2019/12/17/charlotte-mls-expansion-team-tepper-glick-garber"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "'Reported $325 million' (SI), a record MLS expansion fee at the time.",
+   "it": ""
+  }
+ },
+ {
+  "id": "chicago-fire-2007-0",
+  "date": "2007",
+  "club": "chicago-fire",
+  "buyer": [
+   "andrew-hauptman-andell-holdings"
+  ],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 35000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+   "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "SI: Hauptman 'paid $35m to buy the club in 2007'; AP confirms seller AEG.",
+   "it": ""
+  }
+ },
+ {
+  "id": "chicago-fire-2018-07-1",
+  "date": "2018-07",
+  "club": "chicago-fire",
+  "buyer": [
+   "joe-mansueto"
+  ],
+  "seller": [
+   "Andrew Hauptman"
+  ],
+  "stake_pct": 49,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+   "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed. Front Office Sports reports the Fire 'was valued at $240 million in 2018' (no further detail).",
+   "it": ""
+  }
+ },
+ {
+  "id": "chicago-fire-2019-09-2",
+  "date": "2019-09",
+  "club": "chicago-fire",
+  "buyer": [
+   "joe-mansueto"
+  ],
+  "seller": [
+   "Andrew Hauptman"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 204000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "SI citing Forbes: remaining 51% for $204m, total outlay 'over $400m'. AP (13 Sep 2019) says price not disclosed. FOS: valued at $400 million in 2019.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-cincinnati-2018-05-0",
+  "date": "2018-05",
+  "club": "fc-cincinnati",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-cincinnati"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Expansion fee not stated in the official announcement; no price found in an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "colorado-rapids-2003-09-0",
+  "date": "2003-09",
+  "club": "colorado-rapids",
+  "buyer": [
+   "kroenke"
+  ],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "'Terms of the purchase will not be disclosed.'",
+   "it": ""
+  }
+ },
+ {
+  "id": "columbus-crew-2013-07-0",
+  "date": "2013-07",
+  "club": "columbus-crew",
+  "buyer": [
+   "precourt-sports-ventures-anthony-precourt"
+  ],
+  "seller": [
+   "Hunt Sports Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team",
+   "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "100% of operating interest per Garber quote; price not reported in opened sources (a ~$68M figure circulates but was not verified).",
+   "it": ""
+  }
+ },
+ {
+  "id": "columbus-crew-2019-01-1",
+  "date": "2019-01",
+  "club": "columbus-crew",
+  "buyer": [],
+  "seller": [
+   "Precourt Sports Ventures"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 150000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+   "https://www.si.com/soccer/2019/01/09/columbus-crew-haslam-edwards-porter-bezbatchenko-mls-garber",
+   "https://www.wosu.org/news/2018-12-06/savethecrew-plan-645-million-to-buy-columbus-crew-build-stadium"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not officially disclosed. WOSU (6 Dec 2018) on the public-private plan: 'Of that sum, $150 million from investors would go toward buying the team' - a plan figure, not a confirmed closing price. Precourt simultaneously moved to an Austin franchise.",
+   "it": ""
+  }
+ },
+ {
+  "id": "columbus-crew-2025-07-2",
+  "date": "2025-07",
+  "club": "columbus-crew",
+  "buyer": [
+   "edwards-family-dr-pete-edwards"
+  ],
+  "seller": [
+   "Haslam Sports Group"
+  ],
+  "stake_pct": 10,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; Sportico reported a $900 million franchise valuation (USD), implying ~$90M for 10% (not reported directly).",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2007-01-0",
+  "date": "2007-01",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 33000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/",
+   "https://mlssoccer.com/news/group-buys-united-33-million"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2009-05-1",
+  "date": "2009-05",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [
+   "Victor MacFarlane"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+   "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Majority share; financial terms not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2012-07-2",
+  "date": "2012-07",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [
+   "Will Chang"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Controlling interest; 'Financial details of the deal were not disclosed.' Chang retained shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2018-08-3",
+  "date": "2018-08",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [
+   "Erick Thohir"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://sportbusiness.com/news/d-c-united-restructures-ownership-group",
+   "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2021-06-4",
+  "date": "2021-06",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/",
+   "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Minority stake at a reported $710 million valuation (Sportico via FOS); stake size not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dc-united-2022-09-5",
+  "date": "2022-09",
+  "club": "dc-united",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": 5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported (not confirmed) round for up to 5% at close to $800 million valuation including $150 million of debt.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-dallas-2003-0",
+  "date": "2003",
+  "club": "fc-dallas",
+  "buyer": [
+   "hunt-sports-group-hunt-family"
+  ],
+  "seller": [
+   "Major League Soccer"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+   "https://www.fcdallas.com/club/legacy"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Seller inferred from Marquette 2000 listing the club as league-operated; terms not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "houston-dynamo-2008-02-0",
+  "date": "2008-02",
+  "club": "houston-dynamo",
+  "buyer": [],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "25% each; price not reported.",
+   "it": ""
+  }
+ },
+ {
+  "id": "houston-dynamo-2015-12-1",
+  "date": "2015-12",
+  "club": "houston-dynamo",
+  "buyer": [],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls",
+   "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not reported.",
+   "it": ""
+  }
+ },
+ {
+  "id": "houston-dynamo-2021-06-2",
+  "date": "2021-06",
+  "club": "houston-dynamo",
+  "buyer": [
+   "ted-segal-ejs-group"
+  ],
+  "seller": [
+   "Gabriel Brener (majority holder)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 400000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "controlling stake in Dynamo (MLS) and Dash (NWSL) plus stadium lease rights",
+  "sources": [
+   "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+   "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+   "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "ESPN sources: 'about $400 million' for controlling stake in both clubs; stadium (owned by Harris County-Houston Sports Authority) and training facility (City of Houston) excluded. Official price not disclosed (SI). Stake % not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "houston-dynamo-2022-08-3",
+  "date": "2022-08",
+  "club": "houston-dynamo",
+  "buyer": [
+   "ted-segal-ejs-group"
+  ],
+  "seller": [
+   "Gabriel Brener, Oscar De La Hoya, Ben Guill"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+   "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Buyout of minority owners; price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-miami-2014-02-0",
+  "date": "2014-02",
+  "club": "inter-miami",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion option)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "exercise of expansion option in Beckham's 2007 player contract",
+  "sources": [
+   "https://www.mlssoccer.com/news/nu-stadium-timeline-inter-miami-s-road-to-new-venue"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "A $25M option price is widely cited but was not confirmed in an opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-miami-2021-09-1",
+  "date": "2021-09",
+  "club": "inter-miami",
+  "buyer": [
+   "jorge-mas-jose-mas-and-david-beckham"
+  ],
+  "seller": [
+   "Marcelo Claure, Masayoshi Son"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Buyout price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "inter-miami-2021-09-2",
+  "date": "2021-09",
+  "club": "inter-miami",
+  "buyer": [
+   "ares-management"
+  ],
+  "seller": [
+   "Inter Miami CF (primary)"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 150000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "preferred equity",
+  "sources": [
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Primary preferred-equity investment, not a purchase from existing owners.",
+   "it": ""
+  }
+ },
+ {
+  "id": "la-galaxy-1998-0",
+  "date": "1998",
+  "club": "la-galaxy",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 26000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Seller not named in source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lafc-2014-10-0",
+  "date": "2014-10",
+  "club": "lafc",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.si.com/soccer/2014/11/07/henry-nguyen-tom-penn-mls-lafc-los-angeles-football-club",
+   "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "SI: 'The expansion fee for LAFC is in excess of $100 million, an MLS record.' Exact amount not disclosed. Slot followed MLS's purchase/closure of Chivas USA (not verified in this session).",
+   "it": ""
+  }
+ },
+ {
+  "id": "lafc-2020-02-1",
+  "date": "2020-02",
+  "club": "lafc",
+  "buyer": [],
+  "seller": [
+   "Vincent Tan"
+  ],
+  "stake_pct": 10,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2020-02-28/l-a-soccer-team-gets-record-setting-700-million-plus-valuation"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Half of Tan's 20% stake; valuation 'more than $700 million' (USD); price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lafc-2021-2",
+  "date": "2021",
+  "club": "lafc",
+  "buyer": [],
+  "seller": [
+   "Vincent Tan"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "FOS: 'LAFC also recently received a valuation north of $700 million when some of its owners bought out Vincent Tan' - may refer to the 2020 deal or a later buyout of his remaining stake.",
+   "it": ""
+  }
+ },
+ {
+  "id": "lafc-2022-3",
+  "date": "2022",
+  "club": "lafc",
+  "buyer": [],
+  "seller": [
+   "Several minority owners incl. Paul Schaeffer, Mark Leschly, Kirk Lacob"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Sportico via FOS (Jan 2023): club spent 2022 buying out more than half a dozen minority owners; raising funds at nearly $900 million valuation.",
+   "it": ""
+  }
+ },
+ {
+  "id": "minnesota-united-2015-03-0",
+  "date": "2015-03",
+  "club": "minnesota-united",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.lagalaxy.com/news/major-league-soccer-awards-expansion-team-minnesota",
+   "https://www.mprnews.org/story/2015/03/25/mls-soccer-minneapolis"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Fee not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cf-montreal-2010-05-0",
+  "date": "2010-05",
+  "club": "cf-montreal",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 40000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+   "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nashville-sc-2017-12-0",
+  "date": "2017-12",
+  "club": "nashville-sc",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://mlssoccer.com/news/mls-awards-expansion-club-nashville",
+   "https://www.si.com/soccer/2017/12/21/mls-nashville-expansion-team-don-garber-john-ingram"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Fee not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "new-england-revolution-1995-0",
+  "date": "1995",
+  "club": "new-england-revolution",
+  "buyer": [
+   "kraft-family-the-kraft-group"
+  ],
+  "seller": [
+   "Major League Soccer (founding)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "founding investor-operator fee",
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nycfc-2013-05-0",
+  "date": "2013-05",
+  "club": "nycfc",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 100000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nycfc-2024-09-1",
+  "date": "2024-09",
+  "club": "nycfc",
+  "buyer": [
+   "marcelo-claure"
+  ],
+  "seller": [
+   "City Football Group US Holdco LLC (investment)"
+  ],
+  "stake_pct": 10,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; Sportico/Bloomberg: holdco valued at around $1.5 billion (USD). Seller not stated (described as investment).",
+   "it": ""
+  }
+ },
+ {
+  "id": "orlando-city-2021-07-0",
+  "date": "2021-07",
+  "club": "orlando-city",
+  "buyer": [
+   "wilf-family-mark-zygi-leonard-wilf"
+  ],
+  "seller": [
+   "Flávio Augusto da Silva"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "club + NWSL Orlando Pride + stadium + training facilities",
+  "sources": [
+   "https://stadiumdb.com/news/2021/05/florida_orlando_city_sold_along_with_stadium_to_vikings_owner",
+   "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; StadiumDB: 'estimates put the value at $400-450 million' (estimate range, not reported price).",
+   "it": ""
+  }
+ },
+ {
+  "id": "portland-timbers-2009-0",
+  "date": "2009",
+  "club": "portland-timbers",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 35000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+   "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "FOX/AP (May 2010): Montreal's $40M fee was 'up from $35 million each for Portland and Vancouver'. Award month not verified; buyer identity not stated in source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "san-diego-fc-2023-05-0",
+  "date": "2023-05",
+  "club": "san-diego-fc",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 500000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.news4jax.com/sports/2026/05/01/investment-group-comes-forward-to-buy-the-vancouver-whitecaps-and-move-team-to-las-vegas/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "AP (Apr 2026): 'The MLS expansion fee for San Diego was $500 million in May 2023.' Buyer identity not stated in that source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "san-jose-earthquakes-2007-0",
+  "date": "2007",
+  "club": "san-jose-earthquakes",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 20000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://abc7news.com/20040752/",
+   "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "san-jose-earthquakes-2026-11-1",
+  "date": "2026-11",
+  "club": "san-jose-earthquakes",
+  "buyer": [
+   "heath-freeman"
+  ],
+  "seller": [
+   "John Fisher and partners"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 625000000,
+   "currency": "USD"
+  },
+  "includes_debt": true,
+  "structure": "club + PayPal Park",
+  "sources": [
+   "https://abc7news.com/20040752/",
+   "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Sportico via ABC7: 'enterprise value of $625 million' (enterprise value, so includes debt); Inside World Football calls it the price including PayPal Park. Stake described as full sale, % not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-kansas-city-2006-0",
+  "date": "2006",
+  "club": "sporting-kansas-city",
+  "buyer": [
+   "ongoal-llc-illig-family-lead-neal-patterson-pat-"
+  ],
+  "seller": [
+   "Lamar Hunt"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not stated in opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-kansas-city-2026-01-1",
+  "date": "2026-01",
+  "club": "sporting-kansas-city",
+  "buyer": [
+   "peter-mallouk"
+  ],
+  "seller": [
+   "Illig family"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation",
+   "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Sources disagree on stake: ESPN says a 71% stake taking Mallouk to 80%; SI says Mallouk takes ~80% and Illigs drop from 71% to under 10%. Enterprise value ~$700 million (Forbes, Kansas City Star) - price may vary with debt calculation; no final price disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vancouver-whitecaps-2009-0",
+  "date": "2009",
+  "club": "vancouver-whitecaps",
+  "buyer": [],
+  "seller": [
+   "Major League Soccer (expansion)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 35000000,
+   "currency": "USD"
+  },
+  "includes_debt": null,
+  "structure": "expansion fee",
+  "sources": [
+   "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+   "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "FOX/AP (May 2010): '$35 million each for Portland and Vancouver'.",
    "it": ""
   }
  }

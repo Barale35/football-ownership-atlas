@@ -222,7 +222,7 @@
  {
   "id": "girona",
   "name": "Girona",
-  "league": "esp-1",
+  "league": "esp-2",
   "country": "ESP",
   "city": "Girona",
   "stadium": null,
@@ -232,12 +232,12 @@
  {
   "id": "troyes",
   "name": "Troyes",
-  "league": "fra-2",
+  "league": "fra-1",
   "country": "FRA",
   "city": "Troyes",
-  "stadium": null,
+  "stadium": "troyes-stadium",
   "ownership_model": "private",
-  "coverage": "base"
+  "coverage": "full"
  },
  {
   "id": "lommel",
@@ -255,7 +255,7 @@
   "league": "usa-1",
   "country": "USA",
   "city": "New York",
-  "stadium": null,
+  "stadium": "nycfc-stadium",
   "ownership_model": "private",
   "coverage": "base"
  },
@@ -948,5 +948,645 @@
   "stadium": "malaga-stadium",
   "ownership_model": "private",
   "coverage": "pending"
+ },
+ {
+  "id": "psg",
+  "name": "Paris Saint-Germain",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Paris",
+  "stadium": "psg-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "marseille",
+  "name": "Olympique de Marseille",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Marseille",
+  "stadium": "marseille-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "monaco",
+  "name": "AS Monaco",
+  "league": "fra-1",
+  "country": "MCO",
+  "city": "Monaco",
+  "stadium": "monaco-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "lyon",
+  "name": "Olympique Lyonnais",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Lyon (Décines-Charpieu)",
+  "stadium": "lyon-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "lille",
+  "name": "LOSC Lille",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Lille (Villeneuve-d'Ascq)",
+  "stadium": "lille-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "lens",
+  "name": "RC Lens",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Lens",
+  "stadium": "lens-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "nice",
+  "name": "OGC Nice",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Nice",
+  "stadium": "nice-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "strasbourg",
+  "name": "RC Strasbourg Alsace",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Strasbourg",
+  "stadium": "strasbourg-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "toulouse",
+  "name": "Toulouse FC",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Toulouse",
+  "stadium": "toulouse-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "rennes",
+  "name": "Stade Rennais FC",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Rennes",
+  "stadium": "rennes-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "brest",
+  "name": "Stade Brestois 29",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Brest",
+  "stadium": "brest-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "lorient",
+  "name": "FC Lorient",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Lorient",
+  "stadium": "lorient-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "le-mans",
+  "name": "Le Mans FC",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Le Mans",
+  "stadium": "le-mans-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "le-havre",
+  "name": "Le Havre AC",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Le Havre",
+  "stadium": "le-havre-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "paris-fc",
+  "name": "Paris FC",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Paris",
+  "stadium": "paris-fc-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "angers",
+  "name": "Angers SCO",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Angers",
+  "stadium": "angers-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "auxerre",
+  "name": "AJ Auxerre",
+  "league": "fra-1",
+  "country": "FRA",
+  "city": "Auxerre",
+  "stadium": "auxerre-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "bayern",
+  "name": "FC Bayern München",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Munich",
+  "stadium": "bayern-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "dortmund",
+  "name": "Borussia Dortmund",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Dortmund",
+  "stadium": "dortmund-stadium",
+  "ownership_model": "listed",
+  "coverage": "full"
+ },
+ {
+  "id": "leipzig",
+  "name": "RB Leipzig",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Leipzig",
+  "stadium": "leipzig-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "leverkusen",
+  "name": "Bayer 04 Leverkusen",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Leverkusen",
+  "stadium": "leverkusen-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "gladbach",
+  "name": "Borussia Mönchengladbach",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Mönchengladbach",
+  "stadium": "gladbach-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "frankfurt",
+  "name": "Eintracht Frankfurt",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Frankfurt am Main",
+  "stadium": "frankfurt-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "augsburg",
+  "name": "FC Augsburg",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Augsburg",
+  "stadium": "augsburg-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "koln",
+  "name": "1. FC Köln",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Cologne",
+  "stadium": "koln-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "mainz",
+  "name": "1. FSV Mainz 05",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Mainz",
+  "stadium": "mainz-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "hamburg",
+  "name": "Hamburger SV",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Hamburg",
+  "stadium": "hamburg-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "freiburg",
+  "name": "SC Freiburg",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Freiburg im Breisgau",
+  "stadium": "freiburg-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "paderborn",
+  "name": "SC Paderborn 07",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Paderborn",
+  "stadium": "paderborn-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "schalke",
+  "name": "FC Schalke 04",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Gelsenkirchen",
+  "stadium": "schalke-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "elversberg",
+  "name": "SV 07 Elversberg",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Spiesen-Elversberg",
+  "stadium": "elversberg-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "hoffenheim",
+  "name": "TSG Hoffenheim",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Sinsheim",
+  "stadium": "hoffenheim-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "union-berlin",
+  "name": "1. FC Union Berlin",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Berlin",
+  "stadium": "union-berlin-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "stuttgart",
+  "name": "VfB Stuttgart",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Stuttgart",
+  "stadium": "stuttgart-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "werder",
+  "name": "SV Werder Bremen",
+  "league": "ger-1",
+  "country": "DEU",
+  "city": "Bremen",
+  "stadium": "werder-stadium",
+  "ownership_model": "members",
+  "coverage": "full"
+ },
+ {
+  "id": "atlanta-united",
+  "name": "Atlanta United FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Atlanta",
+  "stadium": "atlanta-united-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "austin-fc",
+  "name": "Austin FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Austin",
+  "stadium": "austin-fc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "charlotte-fc",
+  "name": "Charlotte FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Charlotte",
+  "stadium": "charlotte-fc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "chicago-fire",
+  "name": "Chicago Fire FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Chicago",
+  "stadium": "chicago-fire-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-cincinnati",
+  "name": "FC Cincinnati",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Cincinnati",
+  "stadium": "fc-cincinnati-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "colorado-rapids",
+  "name": "Colorado Rapids",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Commerce City",
+  "stadium": "colorado-rapids-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "columbus-crew",
+  "name": "Columbus Crew",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Columbus",
+  "stadium": "columbus-crew-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "dc-united",
+  "name": "D.C. United",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Washington",
+  "stadium": "dc-united-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "fc-dallas",
+  "name": "FC Dallas",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Frisco",
+  "stadium": "fc-dallas-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "houston-dynamo",
+  "name": "Houston Dynamo FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Houston",
+  "stadium": "houston-dynamo-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "inter-miami",
+  "name": "Inter Miami CF",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Miami",
+  "stadium": "inter-miami-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "la-galaxy",
+  "name": "LA Galaxy",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Carson",
+  "stadium": "la-galaxy-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "lafc",
+  "name": "Los Angeles FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Los Angeles",
+  "stadium": "lafc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "minnesota-united",
+  "name": "Minnesota United FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Saint Paul",
+  "stadium": "minnesota-united-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "cf-montreal",
+  "name": "CF Montréal",
+  "league": "usa-1",
+  "country": "CAN",
+  "city": "Montréal",
+  "stadium": "cf-montreal-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "nashville-sc",
+  "name": "Nashville SC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Nashville",
+  "stadium": "nashville-sc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "new-england-revolution",
+  "name": "New England Revolution",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Foxborough",
+  "stadium": "new-england-revolution-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "new-york-red-bulls",
+  "name": "New York Red Bulls",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Harrison",
+  "stadium": "new-york-red-bulls-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "orlando-city",
+  "name": "Orlando City SC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Orlando",
+  "stadium": "orlando-city-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "philadelphia-union",
+  "name": "Philadelphia Union",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Chester",
+  "stadium": "philadelphia-union-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "portland-timbers",
+  "name": "Portland Timbers",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Portland",
+  "stadium": "portland-timbers-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "real-salt-lake",
+  "name": "Real Salt Lake",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Sandy",
+  "stadium": "real-salt-lake-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "san-diego-fc",
+  "name": "San Diego FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "San Diego",
+  "stadium": "san-diego-fc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "san-jose-earthquakes",
+  "name": "San Jose Earthquakes",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "San Jose",
+  "stadium": "san-jose-earthquakes-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "seattle-sounders",
+  "name": "Seattle Sounders FC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Seattle",
+  "stadium": "seattle-sounders-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "sporting-kansas-city",
+  "name": "Sporting Kansas City",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "Kansas City",
+  "stadium": "sporting-kansas-city-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
+ },
+ {
+  "id": "st-louis-city",
+  "name": "St. Louis City SC",
+  "league": "usa-1",
+  "country": "USA",
+  "city": "St. Louis",
+  "stadium": "st-louis-city-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "toronto-fc",
+  "name": "Toronto FC",
+  "league": "usa-1",
+  "country": "CAN",
+  "city": "Toronto",
+  "stadium": "toronto-fc-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "pending"
+ },
+ {
+  "id": "vancouver-whitecaps",
+  "name": "Vancouver Whitecaps FC",
+  "league": "usa-1",
+  "country": "CAN",
+  "city": "Vancouver",
+  "stadium": "vancouver-whitecaps-stadium",
+  "ownership_model": "single_entity",
+  "coverage": "full"
  }
 ]

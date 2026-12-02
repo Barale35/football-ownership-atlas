@@ -1,0 +1,1274 @@
+{
+ "scope": "Bundesliga 2026-27",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "bayern",
+   "name": "FC Bayern München",
+   "city": "Munich",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Allianz Arena",
+    "capacity": 75000,
+    "opened": 2005,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://allianz-arena.com/en/arena/facts/history/the-history-of-the-allianz-arena",
+     "https://fcbayern.com/en/news/2015/05/allianz-arena-ten-year-timeline-300515"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Bayern München e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 70,
+     "control": true,
+     "start": "2002",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+     ],
+     "confidence": "A",
+     "note": "Members' association; holds 70% of FC Bayern München AG after the Viessmann capital increase announced 22 Oct 2026 (club: 70% must remain with the e.V. under the statutes). Was 75% after the Feb 2014 Allianz capital increase (club press release). The AG was set up in 2002 to receive the adidas stake (Tagesspiegel 2001: conversion planned for mid-2002); earlier e.V. percentages (90% after adidas, c.82% after Audi) are not stated in opened sources."
+    },
+    {
+     "owner_name": "adidas AG",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 7.8,
+     "control": false,
+     "start": "2002",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/",
+      "https://www.tagesspiegel.de/wirtschaft/adidas-der-sportartikelhersteller-wird-aktionar-beim-fc-bayern-munchen-834271.html"
+     ],
+     "confidence": "A",
+     "note": "10% stake agreed Sept 2001 via share swap, effective 2002. Diluted to 8.33% (stated in Feb 2014 Allianz release) and to 'slightly less than 7.8%' after the Oct 2026 capital increase (club release does not name the three shareholders individually; Inside World Football names adidas, Audi, Allianz). pct is approximate as stated. Listed company; ubo_country set to HQ country (widely held)."
+    },
+    {
+     "owner_name": "Audi AG",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 7.8,
+     "control": false,
+     "start": "2010",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fcbayern.com/en/news/2009/11/audi-takes-stake-in-fc-bayern-munchen-ag",
+      "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+     ],
+     "confidence": "A",
+     "note": "Acquired 9.09% in three steps between March 2010 and July 2011 (club, Nov 2009). 8.33% after Feb 2014; 'slightly less than 7.8%' after Oct 2026 capital increase (approximate). Audi is a Volkswagen Group subsidiary."
+    },
+    {
+     "owner_name": "Allianz SE",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 7.8,
+     "control": false,
+     "start": "2014-02",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+     ],
+     "confidence": "A",
+     "note": "8.33% via capital increase (Feb 2014); 'slightly less than 7.8%' after Oct 2026 capital increase (approximate). Listed company; ubo_country set to HQ country (widely held)."
+    },
+    {
+     "owner_name": "Viessmann Generations Group",
+     "owner_type": "family",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 6.7,
+     "control": false,
+     "start": "2026-10",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/",
+      "https://bulinews.com/bayern-munich-confirm-new-investor-major-ownership-shake"
+     ],
+     "confidence": "A",
+     "note": "Announced 22 Oct 2026: acquires the 'last available' package of originally 5%, about 6.7% after the capital increase; effective on entry in the commercial register (not confirmed as registered as of research date). Headed by Max Viessmann, who joins the supervisory board (9 to 10 members). Family group (Viessmann family)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2002",
+     "buyer": "adidas-Salomon AG",
+     "seller": "FC Bayern München (e.V. / new AG)",
+     "stake_pct": 10,
+     "price_eur": null,
+     "price_original": {
+      "amount": 150000000,
+      "currency": "DEM"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Share swap: adidas issued new shares (c.2% of adidas) exchanged in mid-2002 for 10% of the new FC Bayern AG",
+     "sources": [
+      "https://www.tagesspiegel.de/wirtschaft/adidas-der-sportartikelhersteller-wird-aktionar-beim-fc-bayern-munchen-834271.html",
+      "https://www.irishtimes.com/news/adidas-buys-10-of-bayern-munich-1.383261"
+     ],
+     "confidence": "B",
+     "note": "Agreed Sept 2001. Value 'about 150 million marks' per adidas CEO Herbert Hainer (Tagesspiegel); Bild had suggested the same figure in May 2001 (Irish Times). Approximate value of a share swap, not cash; no EUR figure in sources. Shares intended to help finance the new stadium."
+    },
+    {
+     "date": "2010",
+     "buyer": "Audi AG",
+     "seller": "FC Bayern München AG",
+     "stake_pct": 9.09,
+     "price_eur": 90000000,
+     "price_original": {
+      "amount": 90000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": 990099010,
+     "structure": "2.5 million shares acquired in three steps, March 2010 to July 2011",
+     "sources": [
+      "https://fcbayern.com/en/news/2009/11/audi-takes-stake-in-fc-bayern-munchen-ag"
+     ],
+     "confidence": "A",
+     "note": "Announced Nov 2009. implied_value = 90m / 9.09%. Club release does not say whether new or existing shares; date is first step."
+    },
+    {
+     "date": "2014-02",
+     "buyer": "Allianz SE",
+     "seller": "FC Bayern München AG",
+     "stake_pct": 8.33,
+     "price_eur": 110000000,
+     "price_original": {
+      "amount": 110000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": 1320528211,
+     "structure": "Capital increase",
+     "sources": [
+      "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz"
+     ],
+     "confidence": "A",
+     "note": "Proceeds to repay remaining Allianz Arena obligations and fund youth academy. implied_value = 110m / 8.33% (post-money)."
+    },
+    {
+     "date": "2026-10",
+     "buyer": "Viessmann Generations Group",
+     "seller": "FC Bayern München AG",
+     "stake_pct": 6.7,
+     "price_eur": 250000000,
+     "price_original": {
+      "amount": 250000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase",
+     "sources": [
+      "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+      "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/",
+      "https://bulinews.com/bayern-munich-confirm-new-investor-major-ownership-shake"
+     ],
+     "confidence": "B",
+     "note": "Price NOT disclosed by the club; 'about EUR 250m' reported by German media (Bild via Bulinews; Inside World Football). Inside World Football cites an implied post-money equity value of around EUR 3.7bn. Stake 'about 6.7%' (approximate) - implied_value left null. Effective on commercial-register entry."
+    }
+   ]
+  },
+  {
+   "id": "dortmund",
+   "name": "Borussia Dortmund",
+   "city": "Dortmund",
+   "country": "DEU",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "Signal Iduna Park (Westfalenstadion)",
+    "capacity": 81365,
+    "opened": 1974,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/signal-iduna-park.html",
+     "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/notes-to-the-consolidated-statement-of-financial-position/property-plant-and-equipment.html"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Ballspielverein Borussia 09 e.V. Dortmund",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 5.9,
+     "control": true,
+     "start": "2000-10",
+     "end": null,
+     "vehicle": "Borussia Dortmund Geschäftsführungs-GmbH (general partner, 100% e.V.)",
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://www.bvb.de/content/dam/bvbweb/de/departments/e-v-/documents/mv-2026/02_Antrag_Satzungsaenderung_BVB_MV2026.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+     ],
+     "confidence": "A",
+     "note": "Borussia Dortmund GmbH & Co. KGaA is listed (IPO Oct 2000). Control does not come from equity: the e.V. is sole shareholder of the general partner, Borussia Dortmund Geschäftsführungs-GmbH, which manages and represents the KGaA; the KGaA supervisory board cannot appoint or dismiss its managing directors (factsheet). e.V. holds 5.9% of share capital as of 1 Dec 2026 (5.45% at 30 Jun 2025). 2026 statute proposal: e.V. must hold all GmbH shares; any disposal needs 3/4 of members' votes. A 2014 voting-rights notification attributed 12.77% to the e.V. and Bernd Geske jointly (pooling)."
+    },
+    {
+     "owner_name": "Bernd Geske",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 8.65,
+     "control": false,
+     "start": "2014",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+     ],
+     "confidence": "A",
+     "note": "8.65% as of 1 Dec 2026 (8.30% at 30 Jun 2025). Sept 2014 notification: 7.94% direct; voting rights attributed jointly with the e.V. Start year = first notification found, not necessarily first purchase."
+    },
+    {
+     "owner_name": "Evonik Industries AG",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 8.2,
+     "control": false,
+     "start": "2014-06",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html",
+      "https://chemanager-online.com/de/news/hauptsponsor-evonik-steigt-bei-borussia-dortmund-ein"
+     ],
+     "confidence": "A",
+     "note": "8.2% as of 1 Dec 2026. Voting rights attributed to RAG-Stiftung (Evonik's parent) per 2020 notification (9.83% then). Main shirt sponsor."
+    },
+    {
+     "owner_name": "SIGNAL IDUNA (Allgemeine Versicherung AG)",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 5.98,
+     "control": false,
+     "start": "2014-09",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+     ],
+     "confidence": "A",
+     "note": "5.98% as of 1 Dec 2026; 5.43% (5,000,000 shares) notified Sept 2014. Mutual insurance group; stadium naming-rights holder."
+    },
+    {
+     "owner_name": "PUMA SE",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 5.32,
+     "control": false,
+     "start": "2014-09",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html",
+      "https://about.puma.com/en/newsroom/news/puma-acquires-5-voting-rights-borussia-dortmund"
+     ],
+     "confidence": "A",
+     "note": "5.00% notified 16 Sept 2014; 5.32% since Oct 2021 notification. Listed; ubo_country set to HQ country."
+    },
+    {
+     "owner_name": "Ralph Dommermuth",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 5.03,
+     "control": false,
+     "start": "2022-03",
+     "end": null,
+     "vehicle": "Ralph Dommermuth Beteiligungen GmbH",
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+     ],
+     "confidence": "A",
+     "note": "5.03% (5,550,000 shares) notified 3 Mar 2022."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2000-10",
+     "buyer": "Public investors (IPO)",
+     "seller": "Borussia Dortmund GmbH & Co. KGaA",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "IPO, Frankfurt Stock Exchange",
+     "sources": [
+      "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf"
+     ],
+     "confidence": "A",
+     "note": "First German football club to go public. IPO price/proceeds not given in opened source."
+    },
+    {
+     "date": "2014-06",
+     "buyer": "Evonik Industries AG",
+     "seller": "Borussia Dortmund GmbH & Co. KGaA",
+     "stake_pct": null,
+     "price_eur": 27000000,
+     "price_original": {
+      "amount": 27000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase: 6.12 million new shares at EUR 4.37",
+     "sources": [
+      "https://chemanager-online.com/de/news/hauptsponsor-evonik-steigt-bei-borussia-dortmund-ein",
+      "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html"
+     ],
+     "confidence": "B",
+     "note": "Stake 'about 9%'; amount 'about EUR 27m' as reported. Article cites implied club valuation of about EUR 300m. stake_pct left null because only approximate."
+    },
+    {
+     "date": "2014-09",
+     "buyer": "PUMA SE",
+     "seller": "Borussia Dortmund GmbH & Co. KGaA",
+     "stake_pct": 5.0,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase (private placement): 4.6 million new shares at subscription price EUR 4.66",
+     "sources": [
+      "https://about.puma.com/en/newsroom/news/puma-acquires-5-voting-rights-borussia-dortmund",
+      "https://www.horizont.net/marketing/nachrichten/Offiziell-Puma-und-Signal-Iduna-steigen-bei-Borussia-Dortmund-ein-121931",
+      "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html"
+     ],
+     "confidence": "A",
+     "note": "Total paid not stated in sources (only share count and per-share subscription price). Part of c.EUR 114m capital increase with Evonik and Signal Iduna taking 17.6m of 24.5m new shares combined."
+    },
+    {
+     "date": "2014-09",
+     "buyer": "SIGNAL IDUNA Allgemeine Versicherung AG",
+     "seller": "Borussia Dortmund GmbH & Co. KGaA",
+     "stake_pct": 5.43,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase (private placement) at EUR 4.66 per share",
+     "sources": [
+      "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html",
+      "https://www.bvb.de/de/en/news/news-overview/news.html/eng/News/Overview/BVB-announces-another-capital-increase-Signal-Iduna-extents-contract.html",
+      "https://www.horizont.net/marketing/nachrichten/Offiziell-Puma-und-Signal-Iduna-steigen-bei-Borussia-Dortmund-ein-121931"
+     ],
+     "confidence": "A",
+     "note": "5,000,000 shares notified 15 Sept 2014. Total paid not stated. Naming rights extended to 2026 at the same time."
+    }
+   ]
+  },
+  {
+   "id": "leipzig",
+   "name": "RB Leipzig",
+   "city": "Leipzig",
+   "country": "DEU",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Red Bull Arena",
+    "capacity": 47800,
+    "opened": 2004,
+    "club_owned": "owner_group",
+    "owner_type": "corporate",
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+     "https://www.l-iz.de/melder/wortmelder/2017/09/Einigung-ueber-Stadion-erzielt-–-Stadtrat-entscheidet-im-Oktober-191373",
+     "https://www.abendzeitung-muenchen.de/sport/fussball/wechsel-bald-fix-stadionbesitzer-koelmel-einigt-sich-mit-rb-leipzig-art-414425"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "RasenBallsport Leipzig e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 1,
+     "control": true,
+     "start": "2014-12",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2025/06/tradition-and-competition-the-50-plus-1-rule-under-antitrust-scrutiny.pdf",
+      "https://www.bonner-rechtsjournal.uni-bonn.de/open-access-beitraege/ausgabe-02-2018/brj_108_2018__becherburbach.pdf",
+      "https://taz.de/Zweitligist-RB-Leipzig-wird-KG/!5027045/",
+      "https://www.lto.de/recht/hintergruende/h/50-1-regel-kartellamt-entscheidung-fussball-dfl",
+      "https://www.uni-marburg.de/de/fb01/aktuelles/nachrichten/homepageaktualisierung-3-11-26.pdf"
+     ],
+     "confidence": "B",
+     "note": "Holds 1% of RasenBallsport Leipzig GmbH but the voting majority required by 50+1 (Clifford Chance 2025; Bonner Rechtsjournal 2018). Voting membership is restricted: 23 voting members per Clifford Chance (2025), 17 per BRJ (2018), 20 per rblive; described as Red Bull employees or closely related, while 1,000+ supporting members have no vote. Spin-off approved Dec 2014 by 14 voting members present (taz). control=true reflects the formal voting majority only; see Red Bull row for de facto control. Bundeskartellamt final statement (Aug 2026) questions the closed membership; Leipzig appears to need to admit more voting members; DFL reform steps planned Dec 2026 / H1 2027."
+    },
+    {
+     "owner_name": "Red Bull GmbH",
+     "owner_type": "corporate",
+     "hq_country": "AUT",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 99,
+     "control": true,
+     "start": "2014-12",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://rblive.de/news/nach-tod-von-mateschitz-red-bull-unterstuetzt-rb-langfristig-3471057",
+      "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2025/06/tradition-and-competition-the-50-plus-1-rule-under-antitrust-scrutiny.pdf",
+      "https://www.bonner-rechtsjournal.uni-bonn.de/open-access-beitraege/ausgabe-02-2018/brj_108_2018__becherburbach.pdf",
+      "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+      "https://www.cityam.com/?p=2449949",
+      "https://fortune.com/2025/06/03/red-bull-heir-billionaire-geneva-trust-firm-tcp/"
+     ],
+     "confidence": "B",
+     "note": "DE FACTO control: holds 99% of the GmbH share capital, fully consolidates the club (Börsen-Zeitung, Aug 2026) and all voting e.V. members are chosen by or linked to Red Bull. Formal voting control sits with the e.V. (see members row), so 'control' here means de facto. ubo_country left null: Red Bull GmbH is 49% Mark Mateschitz (AUT), 49% Yoovidhya family (THA) via a Hong Kong holding, and 2% transferred in May 2025 to Geneva trustee Fides Trustees SA (Fortune, Jun 2025); rblive reports the Yoovidhya family at 51%. Red Bull GmbH and RB Leipzig e.V. bought the Red Bull Arena from Michael Kölmel (agreement announced 12 Sept 2017; price not stated in opened sources)."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "leverkusen",
+   "name": "Bayer 04 Leverkusen",
+   "city": "Leverkusen",
+   "country": "DEU",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "BayArena",
+    "capacity": 30210,
+    "opened": 1958,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.bayer04.de/en-US/page/bayarena/history-of-the-stadium",
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Bayer AG",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "1999",
+     "end": null,
+     "vehicle": "Bayer 04 Leverkusen Fußball GmbH",
+     "sources": [
+      "https://www.bayer04.de/en-us/page/business",
+      "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf",
+      "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html",
+      "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+      "https://www.bayer.com/media/download/3c311164-dea0-4b19-8c5c-f1818c20cba6/2026-0132.pdf"
+     ],
+     "confidence": "A",
+     "note": "'Bayer 04 Leverkusen Fußball GmbH is a wholly-owned subsidiary of Bayer AG' (club). Operates under the DFL 'Förderausnahme' (sponsor support >20 years) exemption from 50+1. Bundeskartellamt final, non-binding statement (12 Aug 2026) says the grandfathering must end; Bayer is 'keeping all options open' (Bayer press release 12 Aug 2026). Start year 1999 = spin-off year, not confirmed in opened sources. Listed company; ubo_country set to HQ country."
+    },
+    {
+     "owner_name": "Parent club e.V. (Bayer 04 Leverkusen)",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 0,
+     "control": false,
+     "start": "1999",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.bayer04.de/en-us/page/business"
+     ],
+     "confidence": "B",
+     "note": "No shareholding: the football GmbH is 100% Bayer AG. Members' role may change if the 50+1 exemption is withdrawn after the Aug 2026 Bundeskartellamt statement. Exact name of parent club not verified in opened sources."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "gladbach",
+   "name": "Borussia Mönchengladbach",
+   "city": "Mönchengladbach",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "ista-Borussia-Park",
+    "capacity": 54042,
+    "opened": 2004,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+     "https://www.sport1.de/news/fussball/bundesliga/2025/11/gladbach-verkauft-erstmals-namensrechte-am-stadion"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Borussia VfL 1900 Mönchengladbach e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia"
+     ],
+     "confidence": "C",
+     "note": "Professional football is run by Borussia VfL 1900 Mönchengladbach GmbH (blog source, Oct 2025). No outside investor found; the e.V.'s percentage of the GmbH was not confirmed in an opened source, so pct is null. June 2026: MD Stefan Stegemann said the club is considering options, citing cooperative (Genossenschaft) models, which would need a members' meeting vote."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "frankfurt",
+   "name": "Eintracht Frankfurt",
+   "city": "Frankfurt am Main",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Deutsche Bank Park",
+    "capacity": 58000,
+    "opened": 1925,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Eintracht Frankfurt e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 67.89,
+     "control": true,
+     "start": "2000-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021",
+      "https://club.eintracht.de/company-fussball-ag",
+      "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/mitglieder-von-eintracht-frankfurt-stimmen-fuer-kapitalerhoehung-paradigmenwechsel-v1%2Ceintracht-mitgliederversammlung-kapitalerhoehung-100.html",
+      "https://boersen-zeitung.de/english/eintracht-frankfurt-outlines-plans-for-capital-increase"
+     ],
+     "confidence": "A",
+     "note": "Eintracht Frankfurt Fußball AG founded 1 Jul 2000. e.V. 67.89% (Apr 2021); in Feb 2025 club said the stake would be 67.89% after step one and is intended to rise to 75.1% over time. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found."
+    },
+    {
+     "owner_name": "Freunde des Adlers GmbH",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 16.81,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Freunde des Adlers GmbH",
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021",
+      "https://www.boersen-zeitung.de/unternehmen-branchen/eintracht-frankfurt-zieht-kapitalspritze-auf"
+     ],
+     "confidence": "A",
+     "note": "Second-largest shareholder; Börsen-Zeitung (Dec 2024) names Philip Holzer and Stephen Orenstein as the 'Freunde des Adlers'. ubo_country not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found."
+    },
+    {
+     "owner_name": "Freunde der Eintracht Frankfurt AG",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 7.3,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+     ],
+     "confidence": "A",
+     "note": "Owner type and ultimate owners not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found."
+    },
+    {
+     "owner_name": "Herzschlag Eintracht GmbH",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": null,
+     "state_link": null,
+     "pct": 5.0,
+     "control": false,
+     "start": "2021-04",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+     ],
+     "confidence": "A",
+     "note": "Entered via April 2021 capital increase; represented on supervisory board by Sven Janssen. Backers not verified. Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found."
+    },
+    {
+     "owner_name": "Wolfgang Steubing",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 3.0,
+     "control": false,
+     "start": null,
+     "end": null,
+     "vehicle": "Wolfgang Steubing AG",
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021",
+      "https://club.eintracht.de/company-fussball-ag"
+     ],
+     "confidence": "A",
+     "note": "Honorary chairman of the supervisory board (chair 2015-2020). Percentages are as of April 2021 (club). A further c.EUR 25.7m capital increase in May 2025 was subscribed by the e.V. and Gude Eintracht GmbH; post-2025 percentages were not found."
+    },
+    {
+     "owner_name": "Gude Eintracht GmbH",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2025-05",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://en.eintracht.de/news/kapitalerhoehung-beschlossen-168924",
+      "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/25-millionen-euro-fuer-eintracht-frankfurt-eintracht-setzt-kapitalerhoehung-um-v1,eintracht-kapitalerhoehung-100.html"
+     ],
+     "confidence": "A",
+     "note": "Newly founded vehicle pooling private members of the Eintracht community; subscribed to the May 2025 capital increase together with the e.V. Stake not disclosed."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-04",
+     "buyer": "Herzschlag Eintracht GmbH (new shareholder)",
+     "seller": "Eintracht Frankfurt Fußball AG",
+     "stake_pct": 5.0,
+     "price_eur": null,
+     "price_original": {
+      "amount": 22000000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase",
+     "sources": [
+      "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+     ],
+     "confidence": "A",
+     "note": "Club: EUR 22m new equity; Herzschlag Eintracht GmbH holds 5.00% afterwards. Source does not say the whole EUR 22m came from Herzschlag, so price_eur and implied value left null."
+    },
+    {
+     "date": "2025-05",
+     "buyer": "Eintracht Frankfurt e.V.; Gude Eintracht GmbH",
+     "seller": "Eintracht Frankfurt Fußball AG",
+     "stake_pct": null,
+     "price_eur": 25700000,
+     "price_original": {
+      "amount": 25700000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase: 143,439 new shares at EUR 179.41",
+     "sources": [
+      "https://en.eintracht.de/news/kapitalerhoehung-beschlossen-168924",
+      "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/mitglieder-von-eintracht-frankfurt-stimmen-fuer-kapitalerhoehung-paradigmenwechsel-v1%2Ceintracht-mitgliederversammlung-kapitalerhoehung-100.html",
+      "https://boersen-zeitung.de/english/eintracht-frankfurt-outlines-plans-for-capital-increase",
+      "https://www.boersen-zeitung.de/unternehmen-branchen/eintracht-frankfurt-zieht-kapitalspritze-auf"
+     ],
+     "confidence": "A",
+     "note": "About EUR 25.7m (club). First step of up to EUR 66m authorised (Dec 2024 AGM; members approved 17 Feb 2025 with 78.48%). Issue price based on Nomura fairness view implying an equity value of about EUR 503m (Börsen-Zeitung). Split between subscribers not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "augsburg",
+   "name": "FC Augsburg",
+   "city": "Augsburg",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "WWK Arena",
+    "capacity": 30660,
+    "opened": 2009,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Augsburg 1907 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+     ],
+     "confidence": "C",
+     "note": "Professional football is in FC Augsburg 1907 GmbH & Co. KGaA (blog Oct 2025; law-firm overview). In a KGaA, 50+1 is normally met via the e.V. owning the general partner; outside shareholders (reported US investor group) could NOT be sourced in this session - see open_questions. pct unknown."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "koln",
+   "name": "1. FC Köln",
+   "city": "Cologne",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "RheinEnergieStadion",
+    "capacity": 50000,
+    "opened": 1923,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. FC Köln e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
+     "sources": [
+      "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf",
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "B",
+     "note": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; selling more than 25% of KGaA shares needs a simple members' majority, 50% or more needs 3/4. No outside shareholder found; e.V.'s % of KGaA capital not confirmed."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "mainz",
+   "name": "1. FSV Mainz 05",
+   "city": "Mainz",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "MEWA Arena",
+    "capacity": 33305,
+    "opened": 2011,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. FSV Mainz 05 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+     ],
+     "confidence": "C",
+     "note": "Professional football not spun off; run within the registered association (blog Oct 2025; KSC 2018 slides show e.V. governance). pct=100 denotes no separate company/no investors."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "hamburg",
+   "name": "Hamburger SV",
+   "city": "Hamburg",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Volksparkstadion",
+    "capacity": 57000,
+    "opened": 1953,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Hamburger Sport-Verein e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2014",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "C",
+     "note": "Professional football spun off after a May 2014 members' vote (blog, Oct 2025; blog gives inconsistent dates and describes current form as 'HSV Fußball AG & Co. KGaA' with HSV Fußball Management AG). Outside shareholders (Klaus-Michael Kühne and others) and the e.V. % could NOT be sourced in this session - see open_questions. Stadium opening year conflicts in bundesliga.com (1953 vs 1963; rebuilt 2000)."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "freiburg",
+   "name": "SC Freiburg",
+   "city": "Freiburg im Breisgau",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Europa-Park Stadion",
+    "capacity": 34700,
+    "opened": 2021,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Sport-Club Freiburg e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+     ],
+     "confidence": "C",
+     "note": "Professional football not spun off; no investors (blog Oct 2025). pct=100 denotes no separate company."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "paderborn",
+   "name": "SC Paderborn 07",
+   "city": "Paderborn",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Home Deluxe Arena",
+    "capacity": 15000,
+    "opened": 2008,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "SC Paderborn 07 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "C",
+     "note": "Professional football in a GmbH & Co. KGaA (blog Oct 2025). Shareholders and e.V. % not sourced. Promoted via play-off win over VfL Wolfsburg (May 2026)."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "schalke",
+   "name": "FC Schalke 04",
+   "city": "Gelsenkirchen",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Veltins-Arena",
+    "capacity": 62271,
+    "opened": 2001,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "FC Gelsenkirchen-Schalke 04 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html",
+      "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+     ],
+     "confidence": "C",
+     "note": "Professional football not spun off as of Oct 2025 (blog; law-firm overview). A June 2026 remark by Gladbach's MD cites a Schalke cooperative (Genossenschaft) model - details and any change since Oct 2025 not verified. pct=100 denotes no separate company."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "elversberg",
+   "name": "SV 07 Elversberg",
+   "city": "Spiesen-Elversberg",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Ursapharm-Arena an der Kaiserlinde",
+    "capacity": 10000,
+    "opened": 1983,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "SV 07 Elversberg e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "C",
+     "note": "Listed as not spun off (e.V.) in Oct 2025 blog; status after 2026 promotion not verified. Stadium capacity being expanded to 15,500 during 2026-27; 'opened' = year club has played there per bundesliga.com."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "hoffenheim",
+   "name": "TSG Hoffenheim",
+   "city": "Sinsheim",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "SNP Arena",
+    "capacity": 30150,
+    "opened": 2009,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "TSG 1899 Hoffenheim e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2023",
+     "end": null,
+     "vehicle": "TSG 1899 Hoffenheim Fußball-Spielbetriebs GmbH",
+     "sources": [
+      "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.uni-marburg.de/de/fb01/aktuelles/nachrichten/homepageaktualisierung-3-11-26.pdf"
+     ],
+     "confidence": "B",
+     "note": "Dietmar Hopp returned the voting majority to the club in summer 2023 (Börsen-Zeitung, Aug 2026); exemption from 50+1 ran 2015-2023 (blog). Equity % of the e.V. not stated in opened sources."
+    },
+    {
+     "owner_name": "Dietmar Hopp",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 96,
+     "control": true,
+     "start": "2015",
+     "end": "2023",
+     "vehicle": null,
+     "sources": [
+      "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html",
+      "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html",
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "B",
+     "note": "Held 96% of TSG Hoffenheim GmbH (dpa-AFX via Der Aktionär, May 2021) and voting control under the DFL long-term-support exemption from 2015 (blog). Control ended when he returned the voting majority in summer 2023."
+    },
+    {
+     "owner_name": "Dietmar Hopp",
+     "owner_type": "individual",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": false,
+     "start": "2023",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+      "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html"
+     ],
+     "confidence": "B",
+     "note": "Remains a (capital) investor without voting majority after summer 2023; current equity % not confirmed (96% as of 2021). Later changes, if any, not verified."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "union-berlin",
+   "name": "1. FC Union Berlin",
+   "city": "Berlin",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Stadion An der Alten Försterei",
+    "capacity": 22012,
+    "opened": 1920,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. FC Union Berlin e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+      "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+     ],
+     "confidence": "C",
+     "note": "Professional football not spun off; no investors (blog Oct 2025; law-firm overview). Stadium ownership structure (stadium operating AG with fan shareholders) not verified. Expansion to over 34,000 planned."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "stuttgart",
+   "name": "VfB Stuttgart",
+   "city": "Stuttgart",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "MHPArena",
+    "capacity": 60058,
+    "opened": 1933,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "VfB Stuttgart 1893 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2017",
+     "end": null,
+     "vehicle": "VfB Stuttgart 1893 AG",
+     "sources": [
+      "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf",
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "B",
+     "note": "Professional football spun off into VfB Stuttgart 1893 AG in 2017 (blog). The e.V. holds 'more than three quarters' of the AG's shares (Scheuch/Fischer, Bonner Rechtsjournal 2024). Exact % and the outside shareholders (reported: Mercedes-Benz, Porsche) could NOT be sourced in this session - see open_questions."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "werder",
+   "name": "SV Werder Bremen",
+   "city": "Bremen",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Weserstadion",
+    "capacity": 42100,
+    "opened": 1947,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "SV Werder Bremen von 1899 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": null,
+     "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
+     "sources": [
+      "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf",
+      "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+     ],
+     "confidence": "B",
+     "note": "Per KSC committee slides (Jan 2019) the e.V. holds 100% of the general partner; the KGaA supervisory board lapses if the e.V. holds less than 50% plus one share of KGaA capital. Current e.V. % and outside shareholders (reported regional investor group) could NOT be sourced in this session - see open_questions."
+    }
+   ],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "Club list confirmed via bundesliga.com (2 Jul 2026), NBC Sports and diefalsche9 (25 May 2026): promoted Schalke 04, SV Elversberg, SC Paderborn (play-off v Wolfsburg); relegated FC St. Pauli, 1. FC Heidenheim, VfL Wolfsburg. Wolfsburg (Volkswagen exemption) and Hertha BSC (777/Windhorst history) are therefore outside this scope.",
+  "WEB SEARCH BUDGET EXHAUSTED mid-task: no further searches possible, so the following were NOT researched and need a follow-up pass: Augsburg outside investors (Klaus Hofmann / David Blitzer-led US group: stakes, dates, prices); HSV (Klaus-Michael Kühne stake ~15% and other minority holders, e.V. %); VfB Stuttgart (Mercedes-Benz 2017 and Porsche 2023 stakes and prices, Jako, exact e.V. %); Werder Bremen (2024 sale to north-German investor group, % and price); 1. FC Köln and SC Paderborn KGaA shareholder registers; Hoffenheim post-2023 Hopp equity and any 2025-26 changes.",
+  "Stadium ownership (land/building owner, club_owned) unverified for: Leverkusen, Gladbach, Frankfurt (likely City of Frankfurt), Augsburg, Köln, Mainz, HSV, Freiburg, Paderborn, Schalke, Elversberg, Hoffenheim, Union Berlin (Stadion An der Alten Försterei Betriebs-AG), Stuttgart, Werder (Bremer Weserstadion GmbH). Left null rather than guessed.",
+  "RB Leipzig UBO: Red Bull GmbH split 49% Mateschitz (AUT) / 49% Yoovidhya (THA) / 2% Geneva trustee (Fortune 2025) vs Yoovidhya 51% (rblive). ubo_country left null; decide convention.",
+  "RB Leipzig control flag: both the e.V. (formal voting majority) and Red Bull GmbH (de facto) are set control=true; atlas may want a single controller or a 'de facto' flag.",
+  "Bayern Oct 2026 capital increase: commercial-register entry not yet confirmed; adidas/Audi/Allianz post-deal stakes stated only as 'slightly less than 7.8%' (pct 7.8 approximate). Viessmann price (EUR 250m) is media-reported, not disclosed.",
+  "Eintracht Frankfurt shareholder percentages are pre-May-2025 (Apr 2021); post-capital-increase split not found.",
+  "Borussia Mönchengladbach: e.V. % of Borussia VfL 1900 Mönchengladbach GmbH not confirmed from a primary source.",
+  "Schalke 04 and SV Elversberg legal form after Oct 2025 not re-verified (Schalke cooperative model mentioned June 2026).",
+  "DFL 50+1 reform after Bundeskartellamt statement (12 Aug 2026): members' assembly to confirm rule Dec 2026, follow-ups H1 2027 (Univ. Marburg note) - may change Leverkusen exemption and Leipzig membership rules soon after research date.",
+  "Gladbach naming: bundesliga.com uses 'ista-Borussia-Park' (from 2026-27); capacity 54,042 (bundesliga.com) vs 54,057 (Wikipedia). Frankfurt 58,000 (bundesliga.com) vs 59,500 (Wikipedia). Köln 50,000 (bundesliga.com) vs 49,698 (Wikipedia). Used bundesliga.com."
+ ]
+}

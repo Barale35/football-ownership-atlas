@@ -79,11 +79,20 @@ function Home() {
       const k = `${p.origin}|${c.league}`
       counts.set(k, (counts.get(k) ?? 0) + 1)
     })
-    const keys = [...counts.keys()]
-    const origins = [...new Set(keys.map((k) => k.split('|')[0]))].sort((a, b) => keys.filter((k) => k.startsWith(b)).length - keys.filter((k) => k.startsWith(a)).length)
-    const lgs = [...new Set(keys.map((k) => k.split('|')[1]))]
-    const nodes = [...origins.map((o) => ({ name: country(o, lang) })), ...lgs.map((l) => ({ name: leagueById[l].name }))]
-    const links = [...counts.entries()].map(([k, v]) => { const [o, l] = k.split('|'); return { source: origins.indexOf(o), target: origins.length + lgs.indexOf(l), value: v } })
+    // Countries with a single club are grouped as "Other countries" to keep the chart readable
+    const byOrigin = new Map<string, number>()
+    counts.forEach((v, k) => { const o = k.split('|')[0]; byOrigin.set(o, (byOrigin.get(o) ?? 0) + v) })
+    const merged = new Map<string, number>()
+    counts.forEach((v, k) => { const [o, l] = k.split('|'); const key = `${(byOrigin.get(o) ?? 0) > 1 ? o : 'OTHER'}|${l}`; merged.set(key, (merged.get(key) ?? 0) + v) })
+    const totals = new Map<string, number>()
+    merged.forEach((v, k) => { const o = k.split('|')[0]; totals.set(o, (totals.get(o) ?? 0) + v) })
+    const origins = [...totals.keys()].sort((a, b) => (a === 'OTHER' ? 1 : b === 'OTHER' ? -1 : (totals.get(b) ?? 0) - (totals.get(a) ?? 0)))
+    const lt = new Map<string, number>()
+    merged.forEach((v, k) => { const l = k.split('|')[1]; lt.set(l, (lt.get(l) ?? 0) + v) })
+    const lgs = [...lt.keys()].sort((a, b) => (lt.get(b) ?? 0) - (lt.get(a) ?? 0))
+    const label = (o: string) => (o === 'OTHER' ? (lang === 'it' ? 'Altri paesi' : 'Other countries') : country(o, lang))
+    const nodes = [...origins.map((o) => ({ name: `${label(o)} (${totals.get(o)})` })), ...lgs.map((l) => ({ name: `${leagueById[l].name} (${lt.get(l)})` }))]
+    const links = [...merged.entries()].map(([k, v]) => { const [o, l] = k.split('|'); return { source: origins.indexOf(o), target: origins.length + lgs.indexOf(l), value: v } })
     return { sankey: { nodes, links }, sankeyN: n }
   }, [lang])
   const cols: [keyof (typeof stats)[number], string][] = [['foreign', it ? 'Controllati dall’estero' : 'Controlled from abroad'], ['us', it ? 'Capitale USA' : 'US capital'], ['funds', it ? 'Fondi d’investimento' : 'Investment funds'], ['state', it ? 'Legati a uno Stato' : 'State-linked']]
@@ -102,13 +111,13 @@ function Home() {
       <section>
         <h2 className="font-serif text-2xl text-ink"><T k="flows_title" /></h2>
         <p className="mt-2 max-w-3xl text-muted">{it
-          ? `Ogni banda collega il paese del proprietario finale (a sinistra) al campionato del club (a destra). Lo spessore è il numero di club controllati. Costruito su ${sankeyN} club tracciati.`
-          : `Each band links the country of the ultimate owner (left) to the club's league (right). Its thickness is the number of clubs controlled. Built on ${sankeyN} tracked clubs.`}</p>
+          ? `Ogni banda collega il paese del proprietario finale (a sinistra) al campionato del club (a destra). Lo spessore è il numero di club controllati; il numero tra parentesi è il conteggio. I paesi con un solo club sono raggruppati in “Altri paesi”. Costruito su ${sankeyN} club tracciati.`
+          : `Each band links the country of the ultimate owner (left) to the club's league (right). Its thickness is the number of clubs controlled; the number in brackets is the count. Countries with a single club are grouped under “Other countries”. Built on ${sankeyN} tracked clubs.`}</p>
         <div className="mt-6 rounded-sm border border-line p-4">
           <SankeyValueSuffix.Provider value={it ? ' club' : ' clubs'}>
             <SankeyChart key={lang} data={sankey} aspectRatio="16 / 10" nodePadding={18}>
               <SankeyLink />
-              <SankeyNode />
+              <SankeyNode showValueLabels={false} />
               <SankeyTooltip formatValue={(v) => `${v} ${it ? 'club' : v === 1 ? 'club' : 'clubs'}`} />
             </SankeyChart>
           </SankeyValueSuffix.Provider>

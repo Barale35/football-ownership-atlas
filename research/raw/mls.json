@@ -1,0 +1,2582 @@
+{
+  "scope": "MLS 2026",
+  "researched_on": "2026-12-02",
+  "clubs": [
+    {
+      "id": "atlanta-united",
+      "name": "Atlanta United FC",
+      "city": "Atlanta",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Mercedes-Benz Stadium",
+        "capacity": 42500,
+        "opened": 2017,
+        "club_owned": "no",
+        "owner_type": "state",
+        "sources": [
+          "https://www.stadiumjourney.com/stadiums/mercedes-benz-stadium-atlanta-united-fc",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Arthur Blank (AMB Sports & Entertainment)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2014-04",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.atlutd.com/news/major-league-soccer-awards-expansion-team-atlanta",
+            "https://www.foxsports.com/stories/other/everything-you-need-to-know-about-mls-to-atlanta"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Blank (owner of NFL Atlanta Falcons) was awarded the Atlanta expansion team on 16 Apr 2014; first season 2017. Operating vehicle name (AMB Sports & Entertainment) not confirmed by an opened source."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2014-04",
+          "buyer": "Arthur Blank",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.atlutd.com/news/major-league-soccer-awards-expansion-team-atlanta",
+            "https://www.foxsports.com/stories/other/everything-you-need-to-know-about-mls-to-atlanta"
+          ],
+          "confidence": "B",
+          "note": "Fee not disclosed; FOX Sports (16 Apr 2014) reported Blank would pay 'an expansion fee in the high eight figures'. No exact amount found in an opened source."
+        }
+      ]
+    },
+    {
+      "id": "austin-fc",
+      "name": "Austin FC",
+      "city": "Austin",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Q2 Stadium",
+        "capacity": 20738,
+        "opened": 2021,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+          "https://www.kut.org/sports/2018-12-19/major-league-soccer-and-precourt-sports-sign-lease-for-stadium-site-in-north-austin",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anthony Precourt (Two Oak Ventures)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019-01",
+          "end": null,
+          "vehicle": "Two Oak Ventures (replaced Precourt Sports Ventures in 2019)",
+          "sources": [
+            "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+            "https://www.mlssoccer.com/news/two-oak-ventures-ownoperate-austin-fc-led-anthony-precourt",
+            "https://www.mlssoccer.com/post/2019/08/23/matthew-mcconaughey-headlines-new-partners-joining-austin-fc-ownership"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Franchise announced 15 Jan 2019 as owned by Precourt Sports Ventures; Two Oak Ventures later formally replaced PSV as parent, Precourt chairman/CEO and 'majority partner'. Minority partners added Aug 2019 include Matthew McConaughey, Eddie Margain, Marius Haas, Bryan Sheffield (stakes not disclosed)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2019-01",
+          "buyer": "Precourt Sports Ventures (Anthony Precourt)",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion franchise linked to Precourt giving up Columbus Crew operating rights (Haslam/Edwards takeover)",
+          "sources": [
+            "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+            "https://www.kut.org/sports/2018-12-19/major-league-soccer-and-precourt-sports-sign-lease-for-stadium-site-in-north-austin"
+          ],
+          "confidence": "B",
+          "note": "No expansion fee or price found in an opened source; KUT (19 Dec 2018) says Haslam bought the Crew's stake in the league and kept it in Columbus while PSV signed the Austin stadium-site lease."
+        }
+      ]
+    },
+    {
+      "id": "charlotte-fc",
+      "name": "Charlotte FC",
+      "city": "Charlotte",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Bank of America Stadium",
+        "capacity": 38000,
+        "opened": 1996,
+        "club_owned": "owner_group",
+        "owner_type": "corporate",
+        "sources": [
+          "https://www.charlottenc.gov/CS-Prep/City-News/City-Council-Considers-Bank-of-America-Stadium-Upgrades",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.nfl.com/news/charlotte-city-council-approves-800-million-renovation-panthers-bank-of-america-stadium"
+        ],
+        "confidence": "A"
+      },
+      "ownership": [
+        {
+          "owner_name": "David Tepper (Tepper Sports & Entertainment)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019-12",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.si.com/soccer/2019/12/17/charlotte-mls-expansion-team-tepper-glick-garber",
+            "https://www.charlottenc.gov/CS-Prep/City-News/City-Council-Considers-Bank-of-America-Stadium-Upgrades"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Tepper (owner of NFL Carolina Panthers) awarded expansion team 17 Dec 2019; first season 2022 (originally planned 2021). Stadium owned by TSE per City of Charlotte FAQ (Jun 2024); capacity is the reduced MLS configuration (~38,000) per SI, full capacity 75,412."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2019-12",
+          "buyer": "David Tepper",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 325000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.si.com/soccer/2019/12/17/charlotte-mls-expansion-team-tepper-glick-garber"
+          ],
+          "confidence": "B",
+          "note": "'Reported $325 million' (SI), a record MLS expansion fee at the time."
+        }
+      ]
+    },
+    {
+      "id": "chicago-fire",
+      "name": "Chicago Fire FC",
+      "city": "Chicago",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Soldier Field",
+        "capacity": 61500,
+        "opened": 1926,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anschutz Entertainment Group (Philip Anschutz)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1997",
+          "end": "2007",
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+            "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette Sports Facility Report (2000) lists Philip F. Anschutz as owner (operating rights bought for $5M in 1997); AP says Hauptman bought the Fire from AEG in 2007."
+        },
+        {
+          "owner_name": "Andrew Hauptman (Andell Holdings)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2007",
+          "end": "2019-09",
+          "vehicle": null,
+          "sources": [
+            "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+            "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+          ],
+          "confidence": "A",
+          "note": "Remained majority shareholder after selling 49% to Mansueto in Jul 2018; sold remaining shares Sep 2019. Vehicle name Andell not confirmed by an opened source."
+        },
+        {
+          "owner_name": "Joe Mansueto",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 100,
+          "control": true,
+          "start": "2019-09",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+            "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+          ],
+          "confidence": "A",
+          "note": "Minority 49% from Jul 2018, sole owner from 13 Sep 2019."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2007",
+          "buyer": "Andrew Hauptman",
+          "seller": "Anschutz Entertainment Group",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 35000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise",
+            "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire"
+          ],
+          "confidence": "B",
+          "note": "SI: Hauptman 'paid $35m to buy the club in 2007'; AP confirms seller AEG."
+        },
+        {
+          "date": "2018-07",
+          "buyer": "Joe Mansueto",
+          "seller": "Andrew Hauptman",
+          "stake_pct": 49,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+            "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+          ],
+          "confidence": "A",
+          "note": "Price not disclosed. Front Office Sports reports the Fire 'was valued at $240 million in 2018' (no further detail)."
+        },
+        {
+          "date": "2019-09",
+          "buyer": "Joe Mansueto",
+          "seller": "Andrew Hauptman",
+          "stake_pct": 51,
+          "price_eur": null,
+          "price_original": {
+            "amount": 204000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+          ],
+          "confidence": "B",
+          "note": "SI citing Forbes: remaining 51% for $204m, total outlay 'over $400m'. AP (13 Sep 2019) says price not disclosed. FOS: valued at $400 million in 2019."
+        }
+      ]
+    },
+    {
+      "id": "fc-cincinnati",
+      "name": "FC Cincinnati",
+      "city": "Cincinnati",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "TQL Stadium",
+        "capacity": 26000,
+        "opened": 2021,
+        "club_owned": "no",
+        "owner_type": "other",
+        "sources": [
+          "https://tqlstadium.com/about",
+          "https://www.wcpo.com/news/local-news/i-team/taxpayer-tab-on-fc-cincinnati-real-estate-needs-213-million-and-rising",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Carl H. Lindner III and Lindner family",
+          "owner_type": "family",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2018-05",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-cincinnati"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Lindner named managing owner when expansion awarded 29 May 2018; partners include Scott Farmer (Cintas) and George Joseph. Stake split not disclosed. Stadium privately funded ($250M) but real estate held by the Port of Greater Cincinnati Development Authority (public port authority) and leased to the club (WCPO, Jun 2019)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2018-05",
+          "buyer": "Carl H. Lindner III group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-cincinnati"
+          ],
+          "confidence": "A",
+          "note": "Expansion fee not stated in the official announcement; no price found in an opened source."
+        }
+      ]
+    },
+    {
+      "id": "colorado-rapids",
+      "name": "Colorado Rapids",
+      "city": "Commerce City",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Dick's Sporting Goods Park",
+        "capacity": 18000,
+        "opened": 2007,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anschutz Entertainment Group (Philip Anschutz)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1995",
+          "end": "2003-09",
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+            "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists Anschutz as owner (rights bought for $5M, 1995)."
+        },
+        {
+          "owner_name": "Kroenke Sports & Entertainment (Stan Kroenke)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2003-09",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+          ],
+          "confidence": "A",
+          "note": "KSE bought the club from AEG on 23 Sep 2003. KSE also controls Arsenal (multi-club). Stadium 75% publicly funded per MLS; owner of stadium (Commerce City) not confirmed by an opened source."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2003-09",
+          "buyer": "Kroenke Sports & Entertainment",
+          "seller": "Anschutz Entertainment Group",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+          ],
+          "confidence": "A",
+          "note": "'Terms of the purchase will not be disclosed.'"
+        }
+      ]
+    },
+    {
+      "id": "columbus-crew",
+      "name": "Columbus Crew",
+      "city": "Columbus",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "ScottsMiracle-Gro Field (Lower.com Field until 2025)",
+        "capacity": 20585,
+        "opened": 2021,
+        "club_owned": "no",
+        "owner_type": "other",
+        "sources": [
+          "https://www.columbuscrew.com/news/columbus-crew-and-scottsmiracle-gro-expand-long-standing-partnership-highlighted-by-stadium-naming-rights",
+          "https://soccerstadiumdigest.com/2019/09/entity-created-for-columbus-crew-stadium-ownership/",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Hunt Sports Group (Hunt family)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1996",
+          "end": "2013-07",
+          "vehicle": null,
+          "sources": [
+            "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/",
+            "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Charter club founded 1996 by Lamar Hunt; family held operating rights until July 2013."
+        },
+        {
+          "owner_name": "Precourt Sports Ventures (Anthony Precourt)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2013-07",
+          "end": "2019-01",
+          "vehicle": null,
+          "sources": [
+            "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/",
+            "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team",
+            "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam"
+          ],
+          "confidence": "A",
+          "note": ""
+        },
+        {
+          "owner_name": "Haslam Sports Group (Jimmy & Dee Haslam)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 70,
+          "control": true,
+          "start": "2019-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+            "https://www.si.com/soccer/2019/01/09/columbus-crew-haslam-edwards-porter-bezbatchenko-mls-garber",
+            "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation",
+            "https://www.columbuscrew.com/news/columbus-crew-and-scottsmiracle-gro-expand-long-standing-partnership-highlighted-by-stadium-naming-rights"
+          ],
+          "confidence": "B",
+          "note": "Agreement in principle Dec 2018, operating from Jan 2019. 70% after selling 10% to the Edwards family (Sportico via Field Level Media, Jul 2025). HSG also owns NFL Cleveland Browns."
+        },
+        {
+          "owner_name": "Edwards family (Dr. Pete Edwards)",
+          "owner_type": "family",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 30,
+          "control": false,
+          "start": "2019-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+            "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation"
+          ],
+          "confidence": "B",
+          "note": "Co-operator with Haslams since 2019; 30% after buying 10% in 2025 (pre-deal stake not reported)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2013-07",
+          "buyer": "Precourt Sports Ventures",
+          "seller": "Hunt Sports Group",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/",
+            "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team"
+          ],
+          "confidence": "A",
+          "note": "100% of operating interest per Garber quote; price not reported in opened sources (a ~$68M figure circulates but was not verified)."
+        },
+        {
+          "date": "2019-01",
+          "buyer": "Haslam family and Edwards family",
+          "seller": "Precourt Sports Ventures",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 150000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.wosu.org/news/2018-12-06/savethecrew-plan-645-million-to-buy-columbus-crew-build-stadium",
+            "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+            "https://www.si.com/soccer/2019/01/09/columbus-crew-haslam-edwards-porter-bezbatchenko-mls-garber"
+          ],
+          "confidence": "C",
+          "note": "Price not officially disclosed. WOSU (6 Dec 2018) on the public-private plan: 'Of that sum, $150 million from investors would go toward buying the team' - a plan figure, not a confirmed closing price. Precourt simultaneously moved to an Austin franchise."
+        },
+        {
+          "date": "2025-07",
+          "buyer": "Edwards family",
+          "seller": "Haslam Sports Group",
+          "stake_pct": 10,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; Sportico reported a $900 million franchise valuation (USD), implying ~$90M for 10% (not reported directly)."
+        }
+      ]
+    },
+    {
+      "id": "dc-united",
+      "name": "D.C. United",
+      "city": "Washington",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Audi Field",
+        "capacity": 20000,
+        "opened": 2018,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://stadiumdb.com/stadiums/usa/audi_field",
+          "https://mayor.dc.gov/release/mayor-bowser-cuts-ribbon-audi-field",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "C"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anschutz Entertainment Group",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2001",
+          "end": "2007-01",
+          "vehicle": null,
+          "sources": [
+            "https://mlssoccer.com/news/group-buys-united-33-million"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Club initially owned by Washington Soccer, L.P.; purchased by AEG in 2001."
+        },
+        {
+          "owner_name": "Victor B. MacFarlane (MacFarlane-Chang D.C. Soccer LLC)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2007-01",
+          "end": "2009-05",
+          "vehicle": null,
+          "sources": [
+            "https://mlssoccer.com/news/group-buys-united-33-million",
+            "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+            "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner"
+          ],
+          "confidence": "A",
+          "note": "Majority owner; co-owners Will Chang, Brian Davis, Christian Laettner."
+        },
+        {
+          "owner_name": "William H.C. (Will) Chang",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2009-05",
+          "end": "2012-07",
+          "vehicle": null,
+          "sources": [
+            "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+            "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner",
+            "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/"
+          ],
+          "confidence": "A",
+          "note": "Sole owner from May 2009; retained a minority stake after July 2012 and later sold it to Thohir/Levien (date of that sale not confirmed)."
+        },
+        {
+          "owner_name": "Erick Thohir",
+          "owner_type": "individual",
+          "hq_country": "IDN",
+          "ubo_country": "IDN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2012-07",
+          "end": "2018-08",
+          "vehicle": null,
+          "sources": [
+            "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/",
+            "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group",
+            "https://sportbusiness.com/news/d-c-united-restructures-ownership-group"
+          ],
+          "confidence": "B",
+          "note": "Indonesian; 'managing general partner' from 2012 per MLS (Levien was managing partner). Exited Aug 2018. Start month from wtop URL (2012/07)."
+        },
+        {
+          "owner_name": "Jason Levien and Stephen Kaplan",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2018-08",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group",
+            "https://wtop.com/dc-united/2025/09/dc-united-ownership-vows-changes-fans-uproar"
+          ],
+          "confidence": "A",
+          "note": "Entity controlled by Levien acquired Thohir's interest (announced Aug 2018); Kaplan joined as co-chairman. Both still lead the group in Sept 2025. Levien and Kaplan also co-control Swansea City (multi-club link not verified in this session). Stake percentages not disclosed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2007-01",
+          "buyer": "MacFarlane-led group (Victor MacFarlane, Will Chang, Brian Davis, Christian Laettner)",
+          "seller": "Anschutz Entertainment Group",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 33000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://mlssoccer.com/news/group-buys-united-33-million",
+            "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/"
+          ],
+          "confidence": "A",
+          "note": ""
+        },
+        {
+          "date": "2009-05",
+          "buyer": "Will Chang",
+          "seller": "Victor MacFarlane",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+            "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner"
+          ],
+          "confidence": "A",
+          "note": "Majority share; financial terms not disclosed."
+        },
+        {
+          "date": "2012-07",
+          "buyer": "Erick Thohir and Jason Levien",
+          "seller": "Will Chang",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/"
+          ],
+          "confidence": "B",
+          "note": "Controlling interest; 'Financial details of the deal were not disclosed.' Chang retained shares."
+        },
+        {
+          "date": "2018-08",
+          "buyer": "Entity controlled by Jason Levien (with Stephen Kaplan and new co-owners)",
+          "seller": "Erick Thohir",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group",
+            "https://sportbusiness.com/news/d-c-united-restructures-ownership-group"
+          ],
+          "confidence": "A",
+          "note": "Price not disclosed."
+        },
+        {
+          "date": "2021-06",
+          "buyer": "Mark Ingram II",
+          "seller": null,
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/",
+            "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/"
+          ],
+          "confidence": "B",
+          "note": "Minority stake at a reported $710 million valuation (Sportico via FOS); stake size not disclosed."
+        },
+        {
+          "date": "2022-09",
+          "buyer": "Undisclosed investors",
+          "seller": null,
+          "stake_pct": 5,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://frontofficesports.com/article/d-c-united-reportedly-selling-minority-stake-at-800m-valuation/"
+          ],
+          "confidence": "C",
+          "note": "Reported (not confirmed) round for up to 5% at close to $800 million valuation including $150 million of debt."
+        }
+      ]
+    },
+    {
+      "id": "fc-dallas",
+      "name": "FC Dallas",
+      "city": "Frisco",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Toyota Stadium",
+        "capacity": 20295,
+        "opened": 2005,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.fcdallas.com/club/legacy",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Major League Soccer (league-operated Dallas Burn)",
+          "owner_type": "corporate",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2003",
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Dallas Burn as league-operated."
+        },
+        {
+          "owner_name": "Hunt Sports Group (Hunt family: Clark and Dan Hunt)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2003",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.fcdallas.com/club/legacy",
+            "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team"
+          ],
+          "confidence": "A",
+          "note": "Took over operations in 2003; club relaunched as FC Dallas in 2005. HSG remained in MLS through FC Dallas after selling the Crew (2013). Hunt family also owns NFL Kansas City Chiefs. Stadium built through a partnership of Hunt Sports, City of Frisco, Collin County and Frisco ISD; ~69% publicly funded; title holder not confirmed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2003",
+          "buyer": "Hunt Sports Group",
+          "seller": "Major League Soccer",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.fcdallas.com/club/legacy",
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+          ],
+          "confidence": "C",
+          "note": "Seller inferred from Marquette 2000 listing the club as league-operated; terms not disclosed."
+        }
+      ]
+    },
+    {
+      "id": "houston-dynamo",
+      "name": "Houston Dynamo FC",
+      "city": "Houston",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Shell Energy Stadium",
+        "capacity": 22039,
+        "opened": 2012,
+        "club_owned": "no",
+        "owner_type": "municipality",
+        "sources": [
+          "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+          "https://soccerstadiumdigest.com/2021/06/segal-takes-over-after-houston-dynamo-sale/",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anschutz Entertainment Group",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2005-12",
+          "end": "2015-12",
+          "vehicle": null,
+          "sources": [
+            "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+            "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Franchise relocated from San Jose (announced Dec 2005). AEG held control; 50% after Feb 2008 sales; remaining 50% sold Dec 2015."
+        },
+        {
+          "owner_name": "Gabriel Brener",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "MEX",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2015-12",
+          "end": "2021-06",
+          "vehicle": null,
+          "sources": [
+            "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+            "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls",
+            "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl"
+          ],
+          "confidence": "B",
+          "note": "Mexican-American businessman; 25% from Feb 2008; led group (with Ben Guill, Jake Silverstein) that bought AEG's remaining 50% in Dec 2015; minority after Jun 2021; bought out Aug 2022."
+        },
+        {
+          "owner_name": "Oscar De La Hoya",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 25,
+          "control": false,
+          "start": "2008-02",
+          "end": "2022-08",
+          "vehicle": null,
+          "sources": [
+            "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+            "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+            "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th"
+          ],
+          "confidence": "B",
+          "note": "25% bought from AEG in Feb 2008; later stake not reported; bought out by Segal Aug 2022."
+        },
+        {
+          "owner_name": "Ted Segal (EJS Group)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2021-06",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl",
+            "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+            "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+            "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th"
+          ],
+          "confidence": "A",
+          "note": "Majority owner and chairman since Jun 2021 (also NWSL Houston Dash and stadium lease rights). Bought out Brener, De La Hoya and Guill (Aug 2022). Minority: James Harden, Lyle Ayes (stakes not disclosed)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2008-02",
+          "buyer": "Gabriel Brener and Oscar De La Hoya",
+          "seller": "Anschutz Entertainment Group",
+          "stake_pct": 50,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history"
+          ],
+          "confidence": "C",
+          "note": "25% each; price not reported."
+        },
+        {
+          "date": "2015-12",
+          "buyer": "Group led by Gabriel Brener (with Ben Guill, Jake Silverstein)",
+          "seller": "Anschutz Entertainment Group",
+          "stake_pct": 50,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+            "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls"
+          ],
+          "confidence": "B",
+          "note": "Price not reported."
+        },
+        {
+          "date": "2021-06",
+          "buyer": "Ted Segal",
+          "seller": "Gabriel Brener (majority holder)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": 400000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "controlling stake in Dynamo (MLS) and Dash (NWSL) plus stadium lease rights",
+          "sources": [
+            "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+            "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl",
+            "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill"
+          ],
+          "confidence": "B",
+          "note": "ESPN sources: 'about $400 million' for controlling stake in both clubs; stadium (owned by Harris County-Houston Sports Authority) and training facility (City of Houston) excluded. Official price not disclosed (SI). Stake % not disclosed."
+        },
+        {
+          "date": "2022-08",
+          "buyer": "Ted Segal",
+          "seller": "Gabriel Brener, Oscar De La Hoya, Ben Guill",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+            "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th"
+          ],
+          "confidence": "B",
+          "note": "Buyout of minority owners; price not disclosed."
+        }
+      ]
+    },
+    {
+      "id": "inter-miami",
+      "name": "Inter Miami CF",
+      "city": "Miami",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Nu Stadium (Miami Freedom Park)",
+        "capacity": 26700,
+        "opened": 2026,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.mlssoccer.com/news/nu-stadium-timeline-inter-miami-s-road-to-new-venue",
+          "https://africa.espn.com/football/story/_/id/48552951/inter-miami-3-herons-future-lionel-messi-flashy-new-nu-stadium-home",
+          "https://www.fourfourtwo.com/team/inter-miamis-new-home-everything-you-need-to-know-ahead-of-the-nu-stadium-opener"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Jorge Mas, Jose Mas and David Beckham",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2018-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.mlssoccer.com/news/nu-stadium-timeline-inter-miami-s-road-to-new-venue",
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl",
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+            "https://africa.espn.com/football/story/_/id/48552951/inter-miami-3-herons-future-lionel-messi-flashy-new-nu-stadium-home",
+            "https://intermiamicf.com/news/inter-miami-cf-announces-heron-sports-entertainment-as-club-continues-unprecedented-growth"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Beckham exercised his MLS expansion option for Miami in Feb 2014; club officially awarded 29 Jan 2018 to Beckham, the Mas brothers and others. After buying out Marcelo Claure and Masayoshi Son (Sep 2021) the Mas brothers and Beckham are co-owners; individual splits not disclosed. Beckham is British (GBR). ESPN (Apr 2026): Messi's contract includes a clause making him part of ownership upon retiring. Ares Management holds preferred equity (not common control)."
+        },
+        {
+          "owner_name": "Marcelo Claure",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2018-01",
+          "end": "2021-09",
+          "vehicle": null,
+          "sources": [
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl",
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake"
+          ],
+          "confidence": "A",
+          "note": "Original co-owner; stake not disclosed."
+        },
+        {
+          "owner_name": "Masayoshi Son",
+          "owner_type": "individual",
+          "hq_country": "JPN",
+          "ubo_country": "JPN",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2018-01",
+          "end": "2021-09",
+          "vehicle": null,
+          "sources": [
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl",
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake"
+          ],
+          "confidence": "A",
+          "note": "Original co-owner; stake not disclosed."
+        },
+        {
+          "owner_name": "Ares Management (Credit Group funds)",
+          "owner_type": "private_equity",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": false,
+          "start": "2021-09",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl",
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake"
+          ],
+          "confidence": "A",
+          "note": "Preferred equity investment of $150 million (ESPN); percentage not disclosed."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2014-02",
+          "buyer": "David Beckham",
+          "seller": "Major League Soccer (expansion option)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "exercise of expansion option in Beckham's 2007 player contract",
+          "sources": [
+            "https://www.mlssoccer.com/news/nu-stadium-timeline-inter-miami-s-road-to-new-venue"
+          ],
+          "confidence": "B",
+          "note": "A $25M option price is widely cited but was not confirmed in an opened source."
+        },
+        {
+          "date": "2021-09",
+          "buyer": "Jorge Mas, Jose Mas, David Beckham",
+          "seller": "Marcelo Claure, Masayoshi Son",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl",
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake"
+          ],
+          "confidence": "A",
+          "note": "Buyout price not disclosed."
+        },
+        {
+          "date": "2021-09",
+          "buyer": "Ares Management",
+          "seller": "Inter Miami CF (primary)",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": 150000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "preferred equity",
+          "sources": [
+            "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+            "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+          ],
+          "confidence": "A",
+          "note": "Primary preferred-equity investment, not a purchase from existing owners."
+        }
+      ]
+    },
+    {
+      "id": "la-galaxy",
+      "name": "LA Galaxy",
+      "city": "Carson",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Dignity Health Sports Park",
+        "capacity": 26000,
+        "opened": 2003,
+        "club_owned": "owner_group",
+        "owner_type": "corporate",
+        "sources": [
+          "https://www.dignityhealthsportspark.com/about/about-us",
+          "https://www.lagalaxy.com/news/la-galaxy-parent-company-aeg-put-sale",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Anschutz Entertainment Group (The Anschutz Corporation, Philip Anschutz)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1998",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+            "https://www.lagalaxy.com/news/la-galaxy-parent-company-aeg-put-sale"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists Philip F. Anschutz as owner with rights bought for $26M in 1998. AEG (2012) lists the Galaxy and the stadium among properties it 'owns and operates'; stadium is on the CSU Dominguez Hills campus (land partnership) and 'managed by AEG'."
+        }
+      ],
+      "deals": [
+        {
+          "date": "1998",
+          "buyer": "Philip F. Anschutz",
+          "seller": null,
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 26000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+          ],
+          "confidence": "B",
+          "note": "Seller not named in source."
+        }
+      ]
+    },
+    {
+      "id": "lafc",
+      "name": "Los Angeles FC",
+      "city": "Los Angeles",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "BMO Stadium",
+        "capacity": 22000,
+        "opened": 2018,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://stadiumdb.com/stadiums/usa/banc_of_california_stadium",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Henry Nguyen (managing partner) and founding group",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2014-10",
+          "end": "2016-08",
+          "vehicle": null,
+          "sources": [
+            "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles",
+            "https://www.si.com/soccer/2014/11/07/henry-nguyen-tom-penn-mls-lafc-los-angeles-football-club",
+            "https://www.mlssoccer.com/news/local-trio-takes-over-managing-owners-lafc"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Founding group led by Henry Nguyen, Peter Guber and Tom Penn (announced 30 Oct 2014)."
+        },
+        {
+          "owner_name": "Larry Berg (lead managing owner)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2016-08",
+          "end": "2023-01",
+          "vehicle": null,
+          "sources": [
+            "https://www.mlssoccer.com/news/local-trio-takes-over-managing-owners-lafc",
+            "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/"
+          ],
+          "confidence": "B",
+          "note": "With co-managing owners Brandon Beck and Bennett Rosenthal; replaced as governor by Rosenthal (Jan 2023)."
+        },
+        {
+          "owner_name": "Bennett Rosenthal (lead managing owner) with Brandon Beck (co-managing owner)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2023-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://lafc.com/club/ownership",
+            "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/"
+          ],
+          "confidence": "A",
+          "note": "Ares Management co-founder; ownership is widely held (28 listed owners incl. Peter Guber, Magic Johnson, Will Ferrell, Mia Hamm). Foreign minority owners include Ruben Gnanalingam (MYS) and Juan Domingo Beckmann Legorreta (MEX); stakes not disclosed."
+        },
+        {
+          "owner_name": "Vincent Tan",
+          "owner_type": "individual",
+          "hq_country": "MYS",
+          "ubo_country": "MYS",
+          "state_link": null,
+          "pct": 20,
+          "control": false,
+          "start": "2014-10",
+          "end": "2021",
+          "vehicle": null,
+          "sources": [
+            "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles",
+            "https://www.bloomberg.com/news/articles/2020-02-28/l-a-soccer-team-gets-record-setting-700-million-plus-valuation",
+            "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/"
+          ],
+          "confidence": "B",
+          "note": "Malaysian (Cardiff City owner). Held 20%, sold half (10%) in Feb 2020; remaining stake later bought out by other owners (FOS, 2021). No longer on the club's owner list."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2014-10",
+          "buyer": "Nguyen/Guber/Penn-led group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.si.com/soccer/2014/11/07/henry-nguyen-tom-penn-mls-lafc-los-angeles-football-club",
+            "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles"
+          ],
+          "confidence": "B",
+          "note": "SI: 'The expansion fee for LAFC is in excess of $100 million, an MLS record.' Exact amount not disclosed. Slot followed MLS's purchase/closure of Chivas USA (not verified in this session)."
+        },
+        {
+          "date": "2020-02",
+          "buyer": "Several existing LAFC owners",
+          "seller": "Vincent Tan",
+          "stake_pct": 10,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2020-02-28/l-a-soccer-team-gets-record-setting-700-million-plus-valuation"
+          ],
+          "confidence": "B",
+          "note": "Half of Tan's 20% stake; valuation 'more than $700 million' (USD); price not disclosed."
+        },
+        {
+          "date": "2021",
+          "buyer": "Existing LAFC owners",
+          "seller": "Vincent Tan",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/"
+          ],
+          "confidence": "C",
+          "note": "FOS: 'LAFC also recently received a valuation north of $700 million when some of its owners bought out Vincent Tan' - may refer to the 2020 deal or a later buyout of his remaining stake."
+        },
+        {
+          "date": "2022",
+          "buyer": "LAFC (buyback of minority holders)",
+          "seller": "Several minority owners incl. Paul Schaeffer, Mark Leschly, Kirk Lacob",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/"
+          ],
+          "confidence": "C",
+          "note": "Sportico via FOS (Jan 2023): club spent 2022 buying out more than half a dozen minority owners; raising funds at nearly $900 million valuation."
+        }
+      ]
+    },
+    {
+      "id": "minnesota-united",
+      "name": "Minnesota United FC",
+      "city": "Saint Paul",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Allianz Field",
+        "capacity": 19600,
+        "opened": 2019,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Dr. Bill McGuire",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2015-03",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.lagalaxy.com/news/major-league-soccer-awards-expansion-team-minnesota",
+            "https://www.mprnews.org/story/2015/03/25/mls-soccer-minneapolis"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Group led by McGuire awarded expansion 25 Mar 2015 (play from 2017/2018); investors incl. Pohlad family, Glen Taylor, Wendy Carlson Nelson. Stakes not disclosed. Allianz Field privately funded (~$200M)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2015-03",
+          "buyer": "McGuire-led group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.lagalaxy.com/news/major-league-soccer-awards-expansion-team-minnesota",
+            "https://www.mprnews.org/story/2015/03/25/mls-soccer-minneapolis"
+          ],
+          "confidence": "A",
+          "note": "Fee not stated in opened sources."
+        }
+      ]
+    },
+    {
+      "id": "cf-montreal",
+      "name": "CF Montréal",
+      "city": "Montréal",
+      "country": "CAN",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Stade Saputo",
+        "capacity": 20341,
+        "opened": 2008,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Joey Saputo / Saputo family",
+          "owner_type": "family",
+          "hq_country": "CAN",
+          "ubo_country": "CAN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2010-05",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+            "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012",
+            "https://dailyhive.com/vancouver/whitecaps-arent-only-canadian-mls-team-danger-relocating"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. MLS team awarded May 2010 (play from 2012) to be owned by the Saputo family. On 9 Nov 2026 Saputo said the club is for sale and could be relocated if no local buyer emerges (Daily Hive)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2010-05",
+          "buyer": "Saputo family",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 40000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+            "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+          ],
+          "confidence": "B",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "nashville-sc",
+      "name": "Nashville SC",
+      "city": "Nashville",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "GEODIS Park",
+        "capacity": 30000,
+        "opened": 2022,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "John R. Ingram (Nashville Soccer Holdings LLC)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2017-12",
+          "end": null,
+          "vehicle": "Nashville Soccer Holdings, LLC",
+          "sources": [
+            "https://mlssoccer.com/news/mls-awards-expansion-club-nashville",
+            "https://www.si.com/soccer/2017/12/21/mls-nashville-expansion-team-don-garber-john-ingram"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Awarded 20 Dec 2017; partners Mark, Zygi and Leonard Wilf and the Turner family. The Wilfs acquired Orlando City in 2021; whether/when they exited Nashville was not verified."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2017-12",
+          "buyer": "Nashville Soccer Holdings (John Ingram)",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://mlssoccer.com/news/mls-awards-expansion-club-nashville",
+            "https://www.si.com/soccer/2017/12/21/mls-nashville-expansion-team-don-garber-john-ingram"
+          ],
+          "confidence": "A",
+          "note": "Fee not stated in opened sources."
+        }
+      ]
+    },
+    {
+      "id": "new-england-revolution",
+      "name": "New England Revolution",
+      "city": "Foxborough",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Gillette Stadium",
+        "capacity": 68756,
+        "opened": 2002,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Kraft family (The Kraft Group)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1995",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Kraft family as owner with rights bought for $5M in 1995. Continued ownership to 2026 not re-verified in this session (no change known). Revolution games usually use a reduced ~20,000 configuration (SI)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "1995",
+          "buyer": "Kraft family",
+          "seller": "Major League Soccer (founding)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 5000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "founding investor-operator fee",
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+          ],
+          "confidence": "B",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "nycfc",
+      "name": "New York City FC",
+      "city": "New York",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Yankee Stadium (temporary home; Etihad Park to open 17 Jul 2027)",
+        "capacity": 46537,
+        "opened": 2009,
+        "club_owned": "no",
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.foxsports.com/articles/soccer/new-york-citys-etihad-park-to-open-on-july-17-2027"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "City Football Group",
+          "owner_type": "mco_holding",
+          "hq_country": "GBR",
+          "ubo_country": "ARE",
+          "state_link": null,
+          "pct": 80,
+          "control": true,
+          "start": "2013-05",
+          "end": null,
+          "vehicle": "City Football Group US Holdco LLC",
+          "sources": [
+            "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc",
+            "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+            "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+            "https://www.foxsports.com/articles/soccer/new-york-citys-etihad-park-to-open-on-july-17-2027"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Founding majority shareholder (Man City owner Sheikh Mansour, Abu Dhabi). ~80% of the US holdco, which also owns the Etihad Park stadium project."
+        },
+        {
+          "owner_name": "Yankee Global Enterprises",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 10,
+          "control": false,
+          "start": "2013-05",
+          "end": null,
+          "vehicle": "City Football Group US Holdco LLC",
+          "sources": [
+            "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc",
+            "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+            "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group"
+          ],
+          "confidence": "A",
+          "note": "Founding partner; ~10% after the Sep 2024 Claure deal (pre-deal stake ~20% implied, not stated in opened sources)."
+        },
+        {
+          "owner_name": "Marcelo Claure",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 10,
+          "control": false,
+          "start": "2024-09",
+          "end": null,
+          "vehicle": "City Football Group US Holdco LLC",
+          "sources": [
+            "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+            "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group"
+          ],
+          "confidence": "A",
+          "note": "Bolivian-born US businessman; Co-Vice Chairman. Former Inter Miami co-owner (exited 2021)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2013-05",
+          "buyer": "Manchester City / City Football Group and New York Yankees",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 100000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
+          ],
+          "confidence": "B",
+          "note": ""
+        },
+        {
+          "date": "2024-09",
+          "buyer": "Marcelo Claure",
+          "seller": "City Football Group US Holdco LLC (investment)",
+          "stake_pct": 10,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+            "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; Sportico/Bloomberg: holdco valued at around $1.5 billion (USD). Seller not stated (described as investment)."
+        }
+      ]
+    },
+    {
+      "id": "new-york-red-bulls",
+      "name": "New York Red Bulls",
+      "city": "Harrison",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Sports Illustrated Stadium (Red Bull Arena)",
+        "capacity": 25000,
+        "opened": 2010,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Red Bull GmbH",
+          "owner_type": "corporate",
+          "hq_country": "AUT",
+          "ubo_country": null,
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2006",
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Red Bull bought the MetroStars from AEG in 2006 and rebranded them (Marquette 2000 lists John Kluge & Stuart Subotnick as MetroStars owners in 2000; AEG period unverified); Red Bull is a multi-club owner (RB Leipzig, Salzburg, etc.). UBO split (Mateschitz family AUT / Yoovidhya family THA) to verify."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "orlando-city",
+      "name": "Orlando City SC",
+      "city": "Orlando",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Inter&Co Stadium",
+        "capacity": 25500,
+        "opened": 2017,
+        "club_owned": "yes",
+        "owner_type": "club",
+        "sources": [
+          "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride",
+          "https://stadiumdb.com/news/2021/05/florida_orlando_city_sold_along_with_stadium_to_vikings_owner",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "A"
+      },
+      "ownership": [
+        {
+          "owner_name": "Flávio Augusto da Silva",
+          "owner_type": "individual",
+          "hq_country": "BRA",
+          "ubo_country": "BRA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": "2021-07",
+          "vehicle": null,
+          "sources": [
+            "https://stadiumdb.com/news/2021/05/florida_orlando_city_sold_along_with_stadium_to_vikings_owner",
+            "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Brazilian majority owner until the 2021 sale; start of his control not verified in this session."
+        },
+        {
+          "owner_name": "Wilf family (Mark, Zygi, Leonard Wilf)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2021-07",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride"
+          ],
+          "confidence": "A",
+          "note": "Majority owners from 21 Jul 2021 (also NFL Minnesota Vikings); DeVos family joined as limited partner (stake not disclosed). Deal included Orlando Pride, the stadium and training facilities."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2021-07",
+          "buyer": "Wilf family",
+          "seller": "Flávio Augusto da Silva",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "club + NWSL Orlando Pride + stadium + training facilities",
+          "sources": [
+            "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride",
+            "https://stadiumdb.com/news/2021/05/florida_orlando_city_sold_along_with_stadium_to_vikings_owner"
+          ],
+          "confidence": "B",
+          "note": "Price not disclosed; StadiumDB: 'estimates put the value at $400-450 million' (estimate range, not reported price)."
+        }
+      ]
+    },
+    {
+      "id": "philadelphia-union",
+      "name": "Philadelphia Union",
+      "city": "Chester",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Subaru Park",
+        "capacity": 18500,
+        "opened": 2010,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Jay Sugarman (Keystone Sports & Entertainment)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Sportico 2026 notes the club owns 100+ acres of waterfront land in Chester."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "portland-timbers",
+      "name": "Portland Timbers",
+      "city": "Portland",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Providence Park",
+        "capacity": 25218,
+        "opened": 1926,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Merritt Paulson (Peregrine Sports)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2009",
+          "buyer": "Portland ownership group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 35000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+            "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+          ],
+          "confidence": "B",
+          "note": "FOX/AP (May 2010): Montreal's $40M fee was 'up from $35 million each for Portland and Vancouver'. Award month not verified; buyer identity not stated in source."
+        }
+      ]
+    },
+    {
+      "id": "real-salt-lake",
+      "name": "Real Salt Lake",
+      "city": "Sandy",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "America First Field",
+        "capacity": 20213,
+        "opened": 2008,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Ryan Smith (Smith Entertainment Group) and David Blitzer",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2022",
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Prior controllers (Dave Checketts to 2013, Dell Loy Hansen 2013-2022) also unverified."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "san-diego-fc",
+      "name": "San Diego FC",
+      "city": "San Diego",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Snapdragon Stadium",
+        "capacity": 35000,
+        "opened": 2022,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Mohamed Mansour (with the Sycuan Band of the Kumeyaay Nation)",
+          "owner_type": "mco_holding",
+          "hq_country": "GBR",
+          "ubo_country": "EGY",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2023-05",
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Mansour (Egyptian-British) also controls the Right to Dream multi-club network (e.g. FC Nordsjaelland) - verify."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2023-05",
+          "buyer": "San Diego expansion group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 500000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.news4jax.com/sports/2026/05/01/investment-group-comes-forward-to-buy-the-vancouver-whitecaps-and-move-team-to-las-vegas/"
+          ],
+          "confidence": "B",
+          "note": "AP (Apr 2026): 'The MLS expansion fee for San Diego was $500 million in May 2023.' Buyer identity not stated in that source."
+        }
+      ]
+    },
+    {
+      "id": "san-jose-earthquakes",
+      "name": "San Jose Earthquakes",
+      "city": "San Jose",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "PayPal Park",
+        "capacity": 18000,
+        "opened": 2015,
+        "club_owned": "owner_group",
+        "owner_type": "corporate",
+        "sources": [
+          "https://abc7news.com/20040752/",
+          "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "John Fisher and Lew Wolff",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2007",
+          "end": "2026-11",
+          "vehicle": null,
+          "sources": [
+            "https://abc7news.com/20040752/",
+            "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Current franchise is a 2007 expansion club (original Earthquakes moved to Houston after 2005). Fisher (also MLB Athletics owner) privately financed PayPal Park; Wolff's later role not verified. Original 1996-2005 franchise history (SVS&E per Marquette 2000) belongs to Houston's lineage."
+        },
+        {
+          "owner_name": "Heath Freeman",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2026-11",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/",
+            "https://abc7news.com/20040752/"
+          ],
+          "confidence": "A",
+          "note": "Alden Global Capital co-founder; sale unanimously approved by MLS Board of Governors (Nov 2026)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2007",
+          "buyer": "Lew Wolff and John Fisher",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 20000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/",
+            "https://abc7news.com/20040752/"
+          ],
+          "confidence": "B",
+          "note": ""
+        },
+        {
+          "date": "2026-11",
+          "buyer": "Heath Freeman",
+          "seller": "John Fisher and partners",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 625000000,
+            "currency": "USD"
+          },
+          "includes_debt": true,
+          "implied_value_eur": null,
+          "structure": "club + PayPal Park",
+          "sources": [
+            "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/",
+            "https://abc7news.com/20040752/"
+          ],
+          "confidence": "B",
+          "note": "Sportico via ABC7: 'enterprise value of $625 million' (enterprise value, so includes debt); Inside World Football calls it the price including PayPal Park. Stake described as full sale, % not stated."
+        }
+      ]
+    },
+    {
+      "id": "seattle-sounders",
+      "name": "Seattle Sounders FC",
+      "city": "Seattle",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Lumen Field",
+        "capacity": 68740,
+        "opened": 2002,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Adrian Hanauer (majority owner)",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": null,
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Minority investors reported by FOS include Russell Wilson and Ken Griffey Jr."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sporting-kansas-city",
+      "name": "Sporting Kansas City",
+      "city": "Kansas City",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Children's Mercy Park",
+        "capacity": 18467,
+        "opened": 2011,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Hunt family (Kansas City Wizards)",
+          "owner_type": "us_sports_group",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "1995",
+          "end": "2006",
+          "vehicle": null,
+          "sources": [
+            "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+            "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation"
+          ],
+          "confidence": "B",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Hunt family as Wizards owner; sold to OnGoal in 2006."
+        },
+        {
+          "owner_name": "OnGoal LLC (Illig family lead; Neal Patterson, Pat Curran, Greg Maday, Robb Heineman)",
+          "owner_type": "family",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 71,
+          "control": true,
+          "start": "2006",
+          "end": "2026-01",
+          "vehicle": null,
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation",
+            "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report"
+          ],
+          "confidence": "B",
+          "note": "Illig family held 71% before the 2026 sale; remains under 10% and continues to manage the club day to day."
+        },
+        {
+          "owner_name": "Peter Mallouk",
+          "owner_type": "individual",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": 80,
+          "control": true,
+          "start": "2026-01",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report",
+            "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation"
+          ],
+          "confidence": "B",
+          "note": "Creative Planning CEO and Kansas City Royals minority owner; was already a minority owner; club confirmed 'Peter Mallouk is now the majority shareholder'."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2006",
+          "buyer": "OnGoal LLC",
+          "seller": "Lamar Hunt",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation"
+          ],
+          "confidence": "B",
+          "note": "Price not stated in opened sources."
+        },
+        {
+          "date": "2026-01",
+          "buyer": "Peter Mallouk",
+          "seller": "Illig family",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": null,
+          "sources": [
+            "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report",
+            "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation"
+          ],
+          "confidence": "B",
+          "note": "Sources disagree on stake: ESPN says a 71% stake taking Mallouk to 80%; SI says Mallouk takes ~80% and Illigs drop from 71% to under 10%. Enterprise value ~$700 million (Forbes, Kansas City Star) - price may vary with debt calculation; no final price disclosed."
+        }
+      ]
+    },
+    {
+      "id": "st-louis-city",
+      "name": "St. Louis City SC",
+      "city": "St. Louis",
+      "country": "USA",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "Energizer Park",
+        "capacity": 22500,
+        "opened": null,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Taylor family (Carolyn Kindle) and Jim Kavanaugh",
+          "owner_type": "family",
+          "hq_country": "USA",
+          "ubo_country": "USA",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2019",
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "toronto-fc",
+      "name": "Toronto FC",
+      "city": "Toronto",
+      "country": "CAN",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "BMO Field",
+        "capacity": 30991,
+        "opened": 2007,
+        "club_owned": null,
+        "owner_type": null,
+        "sources": [
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Maple Leaf Sports & Entertainment (Rogers Communications majority; Larry Tanenbaum's Kilmer group minority)",
+          "owner_type": "us_sports_group",
+          "hq_country": "CAN",
+          "ubo_country": "CAN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2005",
+          "end": null,
+          "vehicle": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. UNSOURCED in this session (web-search budget exhausted before this club was reached); owner identity from researcher's prior knowledge - must be verified before use. Rogers reportedly reached 75% after buying BCE's stake in 2025 - verify."
+        }
+      ],
+      "deals": []
+    },
+    {
+      "id": "vancouver-whitecaps",
+      "name": "Vancouver Whitecaps FC",
+      "city": "Vancouver",
+      "country": "CAN",
+      "ownership_model": "single_entity",
+      "stadium": {
+        "name": "BC Place",
+        "capacity": 22120,
+        "opened": 1983,
+        "club_owned": "no",
+        "owner_type": null,
+        "sources": [
+          "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+          "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+          "https://wtop.com/news/2025/12/the-whitecaps-and-vancouver-agree-to-explore-new-stadium-in-hopes-of-fending-off-possible-move"
+        ],
+        "confidence": "B"
+      },
+      "ownership": [
+        {
+          "owner_name": "Greg Kerfoot, Steve Luczo, Jeff Mallett, Steve Nash",
+          "owner_type": "individual",
+          "hq_country": "CAN",
+          "ubo_country": "CAN",
+          "state_link": null,
+          "pct": null,
+          "control": true,
+          "start": "2009",
+          "end": null,
+          "vehicle": null,
+          "sources": [
+            "https://www.whitecapsfc.com/news/ownership-statement",
+            "https://www.tsn.ca/soccer/mls/article/whitecaps-ceo-says-sale-of-mls-team-no-closer-to-reality/",
+            "https://wtop.com/news/2025/12/the-whitecaps-and-vancouver-agree-to-explore-new-stadium-in-hopes-of-fending-off-possible-move"
+          ],
+          "confidence": "A",
+          "note": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Owners put the club up for sale in Dec 2024 (Goldman Sachs advising). As of 23 Sep 2026 no sale completed (TSN/CP); a Las Vegas-relocation group (Grant Gustavson) came forward Apr 2026 (AP) and an Arthur Griffiths-led group made an offer Jul 2026 (Sportsnet via Daily Hive). Luczo is US-based - nationalities of individual owners not verified; hq/ubo CAN is an approximation. Club leases BC Place (lease ending end-2025 per AP); start year = 2009 MLS award (not verified by an opened source)."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2009",
+          "buyer": "Vancouver ownership group",
+          "seller": "Major League Soccer (expansion)",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": 35000000,
+            "currency": "USD"
+          },
+          "includes_debt": null,
+          "implied_value_eur": null,
+          "structure": "expansion fee",
+          "sources": [
+            "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+            "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+          ],
+          "confidence": "B",
+          "note": "FOX/AP (May 2010): '$35 million each for Portland and Vancouver'."
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "SEARCH BUDGET EXHAUSTED mid-task: ownership for New York Red Bulls (post-2000), Philadelphia Union, Portland Timbers, Real Salt Lake, San Diego FC, Seattle Sounders, St. Louis City SC and Toronto FC is UNSOURCED (confidence C, empty sources) and must be researched before use; their deal histories (e.g. Red Bull 2006 purchase, RSL 2013/2022 sales, Philadelphia/Seattle/Toronto/STL expansion fees, MLSE 2025 Rogers-BCE deal) are missing.",
+    "Stadium ownership not sourced for: Soldier Field, Dick's Sporting Goods Park, Toyota Stadium, Nu Stadium (99-year city land lease; title holder?), BMO Stadium (LAFC), Allianz Field, Stade Saputo, GEODIS Park, Gillette Stadium, Yankee Stadium, Sports Illustrated Stadium, Subaru Park, Providence Park, America First Field, Snapdragon Stadium, Lumen Field, Children's Mercy Park, Energizer Park, BMO Field, BC Place.",
+    "Stadium capacities mix full and MLS configurations (SI Feb/Oct 2025 list): Gillette 68,756 and Lumen Field 68,740 are full capacities; Soldier Field opened year given by SI as 1926 (structure opened 1924?); Energizer Park opening year left null because SI lists 2011 (it opened for MLS in 2023 - verify). Children's Mercy Park: MLS list 18,467 vs SI 21,000.",
+    "Austin FC stadium: CBS (Jan 2019) says the stadium is 'built and owned by the city' while KUT says PSV covers all financing/building costs on a city-leased site - confirm title (city-owned, privately financed?).",
+    "Audi Field ownership: StadiumDB (C) says authorities took over and lease to D.C. United - confirm with DC government source.",
+    "D.C. United: date Will Chang sold his remaining minority shares to Thohir/Levien not found.",
+    "Columbus Crew: 2013 Precourt price (often cited ~$68M) and 2019 Haslam/Edwards price not confirmed; Edwards stake before 2025 (20% implied) not stated.",
+    "Sporting KC 2026: ESPN says Mallouk bought a 71% stake (reaching 80%); SI says the Illigs fall from 71% to under 10% while Mallouk reaches ~80% - exact stake transferred unclear; MLS approval and closing date not confirmed in opened sources.",
+    "Atlanta, Austin, Cincinnati, Minnesota, Nashville, Orlando (2013) expansion fees not found in opened sources; Inter Miami $25M option price unverified.",
+    "LA Galaxy: seller of 1998 rights and AEG's ownership of stadium building (vs CSUDH land) to confirm; Marquette 2000 report is the only ownership source.",
+    "Nashville SC: whether the Wilf family exited after acquiring Orlando City (2021).",
+    "Vancouver Whitecaps and CF Montréal both publicly for sale as of Nov 2026; monitor for sale/relocation.",
+    "NYCFC Yankees stake before Sep 2024 (assumed ~20%) not stated in opened sources.",
+    "Houston: James Harden and Lyle Ayes stakes undisclosed; Gabriel Brener nationality (Mexican-American) recorded as ubo MEX - confirm convention."
+  ]
+}

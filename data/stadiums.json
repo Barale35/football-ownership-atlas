@@ -868,5 +868,995 @@
   },
   "capacity_source": null,
   "verification": "to_verify"
+ },
+ {
+  "id": "psg-stadium",
+  "name": "Parc des Princes",
+  "city": "Paris",
+  "capacity": 48000,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.paris.fr/pages/paris-rouvre-le-dialogue-avec-le-psg-sur-son-avenir-au-parc-des-princes-34833",
+  "verification": "to_verify"
+ },
+ {
+  "id": "marseille-stadium",
+  "name": "CEPAC Vélodrome (Stade Vélodrome)",
+  "city": "Marseille",
+  "capacity": 67394,
+  "opened": 1937,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumdb.com/stadiums/fra/stade_velodrome",
+  "verification": "to_verify"
+ },
+ {
+  "id": "monaco-stadium",
+  "name": "Stade Louis II",
+  "city": "Monaco",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lyon-stadium",
+  "name": "Groupama Stadium",
+  "city": "Lyon (Décines-Charpieu)",
+  "capacity": 59186,
+  "opened": null,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lille-stadium",
+  "name": "Stade Pierre-Mauroy",
+  "city": "Lille (Villeneuve-d'Ascq)",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://m.maxifoot.fr/lille/l-exploitation-du-stade-rachetee-foot-465274.htm",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lens-stadium",
+  "name": "Stade Bollaert-Delelis",
+  "city": "Lens",
+  "capacity": 38223,
+  "opened": null,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://fr.soccerway.com/actualites/football-ligue-1-le-rc-lens-enterine-le-rachat-de-son-stade-bollaert/IwQ7q0Qb",
+  "verification": "to_verify"
+ },
+ {
+  "id": "nice-stadium",
+  "name": "Allianz Riviera",
+  "city": "Nice",
+  "capacity": 36000,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.calcioefinanza.it/2026/01/15/ratcliffe-vende-nizza-prezzo-al-ribasso-ligue-1/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "strasbourg-stadium",
+  "name": "Stade de la Meinau",
+  "city": "Strasbourg",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "toulouse-stadium",
+  "name": "Stadium de Toulouse",
+  "city": "Toulouse",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "rennes-stadium",
+  "name": "Roazhon Park",
+  "city": "Rennes",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.foot01.com/rennes/rennes-vote-pour-un-stade-a-100-me-qui-va-payer-451096",
+  "verification": "to_verify"
+ },
+ {
+  "id": "brest-stadium",
+  "name": "Stade Francis-Le Blé",
+  "city": "Brest",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lorient-stadium",
+  "name": "Stade du Moustoir (Yves-Allainmat)",
+  "city": "Lorient",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group",
+  "verification": "to_verify"
+ },
+ {
+  "id": "le-mans-stadium",
+  "name": "Stade Marie-Marvingt",
+  "city": "Le Mans",
+  "capacity": 25000,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "troyes-stadium",
+  "name": "Stade de l'Aube",
+  "city": "Troyes",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
+  "verification": "to_verify"
+ },
+ {
+  "id": "le-havre-stadium",
+  "name": "Stade Océane (Stade CMA CGM Océane)",
+  "city": "Le Havre",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "paris-fc-stadium",
+  "name": "Stade Jean-Bouin",
+  "city": "Paris",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "angers-stadium",
+  "name": "Stade Raymond-Kopa",
+  "city": "Angers",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "auxerre-stadium",
+  "name": "Stade Abbé-Deschamps",
+  "city": "Auxerre",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": null,
+  "verification": "to_verify"
+ },
+ {
+  "id": "bayern-stadium",
+  "name": "Allianz Arena",
+  "city": "Munich",
+  "capacity": 75000,
+  "opened": 2005,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://allianz-arena.com/en/arena/facts/history/the-history-of-the-allianz-arena",
+  "verification": "to_verify"
+ },
+ {
+  "id": "dortmund-stadium",
+  "name": "Signal Iduna Park (Westfalenstadion)",
+  "city": "Dortmund",
+  "capacity": 81365,
+  "opened": 1974,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.bvb.de/de/de/der-bvb/die-bvb-historie/signal-iduna-park.html",
+  "verification": "to_verify"
+ },
+ {
+  "id": "leipzig-stadium",
+  "name": "Red Bull Arena",
+  "city": "Leipzig",
+  "capacity": 47800,
+  "opened": 2004,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "leverkusen-stadium",
+  "name": "BayArena",
+  "city": "Leverkusen",
+  "capacity": 30210,
+  "opened": 1958,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.bayer04.de/en-US/page/bayarena/history-of-the-stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "gladbach-stadium",
+  "name": "ista-Borussia-Park",
+  "city": "Mönchengladbach",
+  "capacity": 54042,
+  "opened": 2004,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "frankfurt-stadium",
+  "name": "Deutsche Bank Park",
+  "city": "Frankfurt am Main",
+  "capacity": 58000,
+  "opened": 1925,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "augsburg-stadium",
+  "name": "WWK Arena",
+  "city": "Augsburg",
+  "capacity": 30660,
+  "opened": 2009,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "koln-stadium",
+  "name": "RheinEnergieStadion",
+  "city": "Cologne",
+  "capacity": 50000,
+  "opened": 1923,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "mainz-stadium",
+  "name": "MEWA Arena",
+  "city": "Mainz",
+  "capacity": 33305,
+  "opened": 2011,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hamburg-stadium",
+  "name": "Volksparkstadion",
+  "city": "Hamburg",
+  "capacity": 57000,
+  "opened": 1953,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "freiburg-stadium",
+  "name": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau",
+  "capacity": 34700,
+  "opened": 2021,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "paderborn-stadium",
+  "name": "Home Deluxe Arena",
+  "city": "Paderborn",
+  "capacity": 15000,
+  "opened": 2008,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "schalke-stadium",
+  "name": "Veltins-Arena",
+  "city": "Gelsenkirchen",
+  "capacity": 62271,
+  "opened": 2001,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "elversberg-stadium",
+  "name": "Ursapharm-Arena an der Kaiserlinde",
+  "city": "Spiesen-Elversberg",
+  "capacity": 10000,
+  "opened": 1983,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hoffenheim-stadium",
+  "name": "SNP Arena",
+  "city": "Sinsheim",
+  "capacity": 30150,
+  "opened": 2009,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "union-berlin-stadium",
+  "name": "Stadion An der Alten Försterei",
+  "city": "Berlin",
+  "capacity": 22012,
+  "opened": 1920,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "stuttgart-stadium",
+  "name": "MHPArena",
+  "city": "Stuttgart",
+  "capacity": 60058,
+  "opened": 1933,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "werder-stadium",
+  "name": "Weserstadion",
+  "city": "Bremen",
+  "capacity": 42100,
+  "opened": 1947,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
+  "verification": "to_verify"
+ },
+ {
+  "id": "atlanta-united-stadium",
+  "name": "Mercedes-Benz Stadium",
+  "city": "Atlanta",
+  "capacity": 42500,
+  "opened": 2017,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.stadiumjourney.com/stadiums/mercedes-benz-stadium-atlanta-united-fc",
+  "verification": "to_verify"
+ },
+ {
+  "id": "austin-fc-stadium",
+  "name": "Q2 Stadium",
+  "city": "Austin",
+  "capacity": 20738,
+  "opened": 2021,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+  "verification": "to_verify"
+ },
+ {
+  "id": "charlotte-fc-stadium",
+  "name": "Bank of America Stadium",
+  "city": "Charlotte",
+  "capacity": 38000,
+  "opened": 1996,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.charlottenc.gov/CS-Prep/City-News/City-Council-Considers-Bank-of-America-Stadium-Upgrades",
+  "verification": "to_verify"
+ },
+ {
+  "id": "chicago-fire-stadium",
+  "name": "Soldier Field",
+  "city": "Chicago",
+  "capacity": 61500,
+  "opened": 1926,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-cincinnati-stadium",
+  "name": "TQL Stadium",
+  "city": "Cincinnati",
+  "capacity": 26000,
+  "opened": 2021,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://tqlstadium.com/about",
+  "verification": "to_verify"
+ },
+ {
+  "id": "colorado-rapids-stadium",
+  "name": "Dick's Sporting Goods Park",
+  "city": "Commerce City",
+  "capacity": 18000,
+  "opened": 2007,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+  "verification": "to_verify"
+ },
+ {
+  "id": "columbus-crew-stadium",
+  "name": "ScottsMiracle-Gro Field (Lower.com Field until 2025)",
+  "city": "Columbus",
+  "capacity": 20585,
+  "opened": 2021,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.columbuscrew.com/news/columbus-crew-and-scottsmiracle-gro-expand-long-standing-partnership-highlighted-by-stadium-naming-rights",
+  "verification": "to_verify"
+ },
+ {
+  "id": "dc-united-stadium",
+  "name": "Audi Field",
+  "city": "Washington",
+  "capacity": 20000,
+  "opened": 2018,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumdb.com/stadiums/usa/audi_field",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fc-dallas-stadium",
+  "name": "Toyota Stadium",
+  "city": "Frisco",
+  "capacity": 20295,
+  "opened": 2005,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fcdallas.com/club/legacy",
+  "verification": "to_verify"
+ },
+ {
+  "id": "houston-dynamo-stadium",
+  "name": "Shell Energy Stadium",
+  "city": "Houston",
+  "capacity": 22039,
+  "opened": 2012,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+  "verification": "to_verify"
+ },
+ {
+  "id": "inter-miami-stadium",
+  "name": "Nu Stadium (Miami Freedom Park)",
+  "city": "Miami",
+  "capacity": 26700,
+  "opened": 2026,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlssoccer.com/news/nu-stadium-timeline-inter-miami-s-road-to-new-venue",
+  "verification": "to_verify"
+ },
+ {
+  "id": "la-galaxy-stadium",
+  "name": "Dignity Health Sports Park",
+  "city": "Carson",
+  "capacity": 26000,
+  "opened": 2003,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.dignityhealthsportspark.com/about/about-us",
+  "verification": "to_verify"
+ },
+ {
+  "id": "lafc-stadium",
+  "name": "BMO Stadium",
+  "city": "Los Angeles",
+  "capacity": 22000,
+  "opened": 2018,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumdb.com/stadiums/usa/banc_of_california_stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "minnesota-united-stadium",
+  "name": "Allianz Field",
+  "city": "Saint Paul",
+  "capacity": 19600,
+  "opened": 2019,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cf-montreal-stadium",
+  "name": "Stade Saputo",
+  "city": "Montréal",
+  "capacity": 20341,
+  "opened": 2008,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "nashville-sc-stadium",
+  "name": "GEODIS Park",
+  "city": "Nashville",
+  "capacity": 30000,
+  "opened": 2022,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "new-england-revolution-stadium",
+  "name": "Gillette Stadium",
+  "city": "Foxborough",
+  "capacity": 68756,
+  "opened": 2002,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "nycfc-stadium",
+  "name": "Yankee Stadium (temporary home; Etihad Park to open 17 Jul 2027)",
+  "city": "New York",
+  "capacity": 46537,
+  "opened": 2009,
+  "club_owned": "no",
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "new-york-red-bulls-stadium",
+  "name": "Sports Illustrated Stadium (Red Bull Arena)",
+  "city": "Harrison",
+  "capacity": 25000,
+  "opened": 2010,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "orlando-city-stadium",
+  "name": "Inter&Co Stadium",
+  "city": "Orlando",
+  "capacity": 25500,
+  "opened": 2017,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride",
+  "verification": "to_verify"
+ },
+ {
+  "id": "philadelphia-union-stadium",
+  "name": "Subaru Park",
+  "city": "Chester",
+  "capacity": 18500,
+  "opened": 2010,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "portland-timbers-stadium",
+  "name": "Providence Park",
+  "city": "Portland",
+  "capacity": 25218,
+  "opened": 1926,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-salt-lake-stadium",
+  "name": "America First Field",
+  "city": "Sandy",
+  "capacity": 20213,
+  "opened": 2008,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "san-diego-fc-stadium",
+  "name": "Snapdragon Stadium",
+  "city": "San Diego",
+  "capacity": 35000,
+  "opened": 2022,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "san-jose-earthquakes-stadium",
+  "name": "PayPal Park",
+  "city": "San Jose",
+  "capacity": 18000,
+  "opened": 2015,
+  "club_owned": "owner_group",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://abc7news.com/20040752/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "seattle-sounders-stadium",
+  "name": "Lumen Field",
+  "city": "Seattle",
+  "capacity": 68740,
+  "opened": 2002,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sporting-kansas-city-stadium",
+  "name": "Children's Mercy Park",
+  "city": "Kansas City",
+  "capacity": 18467,
+  "opened": 2011,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+  "verification": "to_verify"
+ },
+ {
+  "id": "st-louis-city-stadium",
+  "name": "Energizer Park",
+  "city": "St. Louis",
+  "capacity": 22500,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "toronto-fc-stadium",
+  "name": "BMO Field",
+  "city": "Toronto",
+  "capacity": 30991,
+  "opened": 2007,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
+  "verification": "to_verify"
+ },
+ {
+  "id": "vancouver-whitecaps-stadium",
+  "name": "BC Place",
+  "city": "Vancouver",
+  "capacity": 22120,
+  "opened": 1983,
+  "club_owned": "no",
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mlssoccer.com/news/stadiums-built-or-renovated-for-mls-teams",
+  "verification": "to_verify"
  }
 ]

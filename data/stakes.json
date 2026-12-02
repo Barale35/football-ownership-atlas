@@ -1,339 +1,5 @@
 [
  {
-  "id": "atalanta-pagliuca-2022-02",
-  "owner": "pagliuca",
-  "target_type": "club",
-  "target": "atalanta",
-  "pct": 55,
-  "control": true,
-  "start": "2022-02",
-  "end": null,
-  "vehicle": "La Dea Srl",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "atalanta-percassi-2022-02",
-  "owner": "percassi",
-  "target_type": "club",
-  "target": "atalanta",
-  "pct": 45,
-  "control": false,
-  "start": "2022-02",
-  "end": null,
-  "vehicle": "La Dea Srl",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "bologna-saputo-2014",
-  "owner": "saputo",
-  "target_type": "club",
-  "target": "bologna",
-  "pct": 99.93,
-  "control": true,
-  "start": "2014",
-  "end": null,
-  "vehicle": "Saputo Inc.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "cagliari-giulini-2014",
-  "owner": "giulini",
-  "target_type": "club",
-  "target": "cagliari",
-  "pct": 100,
-  "control": true,
-  "start": "2014",
-  "end": null,
-  "vehicle": "Fluorsid",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "como-hartono-2019-04",
-  "owner": "hartono",
-  "target_type": "club",
-  "target": "como",
-  "pct": null,
-  "control": true,
-  "start": "2019-04",
-  "end": null,
-  "vehicle": "SENT Entertainment",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "fiorentina-commisso-2019-06",
-  "owner": "commisso",
-  "target_type": "club",
-  "target": "fiorentina",
-  "pct": 97,
-  "control": true,
-  "start": "2019-06",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "frosinone-claravista-2026-07",
-  "owner": "claravista",
-  "target_type": "club",
-  "target": "frosinone",
-  "pct": 80,
-  "control": true,
-  "start": "2026-07",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri",
-   "https://www.sportcal.com/newsletters/clara-vistas-deal-for-80-of-frosinone-adds-to-serie-as-us-owners-list"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "genoa-sucu-2024-12",
-  "owner": "sucu",
-  "target_type": "club",
-  "target": "genoa",
-  "pct": 77,
-  "control": true,
-  "start": "2024-12",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "inter-oaktree-2024-05",
-  "owner": "oaktree",
-  "target_type": "club",
-  "target": "inter",
-  "pct": 99.6,
-  "control": true,
-  "start": "2024-05",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "juventus-exor-1923",
-  "owner": "exor",
-  "target_type": "club",
-  "target": "juventus",
-  "pct": 63.77,
-  "control": true,
-  "start": "1923",
-  "end": null,
-  "vehicle": "Exor N.V.",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "lazio-lotito-2004",
-  "owner": "lotito",
-  "target_type": "club",
-  "target": "lazio",
-  "pct": 66.7,
-  "control": true,
-  "start": "2004",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "lecce-sticchi-None",
-  "owner": "sticchi",
-  "target_type": "club",
-  "target": "lecce",
-  "pct": 54.6,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "milan-redbird-2022-08",
-  "owner": "redbird",
-  "target_type": "club",
-  "target": "milan",
-  "pct": 99,
-  "control": true,
-  "start": "2022-08",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "monza-blv-2025",
-  "owner": "blv",
-  "target_type": "club",
-  "target": "monza",
-  "pct": 80,
-  "control": true,
-  "start": "2025",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "napoli-filmauro-2004",
-  "owner": "filmauro",
-  "target_type": "club",
-  "target": "napoli",
-  "pct": 100,
-  "control": true,
-  "start": "2004",
-  "end": null,
-  "vehicle": "Filmauro",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "parma-krause-2020-09",
-  "owner": "krause",
-  "target_type": "club",
-  "target": "parma",
-  "pct": 99,
-  "control": true,
-  "start": "2020-09",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "roma-friedkin-2020-08",
-  "owner": "friedkin",
-  "target_type": "club",
-  "target": "roma",
-  "pct": 100,
-  "control": true,
-  "start": "2020-08",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "sassuolo-mapei-2002",
-  "owner": "mapei",
-  "target_type": "club",
-  "target": "sassuolo",
-  "pct": 100,
-  "control": true,
-  "start": "2002",
-  "end": null,
-  "vehicle": "Mapei",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "torino-cairo-2005",
-  "owner": "cairo",
-  "target_type": "club",
-  "target": "torino",
-  "pct": 100,
-  "control": true,
-  "start": "2005",
-  "end": null,
-  "vehicle": "Cairo Communication",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "udinese-pozzo-1986",
   "owner": "pozzo",
   "target_type": "club",
@@ -348,262 +14,6 @@
   ],
   "confidence": "B",
   "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "venezia-vfc-2020",
-  "owner": "vfc",
-  "target_type": "club",
-  "target": "venezia",
-  "pct": null,
-  "control": true,
-  "start": "2020",
-  "end": null,
-  "vehicle": "VFC Newco 2020 LLC",
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "frosinone-stirpe-None",
-  "owner": "stirpe",
-  "target_type": "club",
-  "target": "frosinone",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": "2026-07",
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_Italian_football_clubs",
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "inter-moratti-1995",
-  "owner": "moratti",
-  "target_type": "club",
-  "target": "inter",
-  "pct": null,
-  "control": true,
-  "start": "1995",
-  "end": "2013",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "inter-thohir-2013",
-  "owner": "thohir",
-  "target_type": "club",
-  "target": "inter",
-  "pct": 70,
-  "control": true,
-  "start": "2013",
-  "end": "2016",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "inter-suning-2016",
-  "owner": "suning",
-  "target_type": "club",
-  "target": "inter",
-  "pct": null,
-  "control": true,
-  "start": "2016",
-  "end": "2024-05",
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "milan-fininvest-1986",
-  "owner": "fininvest",
-  "target_type": "club",
-  "target": "milan",
-  "pct": 99.9,
-  "control": true,
-  "start": "1986",
-  "end": "2017",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "milan-li-2017",
-  "owner": "li",
-  "target_type": "club",
-  "target": "milan",
-  "pct": 99.9,
-  "control": true,
-  "start": "2017",
-  "end": "2018",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "milan-elliott-2018",
-  "owner": "elliott",
-  "target_type": "club",
-  "target": "milan",
-  "pct": 99.9,
-  "control": true,
-  "start": "2018",
-  "end": "2022-08",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "roma-sensi-1993",
-  "owner": "sensi",
-  "target_type": "club",
-  "target": "roma",
-  "pct": null,
-  "control": true,
-  "start": "1993",
-  "end": "2011",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "roma-pallotta-2011",
-  "owner": "pallotta",
-  "target_type": "club",
-  "target": "roma",
-  "pct": null,
-  "control": true,
-  "start": "2011",
-  "end": "2020-08",
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "atalanta-percassi-2010",
-  "owner": "percassi",
-  "target_type": "club",
-  "target": "atalanta",
-  "pct": null,
-  "control": true,
-  "start": "2010",
-  "end": "2022-02",
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "fiorentina-dellavalle-2002",
-  "owner": "dellavalle",
-  "target_type": "club",
-  "target": "fiorentina",
-  "pct": null,
-  "control": true,
-  "start": "2002",
-  "end": "2019-06",
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "genoa-preziosi-2003",
-  "owner": "preziosi",
-  "target_type": "club",
-  "target": "genoa",
-  "pct": null,
-  "control": true,
-  "start": "2003",
-  "end": "2021",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "genoa-777-2021",
-  "owner": "777",
-  "target_type": "club",
-  "target": "genoa",
-  "pct": null,
-  "control": true,
-  "start": "2021",
-  "end": "2024-12",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "monza-fininvest-2018",
-  "owner": "fininvest",
-  "target_type": "club",
-  "target": "monza",
-  "pct": null,
-  "control": true,
-  "start": "2018",
-  "end": "2025",
-  "vehicle": null,
-  "sources": [
-   "https://sport.sky.it/calcio/serie-a/squadre-serie-a-italia-proprietari-stranieri"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "venezia-tacopina-2015",
-  "owner": "tacopina",
-  "target_type": "club",
-  "target": "venezia",
-  "pct": null,
-  "control": true,
-  "start": "2015",
-  "end": "2020",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
   "last_checked": "2026-12-02"
  },
  {
@@ -665,23 +75,6 @@
   "pct": 100,
   "control": true,
   "start": "2008",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "nycfc-cfg-2013",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "nycfc",
-  "pct": 80,
-  "control": true,
-  "start": "2013",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -765,23 +158,6 @@
   "target_type": "club",
   "target": "lommel",
   "pct": 99,
-  "control": true,
-  "start": "2020",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/City_Football_Group"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "troyes-cfg-2020",
-  "owner": "cfg",
-  "target_type": "club",
-  "target": "troyes",
-  "pct": 100,
   "control": true,
   "start": "2020",
   "end": null,
@@ -879,125 +255,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "arsenal-kroenke-2018-08",
-  "owner": "kroenke",
-  "target_type": "club",
-  "target": "arsenal",
-  "pct": 100,
-  "control": true,
-  "start": "2018-08",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "astonvilla-vsports-2018-07",
-  "owner": "vsports",
-  "target_type": "club",
-  "target": "astonvilla",
-  "pct": null,
-  "control": true,
-  "start": "2018-07",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "bournemouth-foley-2022-12",
-  "owner": "foley",
-  "target_type": "club",
-  "target": "bournemouth",
-  "pct": null,
-  "control": true,
-  "start": "2022-12",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "brentford-benham-2012",
-  "owner": "benham",
-  "target_type": "club",
-  "target": "brentford",
-  "pct": null,
-  "control": true,
-  "start": "2012",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "brighton-bloom-2009",
-  "owner": "bloom",
-  "target_type": "club",
-  "target": "brighton",
-  "pct": 75.61,
-  "control": true,
-  "start": "2009",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "chelsea-blueco-2022-05",
-  "owner": "blueco",
-  "target_type": "club",
-  "target": "chelsea",
-  "pct": null,
-  "control": true,
-  "start": "2022-05",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "coventry-king-2023",
-  "owner": "king",
-  "target_type": "club",
-  "target": "coventry",
-  "pct": null,
-  "control": true,
-  "start": "2023",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "palace-johnson-2025",
   "owner": "johnson",
   "target_type": "club",
@@ -1083,24 +340,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "ipswich-gamechanger-2021-04",
-  "owner": "gamechanger",
-  "target_type": "club",
-  "target": "ipswich",
-  "pct": null,
-  "control": true,
-  "start": "2021-04",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs",
-   "https://www.sportcal.com/newsletters/clara-vistas-deal-for-80-of-frosinone-adds-to-serie-as-us-owners-list"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "leeds-49ers-2023-07",
   "owner": "49ers",
   "target_type": "club",
@@ -1119,7 +358,7 @@
  },
  {
   "id": "leeds-redbull-2024",
-  "owner": "redbull",
+  "owner": "red-bull-gmbh",
   "target_type": "club",
   "target": "leeds",
   "pct": null,
@@ -1254,21 +493,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "chelsea-abramovich-2003-07",
-  "owner": "abramovich",
-  "target_type": "club",
-  "target": "chelsea",
-  "pct": null,
-  "control": true,
-  "start": "2003-07",
-  "end": "2022-05",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "everton-moshiri-2016",
   "owner": "moshiri",
   "target_type": "club",
@@ -1322,21 +546,6 @@
   "control": true,
   "start": "2007",
   "end": "2010-10",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "astonvilla-xia-2016",
-  "owner": "xia",
-  "target_type": "club",
-  "target": "astonvilla",
-  "pct": null,
-  "control": true,
-  "start": "2016",
-  "end": "2018-07",
   "vehicle": null,
   "sources": [],
   "confidence": "B",
@@ -2265,6 +1474,3059 @@
   "vehicle": null,
   "sources": [
    "https://www.boe.es/doue/2017/055/L00012-00037.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atalanta-percassi-2010-06",
+  "owner": "percassi",
+  "target_type": "club",
+  "target": "atalanta",
+  "pct": null,
+  "control": true,
+  "start": "2010-06",
+  "end": "2022-02",
+  "vehicle": null,
+  "sources": [
+   "https://archivio.blitzquotidiano.it/sport/atalanta-ruggeri-percassi-408386/",
+   "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atalanta-pagliuca-2022-02",
+  "owner": "pagliuca",
+  "target_type": "club",
+  "target": "atalanta",
+  "pct": 62,
+  "control": true,
+  "start": "2022-02",
+  "end": null,
+  "vehicle": "La Dea H Srl",
+  "sources": [
+   "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/",
+   "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atalanta-percassi-2022-02",
+  "owner": "percassi",
+  "target_type": "club",
+  "target": "atalanta",
+  "pct": 38,
+  "control": false,
+  "start": "2022-02",
+  "end": null,
+  "vehicle": "Odissea Srl via La Dea H Srl",
+  "sources": [
+   "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/",
+   "https://www.calcioefinanza.it/2025/01/08/atalanta-nuovo-socio-usa-aumento-capitale/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bologna-saputo-2014-10",
+  "owner": "saputo",
+  "target_type": "club",
+  "target": "bologna",
+  "pct": null,
+  "control": true,
+  "start": "2014-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ilpost.it/2014/10/14/bologna-tacopina-saputo/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "cagliari-giulini-2014-06",
+  "owner": "giulini",
+  "target_type": "club",
+  "target": "cagliari",
+  "pct": 100,
+  "control": true,
+  "start": "2014-06",
+  "end": null,
+  "vehicle": "Fluorsid Group",
+  "sources": [
+   "https://www.calcioefinanza.it/?p=3700"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "como-hartono-2019-04",
+  "owner": "hartono",
+  "target_type": "club",
+  "target": "como",
+  "pct": null,
+  "control": true,
+  "start": "2019-04",
+  "end": null,
+  "vehicle": "SENT Entertainment Ltd",
+  "sources": [
+   "https://www.calcioefinanza.it/?p=44650"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fiorentina-dellavalle-2002",
+  "owner": "dellavalle",
+  "target_type": "club",
+  "target": "fiorentina",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2019-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fiorentina-commisso-2019-06",
+  "owner": "commisso",
+  "target_type": "club",
+  "target": "fiorentina",
+  "pct": null,
+  "control": true,
+  "start": "2019-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foxsports.com/articles/soccer/son-of-late-fiorentina-owner-rocco-commisso-takes-over-club",
+   "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frosinone-stirpe-2003",
+  "owner": "stirpe",
+  "target_type": "club",
+  "target": "frosinone",
+  "pct": 100,
+  "control": true,
+  "start": "2003",
+  "end": "2026-07",
+  "vehicle": null,
+  "sources": [
+   "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frosinone-stirpe-2026-07",
+  "owner": "stirpe",
+  "target_type": "club",
+  "target": "frosinone",
+  "pct": 20,
+  "control": false,
+  "start": "2026-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD",
+   "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frosinone-clara-vista-investment-partners-2026-07",
+  "owner": "clara-vista-investment-partners",
+  "target_type": "club",
+  "target": "frosinone",
+  "pct": 80,
+  "control": true,
+  "start": "2026-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.ilsole24ore.com/art/the-11th-american-state-series-in-frosinone-passa-fondo-clara-vista-AI5RgayD",
+   "https://www.calcioefinanza.it/2026/07/01/ufficiale-frosinone-clara-vista-accordo/",
+   "https://www.sidley.com/en/newslanding/newsannouncements/2026/07/sidley-represents-clara-vista-investment-partners"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "genoa-preziosi-2003",
+  "owner": "preziosi",
+  "target_type": "club",
+  "target": "genoa",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": "2021-09",
+  "vehicle": null,
+  "sources": [
+   "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "genoa-777-2021-09",
+  "owner": "777",
+  "target_type": "club",
+  "target": "genoa",
+  "pct": 99.9,
+  "control": true,
+  "start": "2021-09",
+  "end": "2024-12",
+  "vehicle": null,
+  "sources": [
+   "https://sport.sky.it/calcio/serie-a/2021/09/23/genoa-cessione-news",
+   "https://www.cbssports.com/soccer/news/serie-as-genoa-are-now-under-american-ownership-after-miami-based-777-partners-completes-takeover"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "genoa-sucu-2024-12",
+  "owner": "sucu",
+  "target_type": "club",
+  "target": "genoa",
+  "pct": 77,
+  "control": true,
+  "start": "2024-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=174797",
+   "https://www.calcioefinanza.it/?p=212110"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-moratti-1995",
+  "owner": "moratti",
+  "target_type": "club",
+  "target": "inter",
+  "pct": null,
+  "control": true,
+  "start": "1995",
+  "end": "2013-11",
+  "vehicle": "Internazionale Holding Srl",
+  "sources": [
+   "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente",
+   "https://www.calcioefinanza.it/?p=1212"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-thohir-2013-11",
+  "owner": "thohir",
+  "target_type": "club",
+  "target": "inter",
+  "pct": 70,
+  "control": true,
+  "start": "2013-11",
+  "end": "2016-06",
+  "vehicle": "International Sports Capital",
+  "sources": [
+   "https://sport.sky.it/calcio/2013/11/15/moratti_thohir_inter_cda_presidente",
+   "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/",
+   "https://www.calcioefinanza.it/?p=1212"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-suning-2016-06",
+  "owner": "suning",
+  "target_type": "club",
+  "target": "inter",
+  "pct": 68.55,
+  "control": true,
+  "start": "2016-06",
+  "end": "2024-05",
+  "vehicle": "Grand Tower S.à r.l.",
+  "sources": [
+   "https://inter.it/en/news/corporate-communication-05-23-2024",
+   "https://www.calcioefinanza.it/2016/06/06/inter-cessione-suning-thohir-jindong/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-oaktree-2024-05",
+  "owner": "oaktree",
+  "target_type": "club",
+  "target": "inter",
+  "pct": 99.6,
+  "control": true,
+  "start": "2024-05",
+  "end": null,
+  "vehicle": "OCM Luxembourg Sunshine S.à r.l. / Great Horizon S.à r.l.",
+  "sources": [
+   "https://inter.it/en/news/corporate-communication-05-23-2024",
+   "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/",
+   "https://www.calcioefinanza.it/?p=153630"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juventus-exor-1923",
+  "owner": "exor",
+  "target_type": "club",
+  "target": "juventus",
+  "pct": 65.375,
+  "control": true,
+  "start": "1923",
+  "end": null,
+  "vehicle": "Exor N.V.",
+  "sources": [
+   "https://www.calcioefinanza.it/2026/03/10/azionariato-juventus-exor-tether-lindsell-train-aumento-capitale/",
+   "https://www.milanofinanza.it/news/exor-dice-no-a-tether-respinta-all-unanimita-l-offerta-per-la-quota-di-controllo-della-juventus-202512131526118167"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juventus-tether-2025",
+  "owner": "tether",
+  "target_type": "club",
+  "target": "juventus",
+  "pct": 11.527,
+  "control": false,
+  "start": "2025",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.calcioefinanza.it/2026/03/10/azionariato-juventus-exor-tether-lindsell-train-aumento-capitale/",
+   "https://www.milanofinanza.it/news/exor-dice-no-a-tether-respinta-all-unanimita-l-offerta-per-la-quota-di-controllo-della-juventus-202512131526118167"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lazio-lotito-2004-07",
+  "owner": "lotito",
+  "target_type": "club",
+  "target": "lazio",
+  "pct": 67,
+  "control": true,
+  "start": "2004-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=158996"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lecce-sticchi-None",
+  "owner": "sticchi",
+  "target_type": "club",
+  "target": "lecce",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.tuttomercatoweb.com/altre-notizie/ufficiale-lecce-sticchi-damiani-acquisisce-le-quote-di-de-picciotto-la-nota-del-club-1692614",
+   "https://www.tuttomercatoweb.com/serie-a/lecce-sono-passati-ormai-10-anni-sticchi-damiani-racconta-la-sua-storia-tra-bilanci-e-futuro-2077118"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "milan-fininvest-1986",
+  "owner": "fininvest",
+  "target_type": "club",
+  "target": "milan",
+  "pct": 99.93,
+  "control": true,
+  "start": "1986",
+  "end": "2017-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.ilpost.it/2017/04/13/milan-closing-vendita/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "milan-li-2017-04",
+  "owner": "li",
+  "target_type": "club",
+  "target": "milan",
+  "pct": 99.93,
+  "control": true,
+  "start": "2017-04",
+  "end": "2018-07",
+  "vehicle": "Rossoneri Sport Investment Luxembourg",
+  "sources": [
+   "https://www.ilpost.it/2017/04/13/milan-closing-vendita/",
+   "https://www.insideworldfootball.com/2018/07/12/elliott-takes-control-ac-milan-throws-club-another-e50m/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "milan-elliott-2018-07",
+  "owner": "elliott",
+  "target_type": "club",
+  "target": "milan",
+  "pct": 99.93,
+  "control": true,
+  "start": "2018-07",
+  "end": "2022-08",
+  "vehicle": "Rossoneri Sport Investment Luxembourg",
+  "sources": [
+   "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
+   "https://www.football-italia.net/124293/official-elliott-now-own-milan",
+   "https://www.ilpost.it/2022/08/31/redbird-acquista-milan/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "milan-redbird-2022-08",
+  "owner": "redbird",
+  "target_type": "club",
+  "target": "milan",
+  "pct": 99.93,
+  "control": true,
+  "start": "2022-08",
+  "end": null,
+  "vehicle": "ACM Bidco B.V.",
+  "sources": [
+   "https://en.ilsole24ore.com/art/milan-redbird-pays-170-million-and-reduces-debt-AGfKnTtB",
+   "https://www.ilpost.it/2022/08/31/redbird-acquista-milan/",
+   "https://www.milanofinanza.it/news/milan-redbird-chiude-l-acquisto-da-1-2-mld-i-new-york-yankees-entrano-nel-club-rossonero-202208311528234429"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "monza-fininvest-2018-09",
+  "owner": "fininvest",
+  "target_type": "club",
+  "target": "monza",
+  "pct": 100,
+  "control": true,
+  "start": "2018-09",
+  "end": "2025-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.calcioefinanza.it/2018/09/25/berlusconi-compra-il-monza-fininvest/",
+   "https://www.calcioefinanza.it/?p=204212"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "monza-blv-2025-09",
+  "owner": "blv",
+  "target_type": "club",
+  "target": "monza",
+  "pct": 80,
+  "control": true,
+  "start": "2025-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.ilsole24ore.com/art/monza-officially-passes-us-fund-beckett-layne-ventures-AH887MpC",
+   "https://www.calcioefinanza.it/?p=204212",
+   "https://www.calciomercato.com/notizie/monza-ufficiale-la-cessione-del-100-delle-quote-del-club-il-comunicato/blt5e0047dffbb84a7f"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "napoli-filmauro-2004-09",
+  "owner": "filmauro",
+  "target_type": "club",
+  "target": "napoli",
+  "pct": 100,
+  "control": true,
+  "start": "2004-09",
+  "end": null,
+  "vehicle": "Filmauro",
+  "sources": [
+   "https://en.ilsole24ore.com/art/napoli-de-laurentiis-20-years-of-financial-success-in-italian-football-AHw9LNv",
+   "https://www.uefa.com/news-media/news/01a1-0f8ee0761708-0380e6ed64ff-1000--new-beginning-for-napoli"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "parma-krause-2020-09",
+  "owner": "krause",
+  "target_type": "club",
+  "target": "parma",
+  "pct": 99,
+  "control": true,
+  "start": "2020-09",
+  "end": null,
+  "vehicle": "Krause Group Italia",
+  "sources": [
+   "https://www.calcioefinanza.it/2020/09/18/ufficiale-krause-e-il-nuovo-proprietario-del-parma/",
+   "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "roma-sensi-1993",
+  "owner": "sensi",
+  "target_type": "club",
+  "target": "roma",
+  "pct": null,
+  "control": true,
+  "start": "1993",
+  "end": "2011-08",
+  "vehicle": "Italpetroli / Newco Roma / Roma 2000",
+  "sources": [
+   "https://borsaitaliana.it/eurotlx/notices/4e3a6a03ed7cb.pdf",
+   "https://sport.sky.it/calcio/2010/07/31/roma_unicredit_sensi_opzione_di_acquisto"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "roma-pallotta-2011-08",
+  "owner": "pallotta",
+  "target_type": "club",
+  "target": "roma",
+  "pct": null,
+  "control": true,
+  "start": "2011-08",
+  "end": "2020-08",
+  "vehicle": "NEEP Roma Holding S.p.A. / AS Roma SPV LLC",
+  "sources": [
+   "https://borsaitaliana.it/eurotlx/notices/4e3b91f9cc915.pdf",
+   "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf",
+   "https://www.espn.com/sports/soccer/news/_/id/6873119/group-led-thomas-dibenedetto-buys-italian-club-roma"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "roma-friedkin-2020-08",
+  "owner": "friedkin",
+  "target_type": "club",
+  "target": "roma",
+  "pct": 100,
+  "control": true,
+  "start": "2020-08",
+  "end": null,
+  "vehicle": "Romulus and Remus Investments LLC",
+  "sources": [
+   "https://media.asroma.com/prod/files/file/gm-bf453994-259c-408d-93d3-0e391106cba7-2020-08-17jointpressreleasefinalpdf.pdf",
+   "https://www.asroma.com/en/news/58441/official-statement-regarding-the-ownership-of-as-roma"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sassuolo-mapei-2003",
+  "owner": "mapei",
+  "target_type": "club",
+  "target": "sassuolo",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": null,
+  "vehicle": "Mapei S.p.A.",
+  "sources": [
+   "https://www.calcioefinanza.it/2019/10/03/quanto-ha-speso-squinzi-sassuolo/",
+   "https://www.sassuolocalcio.it/en/?p=8891"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "torino-cairo-2005-09",
+  "owner": "cairo",
+  "target_type": "club",
+  "target": "torino",
+  "pct": null,
+  "control": true,
+  "start": "2005-09",
+  "end": null,
+  "vehicle": "UT Communications S.p.A.",
+  "sources": [
+   "https://www.calcioefinanza.it/2026/04/07/cairo-quanto-ha-speso-torino-quanto-ha-incassato/",
+   "https://www.calcioefinanza.it/?p=201927"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "venezia-tacopina-2015",
+  "owner": "tacopina",
+  "target_type": "club",
+  "target": "venezia",
+  "pct": null,
+  "control": true,
+  "start": "2015",
+  "end": "2020-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.calcioefinanza.it/?p=56742"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "venezia-vfc-2020-02",
+  "owner": "vfc",
+  "target_type": "club",
+  "target": "venezia",
+  "pct": 100,
+  "control": true,
+  "start": "2020-02",
+  "end": null,
+  "vehicle": "VFC Newco 2020 LLC",
+  "sources": [
+   "https://veneziafc.it/en/news/drake-brings-together-new-ownership-as-venezia-fc-announces-strategic-investment-from-tim-leiweke-and-francesca-bodie-as-part-of-eur100-million-fund-raise-during-2025-26-season",
+   "https://www.businesswire.com/news/home/20260506538467/en/",
+   "https://www.calcioefinanza.it/?p=56742"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "arsenal-kroenke-2011-04",
+  "owner": "kroenke",
+  "target_type": "club",
+  "target": "arsenal",
+  "pct": 100,
+  "control": true,
+  "start": "2011-04",
+  "end": null,
+  "vehicle": "KSE UK Inc.",
+  "sources": [
+   "https://m.washingtontimes.com/news/2011/apr/11/kroenke-mounts-full-takeover-bid-for-arsenal/",
+   "https://sportingintelligence832.substack.com/p/kroenke-takes-majority-control-at-arsenal-but-business-as-usual-at-emirates-110401",
+   "https://www.bloomberg.com/news/articles/2018-08-07/arsenal-owner-kroenke-agrees-to-buy-usmanov-stake-in-soccer-club",
+   "https://www.skysports.com/football/news/11670/11464420/alisher-usmanov-agrees-to-sell-arsenal-shares-to-stan-kroenke"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "astonvilla-randy-lerner-2006",
+  "owner": "randy-lerner",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": null,
+  "control": true,
+  "start": "2006",
+  "end": "2016-06",
+  "vehicle": null,
+  "sources": [
+   "https://irishtimes.com/news/lerner-to-buy-aston-villa-for-63-million-1.794001",
+   "https://uk.sports.yahoo.com/news/day-2006-randy-lerner-takes-050000956.html",
+   "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "astonvilla-xia-2016-06",
+  "owner": "xia",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": 100,
+  "control": true,
+  "start": "2016-06",
+  "end": "2018-07",
+  "vehicle": "Recon Group",
+  "sources": [
+   "https://www.cityam.com/?p=2171607",
+   "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/",
+   "https://www.skysports.com/football/news/11677/10313773/aston-villa-conclude-sale-to-recon-group-owned-by-tony-xia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "astonvilla-vsports-2018-07",
+  "owner": "vsports",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": 100,
+  "control": true,
+  "start": "2018-07",
+  "end": null,
+  "vehicle": "NSWE / V Sports",
+  "sources": [
+   "https://www.cityam.com/?p=2171607",
+   "https://www.insideworldfootball.com/2018/07/23/egyptian-us-investors-take-control-aston-villa-xia-keeps-stake-game/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bournemouth-maxim-demin-2011",
+  "owner": "maxim-demin",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": null,
+  "control": true,
+  "start": "2011",
+  "end": "2022-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bournemouth-foley-2022-12",
+  "owner": "foley",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": 100,
+  "control": true,
+  "start": "2022-12",
+  "end": null,
+  "vehicle": "Black Knight Football Club",
+  "sources": [
+   "https://www.skysports.com/football/news/11743/12767270/bill-foleys-bournemouth-takeover-confirmed-in-deal-over-100m"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "brentford-benham-2012-06",
+  "owner": "benham",
+  "target_type": "club",
+  "target": "brentford",
+  "pct": null,
+  "control": true,
+  "start": "2012-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.beesunited.org.uk/heritage/the-day-bu-handed-brentford-over-to-matthew-benham/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "brighton-bloom-2009-05",
+  "owner": "bloom",
+  "target_type": "club",
+  "target": "brighton",
+  "pct": 75.61,
+  "control": true,
+  "start": "2009-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.brightonandhovealbion.com/media-article/tony-bloom-mbe"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chelsea-abramovich-2003-07",
+  "owner": "abramovich",
+  "target_type": "club",
+  "target": "chelsea",
+  "pct": null,
+  "control": true,
+  "start": "2003-07",
+  "end": "2022-05",
+  "vehicle": "Chelsea Village plc / Fordstam",
+  "sources": [
+   "https://citywire.com/wealth-manager/news/chelsea-sold-to-russian-businessman-for-59-million/a249479",
+   "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit",
+   "https://www.espn.co.uk/football/story/_/id/37350698/roman-abramovich-decade-dominance-chelsea-owner",
+   "https://www.uefa.com/uefachampionsleague/news/0193-0e6a6632f70f-ab1404cbaa55-1000--russian-businessman-buys-chelsea"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chelsea-blueco-2022-05",
+  "owner": "blueco",
+  "target_type": "club",
+  "target": "chelsea",
+  "pct": null,
+  "control": true,
+  "start": "2022-05",
+  "end": null,
+  "vehicle": "BlueCo 22 Ltd",
+  "sources": [
+   "https://global.espn.com/football/story/_/id/37628834/todd-boehly-completes-chelsea-takeover-deal-worth-425bn",
+   "https://www.chelseafc.com/en/news/2022/05/30/statement-from-board-of-directors-of-chelsea-football-club-limit",
+   "https://www.skysports.com/football/news/11668/12620985/chelsea-takeover-todd-boehly-completes-4-25bn-takeover-as-roman-abramovich-era-ends"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "coventry-king-2023-01",
+  "owner": "king",
+  "target_type": "club",
+  "target": "coventry",
+  "pct": 100,
+  "control": true,
+  "start": "2023-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://itv.com/news/central/2023-01-10/doug-king-confirmed-as-new-majority-owner-of-coventry-city-fc-in-takeover-deal",
+   "https://itv.com/news/central/2023-01-27/doug-king-becomes-full-owner-of-coventry-city-fc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "ipswich-gamechanger-None",
+  "owner": "gamechanger",
+  "target_type": "club",
+  "target": "ipswich",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Gamechanger 20 Ltd",
+  "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/52292/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "psg-qatar-sports-investments-qsi-2011-05",
+  "owner": "qatar-sports-investments-qsi",
+  "target_type": "club",
+  "target": "psg",
+  "pct": 87.5,
+  "control": true,
+  "start": "2011-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html",
+   "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake",
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "psg-arctos-partners-2023-12",
+  "owner": "arctos-partners",
+  "target_type": "club",
+  "target": "psg",
+  "pct": 12.5,
+  "control": false,
+  "start": "2023-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html",
+   "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "psg-colony-capital-with-butler-capital-partners-2006",
+  "owner": "colony-capital-with-butler-capital-partners",
+  "target_type": "club",
+  "target": "psg",
+  "pct": null,
+  "control": true,
+  "start": "2006",
+  "end": "2011-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "psg-canal-None",
+  "owner": "canal",
+  "target_type": "club",
+  "target": "psg",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2006",
+  "vehicle": null,
+  "sources": [
+   "https://www.unquote.com/france/official-record/89290/colony-capital-completes-psg-exit"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "marseille-frank-mccourt-mccourt-global-2016-10",
+  "owner": "frank-mccourt-mccourt-global",
+  "target_type": "club",
+  "target": "marseille",
+  "pct": null,
+  "control": true,
+  "start": "2016-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.maxifoot.fr/om/ce-que-demande-mccourt-pour-vendre-foot-451196.htm",
+   "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "marseille-margarita-louis-dreyfus-2009",
+  "owner": "margarita-louis-dreyfus",
+  "target_type": "club",
+  "target": "marseille",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": "2016-10",
+  "vehicle": null,
+  "sources": [
+   "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "marseille-robert-louis-dreyfus-1996",
+  "owner": "robert-louis-dreyfus",
+  "target_type": "club",
+  "target": "marseille",
+  "pct": null,
+  "control": true,
+  "start": "1996",
+  "end": "2009",
+  "vehicle": null,
+  "sources": [
+   "https://www.tendanceouest.com/actualite-197433-marseille-afp-ligue-1-marseille-passe-aux-mains-de-l-americaing"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "monaco-dmitry-rybolovlev-2011-12",
+  "owner": "dmitry-rybolovlev",
+  "target_type": "club",
+  "target": "monaco",
+  "pct": 66.67,
+  "control": true,
+  "start": "2011-12",
+  "end": null,
+  "vehicle": "Monaco Sports Investment (MSI)",
+  "sources": [
+   "https://ca.sports.yahoo.com/news/monaco-sale-put-ice-prince-102000791.html",
+   "https://mg.co.za/2011-12-24-russian-billionaire-completes-monaco-takeover/",
+   "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/",
+   "https://www.vi.nl/nieuws/waarom-as-monaco-ineens-op-de-centen-moet-letten"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "monaco-as-monaco-football-club-association-principality-2011-12",
+  "owner": "as-monaco-football-club-association-principality",
+  "target_type": "club",
+  "target": "monaco",
+  "pct": 33.33,
+  "control": false,
+  "start": "2011-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://ca.sports.yahoo.com/news/monaco-sale-put-ice-prince-102000791.html",
+   "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "monaco-as-monaco-football-club-association-principality-None",
+  "owner": "as-monaco-football-club-association-principality",
+  "target_type": "club",
+  "target": "monaco",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2011-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.insideworldfootball.com/2011/12/23/russian-billionaire-buys-controlling-stake-in-troubled-as-monaco/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lyon-michele-kang-olympe-bidco-sas-via-ymk-holdings-l-2026-06",
+  "owner": "michele-kang-olympe-bidco-sas-via-ymk-holdings-l",
+  "target_type": "club",
+  "target": "lyon",
+  "pct": 87.78,
+  "control": true,
+  "start": "2026-06",
+  "end": null,
+  "vehicle": "Olympe Bidco SAS",
+  "sources": [
+   "https://bdif.amf-france.org/back/api/v1/documents/2026/226C0969/08310162CA08B7F8FFB52307E8F2F05EE64D61909F89CFB08B5FE759E79930BA.pdf",
+   "https://www.boursedirect.fr/fr/actualites/categorie/accords/eagle-football-group-realisation-des-operations-avec-olympe-bidco-de-michele-kang-boursier-1396c383c54dfe88aa2d98472c1f91e1dad3f965",
+   "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lyon-ares-management-2026-06",
+  "owner": "ares-management",
+  "target_type": "club",
+  "target": "lyon",
+  "pct": null,
+  "control": false,
+  "start": "2026-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://frontofficesports.com/article/michele-kang-to-buy-lyon-in-deal-that-would-end-john-textors-ownership/",
+   "https://news.bloomberglaw.com/mergers-and-acquisitions/ares-said-close-to-deal-to-take-control-of-lyon-football-club",
+   "https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26-133%20-%20publication%20d%C3%A9cision%20simplifi%C3%A9e%2026DCC138.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lyon-eagle-football-holdings-bidco-john-textor-2022-12",
+  "owner": "eagle-football-holdings-bidco-john-textor",
+  "target_type": "club",
+  "target": "lyon",
+  "pct": 77.49,
+  "control": true,
+  "start": "2022-12",
+  "end": "2026-06",
+  "vehicle": null,
+  "sources": [
+   "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf",
+   "https://frontofficesports.com/article/michele-kang-to-buy-lyon-in-deal-that-would-end-john-textors-ownership/",
+   "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lyon-jean-michel-aulas-holnest-in-concert-with-pathe-None",
+  "owner": "jean-michel-aulas-holnest-in-concert-with-pathe",
+  "target_type": "club",
+  "target": "lyon",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-12",
+  "vehicle": null,
+  "sources": [
+   "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf",
+   "https://www.thescore.com/fra_fed/news/3558682/american-businesswoman-kang-buys-french-club-lyon"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lille-merlyn-partners-via-callisto-sporting-2020-12",
+  "owner": "merlyn-partners-via-callisto-sporting",
+  "target_type": "club",
+  "target": "lille",
+  "pct": null,
+  "control": true,
+  "start": "2020-12",
+  "end": null,
+  "vehicle": "Callisto Sporting",
+  "sources": [
+   "https://sportbusiness.com/news/luxembourg-based-investment-fund-acquires-ligue-1-leaders-lille",
+   "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/",
+   "https://www.foot01.com/equipe/lille/le-losc-en-vente-la-mise-au-point-445746"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lille-gerard-lopez-2017-01",
+  "owner": "gerard-lopez",
+  "target_type": "club",
+  "target": "lille",
+  "pct": null,
+  "control": true,
+  "start": "2017-01",
+  "end": "2020-12",
+  "vehicle": null,
+  "sources": [
+   "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lille-michel-seydoux-None",
+  "owner": "michel-seydoux",
+  "target_type": "club",
+  "target": "lille",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017-01",
+  "vehicle": null,
+  "sources": [
+   "https://worldsoccertalk.com/afp/ligue-1-leaders-lille-sold-to-investment-fund-20201218-CMS-320649.html/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lens-joseph-oughourlian-solferino-j4a-holdings-ii-2016-05",
+  "owner": "joseph-oughourlian-solferino-j4a-holdings-ii",
+  "target_type": "club",
+  "target": "lens",
+  "pct": 69.1,
+  "control": true,
+  "start": "2016-05",
+  "end": null,
+  "vehicle": "Solferino SARL",
+  "sources": [
+   "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/",
+   "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien",
+   "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lens-entrepreneur-equity-partners-2026-09",
+  "owner": "entrepreneur-equity-partners",
+  "target_type": "club",
+  "target": "lens",
+  "pct": 13.93,
+  "control": false,
+  "start": "2026-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lagazettefrance.fr/article/rc-lens-de-nouveaux-actionnaires-pour-le-club-de-foot-artesien"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lens-atletico-de-madrid-2016-07",
+  "owner": "atletico-de-madrid",
+  "target_type": "club",
+  "target": "lens",
+  "pct": 34.6,
+  "control": false,
+  "start": "2016-07",
+  "end": "2017-12",
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37541278/atletico-madrid-sell-stake-lens-year-their-investment",
+   "https://lessentieldeleco.fr/7365-rc-lens-la-methode-oughourlian/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lens-hafiz-mammadov-2013",
+  "owner": "hafiz-mammadov",
+  "target_type": "club",
+  "target": "lens",
+  "pct": 99.9,
+  "control": true,
+  "start": "2013",
+  "end": "2016-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.rtbf.be/article/lens-passe-sous-la-coupe-d-un-fonds-associe-a-l-atletico-madrid-9306095"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nice-ineos-2019-08",
+  "owner": "ineos",
+  "target_type": "club",
+  "target": "nice",
+  "pct": null,
+  "control": true,
+  "start": "2019-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://sports.orange.fr/football/ligue-1/nice/article/nice-la-vente-echoue-ineos-conserve-le-club-exclu-CNT000002pVEtg.html",
+   "https://www.calcioefinanza.it/2026/01/15/ratcliffe-vende-nizza-prezzo-al-ribasso-ligue-1/",
+   "https://www.ogcnice.com/en/article/34317/ineos-completes-deal-to-acquire-ogc-nice.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nice-chien-lee-alex-zheng-consortium-ogc-nice-investm-2016-06",
+  "owner": "chien-lee-alex-zheng-consortium-ogc-nice-investm",
+  "target_type": "club",
+  "target": "nice",
+  "pct": 100,
+  "control": true,
+  "start": "2016-06",
+  "end": "2019-08",
+  "vehicle": "OGC Nice Investment Company Ltd",
+  "sources": [
+   "https://worldsoccertalk.com/afp/chinese-american-group-set-for-full-nice-ownership-20190111-CMS-261207.html/",
+   "https://www.sbs.com.au/news/article/chinese-u-s-investors-buy-80-percent-of-french-football-club-nice/1rezxoedr"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "strasbourg-blueco-2023-06",
+  "owner": "blueco",
+  "target_type": "club",
+  "target": "strasbourg",
+  "pct": null,
+  "control": true,
+  "start": "2023-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/37899403/chelsea-owners-buy-majority-stake-ligue-1-club-strasbourg",
+   "https://fr.soccerway.com/actualites/football-ligue-1-le-rc-strasbourg-rachete-par-blueco-passe-sous-pavillon-americain/jPnTh2Pr",
+   "https://www.rcstrasbourgalsace.fr/?p=123610"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "strasbourg-marc-keller-and-partner-shareholders-2012-06",
+  "owner": "marc-keller-and-partner-shareholders",
+  "target_type": "club",
+  "target": "strasbourg",
+  "pct": null,
+  "control": true,
+  "start": "2012-06",
+  "end": "2023-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.rcstrasbourgalsace.fr/?p=123610"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toulouse-redbird-2020-07",
+  "owner": "redbird",
+  "target_type": "club",
+  "target": "toulouse",
+  "pct": 85,
+  "control": true,
+  "start": "2020-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fr.soccerway.com/actualites/football-ligue-1-olivier-cloarec-nomme-nouveau-president-du-toulouse-fc/plxasR9m",
+   "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html",
+   "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toulouse-olivier-sadran-2020-07",
+  "owner": "olivier-sadran",
+  "target_type": "club",
+  "target": "toulouse",
+  "pct": 15,
+  "control": false,
+  "start": "2020-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foot01.com/toulouse/le-tfc-sans-patron-sadran-ne-reviendra-pas-454925",
+   "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "toulouse-olivier-sadran-2001",
+  "owner": "olivier-sadran",
+  "target_type": "club",
+  "target": "toulouse",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2020-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "rennes-pinault-family-francois-pinault-1998",
+  "owner": "pinault-family-francois-pinault",
+  "target_type": "club",
+  "target": "rennes",
+  "pct": null,
+  "control": true,
+  "start": "1998",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foot01.com/rennes/rennes-vote-pour-un-stade-a-100-me-qui-va-payer-451096",
+   "https://www.leadersleague.com/fr/actualites/francois-henri-pinault-the-man-who-bought-his-boyhood-club"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "brest-le-saint-family-gerard-and-denis-le-saint-None",
+  "owner": "le-saint-family-gerard-and-denis-le-saint",
+  "target_type": "club",
+  "target": "brest",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.soccerscene.com.au/much-needed-funding-boost-for-stade-brestois-29-in-the-pursuit-of-new-stadium/",
+   "https://www.sportbusiness.club/?p=200072"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lorient-black-knight-football-club-bill-foley-2026-01",
+  "owner": "black-knight-football-club-bill-foley",
+  "target_type": "club",
+  "target": "lorient",
+  "pct": 100,
+  "control": true,
+  "start": "2026-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.foxsports.com/articles/soccer/black-knight-becomes-sole-shareholder-of-ligue-1-lorient-as-part-of-multiclub-ownership-strategy",
+   "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lorient-loic-fery-2009",
+  "owner": "loic-fery",
+  "target_type": "club",
+  "target": "lorient",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": "2026-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group",
+   "https://www.nhl.com/goldenknights/news/black-knight-football-club-fc-lorient-announce-strategic-partnership-339887390"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "le-mans-outfield-brazilian-investment-fund-2026-06",
+  "owner": "outfield-brazilian-investment-fund",
+  "target_type": "club",
+  "target": "le-mans",
+  "pct": null,
+  "control": true,
+  "start": "2026-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
+   "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "le-mans-thierry-gomez-None",
+  "owner": "thierry-gomez",
+  "target_type": "club",
+  "target": "le-mans",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2026-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "troyes-cfg-None",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "troyes",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://ligue1.com/en/articles/l1_article_5560-promoted-pair-troyes-and-le-mans-prepare-for-the-ligue-1-challenge",
+   "https://www.flashscore.fr/actualites/football-ligue-1-que-peut-on-attendre-des-deux-promus-troyes-et-le-mans-cette-saison/GIF6MME7/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bayern-fc-bayern-munchen-e-v-2002",
+  "owner": "fc-bayern-munchen-e-v",
+  "target_type": "club",
+  "target": "bayern",
+  "pct": 70,
+  "control": true,
+  "start": "2002",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bayern-adidas-ag-2002",
+  "owner": "adidas-ag",
+  "target_type": "club",
+  "target": "bayern",
+  "pct": 7.8,
+  "control": false,
+  "start": "2002",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/",
+   "https://www.tagesspiegel.de/wirtschaft/adidas-der-sportartikelhersteller-wird-aktionar-beim-fc-bayern-munchen-834271.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bayern-audi-ag-2010",
+  "owner": "audi-ag",
+  "target_type": "club",
+  "target": "bayern",
+  "pct": 7.8,
+  "control": false,
+  "start": "2010",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://fcbayern.com/en/news/2009/11/audi-takes-stake-in-fc-bayern-munchen-ag",
+   "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bayern-allianz-se-2014-02",
+  "owner": "allianz-se",
+  "target_type": "club",
+  "target": "bayern",
+  "pct": 7.8,
+  "control": false,
+  "start": "2014-02",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://fcbayern.com/en/news/2014/02/press-release-110214-allianz",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "bayern-viessmann-generations-group-2026-10",
+  "owner": "viessmann-generations-group",
+  "target_type": "club",
+  "target": "bayern",
+  "pct": 6.7,
+  "control": false,
+  "start": "2026-10",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://bulinews.com/bayern-munich-confirm-new-investor-major-ownership-shake",
+   "https://fcbayern.com/de/news/2026/10/viessmann-generations-group-wird-gesellschafter-der-fc-bayern-muenchen-ag",
+   "https://www.insideworldfootball.com/2026/10/23/bayern-munich-bank-e250m-viessmann-investment/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-ballspielverein-borussia-09-e-v-dortmund-2000-10",
+  "owner": "ballspielverein-borussia-09-e-v-dortmund",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 5.9,
+  "control": true,
+  "start": "2000-10",
+  "end": null,
+  "vehicle": "Borussia Dortmund Geschäftsführungs-GmbH (general partner, 100% e.V.)",
+  "sources": [
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html",
+   "https://www.bvb.de/content/dam/bvbweb/de/departments/e-v-/documents/mv-2026/02_Antrag_Satzungsaenderung_BVB_MV2026.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-bernd-geske-2014",
+  "owner": "bernd-geske",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 8.65,
+  "control": false,
+  "start": "2014",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-evonik-industries-ag-2014-06",
+  "owner": "evonik-industries-ag",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 8.2,
+  "control": false,
+  "start": "2014-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://chemanager-online.com/de/news/hauptsponsor-evonik-steigt-bei-borussia-dortmund-ein",
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-signal-iduna-allgemeine-versicherung-ag-2014-09",
+  "owner": "signal-iduna-allgemeine-versicherung-ag",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 5.98,
+  "control": false,
+  "start": "2014-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-puma-se-2014-09",
+  "owner": "puma-se",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 5.32,
+  "control": false,
+  "start": "2014-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://about.puma.com/en/newsroom/news/puma-acquires-5-voting-rights-borussia-dortmund",
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dortmund-ralph-dommermuth-2022-03",
+  "owner": "ralph-dommermuth",
+  "target_type": "club",
+  "target": "dortmund",
+  "pct": 5.03,
+  "control": false,
+  "start": "2022-03",
+  "end": null,
+  "vehicle": "Ralph Dommermuth Beteiligungen GmbH",
+  "sources": [
+   "https://ir-api.eqs.com/media/factsheet/08b53193-46c9-4f8d-a98e-405b598722b7/assets/factsheet_en.pdf",
+   "https://report.bvb.de/annual-report/2024-2025/consolidated-financial-statements/notes-to-the-consolidated-financial-statements/other-disclosures/notifiable-shareholdings.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leipzig-rasenballsport-leipzig-e-v-2014-12",
+  "owner": "rasenballsport-leipzig-e-v",
+  "target_type": "club",
+  "target": "leipzig",
+  "pct": 1,
+  "control": false,
+  "start": "2014-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://taz.de/Zweitligist-RB-Leipzig-wird-KG/!5027045/",
+   "https://www.bonner-rechtsjournal.uni-bonn.de/open-access-beitraege/ausgabe-02-2018/brj_108_2018__becherburbach.pdf",
+   "https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2025/06/tradition-and-competition-the-50-plus-1-rule-under-antitrust-scrutiny.pdf",
+   "https://www.lto.de/recht/hintergruende/h/50-1-regel-kartellamt-entscheidung-fussball-dfl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leipzig-red-bull-gmbh-2014-12",
+  "owner": "red-bull-gmbh",
+  "target_type": "club",
+  "target": "leipzig",
+  "pct": 99,
+  "control": true,
+  "start": "2014-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fortune.com/2025/06/03/red-bull-heir-billionaire-geneva-trust-firm-tcp/",
+   "https://rblive.de/news/nach-tod-von-mateschitz-red-bull-unterstuetzt-rb-langfristig-3471057",
+   "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+   "https://www.bonner-rechtsjournal.uni-bonn.de/open-access-beitraege/ausgabe-02-2018/brj_108_2018__becherburbach.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leverkusen-bayer-ag-1999",
+  "owner": "bayer-ag",
+  "target_type": "club",
+  "target": "leverkusen",
+  "pct": 100,
+  "control": true,
+  "start": "1999",
+  "end": null,
+  "vehicle": "Bayer 04 Leverkusen Fußball GmbH",
+  "sources": [
+   "https://www.bayer.com/media/download/3c311164-dea0-4b19-8c5c-f1818c20cba6/2026-0132.pdf",
+   "https://www.bayer04.de/en-us/page/business",
+   "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+   "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leverkusen-parent-club-e-v-bayer-04-leverkusen-1999",
+  "owner": "parent-club-e-v-bayer-04-leverkusen",
+  "target_type": "club",
+  "target": "leverkusen",
+  "pct": 0,
+  "control": false,
+  "start": "1999",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.bayer04.de/en-us/page/business"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gladbach-borussia-vfl-1900-monchengladbach-e-v-None",
+  "owner": "borussia-vfl-1900-monchengladbach-e-v",
+  "target_type": "club",
+  "target": "gladbach",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+  "sources": [
+   "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia",
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-eintracht-frankfurt-e-v-2000-07",
+  "owner": "eintracht-frankfurt-e-v",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": 67.89,
+  "control": true,
+  "start": "2000-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://boersen-zeitung.de/english/eintracht-frankfurt-outlines-plans-for-capital-increase",
+   "https://club.eintracht.de/company-fussball-ag",
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021",
+   "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/mitglieder-von-eintracht-frankfurt-stimmen-fuer-kapitalerhoehung-paradigmenwechsel-v1%2Ceintracht-mitgliederversammlung-kapitalerhoehung-100.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-freunde-des-adlers-gmbh-None",
+  "owner": "freunde-des-adlers-gmbh",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": 16.81,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Freunde des Adlers GmbH",
+  "sources": [
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021",
+   "https://www.boersen-zeitung.de/unternehmen-branchen/eintracht-frankfurt-zieht-kapitalspritze-auf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-freunde-der-eintracht-frankfurt-ag-None",
+  "owner": "freunde-der-eintracht-frankfurt-ag",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": 7.3,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-herzschlag-eintracht-gmbh-2021-04",
+  "owner": "herzschlag-eintracht-gmbh",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": 5.0,
+  "control": false,
+  "start": "2021-04",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-wolfgang-steubing-None",
+  "owner": "wolfgang-steubing",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": 3.0,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": "Wolfgang Steubing AG",
+  "sources": [
+   "https://club.eintracht.de/company-fussball-ag",
+   "https://en.eintracht.de/news/eigenkapital-gestaerkt-und-aktionaerskreis-erweitert-132021"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "frankfurt-gude-eintracht-gmbh-2025-05",
+  "owner": "gude-eintracht-gmbh",
+  "target_type": "club",
+  "target": "frankfurt",
+  "pct": null,
+  "control": false,
+  "start": "2025-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.eintracht.de/news/kapitalerhoehung-beschlossen-168924",
+   "https://www.hessenschau.de/sport/fussball/eintracht-frankfurt/25-millionen-euro-fuer-eintracht-frankfurt-eintracht-setzt-kapitalerhoehung-um-v1,eintracht-kapitalerhoehung-100.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "augsburg-fc-augsburg-1907-e-v-None",
+  "owner": "fc-augsburg-1907-e-v",
+  "target_type": "club",
+  "target": "augsburg",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "koln-1-fc-koln-e-v-None",
+  "owner": "1-fc-koln-e-v",
+  "target_type": "club",
+  "target": "koln",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mainz-1-fsv-mainz-05-e-v-None",
+  "owner": "1-fsv-mainz-05-e-v",
+  "target_type": "club",
+  "target": "mainz",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hamburg-hamburger-sport-verein-e-v-2014",
+  "owner": "hamburger-sport-verein-e-v",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": null,
+  "control": true,
+  "start": "2014",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "freiburg-sport-club-freiburg-e-v-None",
+  "owner": "sport-club-freiburg-e-v",
+  "target_type": "club",
+  "target": "freiburg",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paderborn-sc-paderborn-07-e-v-None",
+  "owner": "sc-paderborn-07-e-v",
+  "target_type": "club",
+  "target": "paderborn",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "schalke-fc-gelsenkirchen-schalke-04-e-v-None",
+  "owner": "fc-gelsenkirchen-schalke-04-e-v",
+  "target_type": "club",
+  "target": "schalke",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elversberg-sv-07-elversberg-e-v-None",
+  "owner": "sv-07-elversberg-e-v",
+  "target_type": "club",
+  "target": "elversberg",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hoffenheim-tsg-1899-hoffenheim-e-v-2023",
+  "owner": "tsg-1899-hoffenheim-e-v",
+  "target_type": "club",
+  "target": "hoffenheim",
+  "pct": null,
+  "control": true,
+  "start": "2023",
+  "end": null,
+  "vehicle": "TSG 1899 Hoffenheim Fußball-Spielbetriebs GmbH",
+  "sources": [
+   "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.uni-marburg.de/de/fb01/aktuelles/nachrichten/homepageaktualisierung-3-11-26.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hoffenheim-dietmar-hopp-2015",
+  "owner": "dietmar-hopp",
+  "target_type": "club",
+  "target": "hoffenheim",
+  "pct": 96,
+  "control": true,
+  "start": "2015",
+  "end": "2023",
+  "vehicle": null,
+  "sources": [
+   "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html",
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hoffenheim-dietmar-hopp-2023",
+  "owner": "dietmar-hopp",
+  "target_type": "club",
+  "target": "hoffenheim",
+  "pct": null,
+  "control": false,
+  "start": "2023",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.boersen-zeitung.de/unternehmen-branchen/warum-vw-red-bull-und-bayer-um-ihre-deutschen-fussballclubs-bangen-muessen",
+   "https://www.deraktionaer.de/nachricht/roundupschlag-fuer-501-regel-kartellamt-nennt-ausnahmen-problematisch-96787.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "union-berlin-1-fc-union-berlin-e-v-None",
+  "owner": "1-fc-union-berlin-e-v",
+  "target_type": "club",
+  "target": "union-berlin",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "stuttgart-vfb-stuttgart-1893-e-v-2017",
+  "owner": "vfb-stuttgart-1893-e-v",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": null,
+  "vehicle": "VfB Stuttgart 1893 AG",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.jura.uni-bonn.de/fileadmin/Fachbereich_Rechtswissenschaft/Einrichtungen/Lehrstuehle/Scheuch/Scheuch_Fischer_BRJ_2024_Sonderausgabe_17-23.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "werder-sv-werder-bremen-von-1899-e-v-None",
+  "owner": "sv-werder-bremen-von-1899-e-v",
+  "target_type": "club",
+  "target": "werder",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
+  "sources": [
+   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
+   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "atlanta-united-arthur-blank-amb-sports-entertainment-2014-04",
+  "owner": "arthur-blank-amb-sports-entertainment",
+  "target_type": "club",
+  "target": "atlanta-united",
+  "pct": null,
+  "control": true,
+  "start": "2014-04",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.atlutd.com/news/major-league-soccer-awards-expansion-team-atlanta",
+   "https://www.foxsports.com/stories/other/everything-you-need-to-know-about-mls-to-atlanta"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "austin-fc-anthony-precourt-two-oak-ventures-2019-01",
+  "owner": "anthony-precourt-two-oak-ventures",
+  "target_type": "club",
+  "target": "austin-fc",
+  "pct": null,
+  "control": true,
+  "start": "2019-01",
+  "end": null,
+  "vehicle": "Two Oak Ventures (replaced Precourt Sports Ventures in 2019)",
+  "sources": [
+   "https://www.cbssports.com/soccer/news/mls-announces-austin-franchise-what-to-know-about-austin-fc-the-leagues-newest-club",
+   "https://www.mlssoccer.com/news/two-oak-ventures-ownoperate-austin-fc-led-anthony-precourt",
+   "https://www.mlssoccer.com/post/2019/08/23/matthew-mcconaughey-headlines-new-partners-joining-austin-fc-ownership"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "charlotte-fc-david-tepper-tepper-sports-entertainment-2019-12",
+  "owner": "david-tepper-tepper-sports-entertainment",
+  "target_type": "club",
+  "target": "charlotte-fc",
+  "pct": null,
+  "control": true,
+  "start": "2019-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.charlottenc.gov/CS-Prep/City-News/City-Council-Considers-Bank-of-America-Stadium-Upgrades",
+   "https://www.si.com/soccer/2019/12/17/charlotte-mls-expansion-team-tepper-glick-garber"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chicago-fire-anschutz-entertainment-group-philip-anschutz-1997",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "chicago-fire",
+  "pct": null,
+  "control": true,
+  "start": "1997",
+  "end": "2007",
+  "vehicle": null,
+  "sources": [
+   "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chicago-fire-andrew-hauptman-andell-holdings-2007",
+  "owner": "andrew-hauptman-andell-holdings",
+  "target_type": "club",
+  "target": "chicago-fire",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": "2019-09",
+  "vehicle": null,
+  "sources": [
+   "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+   "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "chicago-fire-joe-mansueto-2019-09",
+  "owner": "joe-mansueto",
+  "target_type": "club",
+  "target": "chicago-fire",
+  "pct": 100,
+  "control": true,
+  "start": "2019-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://foxsports.com/stories/soccer/billionaire-mansueto-buys-full-ownership-of-chicago-fire",
+   "https://www.si.com/soccer/2019/09/13/chicago-fire-takeover-completed-joe-mansueto-completes-400m-purchase-mls-franchise"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fc-cincinnati-carl-h-lindner-iii-and-lindner-family-2018-05",
+  "owner": "carl-h-lindner-iii-and-lindner-family",
+  "target_type": "club",
+  "target": "fc-cincinnati",
+  "pct": null,
+  "control": true,
+  "start": "2018-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.mlssoccer.com/news/major-league-soccer-awards-expansion-team-cincinnati"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "colorado-rapids-anschutz-entertainment-group-philip-anschutz-1995",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "colorado-rapids",
+  "pct": null,
+  "control": true,
+  "start": "1995",
+  "end": "2003-09",
+  "vehicle": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+   "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "colorado-rapids-kroenke-2003-09",
+  "owner": "kroenke",
+  "target_type": "club",
+  "target": "colorado-rapids",
+  "pct": null,
+  "control": true,
+  "start": "2003-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.sportcal.com/pressreleases/major-league-soccers-colorado-rapids-acquired-by-kroenke/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "columbus-crew-hunt-sports-group-hunt-family-1996",
+  "owner": "hunt-sports-group-hunt-family",
+  "target_type": "club",
+  "target": "columbus-crew",
+  "pct": null,
+  "control": true,
+  "start": "1996",
+  "end": "2013-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team",
+   "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "columbus-crew-precourt-sports-ventures-anthony-precourt-2013-07",
+  "owner": "precourt-sports-ventures-anthony-precourt",
+  "target_type": "club",
+  "target": "columbus-crew",
+  "pct": null,
+  "control": true,
+  "start": "2013-07",
+  "end": "2019-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+   "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team",
+   "https://www.upi.com/Sports_News/2013/07/30/Hunt-family-sells-Columbus-Crew-to-Precourt-Sports-Ventures/83571375224347/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "columbus-crew-haslam-sports-group-jimmy-dee-haslam-2019-01",
+  "owner": "haslam-sports-group-jimmy-dee-haslam",
+  "target_type": "club",
+  "target": "columbus-crew",
+  "pct": 70,
+  "control": true,
+  "start": "2019-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation",
+   "https://www.columbuscrew.com/news/columbus-crew-and-scottsmiracle-gro-expand-long-standing-partnership-highlighted-by-stadium-naming-rights",
+   "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam",
+   "https://www.si.com/soccer/2019/01/09/columbus-crew-haslam-edwards-porter-bezbatchenko-mls-garber"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "columbus-crew-edwards-family-dr-pete-edwards-2019-01",
+  "owner": "edwards-family-dr-pete-edwards",
+  "target_type": "club",
+  "target": "columbus-crew",
+  "pct": 30,
+  "control": false,
+  "start": "2019-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fieldlevelmedia.com/mls/crew-owner-sells-stake-in-club-at-900m-valuation",
+   "https://www.columbuscrew.com/news/statements-major-league-soccer-precourt-sports-ventures-and-dee-and-jimmy-haslam"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dc-united-anschutz-entertainment-group-philip-anschutz-2001",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "dc-united",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2007-01",
+  "vehicle": null,
+  "sources": [
+   "https://mlssoccer.com/news/group-buys-united-33-million"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dc-united-victor-b-macfarlane-macfarlane-chang-d-c-soccer--2007-01",
+  "owner": "victor-b-macfarlane-macfarlane-chang-d-c-soccer-",
+  "target_type": "club",
+  "target": "dc-united",
+  "pct": null,
+  "control": true,
+  "start": "2007-01",
+  "end": "2009-05",
+  "vehicle": null,
+  "sources": [
+   "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+   "https://mlssoccer.com/news/group-buys-united-33-million",
+   "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dc-united-william-h-c-will-chang-2009-05",
+  "owner": "william-h-c-will-chang",
+  "target_type": "club",
+  "target": "dc-united",
+  "pct": null,
+  "control": true,
+  "start": "2009-05",
+  "end": "2012-07",
+  "vehicle": null,
+  "sources": [
+   "https://m.washingtontimes.com/news/2009/may/22/chang-assumes-control-of-united/",
+   "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/",
+   "https://www.mlssoccer.com/news/chang-becomes-sole-dc-united-owner"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dc-united-thohir-2012-07",
+  "owner": "thohir",
+  "target_type": "club",
+  "target": "dc-united",
+  "pct": null,
+  "control": true,
+  "start": "2012-07",
+  "end": "2018-08",
+  "vehicle": null,
+  "sources": [
+   "https://sportbusiness.com/news/d-c-united-restructures-ownership-group",
+   "https://wtop.com/news/2012/07/new-united-owners-to-jump-start/",
+   "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "dc-united-jason-levien-and-stephen-kaplan-2018-08",
+  "owner": "jason-levien-and-stephen-kaplan",
+  "target_type": "club",
+  "target": "dc-united",
+  "pct": null,
+  "control": true,
+  "start": "2018-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://wtop.com/dc-united/2025/09/dc-united-ownership-vows-changes-fans-uproar",
+   "https://www.mlssoccer.com/news/dc-united-announce-changes-mls-ownership-group"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fc-dallas-major-league-soccer-league-operated-dallas-burn-None",
+  "owner": "major-league-soccer-league-operated-dallas-burn",
+  "target_type": "club",
+  "target": "fc-dallas",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2003",
+  "vehicle": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fc-dallas-hunt-sports-group-hunt-family-2003",
+  "owner": "hunt-sports-group-hunt-family",
+  "target_type": "club",
+  "target": "fc-dallas",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.dallasnews.com/sports/2013/07/30/hunt-sports-group-sells-columbus-crew-fc-dallas-now-its-only-mls-team",
+   "https://www.fcdallas.com/club/legacy"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "houston-dynamo-anschutz-entertainment-group-philip-anschutz-2005-12",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "houston-dynamo",
+  "pct": null,
+  "control": true,
+  "start": "2005-12",
+  "end": "2015-12",
+  "vehicle": null,
+  "sources": [
+   "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls",
+   "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "houston-dynamo-gabriel-brener-2015-12",
+  "owner": "gabriel-brener",
+  "target_type": "club",
+  "target": "houston-dynamo",
+  "pct": null,
+  "control": true,
+  "start": "2015-12",
+  "end": "2021-06",
+  "vehicle": null,
+  "sources": [
+   "https://sportbusiness.com/news/aeg-hands-over-houston-dynamo-ownership-to-set-first-for-mls",
+   "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+   "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "houston-dynamo-oscar-de-la-hoya-2008-02",
+  "owner": "oscar-de-la-hoya",
+  "target_type": "club",
+  "target": "houston-dynamo",
+  "pct": 25,
+  "control": false,
+  "start": "2008-02",
+  "end": "2022-08",
+  "vehicle": null,
+  "sources": [
+   "https://thestriker.com/2021/05/26/revisiting-houston-dynamo-ownership-history",
+   "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+   "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "houston-dynamo-ted-segal-ejs-group-2021-06",
+  "owner": "ted-segal-ejs-group",
+  "target_type": "club",
+  "target": "houston-dynamo",
+  "pct": null,
+  "control": true,
+  "start": "2021-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://global.espn.com/football/houston-dynamo-fc/story/4390199/houston-dynamodash-near-$400-million-sale-to-ted-segal-sources",
+   "https://thestriker.com/2022/08/25/houston-dynamo-and-dash-owner-ted-segal-buys-out-gabriel-brener-oscar-de-la-hoya-and-ben-guill",
+   "https://www.houstondynamofc.com/houstondash/news/houston-dynamo-football-club-announces-ted-segal-increases-ownership-stake-in-th",
+   "https://www.si.com/soccer/2021/06/22/ted-segal-owner-houston-dynamo-dash-mls-nwsl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-miami-jorge-mas-jose-mas-and-david-beckham-2018-01",
+  "owner": "jorge-mas-jose-mas-and-david-beckham",
+  "target_type": "club",
+  "target": "inter-miami",
+  "pct": null,
+  "control": true,
+  "start": "2018-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/48552951/inter-miami-3-herons-future-lionel-messi-flashy-new-nu-stadium-home",
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-heron-sports-entertainment-as-club-continues-unprecedented-growth",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-miami-marcelo-claure-2018-01",
+  "owner": "marcelo-claure",
+  "target_type": "club",
+  "target": "inter-miami",
+  "pct": null,
+  "control": false,
+  "start": "2018-01",
+  "end": "2021-09",
+  "vehicle": null,
+  "sources": [
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-miami-masayoshi-son-2018-01",
+  "owner": "masayoshi-son",
+  "target_type": "club",
+  "target": "inter-miami",
+  "pct": null,
+  "control": false,
+  "start": "2018-01",
+  "end": "2021-09",
+  "vehicle": null,
+  "sources": [
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "inter-miami-ares-management-2021-09",
+  "owner": "ares-management",
+  "target_type": "club",
+  "target": "inter-miami",
+  "pct": null,
+  "control": false,
+  "start": "2021-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://global.espn.com/football/inter-miami-cf/story/4477117/david-beckham-increases-inter-miami-ownership-stake",
+   "https://intermiamicf.com/news/inter-miami-cf-announces-mas-brothers-beckham-increase-ownership-stake-in-the-cl"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "la-galaxy-anschutz-entertainment-group-philip-anschutz-1998",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "la-galaxy",
+  "pct": null,
+  "control": true,
+  "start": "1998",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf",
+   "https://www.lagalaxy.com/news/la-galaxy-parent-company-aeg-put-sale"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lafc-henry-nguyen-managing-partner-and-founding-group-2014-10",
+  "owner": "henry-nguyen-managing-partner-and-founding-group",
+  "target_type": "club",
+  "target": "lafc",
+  "pct": null,
+  "control": true,
+  "start": "2014-10",
+  "end": "2016-08",
+  "vehicle": null,
+  "sources": [
+   "https://www.mlssoccer.com/news/local-trio-takes-over-managing-owners-lafc",
+   "https://www.si.com/soccer/2014/11/07/henry-nguyen-tom-penn-mls-lafc-los-angeles-football-club",
+   "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lafc-larry-berg-lead-managing-owner-2016-08",
+  "owner": "larry-berg-lead-managing-owner",
+  "target_type": "club",
+  "target": "lafc",
+  "pct": null,
+  "control": true,
+  "start": "2016-08",
+  "end": "2023-01",
+  "vehicle": null,
+  "sources": [
+   "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/",
+   "https://www.mlssoccer.com/news/local-trio-takes-over-managing-owners-lafc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lafc-bennett-rosenthal-lead-managing-owner-with-brand-2023-01",
+  "owner": "bennett-rosenthal-lead-managing-owner-with-brand",
+  "target_type": "club",
+  "target": "lafc",
+  "pct": null,
+  "control": true,
+  "start": "2023-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://frontofficesports.com/article/lafc-wants-more-money-fewer-owners/",
+   "https://lafc.com/club/ownership"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "lafc-vincent-tan-2014-10",
+  "owner": "vincent-tan",
+  "target_type": "club",
+  "target": "lafc",
+  "pct": 20,
+  "control": false,
+  "start": "2014-10",
+  "end": "2021",
+  "vehicle": null,
+  "sources": [
+   "https://frontofficesports.com/article/the-rush-to-invest-in-mls-teams/",
+   "https://www.bloomberg.com/news/articles/2020-02-28/l-a-soccer-team-gets-record-setting-700-million-plus-valuation",
+   "https://www.timbers.com/news/major-league-soccer-awards-new-team-los-angeles"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "minnesota-united-dr-bill-mcguire-2015-03",
+  "owner": "dr-bill-mcguire",
+  "target_type": "club",
+  "target": "minnesota-united",
+  "pct": null,
+  "control": true,
+  "start": "2015-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lagalaxy.com/news/major-league-soccer-awards-expansion-team-minnesota",
+   "https://www.mprnews.org/story/2015/03/25/mls-soccer-minneapolis"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "cf-montreal-saputo-2010-05",
+  "owner": "saputo",
+  "target_type": "club",
+  "target": "cf-montreal",
+  "pct": null,
+  "control": true,
+  "start": "2010-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://dailyhive.com/vancouver/whitecaps-arent-only-canadian-mls-team-danger-relocating",
+   "https://www.foxsports.com/stories/mls/montreal-to-join-mls-in-2012-as-19th-team",
+   "https://www.foxsports.com/stories/soccer/montreal-to-join-mls-in-2012"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nashville-sc-john-r-ingram-nashville-soccer-holdings-llc-2017-12",
+  "owner": "john-r-ingram-nashville-soccer-holdings-llc",
+  "target_type": "club",
+  "target": "nashville-sc",
+  "pct": null,
+  "control": true,
+  "start": "2017-12",
+  "end": null,
+  "vehicle": "Nashville Soccer Holdings, LLC",
+  "sources": [
+   "https://mlssoccer.com/news/mls-awards-expansion-club-nashville",
+   "https://www.si.com/soccer/2017/12/21/mls-nashville-expansion-team-don-garber-john-ingram"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "new-england-revolution-kraft-family-the-kraft-group-1995",
+  "owner": "kraft-family-the-kraft-group",
+  "target_type": "club",
+  "target": "new-england-revolution",
+  "pct": null,
+  "control": true,
+  "start": "1995",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-cfg-2013-05",
+  "owner": "cfg",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 80,
+  "control": true,
+  "start": "2013-05",
+  "end": null,
+  "vehicle": "City Football Group US Holdco LLC",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+   "https://www.foxsports.com/articles/soccer/new-york-citys-etihad-park-to-open-on-july-17-2027",
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+   "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-yankee-global-enterprises-2013-05",
+  "owner": "yankee-global-enterprises",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 10,
+  "control": false,
+  "start": "2013-05",
+  "end": null,
+  "vehicle": "City Football Group US Holdco LLC",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group",
+   "https://www.si.com/soccer/2013/05/21/mls-expansion-team-new-york-city-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "nycfc-marcelo-claure-2024-09",
+  "owner": "marcelo-claure",
+  "target_type": "club",
+  "target": "nycfc",
+  "pct": 10,
+  "control": false,
+  "start": "2024-09",
+  "end": null,
+  "vehicle": "City Football Group US Holdco LLC",
+  "sources": [
+   "https://www.bloomberg.com/news/articles/2024-09-17/billionaire-marcelo-claure-buys-10-stake-in-nyc-soccer-group",
+   "https://www.newyorkcityfc.com/news/marcelo-claure-joins-new-york-city-fc-ownership-group"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "orlando-city-flavio-augusto-da-silva-None",
+  "owner": "flavio-augusto-da-silva",
+  "target_type": "club",
+  "target": "orlando-city",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-07",
+  "vehicle": null,
+  "sources": [
+   "https://stadiumdb.com/news/2021/05/florida_orlando_city_sold_along_with_stadium_to_vikings_owner",
+   "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "orlando-city-wilf-family-mark-zygi-leonard-wilf-2021-07",
+  "owner": "wilf-family-mark-zygi-leonard-wilf",
+  "target_type": "club",
+  "target": "orlando-city",
+  "pct": null,
+  "control": true,
+  "start": "2021-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "san-jose-earthquakes-john-fisher-and-lew-wolff-2007",
+  "owner": "john-fisher-and-lew-wolff",
+  "target_type": "club",
+  "target": "san-jose-earthquakes",
+  "pct": null,
+  "control": true,
+  "start": "2007",
+  "end": "2026-11",
+  "vehicle": null,
+  "sources": [
+   "https://abc7news.com/20040752/",
+   "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "san-jose-earthquakes-heath-freeman-2026-11",
+  "owner": "heath-freeman",
+  "target_type": "club",
+  "target": "san-jose-earthquakes",
+  "pct": null,
+  "control": true,
+  "start": "2026-11",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://abc7news.com/20040752/",
+   "https://www.insideworldfootball.com/2026/11/16/san-jose-earthquakes-sold-to-heath-freeman-for-625m/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sporting-kansas-city-hunt-family-kansas-city-wizards-1995",
+  "owner": "hunt-family-kansas-city-wizards",
+  "target_type": "club",
+  "target": "sporting-kansas-city",
+  "pct": null,
+  "control": true,
+  "start": "1995",
+  "end": "2006",
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation",
+   "https://law.marquette.edu/assets/sports-law/pdf/sports-facility-reports/sfr-v02-mls.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sporting-kansas-city-ongoal-llc-illig-family-lead-neal-patterson-pat--2006",
+  "owner": "ongoal-llc-illig-family-lead-neal-patterson-pat-",
+  "target_type": "club",
+  "target": "sporting-kansas-city",
+  "pct": 71,
+  "control": true,
+  "start": "2006",
+  "end": "2026-01",
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation",
+   "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sporting-kansas-city-peter-mallouk-2026-01",
+  "owner": "peter-mallouk",
+  "target_type": "club",
+  "target": "sporting-kansas-city",
+  "pct": 80,
+  "control": true,
+  "start": "2026-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://africa.espn.com/football/story/_/id/47663817/sporting-kc-majority-stake-sold-700m-valuation",
+   "https://www.si.com/soccer/sporting-kansas-city-sells-majority-stake-for-mls-record-fee-report"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "vancouver-whitecaps-greg-kerfoot-steve-luczo-jeff-mallett-steve-nash-2009",
+  "owner": "greg-kerfoot-steve-luczo-jeff-mallett-steve-nash",
+  "target_type": "club",
+  "target": "vancouver-whitecaps",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://wtop.com/news/2025/12/the-whitecaps-and-vancouver-agree-to-explore-new-stadium-in-hopes-of-fending-off-possible-move",
+   "https://www.tsn.ca/soccer/mls/article/whitecaps-ceo-says-sale-of-mls-team-no-closer-to-reality/",
+   "https://www.whitecapsfc.com/news/ownership-statement"
   ],
   "confidence": "A",
   "verification": "to_verify",

@@ -90,5 +90,6 @@ export const COUNTRY: Record<string, { en: string; it: string }> = {
   IRN: { en: 'Iran', it: 'Iran' }, KWT: { en: 'Kuwait', it: 'Kuwait' }, MEX: { en: 'Mexico', it: 'Messico' },
   CHE: { en: 'Switzerland', it: 'Svizzera' }, WAL: { en: 'Wales', it: 'Galles' }, DEU: { en: 'Germany', it: 'Germania' },
   PRT: { en: 'Portugal', it: 'Portogallo' }, QAT: { en: 'Qatar', it: 'Qatar' },
+  LUX: { en: 'Luxembourg', it: 'Lussemburgo' }, SGP: { en: 'Singapore', it: 'Singapore' }, ISR: { en: 'Israel', it: 'Israele' }, MCO: { en: 'Monaco', it: 'Monaco' }, ARM: { en: 'Armenia', it: 'Armenia' }, AZE: { en: 'Azerbaijan', it: 'Azerbaigian' }, LBN: { en: 'Lebanon', it: 'Libano' }, DZA: { en: 'Algeria', it: 'Algeria' }, KOR: { en: 'South Korea', it: 'Corea del Sud' }, MYS: { en: 'Malaysia', it: 'Malesia' }, NGA: { en: 'Nigeria', it: 'Nigeria' }, ZAF: { en: 'South Africa', it: 'Sudafrica' }, POL: { en: 'Poland', it: 'Polonia' }, SWE: { en: 'Sweden', it: 'Svezia' }, NOR: { en: 'Norway', it: 'Norvegia' }, DNK: { en: 'Denmark', it: 'Danimarca' }, ARG: { en: 'Argentina', it: 'Argentina' }, COL: { en: 'Colombia', it: 'Colombia' }, CYP: { en: 'Cyprus', it: 'Cipro' }, IRL: { en: 'Ireland', it: 'Irlanda' }, SCO: { en: 'Scotland', it: 'Scozia' },
 }
 export const country = (c: string | null, lang: Lang) => (c ? COUNTRY[c]?.[lang] ?? c : '—')

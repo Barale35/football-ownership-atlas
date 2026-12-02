@@ -85,189 +85,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "palace-johnson-2025",
-  "owner": "johnson",
-  "target_type": "club",
-  "target": "palace",
-  "pct": 43,
-  "control": true,
-  "start": "2025",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "palace-parish-2010",
-  "owner": "parish",
-  "target_type": "club",
-  "target": "palace",
-  "pct": 10.74,
-  "control": false,
-  "start": "2010",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "everton-friedkin-2024-12",
-  "owner": "friedkin",
-  "target_type": "club",
-  "target": "everton",
-  "pct": null,
-  "control": true,
-  "start": "2024-12",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "fulham-khan-2013",
-  "owner": "khan",
-  "target_type": "club",
-  "target": "fulham",
-  "pct": null,
-  "control": true,
-  "start": "2013",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "hull-ilicali-2022-01",
-  "owner": "ilicali",
-  "target_type": "club",
-  "target": "hull",
-  "pct": null,
-  "control": true,
-  "start": "2022-01",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "leeds-49ers-2023-07",
-  "owner": "49ers",
-  "target_type": "club",
-  "target": "leeds",
-  "pct": null,
-  "control": true,
-  "start": "2023-07",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "leeds-redbull-2024",
-  "owner": "red-bull-gmbh",
-  "target_type": "club",
-  "target": "leeds",
-  "pct": null,
-  "control": false,
-  "start": "2024",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "forest-marinakis-2017-05",
-  "owner": "marinakis",
-  "target_type": "club",
-  "target": "forest",
-  "pct": null,
-  "control": true,
-  "start": "2017-05",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "sunderland-kld-2021-02",
-  "owner": "kld",
-  "target_type": "club",
-  "target": "sunderland",
-  "pct": 64,
-  "control": true,
-  "start": "2021-02",
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
-  ],
-  "confidence": "B",
-  "verification": "verified",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "everton-moshiri-2016",
-  "owner": "moshiri",
-  "target_type": "club",
-  "target": "everton",
-  "pct": null,
-  "control": true,
-  "start": "2016",
-  "end": "2024-12",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "forest-hasawi-2012",
-  "owner": "hasawi",
-  "target_type": "club",
-  "target": "forest",
-  "pct": null,
-  "control": true,
-  "start": "2012",
-  "end": "2017-05",
-  "vehicle": null,
-  "sources": [],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "birmingham-wagner-None",
   "owner": "wagner",
   "target_type": "club",
@@ -5296,6 +5113,321 @@
    "https://global.nissannews.com/en/releases/140520-01-e",
    "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos",
    "https://www.f-marinos.com/en/news/detail/2026-06-25/01"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "everton-friedkin-2024-12",
+  "owner": "friedkin",
+  "target_type": "club",
+  "target": "everton",
+  "pct": 99.7,
+  "control": true,
+  "start": "2024-12",
+  "end": null,
+  "vehicle": "Roundhouse Capital Holdings Limited",
+  "sources": [
+   "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/",
+   "https://www.bbc.com/sport/football/articles/c4g39jge8gmo",
+   "https://www.evertonfc.com/news/2024/december/19/club-statement"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "everton-moshiri-2016",
+  "owner": "moshiri",
+  "target_type": "club",
+  "target": "everton",
+  "pct": 94.1,
+  "control": true,
+  "start": "2016",
+  "end": "2024-12",
+  "vehicle": "Blue Heaven Holdings",
+  "sources": [
+   "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/",
+   "https://www.bbc.com/sport/football/articles/c4g39jge8gmo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fulham-khan-2013-07",
+  "owner": "khan",
+  "target_type": "club",
+  "target": "fulham",
+  "pct": 100,
+  "control": true,
+  "start": "2013-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/",
+   "https://www.fulhamfc.com/more/company-details"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fulham-mohamed-al-fayed-1997",
+  "owner": "mohamed-al-fayed",
+  "target_type": "club",
+  "target": "fulham",
+  "pct": 100,
+  "control": true,
+  "start": "1997",
+  "end": "2013-07",
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hull-acun-ilicali-via-acun-medya-holdings-a-s-acm-spo-2022-01",
+  "owner": "acun-ilicali-via-acun-medya-holdings-a-s-acm-spo",
+  "target_type": "club",
+  "target": "hull",
+  "pct": 100,
+  "control": true,
+  "start": "2022-01",
+  "end": null,
+  "vehicle": "ACM Sports BV / Acun Medya Holding BV",
+  "sources": [
+   "https://whoistheownerof.com/who-owns-hull-city-fc-complete-ownership-2026/",
+   "https://www.wearehullcity.co.uk/company-details"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hull-allam-family-2010",
+  "owner": "allam-family",
+  "target_type": "club",
+  "target": "hull",
+  "pct": 100,
+  "control": true,
+  "start": "2010",
+  "end": "2022-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.mirror.co.uk/sport/football/news/premier-league-clubs-ownership-billionaires-37688433"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leeds-49ers-2023-07",
+  "owner": "49ers",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": 100,
+  "control": true,
+  "start": "2023-07",
+  "end": null,
+  "vehicle": "49ers Enterprises Global Football Group LLC",
+  "sources": [
+   "https://whoowns.co.uk/football-clubs/leeds-united/",
+   "https://www.leedsunited.com/en/corporate"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "leeds-andrea-radrizzani-aser-group-2017",
+  "owner": "andrea-radrizzani-aser-group",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": "2023-07",
+  "vehicle": "Aser Group / Greenfield Investment",
+  "sources": [
+   "https://legalclarity.org/who-owns-leeds-united-current-owners-and-investors/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "forest-marinakis-2017-05",
+  "owner": "marinakis",
+  "target_type": "club",
+  "target": "forest",
+  "pct": 80,
+  "control": true,
+  "start": "2017-05",
+  "end": null,
+  "vehicle": "NF Football Investments Limited",
+  "sources": [
+   "https://legalclarity.org/who-owns-nottingham-forest-now-full-ownership-structure/",
+   "https://www.nottinghamforest.news/club/owner/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "forest-hasawi-2012",
+  "owner": "hasawi",
+  "target_type": "club",
+  "target": "forest",
+  "pct": 100,
+  "control": true,
+  "start": "2012",
+  "end": "2017-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.nottinghamforest.news/club/owner/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sunderland-kld-2021-02",
+  "owner": "kld",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 64,
+  "control": true,
+  "start": "2021-02",
+  "end": null,
+  "vehicle": "Mercator / Bia Sports Group",
+  "sources": [
+   "https://www.sunderlandafc.news/club/owners/",
+   "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-kyril-louis-dreyfus-juan-sartori-8514657"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sunderland-juan-sartori-2018",
+  "owner": "juan-sartori",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 36,
+  "control": false,
+  "start": "2018",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.sunderlandafc.news/club/owners/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sunderland-stewart-donald-et-al-2018",
+  "owner": "stewart-donald-et-al",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": null,
+  "control": true,
+  "start": "2018",
+  "end": "2023",
+  "vehicle": null,
+  "sources": [
+   "https://www.sunderlandafc.news/club/owners/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-johnson-2025-07",
+  "owner": "johnson",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 43,
+  "control": true,
+  "start": "2025-07",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/",
+   "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-josh-harris-2015",
+  "owner": "josh-harris",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 18,
+  "control": false,
+  "start": "2015",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-david-blitzer-bolt-football-holdings-2015",
+  "owner": "david-blitzer-bolt-football-holdings",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 18,
+  "control": false,
+  "start": "2015",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-parish-2010",
+  "owner": "parish",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 10,
+  "control": false,
+  "start": "2010",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "palace-john-textor-eagle-football-holdings-2021",
+  "owner": "john-textor-eagle-football-holdings",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 43,
+  "control": false,
+  "start": "2021",
+  "end": "2025-07",
+  "vehicle": "Eagle Football Holdings",
+  "sources": [
+   "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/"
   ],
   "confidence": "B",
   "verification": "to_verify",

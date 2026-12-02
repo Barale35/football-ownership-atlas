@@ -4942,5 +4942,209 @@
    "en": "[external AI research] Annuncio ufficiale del 25 giugno 2026. Il prezzo non è stato divulgato. Le parti mantengono una partnership sportiva.",
    "it": ""
   }
+ },
+ {
+  "id": "everton-2024-12-0",
+  "date": "2024-12",
+  "club": "everton",
+  "buyer": [
+   "friedkin"
+  ],
+  "seller": [
+   "Farhad Moshiri (Blue Heaven Holdings)"
+  ],
+  "stake_pct": 94.1,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 67400000,
+   "currency": "GBP"
+  },
+  "includes_debt": true,
+  "structure": "Equity purchase of 94.1% plus debt-to-equity conversion of ~£450m shareholder loans; total acquisition cost reported ~£331m including costs/debt; further capital injections post-deal",
+  "sources": [
+   "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/",
+   "https://www.ft.com/content/0c72fee3-a5b8-4b18-9c63-6919618d45b9",
+   "https://www.liverpoolecho.co.uk/sport/football/football-news/new-accounts-show-what-friedkins-33771345"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] £25m upfront + £42.4m deferred to Moshiri; higher headline figures (~£400m) include debt/refinancing",
+   "it": ""
+  }
+ },
+ {
+  "id": "fulham-2013-07-0",
+  "date": "2013-07",
+  "club": "fulham",
+  "buyer": [
+   "khan"
+  ],
+  "seller": [
+   "Mohamed Al Fayed"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": "GBP"
+  },
+  "includes_debt": false,
+  "structure": "100% acquisition, debt-free",
+  "sources": [
+   "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/",
+   "https://www.fulhamweb.co.uk/mohamed-al-fayed-sells-fulham-fc-to-shahid-khan.aspx"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Reported estimates £150-200m but not officially confirmed; null used",
+   "it": ""
+  }
+ },
+ {
+  "id": "hull-2022-01-0",
+  "date": "2022-01",
+  "club": "hull",
+  "buyer": [],
+  "seller": [
+   "Allam family"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 25000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "100% acquisition",
+  "sources": [
+   "https://www.bloomberg.com/news/features/2026-12-01/premier-league-hull-city-owner-acun-ilicali-wants-to-challenge-football-s-elite",
+   "https://www.straitstimes.com/sport/football/the-turkish-media-mogul-making-hull-citys-premier-league-dreams-reality"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Initial £25m; total investment since ~£100m reported",
+   "it": ""
+  }
+ },
+ {
+  "id": "leeds-2023-07-0",
+  "date": "2023-07",
+  "club": "leeds",
+  "buyer": [
+   "49ers"
+  ],
+  "seller": [
+   "Andrea Radrizzani"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Full takeover completing prior minority stake",
+  "sources": [
+   "https://legalclarity.org/who-owns-leeds-united-current-owners-and-investors/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Reported valuation ~£170m at time but not confirmed as exact equity price",
+   "it": ""
+  }
+ },
+ {
+  "id": "forest-2017-05-0",
+  "date": "2017-05",
+  "club": "forest",
+  "buyer": [],
+  "seller": [
+   "Fawaz Al Hasawi"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 50000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "100% acquisition",
+  "sources": [
+   "https://www.nottinghamforest.news/club/owner/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "sunderland-2021-02-0",
+  "date": "2021-02",
+  "club": "sunderland",
+  "buyer": [
+   "kld"
+  ],
+  "seller": [
+   "Stewart Donald consortium"
+  ],
+  "stake_pct": 41,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Controlling interest acquisition; later increases to 64%",
+  "sources": [
+   "https://www.safc.com/news/club-news/2021/february/kld-acquires-controlling-interest-in-sunderland-afc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Further buyout of remaining Donald stake in 2023",
+   "it": ""
+  }
+ },
+ {
+  "id": "palace-2025-07-0",
+  "date": "2025-07",
+  "club": "palace",
+  "buyer": [
+   "johnson"
+  ],
+  "seller": [
+   "John Textor / Eagle Football Holdings"
+  ],
+  "stake_pct": 43,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 190000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": "Sale of 43% stake",
+  "sources": [
+   "https://www.sportcal.com/financial/crystal-palace-seeking-outside-investment-once-again-turn-to-raine-group/",
+   "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Reported ~£190m / ~$256m",
+   "it": ""
+  }
  }
 ]

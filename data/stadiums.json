@@ -1978,5 +1978,80 @@
   },
   "capacity_source": "https://www.cityfootballgroup.com/clubs/yokohama-f.-marinos",
   "verification": "to_verify"
+ },
+ {
+  "id": "everton-stadium",
+  "name": "Hill Dickinson Stadium",
+  "city": "Liverpool",
+  "capacity": 52769,
+  "opened": 2025,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.theguardian.com/football/2026/oct/09/everton-owner-friedkin-group-exploring-sale-club",
+  "verification": "to_verify"
+ },
+ {
+  "id": "fulham-stadium",
+  "name": "Craven Cottage",
+  "city": "London",
+  "capacity": 28107,
+  "opened": 1896,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fulhamfc.com/more/frequently-asked-questions/craven-cottage",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hull-stadium",
+  "name": "MKM Stadium",
+  "city": "Hull",
+  "capacity": 24983,
+  "opened": 2002,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumdb.com/stadiums/eng/kc_stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "leeds-stadium",
+  "name": "Elland Road",
+  "city": "Leeds",
+  "capacity": 37645,
+  "opened": 1898,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.leedsunited.com/en/news/elland-road-ownership-transferred-back-to-leeds-united",
+  "verification": "to_verify"
+ },
+ {
+  "id": "forest-stadium",
+  "name": "City Ground",
+  "city": "Nottingham",
+  "capacity": 31212,
+  "opened": 1898,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.bbc.co.uk/news/articles/c862er3v5245o",
+  "verification": "to_verify"
  }
 ]

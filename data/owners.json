@@ -675,8 +675,8 @@
   "id": "marinakis",
   "name": "Evangelos Marinakis",
   "type": "individual",
-  "hq_country": "GRE",
-  "ubo_country": "GRE",
+  "hq_country": "GRC",
+  "ubo_country": "GRC",
   "state_link": null,
   "note": {
    "en": "Also owns Olympiacos and Rio Ave.",
@@ -3128,6 +3128,102 @@
   "state_link": false,
   "note": {
    "en": "[external AI research] Nissan è il principale azionista storico e ha riacquisito tutte le azioni detenute da CFG nel giugno 2026. La percentuale complessiva attuale non è stata verificata.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mohamed-al-fayed",
+  "name": "Mohamed Al Fayed",
+  "type": "individual",
+  "hq_country": "EGY",
+  "ubo_country": "EGY",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "acun-ilicali-via-acun-medya-holdings-a-s-acm-spo",
+  "name": "Acun Ilicali (via Acun Medya Holdings A.Ş. / ACM Sports BV)",
+  "type": "individual",
+  "hq_country": "TUR",
+  "ubo_country": "TUR",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "allam-family",
+  "name": "Allam family",
+  "type": "family",
+  "hq_country": "GBR",
+  "ubo_country": "EGY",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "andrea-radrizzani-aser-group",
+  "name": "Andrea Radrizzani (Aser Group)",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] 49ers held minority from ~2018 rising to majority then full buyout",
+   "it": ""
+  }
+ },
+ {
+  "id": "juan-sartori",
+  "name": "Juan Sartori",
+  "type": "individual",
+  "hq_country": "URY",
+  "ubo_country": "URY",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "stewart-donald-et-al",
+  "name": "Stewart Donald et al.",
+  "type": "individual",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Bought from Ellis Short; residual sold 2023",
+   "it": ""
+  }
+ },
+ {
+  "id": "josh-harris",
+  "name": "Josh Harris",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-textor-eagle-football-holdings",
+  "name": "John Textor (Eagle Football Holdings)",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research]",
    "it": ""
   }
  }

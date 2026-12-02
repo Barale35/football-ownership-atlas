@@ -405,7 +405,7 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "Liverpool",
-  "stadium": "hilldickinson",
+  "stadium": "everton-stadium",
   "ownership_model": "private",
   "coverage": "full"
  },
@@ -415,7 +415,7 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "London",
-  "stadium": "craven",
+  "stadium": "fulham-stadium",
   "ownership_model": "private",
   "coverage": "full"
  },
@@ -425,7 +425,7 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "Hull",
-  "stadium": "mkm",
+  "stadium": "hull-stadium",
   "ownership_model": "private",
   "coverage": "full"
  },
@@ -445,7 +445,7 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "Leeds",
-  "stadium": "elland",
+  "stadium": "leeds-stadium",
   "ownership_model": "private",
   "coverage": "full"
  },
@@ -485,7 +485,7 @@
   "league": "eng-1",
   "country": "ENG",
   "city": "Nottingham",
-  "stadium": "cityground",
+  "stadium": "forest-stadium",
   "ownership_model": "private",
   "coverage": "full"
  },

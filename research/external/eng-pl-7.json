@@ -1,0 +1,609 @@
+{
+ "scope": "Ownership and stadium data for Everton, Fulham, Hull City, Leeds United, Nottingham Forest, Sunderland, Crystal Palace as of December 2026",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "everton",
+   "name": "Everton FC",
+   "city": "Liverpool",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Hill Dickinson Stadium",
+    "capacity": 52769,
+    "opened": 2025,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.theguardian.com/football/2026/oct/09/everton-owner-friedkin-group-exploring-sale-club"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "The Friedkin Group (Dan Friedkin via Roundhouse Capital Holdings / Toffee Investments LLC)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 99.7,
+     "control": true,
+     "start": "2024-12",
+     "end": null,
+     "vehicle": "Roundhouse Capital Holdings Limited",
+     "sources": [
+      "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/",
+      "https://www.bbc.com/sport/football/articles/c4g39jge8gmo",
+      "https://www.evertonfc.com/news/2024/december/19/club-statement"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Exploring sale of controlling interest as of Oct 2026; minority shares ~0.3%"
+    },
+    {
+     "owner_name": "Farhad Moshiri (Blue Heaven Holdings)",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "IRN",
+     "state_link": null,
+     "pct": 94.1,
+     "control": true,
+     "start": "2016",
+     "end": "2024-12",
+     "vehicle": "Blue Heaven Holdings",
+     "sources": [
+      "https://www.bbc.com/sport/football/articles/c4g39jge8gmo",
+      "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Increased to 94.1% by 2022"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-12",
+     "buyer": "The Friedkin Group (Roundhouse Capital Holdings)",
+     "seller": "Farhad Moshiri (Blue Heaven Holdings)",
+     "stake_pct": 94.1,
+     "price_eur": null,
+     "price_original": {
+      "amount": 67400000,
+      "currency": "GBP"
+     },
+     "includes_debt": true,
+     "implied_value_eur": null,
+     "structure": "Equity purchase of 94.1% plus debt-to-equity conversion of ~£450m shareholder loans; total acquisition cost reported ~£331m including costs/debt; further capital injections post-deal",
+     "sources": [
+      "https://theesk.org/2026/10/25/the-analysis-series-everton-fc-what-the-friedkin-group-paid-what-has-been-invested-since-and-what-recent-premier-league-deals-say-about-the-price/",
+      "https://www.liverpoolecho.co.uk/sport/football/football-news/new-accounts-show-what-friedkins-33771345",
+      "https://www.ft.com/content/0c72fee3-a5b8-4b18-9c63-6919618d45b9"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] £25m upfront + £42.4m deferred to Moshiri; higher headline figures (~£400m) include debt/refinancing"
+    }
+   ]
+  },
+  {
+   "id": "fulham",
+   "name": "Fulham FC",
+   "city": "London",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Craven Cottage",
+    "capacity": 28107,
+    "opened": 1896,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.fulhamfc.com/more/frequently-asked-questions/craven-cottage"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Shahid Khan (Khan family)",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2013-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.fulhamfc.com/more/company-details",
+      "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Son Tony Khan involved in football operations"
+    },
+    {
+     "owner_name": "Mohamed Al Fayed",
+     "owner_type": "individual",
+     "hq_country": "EGY",
+     "ubo_country": "EGY",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "1997",
+     "end": "2013-07",
+     "vehicle": null,
+     "sources": [
+      "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-07",
+     "buyer": "Shahid Khan",
+     "seller": "Mohamed Al Fayed",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "100% acquisition, debt-free",
+     "sources": [
+      "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/",
+      "https://www.fulhamweb.co.uk/mohamed-al-fayed-sells-fulham-fc-to-shahid-khan.aspx"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Reported estimates £150-200m but not officially confirmed; null used"
+    }
+   ]
+  },
+  {
+   "id": "hull",
+   "name": "Hull City AFC",
+   "city": "Hull",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "MKM Stadium",
+    "capacity": 24983,
+    "opened": 2002,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://stadiumdb.com/stadiums/eng/kc_stadium"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Acun Ilicali (via Acun Medya Holdings A.Ş. / ACM Sports BV)",
+     "owner_type": "individual",
+     "hq_country": "TUR",
+     "ubo_country": "TUR",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2022-01",
+     "end": null,
+     "vehicle": "ACM Sports BV / Acun Medya Holding BV",
+     "sources": [
+      "https://www.wearehullcity.co.uk/company-details",
+      "https://whoistheownerof.com/who-owns-hull-city-fc-complete-ownership-2026/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research]"
+    },
+    {
+     "owner_name": "Allam family",
+     "owner_type": "family",
+     "hq_country": "GBR",
+     "ubo_country": "EGY",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2010",
+     "end": "2022-01",
+     "vehicle": null,
+     "sources": [
+      "https://www.mirror.co.uk/sport/football/news/premier-league-clubs-ownership-billionaires-37688433"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-01",
+     "buyer": "Acun Ilicali / Acun Medya",
+     "seller": "Allam family",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 25000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "100% acquisition",
+     "sources": [
+      "https://www.straitstimes.com/sport/football/the-turkish-media-mogul-making-hull-citys-premier-league-dreams-reality",
+      "https://www.bloomberg.com/news/features/2026-12-01/premier-league-hull-city-owner-acun-ilicali-wants-to-challenge-football-s-elite"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Initial £25m; total investment since ~£100m reported"
+    }
+   ]
+  },
+  {
+   "id": "leeds",
+   "name": "Leeds United FC",
+   "city": "Leeds",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Elland Road",
+    "capacity": 37645,
+    "opened": 1898,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.leedsunited.com/en/news/elland-road-ownership-transferred-back-to-leeds-united"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "49ers Enterprises (York family / Paraag Marathe control via Partners LLC)",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2023-07",
+     "end": null,
+     "vehicle": "49ers Enterprises Global Football Group LLC",
+     "sources": [
+      "https://www.leedsunited.com/en/corporate",
+      "https://whoowns.co.uk/football-clubs/leeds-united/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Seeking minority investment as of late 2026; economic interests held by multiple investors including Red Bull <10%"
+    },
+    {
+     "owner_name": "Andrea Radrizzani (Aser Group)",
+     "owner_type": "individual",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2017",
+     "end": "2023-07",
+     "vehicle": "Aser Group / Greenfield Investment",
+     "sources": [
+      "https://legalclarity.org/who-owns-leeds-united-current-owners-and-investors/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] 49ers held minority from ~2018 rising to majority then full buyout"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-07",
+     "buyer": "49ers Enterprises",
+     "seller": "Andrea Radrizzani",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Full takeover completing prior minority stake",
+     "sources": [
+      "https://legalclarity.org/who-owns-leeds-united-current-owners-and-investors/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Reported valuation ~£170m at time but not confirmed as exact equity price"
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "Nottingham Forest FC",
+   "city": "Nottingham",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "City Ground",
+    "capacity": 31212,
+    "opened": 1898,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.bbc.co.uk/news/articles/c862er3v5245o"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Evangelos Marinakis (NF Football Investments; with Sokratis Kominakis minority)",
+     "owner_type": "individual",
+     "hq_country": "GRC",
+     "ubo_country": "GRC",
+     "state_link": null,
+     "pct": 80,
+     "control": true,
+     "start": "2017-05",
+     "end": null,
+     "vehicle": "NF Football Investments Limited",
+     "sources": [
+      "https://legalclarity.org/who-owns-nottingham-forest-now-full-ownership-structure/",
+      "https://www.nottinghamforest.news/club/owner/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Temporary blind trust arrangements for UEFA multi-club rules in some seasons; Kominakis ~20%"
+    },
+    {
+     "owner_name": "Fawaz Al Hasawi",
+     "owner_type": "individual",
+     "hq_country": "KWT",
+     "ubo_country": "KWT",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2012",
+     "end": "2017-05",
+     "vehicle": null,
+     "sources": [
+      "https://www.nottinghamforest.news/club/owner/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-05",
+     "buyer": "Evangelos Marinakis consortium (NF Football Investments)",
+     "seller": "Fawaz Al Hasawi",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 50000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "100% acquisition",
+     "sources": [
+      "https://www.nottinghamforest.news/club/owner/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    }
+   ]
+  },
+  {
+   "id": "sunderland",
+   "name": "Sunderland AFC",
+   "city": "Sunderland",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadium of Light",
+    "capacity": null,
+    "opened": 1997,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Kyril Louis-Dreyfus",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": 64,
+     "control": true,
+     "start": "2021-02",
+     "end": null,
+     "vehicle": "Mercator / Bia Sports Group",
+     "sources": [
+      "https://www.sunderlandafc.news/club/owners/",
+      "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-kyril-louis-dreyfus-juan-sartori-8514657"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Became controlling then increased; Juan Sartori 36%"
+    },
+    {
+     "owner_name": "Juan Sartori",
+     "owner_type": "individual",
+     "hq_country": "URY",
+     "ubo_country": "URY",
+     "state_link": null,
+     "pct": 36,
+     "control": false,
+     "start": "2018",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.sunderlandafc.news/club/owners/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    },
+    {
+     "owner_name": "Stewart Donald et al.",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2018",
+     "end": "2023",
+     "vehicle": null,
+     "sources": [
+      "https://www.sunderlandafc.news/club/owners/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Bought from Ellis Short; residual sold 2023"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-02",
+     "buyer": "Kyril Louis-Dreyfus",
+     "seller": "Stewart Donald consortium",
+     "stake_pct": 41,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Controlling interest acquisition; later increases to 64%",
+     "sources": [
+      "https://www.safc.com/news/club-news/2021/february/kld-acquires-controlling-interest-in-sunderland-afc"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Further buyout of remaining Donald stake in 2023"
+    }
+   ]
+  },
+  {
+   "id": "palace",
+   "name": "Crystal Palace FC",
+   "city": "London",
+   "country": "GBR",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Selhurst Park",
+    "capacity": null,
+    "opened": 1924,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Woody Johnson",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 43,
+     "control": true,
+     "start": "2025-07",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/",
+      "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Largest shareholder; seeking further investment 2026"
+    },
+    {
+     "owner_name": "Josh Harris",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 18,
+     "control": false,
+     "start": "2015",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    },
+    {
+     "owner_name": "David Blitzer",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 18,
+     "control": false,
+     "start": "2015",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research]"
+    },
+    {
+     "owner_name": "Steve Parish",
+     "owner_type": "individual",
+     "hq_country": "GBR",
+     "ubo_country": "GBR",
+     "state_link": null,
+     "pct": 10,
+     "control": false,
+     "start": "2010",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://legalclarity.org/who-owns-crystal-palace-current-ownership-breakdown/"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Chairman"
+    },
+    {
+     "owner_name": "John Textor (Eagle Football Holdings)",
+     "owner_type": "mco_holding",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 43,
+     "control": false,
+     "start": "2021",
+     "end": "2025-07",
+     "vehicle": "Eagle Football Holdings",
+     "sources": [
+      "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research]"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-07",
+     "buyer": "Woody Johnson",
+     "seller": "John Textor / Eagle Football Holdings",
+     "stake_pct": 43,
+     "price_eur": null,
+     "price_original": {
+      "amount": 190000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Sale of 43% stake",
+     "sources": [
+      "https://www.sportsbusinessjournal.com/Articles/2025/07/24/crystal-palace-minority-sale-to-woody-johnson-officially-complete/",
+      "https://www.sportcal.com/financial/crystal-palace-seeking-outside-investment-once-again-turn-to-raine-group/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Reported ~£190m / ~$256m"
+    }
+   ]
+  }
+ ]
+}

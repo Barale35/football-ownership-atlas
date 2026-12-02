@@ -3382,5 +3382,161 @@
    "en": "[external AI research] Partecipazione del 37,5% acquisita nella transazione completata il 22 agosto 2012, con controllo congiunto insieme a BCE.",
    "it": ""
   }
+ },
+ {
+  "id": "blue-crow-sports-group",
+  "name": "Blue Crow Sports Group",
+  "type": "mco_holding",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Contrôle effectif présenté le 2025-07-02 par Jeff Luhnow. Ouest-France écrit « 96 % » ; l'AFP via Le Parisien écrit 96,21 %, part jusqu'alors détenue par Vincent Volpe. Prix non publié. Les 3,79 % restants sont dispersés entre environ 235 petits porteurs : aucun minoritaire >10 % identifié. Avant juillet 2015, aucun actionnaire de contrôle unique n'a été établi dans les sources ouvertes : Jean-Pierre Louvel était président (succession actée le 2015-07-27) d'une SASP au capital ouvert.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vincent-volpe",
+  "name": "Vincent Volpe",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] AG du 2015-07-04 : 90 % via 3,5 M€ apportés au capital. La participation était de 96,21 % au moment de la revente (AFP). Présidence à compter du 2015-07-27.",
+   "it": ""
+  }
+ },
+ {
+  "id": "agache-sport-famille-arnault",
+  "name": "Agache Sport (famille Arnault)",
+  "type": "family",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Clôture le 2024-11-29. Antoine Arnault est président depuis le 2026-11-09 ; cela ne change pas le contrôle. Au 2026-11-09, Le Figaro/AFP écrit encore qu'Alter Paris « devrait » céder ses 29,8 % : la cession n'est pas documentée comme close. Prix d'acquisition non publié.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alter-paris-pierre-ferracci",
+  "name": "Alter Paris (Pierre Ferracci)",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Minoritaire >10 % toujours inscrit à cette quote-part le 2026-11-09. BRI Sports Holdings (Lycamobile) à 7,2 % est sous le seuil et n'est pas listé.",
+   "it": ""
+  }
+ },
+ {
+  "id": "pierre-ferracci-alter-paris",
+  "name": "Pierre Ferracci (Alter Paris)",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Dirigeant depuis 2012 (Le Figaro) et vendeur majoritaire en novembre 2024 (RFI : « ancien actionnaire majoritaire »). La date exacte du franchissement de 50 % n'est pas dans les pages ouvertes ; le contrôle antérieur à 2012 n'est pas établi.",
+   "it": ""
+  }
+ },
+ {
+  "id": "said-chabane",
+  "name": "Saïd Chabane",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Toujours décrit comme propriétaire et actionnaire majoritaire en novembre 2026. Pourcentage actuel non publié. À l'annonce du 2011-11-22, 66 % étaient détenus conjointement avec Bertrand Baudaire : la part personnelle exacte de Chabane n'est pas retenue. Aucun minoritaire actuel >10 % documenté. Chabane a quitté la présidence opérationnelle (fils Romain, puis directoire) sans céder le contrôle.",
+   "it": ""
+  }
+ },
+ {
+  "id": "willy-bernard",
+  "name": "Willy Bernard",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] 51 % à l'achat de juin 2006. Quote-part éventuellement modifiée avant 2011 : non retenue.",
+   "it": ""
+  }
+ },
+ {
+  "id": "patrick-norbert",
+  "name": "Patrick Norbert",
+  "type": "individual",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Identifié seulement comme vendeur en juin 2006. Date de prise de contrôle et pourcentage non établis ; rien de sourcé sur un contrôleur antérieur entre 2000 et cette vente.",
+   "it": ""
+  }
+ },
+ {
+  "id": "james-zhou",
+  "name": "James Zhou",
+  "type": "individual",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Prise de contrôle officielle le 2016-10-13 via ORG Packaging. Sportune (2026-09-04), citant des documents d'une augmentation de capital réservée à ORT Sports Limited, société qu'il contrôle : plus de 97 % du capital et des droits de vote après conversion de 10 M€ de créances ; capital social porté à 41 M€. L'association AJA passe d'un plancher statutaire de 2 % à 1 % : aucun minoritaire >10 %. Le communiqué du club du 2026-06-05 le désigne toujours comme propriétaire.",
+   "it": ""
+  }
+ },
+ {
+  "id": "famille-limido",
+  "name": "Famille Limido",
+  "type": "family",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] AJA XXL détient 60 % après un apport de 5 M€ ; l'association conserve 40 % et, à cette date, les installations et le numéro d'affiliation. Guy Cotret devient président le vendredi précédant le 2013-04-19, sur départ de Gérard Bourgoin. Après le décès d'Emmanuel Limido, les titres sont chez Corinne Limido.",
+   "it": ""
+  }
+ },
+ {
+  "id": "association-aja-football",
+  "name": "Association AJA Football",
+  "type": "members",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Contrôle associatif jusqu'à l'entrée à 60 % d'AJA XXL. Pourcentage exact détenu par l'association juste avant avril 2013 non chiffré dans la page ouverte (elle garde ensuite 40 %). Gérard Bourgoin était président de la SAOS au moment de la cession de contrôle.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jay-sugarman",
+  "name": "Jay Sugarman",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Principal owner depuis l'origine de la franchise d'expansion (2008) ; toujours en fonction en juillet 2025. Véhicule cité tantôt Keystone Sports & Entertainment, tantôt Union Sports & Entertainment : non tranché. Aucun minoritaire dont la part dépasse 10 % n'est chiffré (Kevin Durant et d'autres sont cités sans pourcentage). MLS single-entity : droits d'exploitant.",
+   "it": ""
+  }
+ },
+ {
+  "id": "merritt-paulson",
+  "name": "Merritt Paulson",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "[external AI research] Le club le désigne comme Owner des Timbers et de Timbers2. Franchise d'expansion MLS 2009, jeu en 2011. Il a vendu les Portland Thorns (NWSL) et conservé les Timbers. Pourcentage exact non publié. Une prise de participation de 15 % d'Arctos en 2021 portait sur l'organisation Timbers/Thorns ; aucun document ouvert ne confirme que cette part existe encore dans Peregrine après la cession des Thorns : non listée.",
+   "it": ""
+  }
  }
 ]

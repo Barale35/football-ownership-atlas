@@ -5379,5 +5379,235 @@
    "en": "[external AI research] Operazione completata il 1 ottobre 2026 per CAD 4,35 miliardi. Rogers ha dichiarato che l'intero 25% residuo era detenuto da Kilmer Sports Inc.",
    "it": ""
   }
+ },
+ {
+  "id": "le-havre-2015-07-0",
+  "date": "2015-07",
+  "club": "le-havre",
+  "buyer": [
+   "vincent-volpe"
+  ],
+  "seller": [
+   "Actionnaires existants (dilution par augmentation de capital)"
+  ],
+  "stake_pct": 90,
+  "price_eur": 3500000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 3500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Augmentation de capital approuvée à 92 % par l'AG du 2015-07-04. Le communiqué du club, cité par Le Figaro, distingue 3,5 M€ au capital (90 % des parts) et 6,5 M€ « mobilisés pour investir dans le projet », non additionnés ici au prix d'acquisition.",
+  "sources": [
+   "https://www.lefigaro.fr/sports/football/ligue-2/fil-info/le-hac-rachete-par-un-americain-758678"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Présidence transférée le 2015-07-27, après délai légal, en succession de Jean-Pierre Louvel.",
+   "it": ""
+  }
+ },
+ {
+  "id": "le-havre-2025-06-1",
+  "date": "2025-06",
+  "club": "le-havre",
+  "buyer": [
+   "blue-crow-sports-group"
+  ],
+  "seller": [
+   "Vincent Volpe"
+  ],
+  "stake_pct": 96.21,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Cession de la société luxembourgeoise détentrice de la majorité (Football Club Investment), et non une cession directe des actions du club. Signature rapportée le 2025-06-27 (« c'est signé ») ; présentation publique le 2025-07-02.",
+  "sources": [
+   "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-le-havre-vendu-au-fonds-dinvestissement-americain-blue-crow-sports-group-27-06-2025-SLQBUREJOJAAFIGDQJVVYWIOCA.php",
+   "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Montant non communiqué. Écart de libellé du pourcentage : 96 % (Ouest-France) contre 96,21 % (AFP).",
+   "it": ""
+  }
+ },
+ {
+  "id": "paris-fc-2024-11-0",
+  "date": "2024-11",
+  "club": "paris-fc",
+  "buyer": [
+   "agache-sport-famille-arnault"
+  ],
+  "seller": [
+   "Alter Paris (Pierre Ferracci) et autres cédants minoritaires"
+  ],
+  "stake_pct": 52.4,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Cession de titres close le 2024-11-29. Agache Sport 52,4 % (contrôle), Red Bull 10,6 %, Alter Paris conserve 29,8 %, BRI 7,2 %. Ferracci confirmé président à cette date.",
+  "sources": [
+   "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+   "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Aucun prix de cession publié dans le communiqué ni par RFI. stake_pct ici = part prise par l'actionnaire de contrôle, pas le total acheté par Red Bull.",
+   "it": ""
+  }
+ },
+ {
+  "id": "angers-2006-06-0",
+  "date": "2006-06",
+  "club": "angers",
+  "buyer": [
+   "willy-bernard"
+  ],
+  "seller": [
+   "Patrick Norbert"
+  ],
+  "stake_pct": 51,
+  "price_eur": 700000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 700000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Rachat du club ; Bernard devient actionnaire majoritaire à 51 %.",
+  "sources": [
+   "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research]",
+   "it": ""
+  }
+ },
+ {
+  "id": "angers-2011-11-1",
+  "date": "2011-11",
+  "club": "angers",
+  "buyer": [
+   "said-chabane"
+  ],
+  "seller": [
+   "Willy Bernard"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Cession du contrôle annoncée le 2011-11-22. Chabane et Bertrand Baudaire détiennent ensemble 66 %. Prix non publié.",
+  "sources": [
+   "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] L'Équipe ne sépare pas la part de Chabane de celle de Baudaire. Nomination formelle indiquée comme devant intervenir en assemblée après l'annonce.",
+   "it": ""
+  }
+ },
+ {
+  "id": "auxerre-2013-04-0",
+  "date": "2013-04",
+  "club": "auxerre",
+  "buyer": [],
+  "seller": [
+   "Association AJA Football (dilution)"
+  ],
+  "stake_pct": 60,
+  "price_eur": 5000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Apport en fonds propres de 5 M€ donnant 60 % du capital de la SAOS. L'association conserve 40 %.",
+  "sources": [
+   "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Franceinfo/AFP ne précise pas si le chèque est strictement du capital social ou inclut un compte courant.",
+   "it": ""
+  }
+ },
+ {
+  "id": "auxerre-2016-10-1",
+  "date": "2016-10",
+  "club": "auxerre",
+  "buyer": [],
+  "seller": [
+   "Corinne Limido (AJA XXL)"
+  ],
+  "stake_pct": 60,
+  "price_eur": 7000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 7000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Rachat des parts de l'actionnaire majoritaire, effectif le 2016-10-13. Guy Cotret réélu président à cette assemblée.",
+  "sources": [
+   "https://www.ici.fr/bourgogne-franche-comte/yonne-89/auxerre/james-zhou-dix-ans-a-la-tete-de-l-aj-auxerre-un-projet-qui-s-inscrit-dans-la-duree-5984220",
+   "https://www.lejdc.fr/auxerre-89000/football/l-aja-vendue-a-la-societe-chinoise-org-packaging_12112024/",
+   "https://www.lequipe.fr/Football/Article/La-vente-de-l-aj-auxerre-se-precise/725169"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] 7 M€ est le prix de rachat des environ 60 % Limido tel que publié à la clôture par Le Journal du Centre. L'Yonne républicaine, avant closing, écrivait que le net encaissé serait inférieur (fiscalité, garantie de passif, commissions) : ce net n'est pas chiffré, le prix retenu reste 7 M€.",
+   "it": ""
+  }
+ },
+ {
+  "id": "new-york-red-bulls-2006-03-0",
+  "date": "2006-03",
+  "club": "new-york-red-bulls",
+  "buyer": [],
+  "seller": [
+   "Anschutz Entertainment Group"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Achat des droits d'exploitant des MetroStars, rebaptisés Red Bull New York, plus naming du stade de Harrison et 50 % de ce projet de stade ; AEG restait constructeur, gestionnaire et booker. Approuvé par le board MLS le 2006-03-09.",
+  "sources": [
+   "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "[external AI research] Prix absent du communiqué. Estimations de presse contradictoires et non retenues (environ 50 M$ ; « in excess of 100 million » selon une source anonyme du New York Times ; 30 M$ hors naming dans le Daily News).",
+   "it": ""
+  }
  }
 ]

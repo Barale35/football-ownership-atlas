@@ -1065,66 +1065,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "le-havre-stadium",
-  "name": "Stade Océane (Stade CMA CGM Océane)",
-  "city": "Le Havre",
-  "capacity": null,
-  "opened": null,
-  "club_owned": "no",
-  "owner_type": "municipality",
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
-  "verification": "to_verify"
- },
- {
-  "id": "paris-fc-stadium",
-  "name": "Stade Jean-Bouin",
-  "city": "Paris",
-  "capacity": null,
-  "opened": null,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
-  "verification": "to_verify"
- },
- {
-  "id": "angers-stadium",
-  "name": "Stade Raymond-Kopa",
-  "city": "Angers",
-  "capacity": null,
-  "opened": null,
-  "club_owned": "no",
-  "owner_type": "municipality",
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://lessentieldeleco.fr/8319-ligue-1-a-qui-appartient-le-stade-de-votre-club/",
-  "verification": "to_verify"
- },
- {
-  "id": "auxerre-stadium",
-  "name": "Stade Abbé-Deschamps",
-  "city": "Auxerre",
-  "capacity": null,
-  "opened": null,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": null,
-  "verification": "to_verify"
- },
- {
   "id": "bayern-stadium",
   "name": "Allianz Arena",
   "city": "Munich",
@@ -1470,21 +1410,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "new-york-red-bulls-stadium",
-  "name": "Sports Illustrated Stadium (Red Bull Arena)",
-  "city": "Harrison",
-  "capacity": 25000,
-  "opened": 2010,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
   "id": "orlando-city-stadium",
   "name": "Inter&Co Stadium",
   "city": "Orlando",
@@ -1497,36 +1422,6 @@
    "it": ""
   },
   "capacity_source": "https://www.orlandocitysc.com/news/wilf-family-completes-purchase-of-orlando-city-soccer-club-and-orlando-pride",
-  "verification": "to_verify"
- },
- {
-  "id": "philadelphia-union-stadium",
-  "name": "Subaru Park",
-  "city": "Chester",
-  "capacity": 18500,
-  "opened": 2010,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
-  "verification": "to_verify"
- },
- {
-  "id": "portland-timbers-stadium",
-  "name": "Providence Park",
-  "city": "Portland",
-  "capacity": 25218,
-  "opened": 1926,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://www.si.com/soccer/mls-stadiums-locations-features-capacities",
   "verification": "to_verify"
  },
  {
@@ -2052,6 +1947,111 @@
    "it": ""
   },
   "capacity_source": "https://www.mlse.com/news/bmo-and-mlse-announce-10-year-naming-rights-renewal-for-bmo-field",
+  "verification": "to_verify"
+ },
+ {
+  "id": "le-havre-stadium",
+  "name": "Stade CMA CGM Océane",
+  "city": "Le Havre",
+  "capacity": 25181,
+  "opened": 2012,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://hac.football/fr/presentation-et-grandes-dates",
+  "verification": "to_verify"
+ },
+ {
+  "id": "paris-fc-stadium",
+  "name": "Stade Jean-Bouin",
+  "city": "Paris",
+  "capacity": 20000,
+  "opened": 2013,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.paris.fr/pages/le-paris-fc-va-demenager-au-stade-jean-bouin-30309",
+  "verification": "to_verify"
+ },
+ {
+  "id": "angers-stadium",
+  "name": "Stade Raymond-Kopa",
+  "city": "Angers",
+  "capacity": 19800,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://angers-sco.fr/club/stade/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "auxerre-stadium",
+  "name": "Stade de l'Abbé-Deschamps",
+  "city": "Auxerre",
+  "capacity": 18541,
+  "opened": 1918,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.aja.fr/le-stade-abbe-deschamps/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "new-york-red-bulls-stadium",
+  "name": "Sports Illustrated Stadium",
+  "city": "New York",
+  "capacity": 25000,
+  "opened": 2010,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://apnews.com/article/red-bulls-arena-name-sports-illustrated-5f599298b3321316b9f7a7776997a6cf",
+  "verification": "to_verify"
+ },
+ {
+  "id": "philadelphia-union-stadium",
+  "name": "Subaru Park",
+  "city": "Philadelphia",
+  "capacity": 18500,
+  "opened": 2010,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.philadelphiaunion.com/stadium/about",
+  "verification": "to_verify"
+ },
+ {
+  "id": "portland-timbers-stadium",
+  "name": "Providence Park",
+  "city": "Portland",
+  "capacity": 25218,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.timbers.com/club/front-office/merritt-paulson",
   "verification": "to_verify"
  }
 ]

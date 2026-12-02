@@ -5757,5 +5757,290 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "le-havre-blue-crow-sports-group-2025-07",
+  "owner": "blue-crow-sports-group",
+  "target_type": "club",
+  "target": "le-havre",
+  "pct": 96.21,
+  "control": true,
+  "start": "2025-07",
+  "end": null,
+  "vehicle": "Football Club Investment (Luxembourg), société détentrice des titres du club, cédée à Blue Crow",
+  "sources": [
+   "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-le-havre-vendu-au-fonds-dinvestissement-americain-blue-crow-sports-group-27-06-2025-SLQBUREJOJAAFIGDQJVVYWIOCA.php",
+   "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "le-havre-vincent-volpe-2015-07",
+  "owner": "vincent-volpe",
+  "target_type": "club",
+  "target": "le-havre",
+  "pct": 90,
+  "control": true,
+  "start": "2015-07",
+  "end": "2025-07",
+  "vehicle": "Football Club Investment (Luxembourg)",
+  "sources": [
+   "https://www.lefigaro.fr/sports/football/ligue-2/fil-info/le-hac-rachete-par-un-americain-758678",
+   "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paris-fc-agache-sport-famille-arnault-2024-11",
+  "owner": "agache-sport-famille-arnault",
+  "target_type": "club",
+  "target": "paris-fc",
+  "pct": 52.4,
+  "control": true,
+  "start": "2024-11",
+  "end": null,
+  "vehicle": "Agache Sport",
+  "sources": [
+   "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+   "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paris-fc-alter-paris-pierre-ferracci-2024-11",
+  "owner": "alter-paris-pierre-ferracci",
+  "target_type": "club",
+  "target": "paris-fc",
+  "pct": 29.8,
+  "control": false,
+  "start": "2024-11",
+  "end": null,
+  "vehicle": "Alter Paris",
+  "sources": [
+   "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+   "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paris-fc-red-bull-gmbh-2024-11",
+  "owner": "red-bull-gmbh",
+  "target_type": "club",
+  "target": "paris-fc",
+  "pct": 10.6,
+  "control": false,
+  "start": "2024-11",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+   "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paris-fc-pierre-ferracci-alter-paris-2012",
+  "owner": "pierre-ferracci-alter-paris",
+  "target_type": "club",
+  "target": "paris-fc",
+  "pct": null,
+  "control": true,
+  "start": "2012",
+  "end": "2024-11",
+  "vehicle": "Alter Paris",
+  "sources": [
+   "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109",
+   "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "angers-said-chabane-2011-11",
+  "owner": "said-chabane",
+  "target_type": "club",
+  "target": "angers",
+  "pct": null,
+  "control": true,
+  "start": "2011-11",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970",
+   "https://www.lesechos.fr/pme-regions/pays-de-la-loire/said-chabane-abandonne-la-presidence-dangers-sco-1921145",
+   "https://www.ouest-france.fr/sport/football/angers-sco/lavenir-de-stephane-gilli-ce-nest-pas-un-sujet-le-proprietaire-dangers-sco-said-chabane-sexprime-avant-sco-lens-7df057cc-eb39-11f1-8e4e-f44a9b15a834"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "angers-willy-bernard-2006-06",
+  "owner": "willy-bernard",
+  "target_type": "club",
+  "target": "angers",
+  "pct": 51,
+  "control": true,
+  "start": "2006-06",
+  "end": "2011-11",
+  "vehicle": null,
+  "sources": [
+   "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm",
+   "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "angers-patrick-norbert-None",
+  "owner": "patrick-norbert",
+  "target_type": "club",
+  "target": "angers",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2006-06",
+  "vehicle": null,
+  "sources": [
+   "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "auxerre-james-zhou-2016-10",
+  "owner": "james-zhou",
+  "target_type": "club",
+  "target": "auxerre",
+  "pct": null,
+  "control": true,
+  "start": "2016-10",
+  "end": null,
+  "vehicle": "ORT Sports Limited",
+  "sources": [
+   "https://sportune.20minutes.fr/james-zhou-reinvestit-10-millions-deuros-dans-laja-409632",
+   "https://www.aja.fr/communique-officiel-5/",
+   "https://www.ici.fr/bourgogne-franche-comte/yonne-89/auxerre/james-zhou-dix-ans-a-la-tete-de-l-aj-auxerre-un-projet-qui-s-inscrit-dans-la-duree-5984220"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "auxerre-famille-limido-2013-04",
+  "owner": "famille-limido",
+  "target_type": "club",
+  "target": "auxerre",
+  "pct": 60,
+  "control": true,
+  "start": "2013-04",
+  "end": "2016-10",
+  "vehicle": "AJA XXL (holding PLP, Paris Luxembourg Participation)",
+  "sources": [
+   "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "auxerre-association-aja-football-2000",
+  "owner": "association-aja-football",
+  "target_type": "club",
+  "target": "auxerre",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2013-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "new-york-red-bulls-red-bull-gmbh-2006-03",
+  "owner": "red-bull-gmbh",
+  "target_type": "club",
+  "target": "new-york-red-bulls",
+  "pct": null,
+  "control": true,
+  "start": "2006-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://apnews.com/article/red-bulls-arena-name-sports-illustrated-5f599298b3321316b9f7a7776997a6cf",
+   "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "new-york-red-bulls-anschutz-entertainment-group-philip-anschutz-2000",
+  "owner": "anschutz-entertainment-group-philip-anschutz",
+  "target_type": "club",
+  "target": "new-york-red-bulls",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2006-03",
+  "vehicle": null,
+  "sources": [
+   "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "philadelphia-union-jay-sugarman-2008",
+  "owner": "jay-sugarman",
+  "target_type": "club",
+  "target": "philadelphia-union",
+  "pct": null,
+  "control": true,
+  "start": "2008",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.delcotimes.com/2025/07/21/in-trying-to-be-different-unions-jay-sugarman-has-built-something-unique-in-chester/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "portland-timbers-merritt-paulson-2009",
+  "owner": "merritt-paulson",
+  "target_type": "club",
+  "target": "portland-timbers",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": null,
+  "vehicle": "Peregrine Sports, LLC",
+  "sources": [
+   "https://www.sportsbusinessjournal.com/Articles/2024/01/03/portland-thorns-sale-completed/",
+   "https://www.timbers.com/club/front-office/merritt-paulson"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
  }
 ]

@@ -1087,7 +1087,7 @@
   "city": "Le Havre",
   "stadium": "le-havre-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "paris-fc",
@@ -1097,7 +1097,7 @@
   "city": "Paris",
   "stadium": "paris-fc-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "angers",
@@ -1107,7 +1107,7 @@
   "city": "Angers",
   "stadium": "angers-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "auxerre",
@@ -1117,7 +1117,7 @@
   "city": "Auxerre",
   "stadium": "auxerre-stadium",
   "ownership_model": "private",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "bayern",
@@ -1477,7 +1477,7 @@
   "city": "Harrison",
   "stadium": "new-york-red-bulls-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "orlando-city",
@@ -1497,7 +1497,7 @@
   "city": "Chester",
   "stadium": "philadelphia-union-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "portland-timbers",
@@ -1507,7 +1507,7 @@
   "city": "Portland",
   "stadium": "portland-timbers-stadium",
   "ownership_model": "single_entity",
-  "coverage": "pending"
+  "coverage": "full"
  },
  {
   "id": "real-salt-lake",

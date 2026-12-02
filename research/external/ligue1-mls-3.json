@@ -1,0 +1,603 @@
+{
+ "scope": "Contrôle actuel (décembre 2026), propriétaires de contrôle depuis 2000, cessions de contrôle et stades : Le Havre, Paris FC, Angers, Auxerre, New York Red Bulls, Philadelphia Union, Portland Timbers.",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "le-havre",
+   "name": "Le Havre AC",
+   "city": "Le Havre",
+   "country": "FRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade CMA CGM Océane",
+    "capacity": 25181,
+    "opened": 2012,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://hac.football/fr/presentation-et-grandes-dates",
+     "https://www.lehavreseinemetropole.fr/actualites/le-stade-oceane-devient-le-stade-cma-cgm-oceane"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Blue Crow Sports Group",
+     "owner_type": "mco_holding",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 96.21,
+     "control": true,
+     "start": "2025-07",
+     "end": null,
+     "vehicle": "Football Club Investment (Luxembourg), société détentrice des titres du club, cédée à Blue Crow",
+     "sources": [
+      "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5",
+      "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-le-havre-vendu-au-fonds-dinvestissement-americain-blue-crow-sports-group-27-06-2025-SLQBUREJOJAAFIGDQJVVYWIOCA.php"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Contrôle effectif présenté le 2025-07-02 par Jeff Luhnow. Ouest-France écrit « 96 % » ; l'AFP via Le Parisien écrit 96,21 %, part jusqu'alors détenue par Vincent Volpe. Prix non publié. Les 3,79 % restants sont dispersés entre environ 235 petits porteurs : aucun minoritaire >10 % identifié. Avant juillet 2015, aucun actionnaire de contrôle unique n'a été établi dans les sources ouvertes : Jean-Pierre Louvel était président (succession actée le 2015-07-27) d'une SASP au capital ouvert."
+    },
+    {
+     "owner_name": "Vincent Volpe",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": 90,
+     "control": true,
+     "start": "2015-07",
+     "end": "2025-07",
+     "vehicle": "Football Club Investment (Luxembourg)",
+     "sources": [
+      "https://www.lefigaro.fr/sports/football/ligue-2/fil-info/le-hac-rachete-par-un-americain-758678",
+      "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] AG du 2015-07-04 : 90 % via 3,5 M€ apportés au capital. La participation était de 96,21 % au moment de la revente (AFP). Présidence à compter du 2015-07-27."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-07",
+     "buyer": "Vincent Volpe",
+     "seller": "Actionnaires existants (dilution par augmentation de capital)",
+     "stake_pct": 90,
+     "price_eur": 3500000,
+     "price_original": {
+      "amount": 3500000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Augmentation de capital approuvée à 92 % par l'AG du 2015-07-04. Le communiqué du club, cité par Le Figaro, distingue 3,5 M€ au capital (90 % des parts) et 6,5 M€ « mobilisés pour investir dans le projet », non additionnés ici au prix d'acquisition.",
+     "sources": [
+      "https://www.lefigaro.fr/sports/football/ligue-2/fil-info/le-hac-rachete-par-un-americain-758678"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Présidence transférée le 2015-07-27, après délai légal, en succession de Jean-Pierre Louvel."
+    },
+    {
+     "date": "2025-06",
+     "buyer": "Blue Crow Sports Group",
+     "seller": "Vincent Volpe",
+     "stake_pct": 96.21,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Cession de la société luxembourgeoise détentrice de la majorité (Football Club Investment), et non une cession directe des actions du club. Signature rapportée le 2025-06-27 (« c'est signé ») ; présentation publique le 2025-07-02.",
+     "sources": [
+      "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-le-havre-vendu-au-fonds-dinvestissement-americain-blue-crow-sports-group-27-06-2025-SLQBUREJOJAAFIGDQJVVYWIOCA.php",
+      "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Montant non communiqué. Écart de libellé du pourcentage : 96 % (Ouest-France) contre 96,21 % (AFP)."
+    }
+   ]
+  },
+  {
+   "id": "paris-fc",
+   "name": "Paris FC",
+   "city": "Paris",
+   "country": "FRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade Jean-Bouin",
+    "capacity": 20000,
+    "opened": 2013,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.paris.fr/pages/le-paris-fc-va-demenager-au-stade-jean-bouin-30309",
+     "https://parisfc.fr/en/club-en/official-press-release-3/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Agache Sport (famille Arnault)",
+     "owner_type": "family",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": 52.4,
+     "control": true,
+     "start": "2024-11",
+     "end": null,
+     "vehicle": "Agache Sport",
+     "sources": [
+      "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+      "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Clôture le 2024-11-29. Antoine Arnault est président depuis le 2026-11-09 ; cela ne change pas le contrôle. Au 2026-11-09, Le Figaro/AFP écrit encore qu'Alter Paris « devrait » céder ses 29,8 % : la cession n'est pas documentée comme close. Prix d'acquisition non publié."
+    },
+    {
+     "owner_name": "Alter Paris (Pierre Ferracci)",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": 29.8,
+     "control": false,
+     "start": "2024-11",
+     "end": null,
+     "vehicle": "Alter Paris",
+     "sources": [
+      "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+      "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Minoritaire >10 % toujours inscrit à cette quote-part le 2026-11-09. BRI Sports Holdings (Lycamobile) à 7,2 % est sous le seuil et n'est pas listé."
+    },
+    {
+     "owner_name": "Red Bull GmbH",
+     "owner_type": "corporate",
+     "hq_country": "AUT",
+     "ubo_country": "AUT",
+     "state_link": null,
+     "pct": 10.6,
+     "control": false,
+     "start": "2024-11",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+      "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Associé minoritaire, pas le contrôle. Le communiqué anglais du club écrit « BIS » ; le communiqué français et RFI écrivent « BRI » (BRI Sports Holdings)."
+    },
+    {
+     "owner_name": "Pierre Ferracci (Alter Paris)",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2012",
+     "end": "2024-11",
+     "vehicle": "Alter Paris",
+     "sources": [
+      "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-antoine-arnault-officiellement-nomme-president-du-paris-fc-20261109",
+      "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Dirigeant depuis 2012 (Le Figaro) et vendeur majoritaire en novembre 2024 (RFI : « ancien actionnaire majoritaire »). La date exacte du franchissement de 50 % n'est pas dans les pages ouvertes ; le contrôle antérieur à 2012 n'est pas établi."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-11",
+     "buyer": "Agache Sport (famille Arnault) et Red Bull",
+     "seller": "Alter Paris (Pierre Ferracci) et autres cédants minoritaires",
+     "stake_pct": 52.4,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Cession de titres close le 2024-11-29. Agache Sport 52,4 % (contrôle), Red Bull 10,6 %, Alter Paris conserve 29,8 %, BRI 7,2 %. Ferracci confirmé président à cette date.",
+     "sources": [
+      "https://parisfc.fr/club/le-paris-fc-officialise-levolution-de-son-actionnariat/",
+      "https://www.rfi.fr/fr/sports/20241129-football-le-paris-fc-officialise-son-rachat-par-la-famille-arnault"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Aucun prix de cession publié dans le communiqué ni par RFI. stake_pct ici = part prise par l'actionnaire de contrôle, pas le total acheté par Red Bull."
+    }
+   ]
+  },
+  {
+   "id": "angers",
+   "name": "Angers SCO",
+   "city": "Angers",
+   "country": "FRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade Raymond-Kopa",
+    "capacity": 19800,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://angers-sco.fr/club/stade/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Saïd Chabane",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2011-11",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970",
+      "https://www.lesechos.fr/pme-regions/pays-de-la-loire/said-chabane-abandonne-la-presidence-dangers-sco-1921145",
+      "https://www.ouest-france.fr/sport/football/angers-sco/lavenir-de-stephane-gilli-ce-nest-pas-un-sujet-le-proprietaire-dangers-sco-said-chabane-sexprime-avant-sco-lens-7df057cc-eb39-11f1-8e4e-f44a9b15a834"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Toujours décrit comme propriétaire et actionnaire majoritaire en novembre 2026. Pourcentage actuel non publié. À l'annonce du 2011-11-22, 66 % étaient détenus conjointement avec Bertrand Baudaire : la part personnelle exacte de Chabane n'est pas retenue. Aucun minoritaire actuel >10 % documenté. Chabane a quitté la présidence opérationnelle (fils Romain, puis directoire) sans céder le contrôle."
+    },
+    {
+     "owner_name": "Willy Bernard",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": 51,
+     "control": true,
+     "start": "2006-06",
+     "end": "2011-11",
+     "vehicle": null,
+     "sources": [
+      "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm",
+      "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] 51 % à l'achat de juin 2006. Quote-part éventuellement modifiée avant 2011 : non retenue."
+    },
+    {
+     "owner_name": "Patrick Norbert",
+     "owner_type": "individual",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": null,
+     "end": "2006-06",
+     "vehicle": null,
+     "sources": [
+      "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] Identifié seulement comme vendeur en juin 2006. Date de prise de contrôle et pourcentage non établis ; rien de sourcé sur un contrôleur antérieur entre 2000 et cette vente."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2006-06",
+     "buyer": "Willy Bernard",
+     "seller": "Patrick Norbert",
+     "stake_pct": 51,
+     "price_eur": 700000,
+     "price_original": {
+      "amount": 700000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Rachat du club ; Bernard devient actionnaire majoritaire à 51 %.",
+     "sources": [
+      "https://angers.maville.com/actu/actudet_-Le-Sco-d-Angers-plonge-dans-la-tourmente_loc-1688361_actu.Htm"
+     ],
+     "confidence": "B",
+     "note": "[external AI research]"
+    },
+    {
+     "date": "2011-11",
+     "buyer": "Saïd Chabane",
+     "seller": "Willy Bernard",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Cession du contrôle annoncée le 2011-11-22. Chabane et Bertrand Baudaire détiennent ensemble 66 %. Prix non publié.",
+     "sources": [
+      "https://www.lequipe.fr/Football/Actualites/Bernard-vend-le-sco/244970"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] L'Équipe ne sépare pas la part de Chabane de celle de Baudaire. Nomination formelle indiquée comme devant intervenir en assemblée après l'annonce."
+    }
+   ]
+  },
+  {
+   "id": "auxerre",
+   "name": "AJ Auxerre",
+   "city": "Auxerre",
+   "country": "FRA",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stade de l'Abbé-Deschamps",
+    "capacity": 18541,
+    "opened": 1918,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.aja.fr/le-stade-abbe-deschamps/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "James Zhou",
+     "owner_type": "individual",
+     "hq_country": "CHN",
+     "ubo_country": "CHN",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2016-10",
+     "end": null,
+     "vehicle": "ORT Sports Limited",
+     "sources": [
+      "https://www.ici.fr/bourgogne-franche-comte/yonne-89/auxerre/james-zhou-dix-ans-a-la-tete-de-l-aj-auxerre-un-projet-qui-s-inscrit-dans-la-duree-5984220",
+      "https://sportune.20minutes.fr/james-zhou-reinvestit-10-millions-deuros-dans-laja-409632",
+      "https://www.aja.fr/communique-officiel-5/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prise de contrôle officielle le 2016-10-13 via ORG Packaging. Sportune (2026-09-04), citant des documents d'une augmentation de capital réservée à ORT Sports Limited, société qu'il contrôle : plus de 97 % du capital et des droits de vote après conversion de 10 M€ de créances ; capital social porté à 41 M€. L'association AJA passe d'un plancher statutaire de 2 % à 1 % : aucun minoritaire >10 %. Le communiqué du club du 2026-06-05 le désigne toujours comme propriétaire."
+    },
+    {
+     "owner_name": "Famille Limido",
+     "owner_type": "family",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": 60,
+     "control": true,
+     "start": "2013-04",
+     "end": "2016-10",
+     "vehicle": "AJA XXL (holding PLP, Paris Luxembourg Participation)",
+     "sources": [
+      "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] AJA XXL détient 60 % après un apport de 5 M€ ; l'association conserve 40 % et, à cette date, les installations et le numéro d'affiliation. Guy Cotret devient président le vendredi précédant le 2013-04-19, sur départ de Gérard Bourgoin. Après le décès d'Emmanuel Limido, les titres sont chez Corinne Limido."
+    },
+    {
+     "owner_name": "Association AJA Football",
+     "owner_type": "members",
+     "hq_country": "FRA",
+     "ubo_country": "FRA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2000",
+     "end": "2013-04",
+     "vehicle": null,
+     "sources": [
+      "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Contrôle associatif jusqu'à l'entrée à 60 % d'AJA XXL. Pourcentage exact détenu par l'association juste avant avril 2013 non chiffré dans la page ouverte (elle garde ensuite 40 %). Gérard Bourgoin était président de la SAOS au moment de la cession de contrôle."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2013-04",
+     "buyer": "AJA XXL / famille Limido (PLP)",
+     "seller": "Association AJA Football (dilution)",
+     "stake_pct": 60,
+     "price_eur": 5000000,
+     "price_original": {
+      "amount": 5000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Apport en fonds propres de 5 M€ donnant 60 % du capital de la SAOS. L'association conserve 40 %.",
+     "sources": [
+      "https://www.franceinfo.fr/sports/foot/ligue-2/guy-cotret-prend-la-tete-de-l-aj-auxerre_4593947.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Franceinfo/AFP ne précise pas si le chèque est strictement du capital social ou inclut un compte courant."
+    },
+    {
+     "date": "2016-10",
+     "buyer": "ORG Packaging (James Zhou)",
+     "seller": "Corinne Limido (AJA XXL)",
+     "stake_pct": 60,
+     "price_eur": 7000000,
+     "price_original": {
+      "amount": 7000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Rachat des parts de l'actionnaire majoritaire, effectif le 2016-10-13. Guy Cotret réélu président à cette assemblée.",
+     "sources": [
+      "https://www.lejdc.fr/auxerre-89000/football/l-aja-vendue-a-la-societe-chinoise-org-packaging_12112024/",
+      "https://www.ici.fr/bourgogne-franche-comte/yonne-89/auxerre/james-zhou-dix-ans-a-la-tete-de-l-aj-auxerre-un-projet-qui-s-inscrit-dans-la-duree-5984220",
+      "https://www.lequipe.fr/Football/Article/La-vente-de-l-aj-auxerre-se-precise/725169"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] 7 M€ est le prix de rachat des environ 60 % Limido tel que publié à la clôture par Le Journal du Centre. L'Yonne républicaine, avant closing, écrivait que le net encaissé serait inférieur (fiscalité, garantie de passif, commissions) : ce net n'est pas chiffré, le prix retenu reste 7 M€."
+    }
+   ]
+  },
+  {
+   "id": "new-york-red-bulls",
+   "name": "New York Red Bulls",
+   "city": "New York",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Sports Illustrated Stadium",
+    "capacity": 25000,
+    "opened": 2010,
+    "club_owned": "no",
+    "owner_type": "other",
+    "sources": [
+     "https://apnews.com/article/red-bulls-arena-name-sports-illustrated-5f599298b3321316b9f7a7776997a6cf",
+     "https://www.theobserver.com/2016/07/27/town-scores-red-bull-revenues/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Red Bull GmbH",
+     "owner_type": "corporate",
+     "hq_country": "AUT",
+     "ubo_country": "AUT",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2006-03",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616",
+      "https://apnews.com/article/red-bulls-arena-name-sports-illustrated-5f599298b3321316b9f7a7776997a6cf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Droits d'exploitant MLS (single-entity), pas une société de capitaux classique. Acheteur nommé « Red Bull Company Limited » dans le communiqué du 2006-03-09 ; AP écrit Red Bull GmbH, propriétaire depuis 2006. Aucun minoritaire >10 % publié. UBO : contrôle autrichien (Mateschitz), sans pourcentage de la GmbH repris ici."
+    },
+    {
+     "owner_name": "Anschutz Entertainment Group",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2000",
+     "end": "2006-03",
+     "vehicle": null,
+     "sources": [
+      "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] AEG est l'investor-operator vendeur le 2006-03-09. Le communiqué ne redonne pas la date d'entrée ; le club (alors MetroStars) était déjà le sien au 2000. UBO Philip Anschutz. Quote-part non publiée."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2006-03",
+     "buyer": "Red Bull",
+     "seller": "Anschutz Entertainment Group",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Achat des droits d'exploitant des MetroStars, rebaptisés Red Bull New York, plus naming du stade de Harrison et 50 % de ce projet de stade ; AEG restait constructeur, gestionnaire et booker. Approuvé par le board MLS le 2006-03-09.",
+     "sources": [
+      "https://www.oursportscentral.com/services/releases/red-bull-purchases-metrostars/n-3277616"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Prix absent du communiqué. Estimations de presse contradictoires et non retenues (environ 50 M$ ; « in excess of 100 million » selon une source anonyme du New York Times ; 30 M$ hors naming dans le Daily News)."
+    }
+   ]
+  },
+  {
+   "id": "philadelphia-union",
+   "name": "Philadelphia Union",
+   "city": "Philadelphia",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Subaru Park",
+    "capacity": 18500,
+    "opened": 2010,
+    "club_owned": "no",
+    "owner_type": "other",
+    "sources": [
+     "https://www.philadelphiaunion.com/stadium/about",
+     "https://stadiumdb.com/stadiums/usa/ppl_park"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Jay Sugarman",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2008",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.delcotimes.com/2025/07/21/in-trying-to-be-different-unions-jay-sugarman-has-built-something-unique-in-chester/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Principal owner depuis l'origine de la franchise d'expansion (2008) ; toujours en fonction en juillet 2025. Véhicule cité tantôt Keystone Sports & Entertainment, tantôt Union Sports & Entertainment : non tranché. Aucun minoritaire dont la part dépasse 10 % n'est chiffré (Kevin Durant et d'autres sont cités sans pourcentage). MLS single-entity : droits d'exploitant."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "portland-timbers",
+   "name": "Portland Timbers",
+   "city": "Portland",
+   "country": "USA",
+   "ownership_model": "single_entity",
+   "stadium": {
+    "name": "Providence Park",
+    "capacity": 25218,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.timbers.com/club/front-office/merritt-paulson"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Merritt Paulson",
+     "owner_type": "individual",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2009",
+     "end": null,
+     "vehicle": "Peregrine Sports, LLC",
+     "sources": [
+      "https://www.timbers.com/club/front-office/merritt-paulson",
+      "https://www.sportsbusinessjournal.com/Articles/2024/01/03/portland-thorns-sale-completed/"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Le club le désigne comme Owner des Timbers et de Timbers2. Franchise d'expansion MLS 2009, jeu en 2011. Il a vendu les Portland Thorns (NWSL) et conservé les Timbers. Pourcentage exact non publié. Une prise de participation de 15 % d'Arctos en 2021 portait sur l'organisation Timbers/Thorns ; aucun document ouvert ne confirme que cette part existe encore dans Peregrine après la cession des Thorns : non listée."
+    }
+   ],
+   "deals": []
+  }
+ ]
+}

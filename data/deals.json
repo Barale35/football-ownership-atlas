@@ -5609,5 +5609,545 @@
    "en": "[external AI research] Prix absent du communiqué. Estimations de presse contradictoires et non retenues (environ 50 M$ ; « in excess of 100 million » selon une source anonyme du New York Times ; 30 M$ hors naming dans le Daily News).",
    "it": ""
   }
+ },
+ {
+  "id": "arezzo-2020-08-0",
+  "date": "2020-08",
+  "club": "arezzo",
+  "buyer": [
+   "guglielmo-manzo"
+  ],
+  "seller": [
+   "Giorgio La Cava"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Change of control; consideration and exact stake not disclosed in the cited source.",
+  "sources": [
+   "https://www.lanazione.it/speciali/calcio/nella-capitale-ce-il-centro-54de3f84"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The source reports the acquisition in August 2020 but does not state price or percentage.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ascoli-2025-06-26-0",
+  "date": "2025-06-26",
+  "club": "ascoli",
+  "buyer": [],
+  "seller": [
+   "Ferinvest Italia S.r.l."
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Share sale. The buyers acquired 50% each of the entire share capital.",
+  "sources": [
+   "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The official announcement does not disclose consideration or debt treatment.",
+   "it": ""
+  }
+ },
+ {
+  "id": "carrarese-2024-10-09-0",
+  "date": "2024-10-09",
+  "club": "carrarese",
+  "buyer": [
+   "colonna-s-r-l"
+  ],
+  "seller": [],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of the entire share capital of Carrarese Calcio 1908 S.r.l.",
+  "sources": [
+   "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The FIGC document identifies the acquisition date and percentage but does not identify the seller or consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "catanzaro-2017-07-06-0",
+  "date": "2017-07-06",
+  "club": "catanzaro",
+  "buyer": [
+   "noto-family-led-business-group"
+  ],
+  "seller": [
+   "Giuseppe Cosentino / previous ownership"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a majority stake.",
+  "sources": [
+   "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms a majority acquisition but does not publish the percentage, price or transaction structure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cesena-2021-12-0",
+  "date": "2021-12",
+  "club": "cesena",
+  "buyer": [
+   "jrl-investment-partners-llc"
+  ],
+  "seller": [
+   "Holding CFC S.p.A."
+  ],
+  "stake_pct": 60,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 60% of Cesena FC.",
+  "sources": [
+   "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club announcement does not disclose the consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cesena-2022-11-1",
+  "date": "2022-11",
+  "club": "cesena",
+  "buyer": [
+   "jrl-investment-partners-llc"
+  ],
+  "seller": [
+   "Holding CFC S.p.A."
+  ],
+  "stake_pct": 40,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of the remaining shares; JRL became sole shareholder.",
+  "sources": [
+   "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club announcement does not disclose the consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cremonese-2018-07-31-0",
+  "date": "2018-07-31",
+  "club": "cremonese",
+  "buyer": [
+   "usc-holding"
+  ],
+  "seller": [
+   "Arvedi Steel Engineering"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of the controlling interest in US Cremonese.",
+  "sources": [
+   "https://uscremonese.it/wp-content/uploads/2025/04/Relazione-sulla-gestione.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club's 2024 management report identifies USC Holding as its controlling company and records the transfer date. A current 2026 shareholder register was not available in the opened sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "hellas-verona-2025-01-16-0",
+  "date": "2025-01-16",
+  "club": "hellas-verona",
+  "buyer": [
+   "presidio-investors"
+  ],
+  "seller": [
+   "Maurizio Setti"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 100% of the club.",
+  "sources": [
+   "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The official announcement does not disclose the consideration or treatment of debt.",
+   "it": ""
+  }
+ },
+ {
+  "id": "juve-stabia-2025-12-01-1",
+  "date": "2025-12-01",
+  "club": "juve-stabia",
+  "buyer": [
+   "brera-holdings-plc"
+  ],
+  "seller": [
+   "SS Juve Stabia S.r.l. (newly issued share capital)"
+  ],
+  "stake_pct": 48,
+  "price_eur": 1650000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1650000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Cash subscription of newly issued share capital; Brera's holding increased from approximately 52% to 100%.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390026070267/ea0295212-20fa1_brerahold.htm"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "This was a capital increase rather than a purchase from a selling shareholder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "juve-stabia-2026-04-17-2",
+  "date": "2026-04-17",
+  "club": "juve-stabia",
+  "buyer": [
+   "stabia-capital-s-r-l"
+  ],
+  "seller": [
+   "Brera Holdings PLC"
+  ],
+  "stake_pct": 100,
+  "price_eur": 1,
+  "implied_value_eur": 1,
+  "price_original": {
+   "amount": 1,
+   "currency": "EUR"
+  },
+  "includes_debt": true,
+  "structure": "Notarial transfer of the entire share capital. The buyer also undertook to assume the club's outstanding debts, obligations and liabilities.",
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm",
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea028684601ex10-1.htm"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The deed states a €1.00 share price. The separate assumption of liabilities is part of the transaction terms; no total debt amount is stated in the deed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "juve-stabia-2026-06-12-3",
+  "date": "2026-06-12",
+  "club": "juve-stabia",
+  "buyer": [
+   "domus-s-r-l"
+  ],
+  "seller": [
+   "Stabia Capital S.r.l. (previous sole shareholder; did not subscribe the new capital)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Capital increase of €6,901,000, fully subscribed and paid by Domus S.r.l. after the prior shareholder did not exercise its subscription right; Domus became sole shareholder.",
+  "sources": [
+   "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1",
+   "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The €6,901,000 is the subscribed capital increase, not a disclosed purchase price paid to the former shareholder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mantova-2024-01-05-0",
+  "date": "2024-01-05",
+  "club": "mantova",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": 98.49,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Capital reconstruction and acquisition of a 98.49% holding.",
+  "sources": [
+   "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The article reports the new shareholding but does not disclose consideration or identify all previous shareholders.",
+   "it": ""
+  }
+ },
+ {
+  "id": "modena-2021-05-27-0",
+  "date": "2021-05-27",
+  "club": "modena",
+  "buyer": [
+   "rivetex-s-r-l"
+  ],
+  "seller": [
+   "Kerakoll S.p.A."
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of all shares in Modena FC 2018 S.r.l. to the Rivetti family's financial holding.",
+  "sources": [
+   "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club's announcement does not disclose the transaction price or debt treatment.",
+   "it": ""
+  }
+ },
+ {
+  "id": "padova-2017-0",
+  "date": "2017",
+  "club": "padova",
+  "buyer": [
+   "joseph-oughourlian-solferino-j4a-holdings-ii"
+  ],
+  "seller": [],
+  "stake_pct": 20,
+  "price_eur": 300000,
+  "implied_value_eur": 1500000,
+  "price_original": {
+   "amount": 300000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Minority share acquisition through J4A Holdings II.",
+  "sources": [
+   "https://archivio.padovacalcio.it/joseph-oughourlian-socio-calcio-padova/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club's archive reports a €300,000 share purchase and a separate €200,000 shareholder loan. The loan is excluded from the share price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "padova-2026-01-19-1",
+  "date": "2026-01-19",
+  "club": "padova",
+  "buyer": [
+   "alessandro-banzato"
+  ],
+  "seller": [
+   "Joseph Oughourlian"
+  ],
+  "stake_pct": 68.25,
+  "price_eur": 2500000,
+  "implied_value_eur": 3663003.66,
+  "price_original": {
+   "amount": 2500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of Oughourlian's controlling shareholding.",
+  "sources": [
+   "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The reported consideration is €2.5 million for 68.25%. The source does not clarify whether debt or other liabilities were included.",
+   "it": ""
+  }
+ },
+ {
+  "id": "pisa-2021-01-21-0",
+  "date": "2021-01-21",
+  "club": "pisa",
+  "buyer": [
+   "alexander-knaster"
+  ],
+  "seller": [
+   "Ricci and Paletti families"
+  ],
+  "stake_pct": 75,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Personal acquisition of a 75% shareholding.",
+  "sources": [
+   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The transaction adviser confirms the date, buyer and stake but does not disclose consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sampdoria-2024-05-28-0",
+  "date": "2024-05-28",
+  "club": "sampdoria",
+  "buyer": [],
+  "seller": [
+   "Massimo Ferrero and trustee Gianluca Vidal"
+  ],
+  "stake_pct": 99.6,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of the controlling shareholding to the new ownership group.",
+  "sources": [
+   "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The source reports the 99.6% transfer but does not disclose the price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sampdoria-2026-04-24-1",
+  "date": "2026-04-24",
+  "club": "sampdoria",
+  "buyer": [
+   "joseph-tey"
+  ],
+  "seller": [
+   "Matteo Manfredi"
+  ],
+  "stake_pct": 42,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of Manfredi's Class A shareholding; Tey became sole controlling owner.",
+  "sources": [
+   "https://www.borsaeFinanza.it/sampdoria-proprietario-joseph-tey-prossimi-obiettivi-e-strategia/",
+   "https://www.sampdoria.it/news/club/2026/04/24/u-c-sampdoria-comunicato-stampa-del-24-aprile-2026/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The official club announcement confirms the ownership arrangement remained with Tey. The 42% stake and sole-ownership description are reported by secondary press; consideration is not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "virtus-entella-2024-09-09-0",
+  "date": "2024-09-09",
+  "club": "virtus-entella",
+  "buyer": [
+   "duferco-italia-holding-s-p-a"
+  ],
+  "seller": [],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a 70% shareholding.",
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The FIGC decision establishes the date and stake but does not identify the seller or consideration.",
+   "it": ""
+  }
  }
 ]

@@ -3658,5 +3658,485 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "gelmax-s-r-l",
+  "name": "Gelmax S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The reported 99% holding was transferred from New Energy to Gelmax S.r.l. in March 2025. The public sources identify Guglielmo Manzo with the holding, but do not provide a complete company-register ownership chain. A 1% minority interest is below the reporting threshold.",
+   "it": ""
+  }
+ },
+ {
+  "id": "guglielmo-manzo",
+  "name": "Guglielmo Manzo",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giorgio-la-cava",
+  "name": "Giorgio La Cava",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "passeri-impresa-s-r-l",
+  "name": "Passeri Impresa S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The club announced that Passeri Impresa acquired 50% of the share capital. The ultimate beneficial owner and any shareholders above this company have not been established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alo-partners-s-r-l",
+  "name": "Alo & Partners S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The club announced that Alo & Partners acquired 50% of the share capital. No further beneficial ownership information was provided.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ferinvest-italia-s-r-l",
+  "name": "Ferinvest Italia S.r.l.",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gruppo-d-agostino",
+  "name": "Gruppo D'Agostino",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The club states that the D'Agostino Group owns 100% of the shares. The legal holding entity and ultimate beneficial ownership chain are not identified on the cited page.",
+   "it": ""
+  }
+ },
+ {
+  "id": "colonna-s-r-l",
+  "name": "Colonna S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The FIGC decision records the 100% acquisition by Colonna S.r.l. and several upstream holdings. The disclosed interests in Sa.Ge.Van do not identify a single controlling ultimate shareholder; the chain is therefore incomplete. The remaining interests in the upstream companies have not been reconciled.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sa-ge-van-investments-s-r-l",
+  "name": "Sa.Ge.Van Investments S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "noto-family-led-business-group",
+  "name": "Noto family-led business group",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The club identifies the Noto family as the group that acquired a majority stake from the previous ownership in July 2017. The exact percentage and direct legal holding vehicle are not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "giuseppe-cosentino",
+  "name": "Giuseppe Cosentino",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jrl-investment-partners-llc",
+  "name": "JRL Investment Partners LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club announced that JRL initially acquired 60% and subsequently became the sole shareholder. Its ultimate beneficial owners have not been established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "holding-cfc-s-p-a",
+  "name": "Holding CFC S.p.A.",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "usc-holding",
+  "name": "USC Holding",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "Controlling company per the club's 2024 management report; 2026 register not checked.",
+   "it": ""
+  }
+ },
+ {
+  "id": "presidio-investors",
+  "name": "Presidio Investors",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club confirmed that Presidio Investors acquired 100% of Hellas Verona from Maurizio Setti on 16 January 2025. The ultimate beneficial ownership of Presidio Investors is not established by the announcement.",
+   "it": ""
+  }
+ },
+ {
+  "id": "maurizio-setti",
+  "name": "Maurizio Setti",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "domus-s-r-l",
+  "name": "Domus S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The FIGC decision records Domus S.r.l. as sole shareholder from 12 June 2026 after it fully subscribed a €6,901,000 capital increase. The club's profile identifies Alfredo Guerri as the founder of Domus and the new club president. The Juve Stabia shares and business remain subject to judicial measures and administration; this is not state ownership.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alfredo-guerri",
+  "name": "Alfredo Guerri",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "xx-settembre-holding-s-r-l",
+  "name": "XX Settembre Holding S.r.l.",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "brera-holdings-plc",
+  "name": "Brera Holdings PLC",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stabia-capital-s-r-l",
+  "name": "Stabia Capital S.r.l.",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fp73-s-r-l",
+  "name": "FP73 S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "A January 2024 report identifies FP73 S.r.l. as holder of 98.49%, controlled by Filippo Piccoli. In April 2026 the club publicly denied a planned change of ownership. The exact shareholding of Piccoli in FP73 is not stated.",
+   "it": ""
+  }
+ },
+ {
+  "id": "filippo-piccoli",
+  "name": "Filippo Piccoli",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "rivetex-s-r-l",
+  "name": "Rivetex S.r.l.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The club states that Rivetex S.r.l., a financial holding of the Rivetti family, is the sole shareholder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rivetti-family",
+  "name": "Rivetti family",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "kerakoll-s-p-a-romano-sghedoni",
+  "name": "Kerakoll S.p.A. / Romano Sghedoni",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "alessandro-banzato",
+  "name": "Alessandro Banzato",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The local newspaper reports that Banzato acquired Joseph Oughourlian's 68.25% stake for €2.5 million on 19 January 2026.",
+   "it": ""
+  }
+ },
+ {
+  "id": "francesco-peghin",
+  "name": "Francesco Peghin",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The article reports that Peghin retained 25% after the January 2026 change of control.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alexander-knaster",
+  "name": "Alexander Knaster",
+  "type": "individual",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": false,
+  "note": {
+   "en": "CMS confirms that Knaster personally acquired 75% in January 2021. The club's October 2026 statement still describes him as majority shareholder, but does not reconfirm the exact percentage.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ma-gi-co-holding-corrado-family",
+  "name": "Ma.Gi.Co. Holding / Corrado family",
+  "type": "family",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The 25% residual holding was reported as held by Ma.Gi.Co., controlled by the Corrado family. The latest club announcement does not reconfirm this percentage.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ricci-and-paletti-families",
+  "name": "Ricci and Paletti families",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "joseph-tey",
+  "name": "Joseph Tey",
+  "type": "individual",
+  "hq_country": "SGP",
+  "ubo_country": "SGP",
+  "state_link": false,
+  "note": {
+   "en": "The January 2025 shareholding structure attributed 58% to Tey and 42% to Matteo Manfredi. A May 2026 report states that Tey acquired Manfredi's 42% and became sole owner, reportedly holding more than 99%. The direct legal vehicle and exact percentage after the transfer are not confirmed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "massimo-ferrero-previous-ownership",
+  "name": "Massimo Ferrero / previous ownership",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "matteo-manfredi-gestio-lux",
+  "name": "Matteo Manfredi / Gestio Lux",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "renzo-rosso",
+  "name": "Renzo Rosso",
+  "type": "individual",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "Rosso publicly describes himself as the club owner. The direct registered shareholder, exact percentage and holding structure are not established by the interview.",
+   "it": ""
+  }
+ },
+ {
+  "id": "duferco-italia-holding-s-p-a",
+  "name": "Duferco Italia Holding S.p.A.",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": false,
+  "note": {
+   "en": "The FIGC decision records the 70% acquisition and the Duferco intermediate holding chain. The chain is incomplete above BTB Holding: neither shareholder of BTB alone controls it. A November 2026 research paper separately identifies La Sesta Trust as the controlling ultimate owner for the 2025/26 dataset; this does not reconcile with the FIGC corporate chain. The 70% direct stake is the last official shareholding disclosure identified, not a fresh 2026 register extract.",
+   "it": ""
+  }
+ },
+ {
+  "id": "duferco-participations-holding-s-a",
+  "name": "Duferco Participations Holding S.A.",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "btb-holding-investments-s-a",
+  "name": "BTB Holding Investments S.A.",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ultima-holding-s-a",
+  "name": "Ultima Holding S.A.",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bb-holding-investments-s-a-r-l",
+  "name": "BB Holding Investments S.à r.l.",
+  "type": "corporate",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

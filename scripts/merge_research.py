@@ -52,7 +52,7 @@ def main(path, league, replace):
         oid = k if k not in owner_ids else f"{k}-2"
         if isinstance(r, dict):
             owners.append({"id": oid, "name": name, "type": r.get("owner_type") or "individual",
-                           "hq_country": r.get("hq_country") or r.get("ubo_country"), "ubo_country": r.get("ubo_country") or r.get("hq_country"),
+                           "hq_country": r.get("hq_country") or r.get("ubo_country") or None, "ubo_country": r.get("ubo_country") or r.get("hq_country") or None,
                            "state_link": r.get("state_link"), "note": {"en": r.get("note") or "", "it": ""}})
         else:
             return None
@@ -90,6 +90,32 @@ def main(path, league, replace):
                            "sources": sorted(set((r.get("sources") or []) + ((r.get("check") or {}).get("checked_sources") or [])))[:4],
                            "confidence": grade(r), "verification": ver(r), "last_checked": checked_on})
             stats["stakes"] += 1
+            # Control chain above the direct holder -> owner-to-owner stakes (indirect holdings).
+            # Each layer holds the layer before it, unless it names its target in "of".
+            prev = oid
+            for layer in r.get("chain") or []:
+                if not layer.get("owner_name") or not ok(layer): continue
+                lid = owner_id(layer)
+                tgt = owner_id(layer["of"]) if layer.get("of") else prev
+                if lid == tgt: continue
+                kid = f"{tgt}-{lid}"
+                stakes[:] = [s for s in stakes if s["id"] != kid]
+                stakes.append({"id": kid, "owner": lid, "target_type": "owner", "target": tgt, "pct": layer.get("pct_of_layer_below"),
+                               "control": bool(layer.get("control")), "start": None, "end": None, "vehicle": None,
+                               "sources": (layer.get("sources") or [])[:4], "confidence": grade(layer), "verification": ver(layer),
+                               "last_checked": checked_on})
+                stats["chain"] = stats.get("chain", 0) + 1
+                if not layer.get("of"): prev = lid
+        # Closed history entries -> closed controlling stakes (history rule: never edit, only close).
+        for h in c.get("history", []):
+            if not h.get("end") or not ok(h): continue
+            hid = owner_id({"owner_name": h["owner_name"], "owner_type": "individual", "ubo_country": h.get("ubo_country") or None})
+            sid = f"{cid}-{hid}-{h.get('start') or 'na'}"
+            if any(s["id"] == sid or (s["target"] == cid and s["owner"] == hid) for s in stakes): continue
+            stakes.append({"id": sid, "owner": hid, "target_type": "club", "target": cid, "pct": None, "control": True,
+                           "start": h.get("start") or None, "end": h["end"], "vehicle": None, "sources": (h.get("sources") or [])[:4],
+                           "confidence": grade(h), "verification": ver(h), "last_checked": checked_on})
+            stats["history"] = stats.get("history", 0) + 1
         for i, d in enumerate(c.get("deals", [])):
             if not ok(d): stats["skipped"] += 1; continue
             did = f"{cid}-{d.get('date')}-{i}"

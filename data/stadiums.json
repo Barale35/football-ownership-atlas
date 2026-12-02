@@ -2053,5 +2053,125 @@
   },
   "capacity_source": "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897",
   "verification": "to_verify"
+ },
+ {
+  "id": "avellino-stadium",
+  "name": "Stadio Partenio-Lombardi",
+  "city": "Avellino",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.comune.avellino.it/pdf/news/news_1891_20240704.pdf#page=3",
+  "verification": "to_verify"
+ },
+ {
+  "id": "benevento-stadium",
+  "name": "Stadio Ciro Vigorito",
+  "city": "Benevento",
+  "capacity": 14461,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.beneventocalcio.club/societa/organigramma/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cremonese-stadium",
+  "name": "Stadio Giovanni Zini",
+  "city": "Cremona",
+  "capacity": 16003,
+  "opened": 1919,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.legaseriea.it/team/cremonese/stadium",
+  "verification": "to_verify"
+ },
+ {
+  "id": "hellas-verona-stadium",
+  "name": "Stadio Marcantonio Bentegodi",
+  "city": "Verona",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669",
+  "verification": "to_verify"
+ },
+ {
+  "id": "juve-stabia-stadium",
+  "name": "Stadio Romeo Menti",
+  "city": "Castellammare di Stabia",
+  "capacity": 7642,
+  "opened": 1984,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.ssjuvestabia.it/lo-stadio/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "modena-stadium",
+  "name": "Stadio Alberto Braglia",
+  "city": "Modena",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "padova-stadium",
+  "name": "Stadio Euganeo",
+  "city": "Padova",
+  "capacity": 32420,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": null,
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.padovacalcio.it/biglietti/stadio-euganeo/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "pisa-stadium",
+  "name": "Arena Garibaldi - Romeo Anconetani",
+  "city": "Pisa",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.comune.pisa.it/ocmultibinary/download/19773/473859/20/1e68db62b725294dd4fdb190d24e46c0.pdf/file/Verifica%2Bpreventiva%2Bdi%2Binteresse%2Barcheologico.pdf#page=4",
+  "verification": "to_verify"
  }
 ]

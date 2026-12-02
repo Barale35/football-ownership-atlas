@@ -6174,5 +6174,716 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
+ },
+ {
+  "id": "arezzo-gelmax-s-r-l-2025-03",
+  "owner": "gelmax-s-r-l",
+  "target_type": "club",
+  "target": "arezzo",
+  "pct": 99,
+  "control": true,
+  "start": "2025-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lanazione.it/arezzo/sport/orgoglio-amaranto-assemblea-soci-per-e867ffef",
+   "https://www.tuttoc.com/girone-b/arezzo-documenti-in-ritardo-per-il-nuovo-socio-patteggiate-multe-e-inibizioni-422412"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gelmax-s-r-l-guglielmo-manzo",
+  "owner": "guglielmo-manzo",
+  "target_type": "owner",
+  "target": "gelmax-s-r-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.lanazione.it/arezzo/sport/orgoglio-amaranto-assemblea-soci-per-e867ffef"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "arezzo-giorgio-la-cava-na",
+  "owner": "giorgio-la-cava",
+  "target_type": "club",
+  "target": "arezzo",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-08",
+  "vehicle": null,
+  "sources": [
+   "https://www.lanazione.it/speciali/calcio/nella-capitale-ce-il-centro-54de3f84"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "ascoli-passeri-impresa-s-r-l-2025-06-26",
+  "owner": "passeri-impresa-s-r-l",
+  "target_type": "club",
+  "target": "ascoli",
+  "pct": 50,
+  "control": true,
+  "start": "2025-06-26",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "ascoli-alo-partners-s-r-l-2025-06-26",
+  "owner": "alo-partners-s-r-l",
+  "target_type": "club",
+  "target": "ascoli",
+  "pct": 50,
+  "control": true,
+  "start": "2025-06-26",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "ascoli-ferinvest-italia-s-r-l-na",
+  "owner": "ferinvest-italia-s-r-l",
+  "target_type": "club",
+  "target": "ascoli",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2025-06-26",
+  "vehicle": null,
+  "sources": [
+   "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "avellino-gruppo-d-agostino-",
+  "owner": "gruppo-d-agostino",
+  "target_type": "club",
+  "target": "avellino",
+  "pct": 100,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.usavellino1912.com/club/governance-e-organigramma/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "carrarese-colonna-s-r-l-2024-10-09",
+  "owner": "colonna-s-r-l",
+  "target_type": "club",
+  "target": "carrarese",
+  "pct": 100,
+  "control": true,
+  "start": "2024-10-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "colonna-s-r-l-sa-ge-van-investments-s-r-l",
+  "owner": "sa-ge-van-investments-s-r-l",
+  "target_type": "owner",
+  "target": "colonna-s-r-l",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "catanzaro-noto-family-led-business-group-2017-07-06",
+  "owner": "noto-family-led-business-group",
+  "target_type": "club",
+  "target": "catanzaro",
+  "pct": null,
+  "control": true,
+  "start": "2017-07-06",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "catanzaro-giuseppe-cosentino-na",
+  "owner": "giuseppe-cosentino",
+  "target_type": "club",
+  "target": "catanzaro",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017-07-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "cesena-jrl-investment-partners-llc-2022-11",
+  "owner": "jrl-investment-partners-llc",
+  "target_type": "club",
+  "target": "cesena",
+  "pct": 100,
+  "control": true,
+  "start": "2022-11",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc",
+   "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "cesena-holding-cfc-s-p-a-na",
+  "owner": "holding-cfc-s-p-a",
+  "target_type": "club",
+  "target": "cesena",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "cremonese-usc-holding-2018-07-31",
+  "owner": "usc-holding",
+  "target_type": "club",
+  "target": "cremonese",
+  "pct": null,
+  "control": true,
+  "start": "2018-07-31",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://uscremonese.it/wp-content/uploads/2025/04/Relazione-sulla-gestione.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hellas-verona-presidio-investors-2025-01-16",
+  "owner": "presidio-investors",
+  "target_type": "club",
+  "target": "hellas-verona",
+  "pct": 100,
+  "control": true,
+  "start": "2025-01-16",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "hellas-verona-maurizio-setti-na",
+  "owner": "maurizio-setti",
+  "target_type": "club",
+  "target": "hellas-verona",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2025-01-16",
+  "vehicle": null,
+  "sources": [
+   "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juve-stabia-domus-s-r-l-2026-06-12",
+  "owner": "domus-s-r-l",
+  "target_type": "club",
+  "target": "juve-stabia",
+  "pct": 100,
+  "control": true,
+  "start": "2026-06-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1",
+   "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "domus-s-r-l-alfredo-guerri",
+  "owner": "alfredo-guerri",
+  "target_type": "owner",
+  "target": "domus-s-r-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/",
+   "https://www.ansa.it/campania/notizie/2026/06/10/calcio-guerri-nuovo-proprietario-della-juve-stabia-ce-lok-del-tribunale_e933b788-48d2-47f6-a4cf-f591d2fd8261.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juve-stabia-xx-settembre-holding-s-r-l-na",
+  "owner": "xx-settembre-holding-s-r-l",
+  "target_type": "club",
+  "target": "juve-stabia",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2025-06-20",
+  "vehicle": null,
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390025001619/ea0227000-6k_brerahold.htm",
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390025056701/ea0246525-6k_brera.htm"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juve-stabia-brera-holdings-plc-2025-06-20",
+  "owner": "brera-holdings-plc",
+  "target_type": "club",
+  "target": "juve-stabia",
+  "pct": null,
+  "control": true,
+  "start": "2025-06-20",
+  "end": "2026-04-17",
+  "vehicle": null,
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390025056701/ea0246525-6k_brera.htm",
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "juve-stabia-stabia-capital-s-r-l-2026-04-17",
+  "owner": "stabia-capital-s-r-l",
+  "target_type": "club",
+  "target": "juve-stabia",
+  "pct": null,
+  "control": true,
+  "start": "2026-04-17",
+  "end": "2026-06-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm",
+   "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mantova-fp73-s-r-l-2024-01-05",
+  "owner": "fp73-s-r-l",
+  "target_type": "club",
+  "target": "mantova",
+  "pct": 98.49,
+  "control": true,
+  "start": "2024-01-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.mantova1911.club/news/nota-mantova-1911---smentita-su-cambio-proprieta",
+   "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "fp73-s-r-l-filippo-piccoli",
+  "owner": "filippo-piccoli",
+  "target_type": "owner",
+  "target": "fp73-s-r-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "modena-rivetex-s-r-l-2021-05-27",
+  "owner": "rivetex-s-r-l",
+  "target_type": "club",
+  "target": "modena",
+  "pct": 100,
+  "control": true,
+  "start": "2021-05-27",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "rivetex-s-r-l-rivetti-family",
+  "owner": "rivetti-family",
+  "target_type": "owner",
+  "target": "rivetex-s-r-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "modena-kerakoll-s-p-a-romano-sghedoni-na",
+  "owner": "kerakoll-s-p-a-romano-sghedoni",
+  "target_type": "club",
+  "target": "modena",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-05-27",
+  "vehicle": null,
+  "sources": [
+   "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "padova-alessandro-banzato-2026-01-19",
+  "owner": "alessandro-banzato",
+  "target_type": "club",
+  "target": "padova",
+  "pct": 68.25,
+  "control": true,
+  "start": "2026-01-19",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "padova-francesco-peghin-2023-05",
+  "owner": "francesco-peghin",
+  "target_type": "club",
+  "target": "padova",
+  "pct": 25,
+  "control": false,
+  "start": "2023-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "padova-joseph-oughourlian-j4a-holdings-ii-2019",
+  "owner": "joseph-oughourlian-solferino-j4a-holdings-ii",
+  "target_type": "club",
+  "target": "padova",
+  "pct": null,
+  "control": true,
+  "start": "2019",
+  "end": "2026-01-19",
+  "vehicle": null,
+  "sources": [
+   "https://archivio.padovacalcio.it/comunicato-ufficiale-cda-2019/",
+   "https://archivio.padovacalcio.it/comunicato-ufficiale-26-12-2020/",
+   "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "pisa-alexander-knaster-2021-01-21",
+  "owner": "alexander-knaster",
+  "target_type": "club",
+  "target": "pisa",
+  "pct": 75,
+  "control": true,
+  "start": "2021-01-21",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio",
+   "https://pisasportingclub.com/en/comunicato-societario-damien-comolli-e-il-nuovo-presidente-e-ad-del-pisa-sporting-club/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "pisa-ma-gi-co-holding-corrado-family-2021-01-21",
+  "owner": "ma-gi-co-holding-corrado-family",
+  "target_type": "club",
+  "target": "pisa",
+  "pct": 25,
+  "control": false,
+  "start": "2021-01-21",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "pisa-ricci-and-paletti-families-na",
+  "owner": "ricci-and-paletti-families",
+  "target_type": "club",
+  "target": "pisa",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2021-01-21",
+  "vehicle": null,
+  "sources": [
+   "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sampdoria-joseph-tey-2025-01",
+  "owner": "joseph-tey",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": "2025-01",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.borsaeFinanza.it/sampdoria-proprietario-joseph-tey-prossimi-obiettivi-e-strategia/",
+   "https://www.calcioefinanza.it/2025/01/29/da-dove-arrivano-soldi-sampdoria/",
+   "https://www.sampdoria.it/news/club/2026/04/24/u-c-sampdoria-comunicato-stampa-del-24-aprile-2026/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sampdoria-massimo-ferrero-previous-ownership-na",
+  "owner": "massimo-ferrero-previous-ownership",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2024-05-28",
+  "vehicle": null,
+  "sources": [
+   "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "sampdoria-matteo-manfredi-gestio-lux-2024-05-28",
+  "owner": "matteo-manfredi-gestio-lux",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": "2024-05-28",
+  "end": "2025-01",
+  "vehicle": null,
+  "sources": [
+   "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news",
+   "https://www.calcioefinanza.it/2025/01/29/da-dove-arrivano-soldi-sampdoria/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "vicenza-renzo-rosso-",
+  "owner": "renzo-rosso",
+  "target_type": "club",
+  "target": "vicenza",
+  "pct": null,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.gazzetta.it/Calcio/Serie-B/26-03-2026/renzo-rosso-intervista-vicenza_amp.shtml"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "virtus-entella-duferco-italia-holding-s-p-a-2024-09-09",
+  "owner": "duferco-italia-holding-s-p-a",
+  "target_type": "club",
+  "target": "virtus-entella",
+  "pct": 70,
+  "control": true,
+  "start": "2024-09-09",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "duferco-italia-holding-s-p-a-duferco-participations-holding-s-a",
+  "owner": "duferco-participations-holding-s-a",
+  "target_type": "owner",
+  "target": "duferco-italia-holding-s-p-a",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "duferco-participations-holding-s-a-btb-holding-investments-s-a",
+  "owner": "btb-holding-investments-s-a",
+  "target_type": "owner",
+  "target": "duferco-participations-holding-s-a",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "btb-holding-investments-s-a-ultima-holding-s-a",
+  "owner": "ultima-holding-s-a",
+  "target_type": "owner",
+  "target": "btb-holding-investments-s-a",
+  "pct": 59.94,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "btb-holding-investments-s-a-bb-holding-investments-s-a-r-l",
+  "owner": "bb-holding-investments-s-a-r-l",
+  "target_type": "owner",
+  "target": "btb-holding-investments-s-a",
+  "pct": 40.06,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
  }
 ]

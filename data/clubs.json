@@ -1588,5 +1588,195 @@
   "stadium": "vancouver-whitecaps-stadium",
   "ownership_model": "single_entity",
   "coverage": "full"
+ },
+ {
+  "id": "arezzo",
+  "name": "SS Arezzo",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Arezzo",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "ascoli",
+  "name": "Ascoli Calcio 1898 FC",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Ascoli Piceno",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "avellino",
+  "name": "US Avellino 1912",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Avellino",
+  "stadium": "avellino-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "benevento",
+  "name": "Benevento Calcio",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Benevento",
+  "stadium": "benevento-stadium",
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "carrarese",
+  "name": "Carrarese Calcio 1908",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Carrara",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "catanzaro",
+  "name": "US Catanzaro 1929",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Catanzaro",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "cesena",
+  "name": "Cesena FC",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Cesena",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "cremonese",
+  "name": "US Cremonese",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Cremona",
+  "stadium": "cremonese-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "empoli",
+  "name": "Empoli FC",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Empoli",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "hellas-verona",
+  "name": "Hellas Verona FC",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Verona",
+  "stadium": "hellas-verona-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "juve-stabia",
+  "name": "SS Juve Stabia",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Castellammare di Stabia",
+  "stadium": "juve-stabia-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "mantova",
+  "name": "Mantova 1911",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Mantova",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "modena",
+  "name": "Modena FC",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Modena",
+  "stadium": "modena-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "padova",
+  "name": "Calcio Padova",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Padova",
+  "stadium": "padova-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "pisa",
+  "name": "Pisa Sporting Club",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Pisa",
+  "stadium": "pisa-stadium",
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sampdoria",
+  "name": "UC Sampdoria",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Genova",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "sudtirol",
+  "name": "FC Südtirol",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Bolzano",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "pending"
+ },
+ {
+  "id": "vicenza",
+  "name": "LR Vicenza",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Vicenza",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
+ },
+ {
+  "id": "virtus-entella",
+  "name": "Virtus Entella",
+  "league": "ita-2",
+  "country": "ITA",
+  "city": "Chiavari",
+  "stadium": null,
+  "ownership_model": "private",
+  "coverage": "full"
  }
 ]

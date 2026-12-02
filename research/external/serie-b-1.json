@@ -1,0 +1,1620 @@
+{
+ "scope": "All 20 clubs listed by Lega B for the 2026/27 Serie B season. Ownership snapshot as of 2026-12-02. Historical and transaction data are included only where supported by sources opened during this research.",
+ "researched_on": "2026-12-02",
+ "researched_by": "GPT-6",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "arezzo",
+   "name": "SS Arezzo",
+   "city": "Arezzo",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Gelmax S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 99,
+     "control": true,
+     "start": "2025-03",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Guglielmo Manzo",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "ITA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.lanazione.it/arezzo/sport/orgoglio-amaranto-assemblea-soci-per-e867ffef"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.lanazione.it/arezzo/sport/orgoglio-amaranto-assemblea-soci-per-e867ffef",
+      "https://www.tuttoc.com/girone-b/arezzo-documenti-in-ritardo-per-il-nuovo-socio-patteggiate-multe-e-inibizioni-422412"
+     ],
+     "confidence": "B",
+     "note": "The reported 99% holding was transferred from New Energy to Gelmax S.r.l. in March 2025. The public sources identify Guglielmo Manzo with the holding, but do not provide a complete company-register ownership chain. A 1% minority interest is below the reporting threshold."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Giorgio La Cava",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2020-08",
+     "sources": [
+      "https://www.lanazione.it/speciali/calcio/nella-capitale-ce-il-centro-54de3f84"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Guglielmo Manzo",
+     "ubo_country": "ITA",
+     "start": "2020-08",
+     "end": null,
+     "sources": [
+      "https://www.lanazione.it/speciali/calcio/nella-capitale-ce-il-centro-54de3f84",
+      "https://www.lanazione.it/arezzo/sport/orgoglio-amaranto-assemblea-soci-per-e867ffef"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-08",
+     "buyer": "Guglielmo Manzo",
+     "seller": "Giorgio La Cava",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Change of control; consideration and exact stake not disclosed in the cited source.",
+     "sources": [
+      "https://www.lanazione.it/speciali/calcio/nella-capitale-ce-il-centro-54de3f84"
+     ],
+     "confidence": "B",
+     "note": "The source reports the acquisition in August 2020 but does not state price or percentage."
+    }
+   ]
+  },
+  {
+   "id": "ascoli",
+   "name": "Ascoli Calcio 1898 FC",
+   "city": "Ascoli Piceno",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Passeri Impresa S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 50,
+     "control": true,
+     "start": "2025-06-26",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+     ],
+     "confidence": "A",
+     "note": "The club announced that Passeri Impresa acquired 50% of the share capital. The ultimate beneficial owner and any shareholders above this company have not been established."
+    },
+    {
+     "owner_name": "Alo & Partners S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 50,
+     "control": true,
+     "start": "2025-06-26",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+     ],
+     "confidence": "A",
+     "note": "The club announced that Alo & Partners acquired 50% of the share capital. No further beneficial ownership information was provided."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Ferinvest Italia S.r.l.",
+     "ubo_country": "",
+     "start": "",
+     "end": "2025-06-26",
+     "sources": [
+      "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Passeri Impresa S.r.l. and Alo & Partners S.r.l.",
+     "ubo_country": "",
+     "start": "2025-06-26",
+     "end": null,
+     "sources": [
+      "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-06-26",
+     "buyer": "Passeri Impresa S.r.l. and Alo & Partners S.r.l.",
+     "seller": "Ferinvest Italia S.r.l.",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Share sale. The buyers acquired 50% each of the entire share capital.",
+     "sources": [
+      "https://www.ascolicalcio1898.it/cessione-da-parte-di-ferinvest-italia-s-r-l-del-100-delle-azioni-dellascoli-calcio-a-passeri-impresa-s-r-l-e-alo-partners-s-r-l/"
+     ],
+     "confidence": "A",
+     "note": "The official announcement does not disclose consideration or debt treatment."
+    }
+   ]
+  },
+  {
+   "id": "avellino",
+   "name": "US Avellino 1912",
+   "city": "Avellino",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Partenio-Lombardi",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.comune.avellino.it/pdf/news/news_1891_20240704.pdf#page=3"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Gruppo D'Agostino",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.usavellino1912.com/club/governance-e-organigramma/"
+     ],
+     "confidence": "A",
+     "note": "The club states that the D'Agostino Group owns 100% of the shares. The legal holding entity and ultimate beneficial ownership chain are not identified on the cited page."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "benevento",
+   "name": "Benevento Calcio",
+   "city": "Benevento",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Ciro Vigorito",
+    "capacity": 14461,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.beneventocalcio.club/societa/organigramma/",
+     "https://comune.benevento.it/novita/stadio-ciro-vigorito-ok-alla-concessione-al-benevento-calcio-per-la-stagione-20252026/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "carrarese",
+   "name": "Carrarese Calcio 1908",
+   "city": "Carrara",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Colonna S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2024-10-09",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Sa.Ge.Van Investments S.r.l.",
+       "owner_type": "corporate",
+       "hq_country": "ITA",
+       "ubo_country": "",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+     ],
+     "confidence": "A",
+     "note": "The FIGC decision records the 100% acquisition by Colonna S.r.l. and several upstream holdings. The disclosed interests in Sa.Ge.Van do not identify a single controlling ultimate shareholder; the chain is therefore incomplete. The remaining interests in the upstream companies have not been reconciled."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Colonna S.r.l. / Sa.Ge.Van Investments S.r.l.",
+     "ubo_country": "",
+     "start": "2024-10-09",
+     "end": null,
+     "sources": [
+      "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-10-09",
+     "buyer": "Colonna S.r.l.",
+     "seller": "",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of the entire share capital of Carrarese Calcio 1908 S.r.l.",
+     "sources": [
+      "https://www.figc.it/media/277882/86-art-126-cgs-manrico-gemignani-marino-marino-vanelli-carrarese-calcio-1908-srl.pdf#page=1"
+     ],
+     "confidence": "A",
+     "note": "The FIGC document identifies the acquisition date and percentage but does not identify the seller or consideration."
+    }
+   ]
+  },
+  {
+   "id": "catanzaro",
+   "name": "US Catanzaro 1929",
+   "city": "Catanzaro",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Noto family-led business group",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2017-07-06",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+     ],
+     "confidence": "A",
+     "note": "The club identifies the Noto family as the group that acquired a majority stake from the previous ownership in July 2017. The exact percentage and direct legal holding vehicle are not stated."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Giuseppe Cosentino",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2017-07-06",
+     "sources": [
+      "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Noto family",
+     "ubo_country": "ITA",
+     "start": "2017-07-06",
+     "end": null,
+     "sources": [
+      "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-07-06",
+     "buyer": "Noto family-led business group",
+     "seller": "Giuseppe Cosentino / previous ownership",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a majority stake.",
+     "sources": [
+      "https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/"
+     ],
+     "confidence": "A",
+     "note": "The club confirms a majority acquisition but does not publish the percentage, price or transaction structure."
+    }
+   ]
+  },
+  {
+   "id": "cesena",
+   "name": "Cesena FC",
+   "city": "Cesena",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "JRL Investment Partners LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2022-11",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc",
+      "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc"
+     ],
+     "confidence": "A",
+     "note": "The club announced that JRL initially acquired 60% and subsequently became the sole shareholder. Its ultimate beneficial owners have not been established."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Holding CFC S.p.A.",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2021-12",
+     "sources": [
+      "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "JRL Investment Partners LLC",
+     "ubo_country": "",
+     "start": "2021-12",
+     "end": null,
+     "sources": [
+      "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc",
+      "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-12",
+     "buyer": "JRL Investment Partners LLC",
+     "seller": "Holding CFC S.p.A.",
+     "stake_pct": 60,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of 60% of Cesena FC.",
+     "sources": [
+      "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
+     ],
+     "confidence": "A",
+     "note": "The club announcement does not disclose the consideration."
+    },
+    {
+     "date": "2022-11",
+     "buyer": "JRL Investment Partners LLC",
+     "seller": "Holding CFC S.p.A.",
+     "stake_pct": 40,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of the remaining shares; JRL became sole shareholder.",
+     "sources": [
+      "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc"
+     ],
+     "confidence": "A",
+     "note": "The club announcement does not disclose the consideration."
+    }
+   ]
+  },
+  {
+   "id": "cremonese",
+   "name": "US Cremonese",
+   "city": "Cremona",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Giovanni Zini",
+    "capacity": 16003,
+    "opened": 1919,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.legaseriea.it/team/cremonese/stadium"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "USC Holding",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2018-07-31",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "sources": [
+      "https://uscremonese.it/wp-content/uploads/2025/04/Relazione-sulla-gestione.pdf"
+     ],
+     "confidence": "A",
+     "note": "Controlling company per the club's 2024 management report; 2026 register not checked."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "USC Holding",
+     "ubo_country": "ITA",
+     "start": "2018-07-31",
+     "end": null,
+     "sources": [
+      "https://uscremonese.it/wp-content/uploads/2025/04/Relazione-sulla-gestione.pdf"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-07-31",
+     "buyer": "USC Holding",
+     "seller": "Arvedi Steel Engineering",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of the controlling interest in US Cremonese.",
+     "sources": [
+      "https://uscremonese.it/wp-content/uploads/2025/04/Relazione-sulla-gestione.pdf"
+     ],
+     "confidence": "A",
+     "note": "The club's 2024 management report identifies USC Holding as its controlling company and records the transfer date. A current 2026 shareholder register was not available in the opened sources."
+    }
+   ]
+  },
+  {
+   "id": "empoli",
+   "name": "Empoli FC",
+   "city": "Empoli",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "hellas-verona",
+   "name": "Hellas Verona FC",
+   "city": "Verona",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Marcantonio Bentegodi",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Presidio Investors",
+     "owner_type": "private_equity",
+     "hq_country": "USA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2025-01-16",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+     ],
+     "confidence": "A",
+     "note": "The club confirmed that Presidio Investors acquired 100% of Hellas Verona from Maurizio Setti on 16 January 2025. The ultimate beneficial ownership of Presidio Investors is not established by the announcement."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Maurizio Setti",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2025-01-16",
+     "sources": [
+      "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Presidio Investors",
+     "ubo_country": "",
+     "start": "2025-01-16",
+     "end": null,
+     "sources": [
+      "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-01-16",
+     "buyer": "Presidio Investors",
+     "seller": "Maurizio Setti",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of 100% of the club.",
+     "sources": [
+      "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
+     ],
+     "confidence": "A",
+     "note": "The official announcement does not disclose the consideration or treatment of debt."
+    }
+   ]
+  },
+  {
+   "id": "juve-stabia",
+   "name": "SS Juve Stabia",
+   "city": "Castellammare di Stabia",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Romeo Menti",
+    "capacity": 7642,
+    "opened": 1984,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.ssjuvestabia.it/lo-stadio/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Domus S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2026-06-12",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Alfredo Guerri",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "ITA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/",
+        "https://www.ansa.it/campania/notizie/2026/06/10/calcio-guerri-nuovo-proprietario-della-juve-stabia-ce-lok-del-tribunale_e933b788-48d2-47f6-a4cf-f591d2fd8261.html"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1",
+      "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/"
+     ],
+     "confidence": "A",
+     "note": "The FIGC decision records Domus S.r.l. as sole shareholder from 12 June 2026 after it fully subscribed a €6,901,000 capital increase. The club's profile identifies Alfredo Guerri as the founder of Domus and the new club president. The Juve Stabia shares and business remain subject to judicial measures and administration; this is not state ownership."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "XX Settembre Holding S.r.l.",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2025-06-20",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390025001619/ea0227000-6k_brerahold.htm",
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390025056701/ea0246525-6k_brera.htm"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Brera Holdings PLC",
+     "ubo_country": "",
+     "start": "2025-06-20",
+     "end": "2026-04-17",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390025056701/ea0246525-6k_brera.htm",
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Stabia Capital S.r.l.",
+     "ubo_country": "ITA",
+     "start": "2026-04-17",
+     "end": "2026-06-12",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm",
+      "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Domus S.r.l.",
+     "ubo_country": "ITA",
+     "start": "2026-06-12",
+     "end": null,
+     "sources": [
+      "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-06-20",
+     "buyer": "Brera Holdings PLC",
+     "seller": "XX Settembre Holding S.r.l.",
+     "stake_pct": 52,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition through multiple closings; Brera completed the acquisition of a controlling stake.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390025001619/ea0227000-6k_brerahold.htm",
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390025056701/ea0246525-6k_brera.htm"
+     ],
+     "confidence": "A",
+     "note": "The initial agreement contemplated €3 million for 51.73%, but the final tranche was subsequently amended to €2.25 million. The total consideration for the completed acquisition is not stated here as a single confirmed amount."
+    },
+    {
+     "date": "2025-12-01",
+     "buyer": "Brera Holdings PLC",
+     "seller": "SS Juve Stabia S.r.l. (newly issued share capital)",
+     "stake_pct": 48,
+     "price_eur": 1650000,
+     "price_original": {
+      "amount": 1650000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Cash subscription of newly issued share capital; Brera's holding increased from approximately 52% to 100%.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390026070267/ea0295212-20fa1_brerahold.htm"
+     ],
+     "confidence": "A",
+     "note": "This was a capital increase rather than a purchase from a selling shareholder."
+    },
+    {
+     "date": "2026-04-17",
+     "buyer": "Stabia Capital S.r.l.",
+     "seller": "Brera Holdings PLC",
+     "stake_pct": 100,
+     "price_eur": 1,
+     "price_original": {
+      "amount": 1,
+      "currency": "EUR"
+     },
+     "includes_debt": true,
+     "implied_value_eur": 1,
+     "structure": "Notarial transfer of the entire share capital. The buyer also undertook to assume the club's outstanding debts, obligations and liabilities.",
+     "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea0286846-6k_brera.htm",
+      "https://www.sec.gov/Archives/edgar/data/1939965/000121390026045594/ea028684601ex10-1.htm"
+     ],
+     "confidence": "A",
+     "note": "The deed states a €1.00 share price. The separate assumption of liabilities is part of the transaction terms; no total debt amount is stated in the deed."
+    },
+    {
+     "date": "2026-06-12",
+     "buyer": "Domus S.r.l.",
+     "seller": "Stabia Capital S.r.l. (previous sole shareholder; did not subscribe the new capital)",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Capital increase of €6,901,000, fully subscribed and paid by Domus S.r.l. after the prior shareholder did not exercise its subscription right; Domus became sole shareholder.",
+     "sources": [
+      "https://files.figc.it/version/c%3AMDQ3YjBmNmEtYWE3My00%3AY2Y5YThiOTgtYjllOC00/SEZ.%20UNITE%20-%20DECISIONE%20N.%200067%20CFA%20del%2017%20novembre%202026.pdf#page=1",
+      "https://www.ssjuvestabia.it/presentazione-del-presidente-alfredo-guerri/"
+     ],
+     "confidence": "A",
+     "note": "The €6,901,000 is the subscribed capital increase, not a disclosed purchase price paid to the former shareholder."
+    }
+   ]
+  },
+  {
+   "id": "mantova",
+   "name": "Mantova 1911",
+   "city": "Mantova",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "FP73 S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 98.49,
+     "control": true,
+     "start": "2024-01-05",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Filippo Piccoli",
+       "owner_type": "individual",
+       "hq_country": "",
+       "ubo_country": "ITA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451",
+      "https://www.mantova1911.club/news/nota-mantova-1911---smentita-su-cambio-proprieta"
+     ],
+     "confidence": "B",
+     "note": "A January 2024 report identifies FP73 S.r.l. as holder of 98.49%, controlled by Filippo Piccoli. In April 2026 the club publicly denied a planned change of ownership. The exact shareholding of Piccoli in FP73 is not stated."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Filippo Piccoli / FP73 S.r.l.",
+     "ubo_country": "ITA",
+     "start": "2024-01-05",
+     "end": null,
+     "sources": [
+      "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451",
+      "https://www.mantova1911.club/news/nota-mantova-1911---smentita-su-cambio-proprieta"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-01-05",
+     "buyer": "FP73 S.r.l. / Filippo Piccoli",
+     "seller": "",
+     "stake_pct": 98.49,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Capital reconstruction and acquisition of a 98.49% holding.",
+     "sources": [
+      "https://www.tuttomantova.it/primo-piano/speciale-capitale-sociale-club-a-piccoli-oltre-il-98-quote-4451"
+     ],
+     "confidence": "B",
+     "note": "The article reports the new shareholding but does not disclose consideration or identify all previous shareholders."
+    }
+   ]
+  },
+  {
+   "id": "modena",
+   "name": "Modena FC",
+   "city": "Modena",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Alberto Braglia",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Rivetex S.r.l.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2021-05-27",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Rivetti family",
+       "owner_type": "family",
+       "hq_country": "ITA",
+       "ubo_country": "ITA",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+     ],
+     "confidence": "A",
+     "note": "The club states that Rivetex S.r.l., a financial holding of the Rivetti family, is the sole shareholder."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Kerakoll S.p.A. / Romano Sghedoni",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2021-05-27",
+     "sources": [
+      "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Rivetex S.r.l. / Rivetti family",
+     "ubo_country": "ITA",
+     "start": "2021-05-27",
+     "end": null,
+     "sources": [
+      "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-05-27",
+     "buyer": "Rivetex S.r.l.",
+     "seller": "Kerakoll S.p.A.",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of all shares in Modena FC 2018 S.r.l. to the Rivetti family's financial holding.",
+     "sources": [
+      "https://modenacalcio.com/la-proprieta-passa-da-kerakoll-s-p-a-a-rivetex-s-r-l-della-famiglia-rivetti/"
+     ],
+     "confidence": "A",
+     "note": "The club's announcement does not disclose the transaction price or debt treatment."
+    }
+   ]
+  },
+  {
+   "id": "padova",
+   "name": "Calcio Padova",
+   "city": "Padova",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Stadio Euganeo",
+    "capacity": 32420,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [
+     "https://www.padovacalcio.it/biglietti/stadio-euganeo/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Alessandro Banzato",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 68.25,
+     "control": true,
+     "start": "2026-01-19",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+     ],
+     "confidence": "B",
+     "note": "The local newspaper reports that Banzato acquired Joseph Oughourlian's 68.25% stake for €2.5 million on 19 January 2026."
+    },
+    {
+     "owner_name": "Francesco Peghin",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 25,
+     "control": false,
+     "start": "2023-05",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+     ],
+     "confidence": "B",
+     "note": "The article reports that Peghin retained 25% after the January 2026 change of control."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Joseph Oughourlian / J4A Holdings II",
+     "ubo_country": "",
+     "start": "2019",
+     "end": "2026-01-19",
+     "sources": [
+      "https://archivio.padovacalcio.it/comunicato-ufficiale-cda-2019/",
+      "https://archivio.padovacalcio.it/comunicato-ufficiale-26-12-2020/",
+      "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Alessandro Banzato",
+     "ubo_country": "ITA",
+     "start": "2026-01-19",
+     "end": null,
+     "sources": [
+      "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017",
+     "buyer": "Joseph Oughourlian / J4A Holdings II",
+     "seller": "",
+     "stake_pct": 20,
+     "price_eur": 300000,
+     "price_original": {
+      "amount": 300000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": 1500000,
+     "structure": "Minority share acquisition through J4A Holdings II.",
+     "sources": [
+      "https://archivio.padovacalcio.it/joseph-oughourlian-socio-calcio-padova/"
+     ],
+     "confidence": "A",
+     "note": "The club's archive reports a €300,000 share purchase and a separate €200,000 shareholder loan. The loan is excluded from the share price."
+    },
+    {
+     "date": "2026-01-19",
+     "buyer": "Alessandro Banzato",
+     "seller": "Joseph Oughourlian",
+     "stake_pct": 68.25,
+     "price_eur": 2500000,
+     "price_original": {
+      "amount": 2500000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "implied_value_eur": 3663003.66,
+     "structure": "Acquisition of Oughourlian's controlling shareholding.",
+     "sources": [
+      "https://www.mattinopadova.it/sport/alessandro-banzato-nuovo-patron-padova-calcio-firma-kfx35emy"
+     ],
+     "confidence": "B",
+     "note": "The reported consideration is €2.5 million for 68.25%. The source does not clarify whether debt or other liabilities were included."
+    }
+   ]
+  },
+  {
+   "id": "pisa",
+   "name": "Pisa Sporting Club",
+   "city": "Pisa",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Arena Garibaldi - Romeo Anconetani",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.comune.pisa.it/ocmultibinary/download/19773/473859/20/1e68db62b725294dd4fdb190d24e46c0.pdf/file/Verifica%2Bpreventiva%2Bdi%2Binteresse%2Barcheologico.pdf#page=4"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Alexander Knaster",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 75,
+     "control": true,
+     "start": "2021-01-21",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio",
+      "https://pisasportingclub.com/en/comunicato-societario-damien-comolli-e-il-nuovo-presidente-e-ad-del-pisa-sporting-club/"
+     ],
+     "confidence": "A",
+     "note": "CMS confirms that Knaster personally acquired 75% in January 2021. The club's October 2026 statement still describes him as majority shareholder, but does not reconfirm the exact percentage."
+    },
+    {
+     "owner_name": "Ma.Gi.Co. Holding / Corrado family",
+     "owner_type": "family",
+     "hq_country": "ITA",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": 25,
+     "control": false,
+     "start": "2021-01-21",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+     ],
+     "confidence": "B",
+     "note": "The 25% residual holding was reported as held by Ma.Gi.Co., controlled by the Corrado family. The latest club announcement does not reconfirm this percentage."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Ricci and Paletti families",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2021-01-21",
+     "sources": [
+      "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Alexander Knaster",
+     "ubo_country": "",
+     "start": "2021-01-21",
+     "end": null,
+     "sources": [
+      "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio",
+      "https://pisasportingclub.com/en/comunicato-societario-damien-comolli-e-il-nuovo-presidente-e-ad-del-pisa-sporting-club/"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-01-21",
+     "buyer": "Alexander Knaster",
+     "seller": "Ricci and Paletti families",
+     "stake_pct": 75,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Personal acquisition of a 75% shareholding.",
+     "sources": [
+      "https://cms.law/it/ita/news-information/cms-al-fianco-di-alex-knaster-per-l-acquisto-del-pisa-calcio"
+     ],
+     "confidence": "A",
+     "note": "The transaction adviser confirms the date, buyer and stake but does not disclose consideration."
+    }
+   ]
+  },
+  {
+   "id": "sampdoria",
+   "name": "UC Sampdoria",
+   "city": "Genova",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Joseph Tey",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "SGP",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2025-01",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.calcioefinanza.it/2025/01/29/da-dove-arrivano-soldi-sampdoria/",
+      "https://www.borsaeFinanza.it/sampdoria-proprietario-joseph-tey-prossimi-obiettivi-e-strategia/",
+      "https://www.sampdoria.it/news/club/2026/04/24/u-c-sampdoria-comunicato-stampa-del-24-aprile-2026/"
+     ],
+     "confidence": "B",
+     "note": "The January 2025 shareholding structure attributed 58% to Tey and 42% to Matteo Manfredi. A May 2026 report states that Tey acquired Manfredi's 42% and became sole owner, reportedly holding more than 99%. The direct legal vehicle and exact percentage after the transfer are not confirmed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Massimo Ferrero / previous ownership",
+     "ubo_country": "ITA",
+     "start": "",
+     "end": "2024-05-28",
+     "sources": [
+      "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Matteo Manfredi / Gestio Lux",
+     "ubo_country": "ITA",
+     "start": "2024-05-28",
+     "end": "2025-01",
+     "sources": [
+      "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news",
+      "https://www.calcioefinanza.it/2025/01/29/da-dove-arrivano-soldi-sampdoria/"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Joseph Tey",
+     "ubo_country": "SGP",
+     "start": "2025-01",
+     "end": null,
+     "sources": [
+      "https://www.calcioefinanza.it/2025/01/29/da-dove-arrivano-soldi-sampdoria/",
+      "https://www.borsaeFinanza.it/sampdoria-proprietario-joseph-tey-prossimi-obiettivi-e-strategia/"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-05-28",
+     "buyer": "Blucerchiati / Gestio Capital",
+     "seller": "Massimo Ferrero and trustee Gianluca Vidal",
+     "stake_pct": 99.6,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of the controlling shareholding to the new ownership group.",
+     "sources": [
+      "https://sport.sky.it/calcio/serie-b/2024/05/28/sampdoria-accordo-manfredi-ferrero-news"
+     ],
+     "confidence": "B",
+     "note": "The source reports the 99.6% transfer but does not disclose the price."
+    },
+    {
+     "date": "2026-04-24",
+     "buyer": "Joseph Tey",
+     "seller": "Matteo Manfredi",
+     "stake_pct": 42,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of Manfredi's Class A shareholding; Tey became sole controlling owner.",
+     "sources": [
+      "https://www.sampdoria.it/news/club/2026/04/24/u-c-sampdoria-comunicato-stampa-del-24-aprile-2026/",
+      "https://www.borsaeFinanza.it/sampdoria-proprietario-joseph-tey-prossimi-obiettivi-e-strategia/"
+     ],
+     "confidence": "B",
+     "note": "The official club announcement confirms the ownership arrangement remained with Tey. The 42% stake and sole-ownership description are reported by secondary press; consideration is not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "sudtirol",
+   "name": "FC Südtirol",
+   "city": "Bolzano",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "vicenza",
+   "name": "LR Vicenza",
+   "city": "Vicenza",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Renzo Rosso",
+     "owner_type": "individual",
+     "hq_country": "",
+     "ubo_country": "ITA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.gazzetta.it/Calcio/Serie-B/26-03-2026/renzo-rosso-intervista-vicenza_amp.shtml"
+     ],
+     "confidence": "B",
+     "note": "Rosso publicly describes himself as the club owner. The direct registered shareholder, exact percentage and holding structure are not established by the interview."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "virtus-entella",
+   "name": "Virtus Entella",
+   "city": "Chiavari",
+   "country": "ITA",
+   "league": "Serie B",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": null,
+    "sources": [],
+    "confidence": null
+   },
+   "ownership": [
+    {
+     "owner_name": "Duferco Italia Holding S.p.A.",
+     "owner_type": "corporate",
+     "hq_country": "ITA",
+     "ubo_country": "",
+     "state_link": false,
+     "pct": 70,
+     "control": true,
+     "start": "2024-09-09",
+     "end": null,
+     "vehicle": null,
+     "chain": [
+      {
+       "owner_name": "Duferco Participations Holding S.A.",
+       "owner_type": "corporate",
+       "hq_country": "",
+       "ubo_country": "",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "BTB Holding Investments S.A.",
+       "owner_type": "corporate",
+       "hq_country": "",
+       "ubo_country": "",
+       "pct_of_layer_below": 100,
+       "control": true,
+       "sources": [
+        "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+       ],
+       "confidence": "A"
+      },
+      {
+       "owner_name": "Ultima Holding S.A.",
+       "owner_type": "corporate",
+       "hq_country": "",
+       "ubo_country": "",
+       "pct_of_layer_below": 59.94,
+       "control": false,
+       "sources": [
+        "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+       ],
+       "confidence": "A",
+       "of": "BTB Holding Investments S.A."
+      },
+      {
+       "owner_name": "BB Holding Investments S.à r.l.",
+       "owner_type": "corporate",
+       "hq_country": "",
+       "ubo_country": "",
+       "pct_of_layer_below": 40.06,
+       "control": false,
+       "sources": [
+        "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+       ],
+       "confidence": "A",
+       "of": "BTB Holding Investments S.A."
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+     ],
+     "confidence": "A",
+     "note": "The FIGC decision records the 70% acquisition and the Duferco intermediate holding chain. The chain is incomplete above BTB Holding: neither shareholder of BTB alone controls it. A November 2026 research paper separately identifies La Sesta Trust as the controlling ultimate owner for the 2025/26 dataset; this does not reconcile with the FIGC corporate chain. The 70% direct stake is the last official shareholding disclosure identified, not a fresh 2026 register extract."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Duferco Italia Holding S.p.A.",
+     "ubo_country": "",
+     "start": "2024-09-09",
+     "end": null,
+     "sources": [
+      "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-09-09",
+     "buyer": "Duferco Italia Holding S.p.A.",
+     "seller": "",
+     "stake_pct": 70,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a 70% shareholding.",
+     "sources": [
+      "https://files.figc.it/version/c%3AZDMxYWQ5NzMtMDQwZC00%3ANzNhNGM0ZTctOGRkNi00/327%20-%20ART%20126%20CGS%20-%20BEERNAERTS%20-%20BOLFO%20-%20CAMPANELLA%20-%20CONTE%20-%20CROCE%20e%20altri%20-%20%20VIRTUS%20ENTELLA%20SRL.pdf#page=7"
+     ],
+     "confidence": "A",
+     "note": "The FIGC decision establishes the date and stake but does not identify the seller or consideration."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "The 20-club scope is based on the official Lega B squad list: https://www.legab.it/seriebkt/squadre",
+  "Benevento: ownership and control chain are not established. The club's organigramme identifies Oreste Vigorito as president, which is not sufficient evidence of share ownership.",
+  "Cremonese: the latest official management report opened identifies USC Holding as controlling company following a 2018 transfer. A current 2026 shareholder register was not found.",
+  "Empoli: the October 2026 press report described negotiations with US investors as unresolved. No subsequent completed transaction or updated share register was verified.",
+  "Südtirol: the opened 2023 report describes a dispersed shareholding structure, including approximately 30 local shareholders and the AFC association. It is not a sufficiently current ownership register for the December 2026 snapshot.",
+  "Arezzo: the full beneficial ownership of Gelmax S.r.l. and the complete direct share register of SS Arezzo require company-register confirmation.",
+  "Ascoli: the ultimate shareholders of Passeri Impresa S.r.l. and Alo & Partners S.r.l., and any shareholder agreement governing their joint 50/50 ownership, remain unverified.",
+  "Carrarese: the FIGC disclosure identifies several upstream shareholders but does not fully reconcile the remaining interests or establish a single ultimate controlling person.",
+  "Cesena: JRL Investment Partners LLC's ultimate beneficial owners and any intermediate holding entities remain unverified.",
+  "Hellas Verona: Presidio Investors' ultimate beneficial ownership and complete fund/manager chain remain unverified.",
+  "Juve Stabia: Domus S.r.l. is recorded as sole shareholder from 2026-06-12. Its full beneficial ownership chain is not established in the opened sources. The shares and club remain subject to judicial measures and administration; legal ownership and practical management should be stored separately.",
+  "Mantova: the reported FP73 S.r.l. holding is 98.49%, but the exact percentage held by Filippo Piccoli in FP73 and the remaining beneficial ownership are not disclosed.",
+  "Padova: the ultimate beneficial ownership of J4A Holdings II and the complete details of the 2019-2020 intermediate share acquisitions remain incomplete.",
+  "Palermo: the official club page confirms CFG control and identifies its ultimate ownership chain, but does not publish CFG's exact direct Palermo percentage. The 94.94% figure is from Football Business Desk and should be treated as secondary-source data.",
+  "Pisa: the 75% Knaster / 25% Ma.Gi.Co. split is the last public detailed shareholding structure located. The club's October 2026 announcement reconfirms Knaster as majority shareholder but does not restate the exact split.",
+  "Sampdoria: the direct shareholding vehicle used by Joseph Tey after the 2026 acquisition of Manfredi's stake, and the exact percentage held after closing, remain unverified.",
+  "Vicenza: Renzo Rosso publicly identifies himself as owner, but the registered shareholder, holding-company chain and exact percentage are not established.",
+  "Virtus Entella: the Duferco chain in the FIGC decision stops before the ultimate controller. The separate 2026 Transcrime attribution to La Sesta Trust is not reconciled with the FIGC chain.",
+  "Stadium ownership, capacities and opening dates remain unverified for clubs whose stadium fields are empty. A missing value does not imply club ownership or municipal ownership.",
+  "The transaction histories are not exhaustive for every club back to 2000. Earlier changes of control and minority transactions have been left out where no opened source established the parties, date and stake."
+ ]
+}

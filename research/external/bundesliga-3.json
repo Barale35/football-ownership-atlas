@@ -1,0 +1,393 @@
+{
+ "scope": "Bundesliga: Werder, Colonia, Paderborn, Gladbach, Friburgo, Magonza, Union Berlino, Schalke, Elversberg. Quota di voto dell'associazione soci (50+1) come riga owner_type members. Nessun cambio di controllo dal 2000: le cessioni di minoranza non sono in deals.",
+ "researched_on": "2026-12-02",
+ "clubs": [
+  {
+   "id": "werder",
+   "name": "SV Werder Bremen",
+   "city": "Bremen",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Weserstadion",
+    "capacity": 42100,
+    "opened": 1926,
+    "club_owned": "partial",
+    "owner_type": "other",
+    "sources": [
+     "https://www.werder.de/stadionerlebnis/weserstadion/",
+     "https://www.werder.de/api/file-download/?url=https:/a.storyblok.com/f/314264/x/917a1e6f6f/wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf&filename=wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Sport-Verein „Werder“ von 1899 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 80.61,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": "SV Werder Bremen GmbH & Co. KGaA",
+     "sources": [
+      "https://www.boersen-zeitung.de/ticker/wirtschaftlich-zurueck-in-der-erfolgsspur-der-sv-werder-bremen-gmbh-co-kg-aa-konzern-hat-das-geschaeftsjahr-2025-26-mit-einem-jahresueberschuss-von-mioeur-21-abgeschlossen",
+      "https://www.werder.de/api/file-download/?url=https:/a.storyblok.com/f/314264/x/917a1e6f6f/wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf&filename=wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Quota di voto/capitale della KGaA: 80,61% è il complemento di 19,39% (un solo azionista di minoranza). L'e.V. possiede anche il 100% della Komplementärin Werder Verwaltungs GmbH. Ausgliederung con effetto 2003-07; prima il titolo era nell'e.V. Nessuna cessione di controllo dal 2000. Prospetto obbligazionario (prima del secondo aumento): e.V. 81,93%, WF12 18,07%. La Bremer Weser-Stadion GmbH è al 50% della KGaA e al 50% della WFB Wirtschaftsförderung Bremen GmbH."
+    },
+    {
+     "owner_name": "WF12 GbR",
+     "owner_type": "corporate",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 19.39,
+     "control": false,
+     "start": "2024-01",
+     "end": null,
+     "vehicle": "WF12 GbR",
+     "sources": [
+      "https://www.boersen-zeitung.de/ticker/wirtschaftlich-zurueck-in-der-erfolgsspur-der-sv-werder-bremen-gmbh-co-kg-aa-konzern-hat-das-geschaeftsjahr-2025-26-mit-einem-jahresueberschuss-von-mioeur-21-abgeschlossen",
+      "https://www.sueddeutsche.de/sport/werder-bremen-investor-einstieg-anteile-millionen-1.6338517",
+      "https://www.weser-kurier.de/werder/profis/werder-bremen-alle-details-zum-investoren-deal-doc7tuo7use22c1idpjk100",
+      "https://www.nwzonline.de/sport/beteiligung-an-werder-bremen-zwei-neue-investoren-bringen-millionen_a_4,2,4262002488.html"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] GbR di imprenditori regionali; nessun singolo UBO sopra il 10% del club reso pubblico. 2024-01: aumento di capitale, circa 18% (prospetto: 18,07%) per 38 milioni di euro di nuovo equity, non destinati al debito. Nel FY 2025/26 secondo aumento di 4 milioni di euro; NWZ 2026-03-24: la quota sale al 19,39%. Non è un cambio di controllo. Tetto dichiarato dal club: non oltre 24,9%."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "koln",
+   "name": "1. FC Köln",
+   "city": "Köln",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "RheinEnergieSTADION",
+    "capacity": 50000,
+    "opened": 2004,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.fussballstadion.de/stadien-der-fussball-bundesliga/rheinenergiestadion-in-koeln/",
+     "https://www.tag24.de/sport/fussball/verein/1-fc-koeln/ganz-einfach-zu-klein-fc-boss-traeumt-von-ausbau-des-rheinenergie-stadions-3521426"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. FC Köln e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": "1. FC Köln GmbH & Co. KGaA",
+     "sources": [
+      "https://rp-online.de/thema/1-fc-koeln/",
+      "https://www.ksta.de/sport/1-fc-koeln/fc-vorstand-neue-satzung-neuer-bueroleiter-und-neue-verguetung-1171814"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Dal 2002-03-06 il professionismo è nella KGaA; l'e.V. detiene il 100% del capitale. Dal 2022 il Vorstand non può cedere quote senza i soci. Nessun socio esterno sopra il 10% e nessun cambio di controllo dal 2000. Lo stadio è della città (Kölner Sportstätten GmbH); il club è conduttore principale. Capienza 50.000 da scheda specialistica, non da pagina ufficiale del club."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "paderborn",
+   "name": "SC Paderborn 07",
+   "city": "Paderborn",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Home Deluxe Arena",
+    "capacity": 15000,
+    "opened": 2008,
+    "club_owned": "no",
+    "owner_type": "corporate",
+    "sources": [
+     "https://stadiumdb.com/stadiums/ger/energieteam_arena",
+     "https://www.companyhouse.de/Paderborner-Stadion-Gesellschaft-mbH-Paderborn"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "SC Paderborn 07 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": null,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": "SC Paderborn 07 GmbH & Co. KGaA",
+     "sources": [
+      "https://www.scp07.de/SCP07/Die-KGaA/GmbH-Co.-KGaA/",
+      "https://www.diebewertung.de/sc-paderborn-07-gmbh-co-kgaa-jahresabschluss-zum-geschaeftsjahr-vom-01-07-2019-bis-zum-30-06-2020/",
+      "https://www.online-handelsregister.de/handelsregisterauszug/nw/Paderborn/HRB/13814/SC-Paderborn-07-GmbH-Co-KGaA"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Voto dei soci: l'e.V. è socio unico della Komplementärin SC Paderborn 07 Management GmbH e alla nascita (effetto economico 2018-07, registro 2019-02) ha ricevuto tutte le 2.500.000 Kommanditaktien. Il capitale è poi salito (tra l'altro +9.980 azioni nel 2023-11 e 2024-06, apporto cash 200.096,86 euro in riserva; ulteriore variazione di capitale iscritta 2026-02). La percentuale di voto aggiornata non è pubblicata: nessun socio esterno sopra il 10% risulta nominato. Nessun cambio di controllo. Lo stadio è della Paderborner Stadion Gesellschaft mbH (molti soci privati; non è del club)."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "gladbach",
+   "name": "Borussia VfL 1900 Mönchengladbach",
+   "city": "Mönchengladbach",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "ista-Borussia-Park",
+    "capacity": 54909,
+    "opened": 2004,
+    "club_owned": "yes",
+    "owner_type": "club",
+    "sources": [
+     "https://www.borussia.de/stadion-und-vereinsgelaende",
+     "https://www.borussia.com/stadium"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Borussia Verein für Leibesübungen 1900 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+     "sources": [
+      "https://www.borussia.de/gremien-ueberblick"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] L'e.V. è socio unico della GmbH del calcio professionistico, costituita il 2003-01. Nessuna quota esterna e nessun cambio di controllo dal 2000. A giugno 2026 la dirigenza ha detto che una cessione richiederebbe il voto dei soci; non risulta eseguita. Capienza ufficiale tedesca 54.909 (Bundesliga); la pagina inglese del club indicava ancora 54.022. Nome ista-Borussia-Park dal 2026-07-01; inaugurazione 2004-07-30. Il proprietario immobiliare non è scritto sulla pagina stadio: attribuzione al club per titolarità della GmbH che lo gestisce, non da un atto di proprietà separato."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "freiburg",
+   "name": "SC Freiburg",
+   "city": "Freiburg im Breisgau",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Europa-Park Stadion",
+    "capacity": 34700,
+    "opened": 2021,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.scfreiburg.com/stadion/europa-park-stadion/rund-ums-neue-stadion",
+     "https://www.companyhouse.de/Stadion-Freiburg-Objekttraeger-GmbH-Co-KG-Freiburg-im-Breisgau",
+     "https://stadiumdb.com/stadiums/ger/europa_park_stadion"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Sport-Club Freiburg e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.badische-zeitung.de/sc-freiburg-urgestein-heinrich-breit-tritt-ab-wir-duerfen-nie-vergessen-wo-wir-herkommen",
+      "https://www.scfreiburg.com/satzung",
+      "https://www.sbs-legal.de/blog/investoren-in-der-bundesliga-was-die-50plus1-regel-erlaubt"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il professionismo non è stato scorporato: licenza nell'e.V., quindi il 100% dei voti è dei soci. La Satzung consente uno scorporo solo con 3/4 dei voti; non risulta eseguito. Nessun investitore e nessun cambio di controllo dal 2000. Lo stadio è della Stadion Freiburg Objektträger GmbH & Co. KG; il club è conduttore. La città di Friburgo è kommanditista. Data di apertura 2021-10-07 da StadiumDB, assente sulla pagina ufficiale del club."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "mainz",
+   "name": "1. FSV Mainz 05",
+   "city": "Mainz",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "MEWA ARENA",
+    "capacity": 33305,
+    "opened": 2011,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.mainz05.de/daten-fakten"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. Fußball- und Sportverein Mainz 05 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fussball-geld.de/fsv-mainz-05/vereinsstruktur/",
+      "https://www.echo-online.de/sport/fussball/fussball-mainz/mainz-05-debatte-um-mehr-mitglieder-mitsprache-eskaliert-7144752"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Professionismo non scorporato (dato al 2026-09-22). I soci hanno il 100% dei voti. Nessun cambio di controllo dal 2000. Lo stadio è della Grundstücksverwaltungsgesellschaft der Stadt Mainz mbH; il club è conduttore. Inaugurazione 2011-07-03, capienza 33.305."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "union-berlin",
+   "name": "1. FC Union Berlin",
+   "city": "Berlin",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Stadion An der Alten Försterei",
+    "capacity": 22012,
+    "opened": 1920,
+    "club_owned": "partial",
+    "owner_type": "club",
+    "sources": [
+     "https://sportbild.bild.de/fussball/union-berlin/bundesliga-union-berlin-plant-stadionausbau-der-alten-foersterei-fuer-190-millionen-euro-6a9a6e31b3e0470a1975b33f",
+     "https://www.fc-union-berlin.de/de/meldungen/stadionbetriebs-ag-fuer-die-zukunft-geruestet-RgeViB",
+     "https://fussball-geld.de/union-berlin/vereinsstruktur/",
+     "https://www.fussballdaten.de/stadion/stadion-an-der-alten-forsterei/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "1. Fußballclub Union Berlin e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fussball-geld.de/union-berlin/vereinsstruktur/",
+      "https://www.sbs-legal.de/blog/investoren-in-der-bundesliga-was-die-50plus1-regel-erlaubt"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Professionismo non scorporato: 100% dei voti all'e.V. Nessun investitore sul club e nessun cambio di controllo dal 2000. Società dello stadio separata: dopo l'aumento di capitale chiuso nel 2025-02 l'e.V. ha il 75,75% della „An der Alten Försterei“ Stadionbetriebs AG e il flottante il 24,25% (confermato al 2026-09-22). Capienza attuale 22.012 citata dall'assemblea del 2026-09; l'anno 1920 è l'impianto storico, non una riedificazione datata."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "schalke",
+   "name": "FC Schalke 04",
+   "city": "Gelsenkirchen",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "VELTINS-Arena",
+    "capacity": 62271,
+    "opened": 2001,
+    "club_owned": "partial",
+    "owner_type": "other",
+    "sources": [
+     "https://schalketotal.de/veltins-arena/",
+     "https://fussball-geld.de/fc-schalke-04/vereinsstruktur/",
+     "https://schalke04.de/inside/auf-schalke-eg-kompakt-alles-wichtige-zur-genossenschaft/",
+     "https://www.insideworldfootball.com/2026/02/09/schalke-04-fans-buy-piece-home/"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Fußballclub Gelsenkirchen-Schalke 04 e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://fussball-geld.de/fc-schalke-04/vereinsstruktur/",
+      "https://www.waz.de/sport/fc-schalke-04/article413541366/punktabzug-genossenschaft-ausgliederung-so-stehtE28098s-um-die-schalker-finanzen.html",
+      "https://www.mynewsdesk.com/de/fc-schalke-04/pressreleases/auf-schalke-eg-stellt-vorstand-neu-auf-knappenschmiede-soll-gestaerkt-werden-3438339"
+     ],
+     "confidence": "B",
+     "note": "[external AI research] Il professionismo non è scorporato: 100% dei voti ai soci. Nessun cambio di controllo dal 2000. La VELTINS-Arena è di una KG separata. A febbraio 2026 l'Auf Schalke eG ha comprato circa il 5,4% della KG per circa 7,5 milioni di euro (nominale 2,16 milioni su 40 milioni). Le fonti divergono sulla quota residua del club (fussball-geld al 2026-09-22: 49,08% giuridico e 86,30% economico; Inside World Football: dopo il riacquisto delle quote Stadtwerke il club sarebbe di nuovo sopra il 50% dei voti). Non è una cessione del club."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "elversberg",
+   "name": "SV 07 Elversberg",
+   "city": "Spiesen-Elversberg",
+   "country": "DEU",
+   "ownership_model": "members",
+   "stadium": {
+    "name": "Ursapharm-Arena an der Kaiserlinde",
+    "capacity": 10000,
+    "opened": 1983,
+    "club_owned": "no",
+    "owner_type": "other",
+    "sources": [
+     "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897",
+     "https://www.thestadiumbusiness.com/2026/09/11/eintracht-targets-80000-capacity-deutsche-bank-park-sv-elversberg-approved-for-expansion/",
+     "https://footballgroundguide.com/leagues/elversberg-ursapharm-arena-an-der-kaiserlinde.html"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Sportvereinigung 07 Elversberg e.V.",
+     "owner_type": "members",
+     "hq_country": "DEU",
+     "ubo_country": "DEU",
+     "state_link": null,
+     "pct": 100,
+     "control": true,
+     "start": "2000",
+     "end": null,
+     "vehicle": null,
+     "sources": [
+      "https://www.drweb.de/sv-elversberg/",
+      "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897"
+     ],
+     "confidence": "C",
+     "note": "[external AI research] e.V. senza partecipazione di capitale esterna documentata: i soci hanno il 100% dei voti. Ursapharm/famiglia Holzer sono sponsor e ricoprono cariche elette, non risultano soci di capitale. Nessun cambio di controllo dal 2000. Capienza attuale circa 10.000; ampliamento autorizzato verso circa 15.500, non chiuso a novembre 2026. Il veicolo proprietario dello stadio non è confermato fuori da Wikipedia: non riportato."
+    }
+   ],
+   "deals": []
+  }
+ ]
+}

@@ -3976,167 +3976,6 @@
   "last_checked": "2026-12-02"
  },
  {
-  "id": "werder-sv-werder-bremen-von-1899-e-v-None",
-  "owner": "sv-werder-bremen-von-1899-e-v",
-  "target_type": "club",
-  "target": "werder",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "Werder Verwaltungs GmbH (general partner of SV Werder Bremen GmbH & Co. KGaA)",
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "koln-1-fc-koln-e-v-None",
-  "owner": "1-fc-koln-e-v",
-  "target_type": "club",
-  "target": "koln",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "1. FC Köln Verwaltungs GmbH (general partner of 1. FC Köln GmbH & Co. KGaA)",
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_3._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "paderborn-sc-paderborn-07-e-v-None",
-  "owner": "sc-paderborn-07-e-v",
-  "target_type": "club",
-  "target": "paderborn",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "gladbach-borussia-vfl-1900-monchengladbach-e-v-None",
-  "owner": "borussia-vfl-1900-monchengladbach-e-v",
-  "target_type": "club",
-  "target": "gladbach",
-  "pct": null,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
-  "sources": [
-   "https://www.90min.de/gladbach-boss-lasst-aufhorchen-investoren-einstieg-bei-borussia",
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "freiburg-sport-club-freiburg-e-v-None",
-  "owner": "sport-club-freiburg-e-v",
-  "target_type": "club",
-  "target": "freiburg",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "mainz-1-fsv-mainz-05-e-v-None",
-  "owner": "1-fsv-mainz-05-e-v",
-  "target_type": "club",
-  "target": "mainz",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "union-berlin-1-fc-union-berlin-e-v-None",
-  "owner": "1-fc-union-berlin-e-v",
-  "target_type": "club",
-  "target": "union-berlin",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "schalke-fc-gelsenkirchen-schalke-04-e-v-None",
-  "owner": "fc-gelsenkirchen-schalke-04-e-v",
-  "target_type": "club",
-  "target": "schalke",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/",
-   "https://www.ksc.de/fileadmin/user_upload/Ausgliederungsausschuss_2._Sitzung_Dr._Markus_Schuetz.pdf",
-   "https://www.rosepartner.de/fussball-anwalt-bundesliga-recht.html"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
-  "id": "elversberg-sv-07-elversberg-e-v-None",
-  "owner": "sv-07-elversberg-e-v",
-  "target_type": "club",
-  "target": "elversberg",
-  "pct": 100,
-  "control": true,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://www.diefalsche9.de/die-rechtsform-der-profiabteilungen-im-deutschen-fussball/"
-  ],
-  "confidence": "C",
-  "verification": "to_verify",
-  "last_checked": "2026-12-02"
- },
- {
   "id": "manutd-glazer-2005-06",
   "owner": "glazer",
   "target_type": "club",
@@ -6040,6 +5879,190 @@
    "https://www.timbers.com/club/front-office/merritt-paulson"
   ],
   "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "werder-sport-verein-werder-von-1899-e-v-2000",
+  "owner": "sport-verein-werder-von-1899-e-v",
+  "target_type": "club",
+  "target": "werder",
+  "pct": 80.61,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": "SV Werder Bremen GmbH & Co. KGaA",
+  "sources": [
+   "https://www.boersen-zeitung.de/ticker/wirtschaftlich-zurueck-in-der-erfolgsspur-der-sv-werder-bremen-gmbh-co-kg-aa-konzern-hat-das-geschaeftsjahr-2025-26-mit-einem-jahresueberschuss-von-mioeur-21-abgeschlossen",
+   "https://www.werder.de/api/file-download/?url=https:/a.storyblok.com/f/314264/x/917a1e6f6f/wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf&filename=wertpapierprospekt_anleihe_2025_sv_werder_bremen.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "werder-wf12-gbr-2024-01",
+  "owner": "wf12-gbr",
+  "target_type": "club",
+  "target": "werder",
+  "pct": 19.39,
+  "control": false,
+  "start": "2024-01",
+  "end": null,
+  "vehicle": "WF12 GbR",
+  "sources": [
+   "https://www.boersen-zeitung.de/ticker/wirtschaftlich-zurueck-in-der-erfolgsspur-der-sv-werder-bremen-gmbh-co-kg-aa-konzern-hat-das-geschaeftsjahr-2025-26-mit-einem-jahresueberschuss-von-mioeur-21-abgeschlossen",
+   "https://www.nwzonline.de/sport/beteiligung-an-werder-bremen-zwei-neue-investoren-bringen-millionen_a_4,2,4262002488.html",
+   "https://www.sueddeutsche.de/sport/werder-bremen-investor-einstieg-anteile-millionen-1.6338517",
+   "https://www.weser-kurier.de/werder/profis/werder-bremen-alle-details-zum-investoren-deal-doc7tuo7use22c1idpjk100"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "koln-1-fc-koln-e-v-2000",
+  "owner": "1-fc-koln-e-v",
+  "target_type": "club",
+  "target": "koln",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": "1. FC Köln GmbH & Co. KGaA",
+  "sources": [
+   "https://rp-online.de/thema/1-fc-koeln/",
+   "https://www.ksta.de/sport/1-fc-koeln/fc-vorstand-neue-satzung-neuer-bueroleiter-und-neue-verguetung-1171814"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "paderborn-sc-paderborn-07-e-v-2000",
+  "owner": "sc-paderborn-07-e-v",
+  "target_type": "club",
+  "target": "paderborn",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": "SC Paderborn 07 GmbH & Co. KGaA",
+  "sources": [
+   "https://www.diebewertung.de/sc-paderborn-07-gmbh-co-kgaa-jahresabschluss-zum-geschaeftsjahr-vom-01-07-2019-bis-zum-30-06-2020/",
+   "https://www.online-handelsregister.de/handelsregisterauszug/nw/Paderborn/HRB/13814/SC-Paderborn-07-GmbH-Co-KGaA",
+   "https://www.scp07.de/SCP07/Die-KGaA/GmbH-Co.-KGaA/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "gladbach-borussia-verein-fur-leibesubungen-1900-e-v-2000",
+  "owner": "borussia-verein-fur-leibesubungen-1900-e-v",
+  "target_type": "club",
+  "target": "gladbach",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": "Borussia VfL 1900 Mönchengladbach GmbH",
+  "sources": [
+   "https://www.borussia.de/gremien-ueberblick"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "freiburg-sport-club-freiburg-e-v-2000",
+  "owner": "sport-club-freiburg-e-v",
+  "target_type": "club",
+  "target": "freiburg",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.badische-zeitung.de/sc-freiburg-urgestein-heinrich-breit-tritt-ab-wir-duerfen-nie-vergessen-wo-wir-herkommen",
+   "https://www.sbs-legal.de/blog/investoren-in-der-bundesliga-was-die-50plus1-regel-erlaubt",
+   "https://www.scfreiburg.com/satzung"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "mainz-1-fuball-und-sportverein-mainz-05-e-v-2000",
+  "owner": "1-fuball-und-sportverein-mainz-05-e-v",
+  "target_type": "club",
+  "target": "mainz",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fussball-geld.de/fsv-mainz-05/vereinsstruktur/",
+   "https://www.echo-online.de/sport/fussball/fussball-mainz/mainz-05-debatte-um-mehr-mitglieder-mitsprache-eskaliert-7144752"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "union-berlin-1-fuballclub-union-berlin-e-v-2000",
+  "owner": "1-fuballclub-union-berlin-e-v",
+  "target_type": "club",
+  "target": "union-berlin",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fussball-geld.de/union-berlin/vereinsstruktur/",
+   "https://www.sbs-legal.de/blog/investoren-in-der-bundesliga-was-die-50plus1-regel-erlaubt"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "schalke-fuballclub-gelsenkirchen-schalke-04-e-v-2000",
+  "owner": "fuballclub-gelsenkirchen-schalke-04-e-v",
+  "target_type": "club",
+  "target": "schalke",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://fussball-geld.de/fc-schalke-04/vereinsstruktur/",
+   "https://www.mynewsdesk.com/de/fc-schalke-04/pressreleases/auf-schalke-eg-stellt-vorstand-neu-auf-knappenschmiede-soll-gestaerkt-werden-3438339",
+   "https://www.waz.de/sport/fc-schalke-04/article413541366/punktabzug-genossenschaft-ausgliederung-so-stehtE28098s-um-die-schalker-finanzen.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-02"
+ },
+ {
+  "id": "elversberg-sportvereinigung-07-elversberg-e-v-2000",
+  "owner": "sportvereinigung-07-elversberg-e-v",
+  "target_type": "club",
+  "target": "elversberg",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.drweb.de/sv-elversberg/",
+   "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897"
+  ],
+  "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-02"
  }

@@ -1515,141 +1515,6 @@
   "verification": "to_verify"
  },
  {
-  "id": "werder-stadium",
-  "name": "Weserstadion",
-  "city": "Bremen",
-  "capacity": 42100,
-  "opened": 1947,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "koln-stadium",
-  "name": "RheinEnergieStadion",
-  "city": "Cologne",
-  "capacity": 50000,
-  "opened": 1923,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "paderborn-stadium",
-  "name": "Home Deluxe Arena",
-  "city": "Paderborn",
-  "capacity": 15000,
-  "opened": 2008,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "gladbach-stadium",
-  "name": "ista-Borussia-Park",
-  "city": "Mönchengladbach",
-  "capacity": 54042,
-  "opened": 2004,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "freiburg-stadium",
-  "name": "Europa-Park Stadion",
-  "city": "Freiburg im Breisgau",
-  "capacity": 34700,
-  "opened": 2021,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "mainz-stadium",
-  "name": "MEWA Arena",
-  "city": "Mainz",
-  "capacity": 33305,
-  "opened": 2011,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "union-berlin-stadium",
-  "name": "Stadion An der Alten Försterei",
-  "city": "Berlin",
-  "capacity": 22012,
-  "opened": 1920,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "schalke-stadium",
-  "name": "Veltins-Arena",
-  "city": "Gelsenkirchen",
-  "capacity": 62271,
-  "opened": 2001,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
-  "id": "elversberg-stadium",
-  "name": "Ursapharm-Arena an der Kaiserlinde",
-  "city": "Spiesen-Elversberg",
-  "capacity": 10000,
-  "opened": 1983,
-  "club_owned": null,
-  "owner_type": null,
-  "note": {
-   "en": "",
-   "it": ""
-  },
-  "capacity_source": "https://bundesliga.com/en/bundesliga/news/stadiums-germany-2026-27-munich-dortmund-37962",
-  "verification": "to_verify"
- },
- {
   "id": "nycfc-stadium",
   "name": "Yankee Stadium",
   "city": "New York",
@@ -2052,6 +1917,141 @@
    "it": ""
   },
   "capacity_source": "https://www.timbers.com/club/front-office/merritt-paulson",
+  "verification": "to_verify"
+ },
+ {
+  "id": "werder-stadium",
+  "name": "Weserstadion",
+  "city": "Bremen",
+  "capacity": 42100,
+  "opened": 1926,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.werder.de/stadionerlebnis/weserstadion/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "koln-stadium",
+  "name": "RheinEnergieSTADION",
+  "city": "Köln",
+  "capacity": 50000,
+  "opened": 2004,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.fussballstadion.de/stadien-der-fussball-bundesliga/rheinenergiestadion-in-koeln/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "paderborn-stadium",
+  "name": "Home Deluxe Arena",
+  "city": "Paderborn",
+  "capacity": 15000,
+  "opened": 2008,
+  "club_owned": "no",
+  "owner_type": "corporate",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumdb.com/stadiums/ger/energieteam_arena",
+  "verification": "to_verify"
+ },
+ {
+  "id": "gladbach-stadium",
+  "name": "ista-Borussia-Park",
+  "city": "Mönchengladbach",
+  "capacity": 54909,
+  "opened": 2004,
+  "club_owned": "yes",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.borussia.de/stadion-und-vereinsgelaende",
+  "verification": "to_verify"
+ },
+ {
+  "id": "freiburg-stadium",
+  "name": "Europa-Park Stadion",
+  "city": "Freiburg im Breisgau",
+  "capacity": 34700,
+  "opened": 2021,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.scfreiburg.com/stadion/europa-park-stadion/rund-ums-neue-stadion",
+  "verification": "to_verify"
+ },
+ {
+  "id": "mainz-stadium",
+  "name": "MEWA ARENA",
+  "city": "Mainz",
+  "capacity": 33305,
+  "opened": 2011,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.mainz05.de/daten-fakten",
+  "verification": "to_verify"
+ },
+ {
+  "id": "union-berlin-stadium",
+  "name": "Stadion An der Alten Försterei",
+  "city": "Berlin",
+  "capacity": 22012,
+  "opened": 1920,
+  "club_owned": "partial",
+  "owner_type": "club",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://sportbild.bild.de/fussball/union-berlin/bundesliga-union-berlin-plant-stadionausbau-der-alten-foersterei-fuer-190-millionen-euro-6a9a6e31b3e0470a1975b33f",
+  "verification": "to_verify"
+ },
+ {
+  "id": "schalke-stadium",
+  "name": "VELTINS-Arena",
+  "city": "Gelsenkirchen",
+  "capacity": 62271,
+  "opened": 2001,
+  "club_owned": "partial",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://schalketotal.de/veltins-arena/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "elversberg-stadium",
+  "name": "Ursapharm-Arena an der Kaiserlinde",
+  "city": "Spiesen-Elversberg",
+  "capacity": 10000,
+  "opened": 1983,
+  "club_owned": "no",
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.saarbruecker-zeitung.de/sport/sz-sport/sve/ein-transfer-acht-millionen-euro-wie-die-sve-ihr-rekordjahr-schaffte_aid-158137897",
   "verification": "to_verify"
  }
 ]

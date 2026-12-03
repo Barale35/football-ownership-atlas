@@ -8548,5 +8548,29 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "prince-abdullah-bin-mosaad",
+  "name": "Prince Abdullah bin Mosaad bin Abdulaziz Al Saud (UTB LLC)",
+  "type": "entrepreneur",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "guochuan-lai-yunyi-guokai",
+  "name": "Guochuan Lai (Yunyi Guokai Sports Development)",
+  "type": "entrepreneur",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

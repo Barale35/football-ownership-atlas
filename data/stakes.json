@@ -346,7 +346,7 @@
   "target": "sheffutd",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2024-12",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -431,7 +431,7 @@
   "target": "wba",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2024-02",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -448,7 +448,7 @@
   "target": "wolves",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2016-07-21",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -14137,6 +14137,41 @@
   "vehicle": null,
   "sources": [
    "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sheffutd-prince-abdullah-bin-mosaad-2019-09",
+  "owner": "prince-abdullah-bin-mosaad",
+  "target_type": "club",
+  "target": "sheffutd",
+  "pct": null,
+  "control": true,
+  "start": "2019-09",
+  "end": "2024-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.judiciary.uk/wp-content/uploads/2023/05/Sheffield-United-v-SW-judgment-FINAL.pdf",
+   "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wba-guochuan-lai-yunyi-guokai-2016-08",
+  "owner": "guochuan-lai-yunyi-guokai",
+  "target_type": "club",
+  "target": "wba",
+  "pct": null,
+  "control": true,
+  "start": "2016-08",
+  "end": "2024-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.wba.co.uk/news/2016/august/full-statement-on-albion-takeover"
   ],
   "confidence": "B",
   "verification": "to_verify",

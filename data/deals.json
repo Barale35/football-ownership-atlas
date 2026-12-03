@@ -6846,12 +6846,12 @@
   "seller": [
    "Shareholders accepting the voluntary public offer"
   ],
-  "stake_pct": 50.00000001,
+  "stake_pct": 50,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": 0.55,
-   "currency": "DKK per share"
+   "amount": 156841501.85,
+   "currency": "DKK"
   },
   "includes_debt": false,
   "structure": "share_purchase",

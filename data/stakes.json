@@ -11735,8 +11735,10 @@
   "end": null,
   "vehicle": "885 Capital",
   "sources": [
+   "https://african.business/2026/02/long-reads/why-885-capital-is-backing-sports-technology-and-experience",
    "https://www.885cap.com/",
-   "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+   "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes",
+   "https://www.sportbusiness.com/organisation/885-capital/"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -12265,6 +12267,42 @@
    "https://www.udlaspalmas.es/miguel-angel-ramirez-alonso"
   ],
   "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-tenerife-rayco-garcia",
+  "owner": "rayco-garcia",
+  "target_type": "club",
+  "target": "cd-tenerife",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": "RGConsultant & Sport Solutions; Cabrera Real State",
+  "sources": [
+   "https://rtvc.es/rayco-garcia-se-convierte-en-el-mayor-accionista-del-cd-tenerife/",
+   "https://rtvc.es/el-empresario-tinerfeno-rayco-garcia-toma-el-mando-del-cd-tenerife/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-tenerife-jose-miguel-garrido",
+  "owner": "jose-miguel-garrido",
+  "target_type": "club",
+  "target": "cd-tenerife",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2025",
+  "vehicle": null,
+  "sources": [
+   "https://rtvc.es/el-empresario-tinerfeno-rayco-garcia-toma-el-mando-del-cd-tenerife/",
+   "https://rtvc.es/el-cd-tenerife-esta-cerca-de-cambiar-de-propietario/"
+  ],
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  }

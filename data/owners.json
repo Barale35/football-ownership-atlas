@@ -7011,11 +7011,11 @@
   "id": "885-capital",
   "name": "885 Capital",
   "type": "private_equity",
-  "hq_country": null,
-  "ubo_country": null,
+  "hq_country": "ARE",
+  "ubo_country": "ARE",
   "state_link": false,
   "note": {
-   "en": "885 Capital acquired 84.24% from Blue Crow on 1 June 2026 and increased its total ownership to 99.1%, having previously held 14.86%. Its website identifies Jai Mahtani and Sudeep Ramnani as founders but does not establish their respective beneficial ownership percentages or the ultimate UBO.",
+   "en": "UAE-based investment firm founded by Sudeep Ramnani and Jai Mahtani; also invested in Blue Crow Sports Group, PFL and Baller League. SportBusiness reports the June 2026 deal valued Leganes at around EUR 100m.",
    "it": ""
   }
  },
@@ -7352,6 +7352,30 @@
   "state_link": false,
   "note": {
    "en": "The club foundation's official profile identifies Miguel Ángel Ramírez as majority shareholder through one of his investment companies and president since 2005. The investment vehicle and exact percentage are not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rayco-garcia",
+  "name": "Rayco García Cabrera",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "Tenerife businessman; largest shareholder after acquiring José Miguel Garrido's shares, holding about 162,000 shares directly and through RGConsultant & Sport Solutions and Cabrera Real State. Exact percentage not published.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jose-miguel-garrido",
+  "name": "José Miguel Garrido",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "Former largest shareholder of CD Tenerife.",
    "it": ""
   }
  }

@@ -483,24 +483,29 @@
   ],
   "stake_pct": 55,
   "price_eur": null,
-  "implied_value_eur": null,
+  "implied_value_eur": 500000000,
   "price_original": {
    "amount": null,
    "currency": null
   },
-  "includes_debt": null,
+  "includes_debt": true,
   "structure": "share_purchase",
   "sources": [
+   "https://en.atalanta.it/news/atalanta-bc-press-release-19-february-2022",
    "https://www.ansa.it/sito/notizie/sport/calcio/2022/02/19/businessman-pagliuca-acquista-il-55-dellatalanta_b4831d67-62fc-4ea6-81df-2c350e642e1c.html",
-   "https://www.reuters.com/lifestyle/sports/investors-led-by-boston-celtics-co-owner-buy-into-italy-soccer-club-atalanta-2022-02-19",
    "https://www.ilfoglio.it/economia/2022/02/21/news/il-capolavoro-di-percassi-che-con-latalanta-ha-venduto-un-pezzo-di-cuore--147231",
-   "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
+   "https://www.investing.com/news/stock-market-news/investors-led-by-boston-celtics-coowner-buy-into-italy-soccer-club-atalanta-2767787",
+   "https://bergamo.corriere.it/atalanta/22_febbraio_20/vendita-atalanta-cifre-dell-operazione-percassi-275-milioni-cordata-pagliuca-continuita-strategie-societarie-dd20a6a0-91e0-11ec-b793-2265998432ac_amp.html"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Consideration not disclosed by the club. Sources conflict: ANSA reports 'more than €400m' for 55% of La Dea Srl (the Percassi sub-holding owning ~86% of Atalanta); Il Foglio says €270–280m for that 55%; Reuters cites sources valuing Atalanta at ~€500m including debt. No grade-A figure, so price is null with all figures reported. Stake is 55% of La Dea Srl (indirect stake in the club).",
+   "en": "The official club announcement confirms 55% of La Dea Srl, the holding company owning approximately 86% of Atalanta, but discloses no consideration. Reuters reports a valuation of approximately €500m for Atalanta including debt; this is an enterprise valuation, not the price paid for the holding-company shares. Il Foglio reports €270m-€280m as the amount paid, but gives a range rather than an exact consideration. Corriere also discusses approximately €275m, while acknowledging that the actual amount was not known and that the agreement was confidential. ANSA's figure above €400m for the 55% stake is an unsupported outlier relative to these reports and the reported overall valuation. No exact purchase price can be defended. The €500m figure is retained solely as the reported debt-inclusive valuation of the underlying club.",
    "it": ""
+  },
+  "implied_value_100pct": {
+   "amount": 500000000,
+   "currency": "EUR"
   }
  },
  {
@@ -620,24 +625,25 @@
    "Della Valle family"
   ],
   "stake_pct": 100,
-  "price_eur": null,
+  "price_eur": 143000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 143000000,
+   "currency": "EUR"
   },
-  "includes_debt": null,
+  "includes_debt": false,
   "structure": "share_purchase",
   "sources": [
-   "https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/",
-   "https://sport.sky.it/calciomercato/2019/06/04/fiorentina-news-commisso-della-valle",
-   "https://www.gazzetta.it/en/football/teams/fiorentina/transfer-market/19-08-2026/fiorentina-receive-100m-boost-from-commisso-family-after-rocco-s-death.shtml",
-   "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
+   "https://www.gazzetta.it/Calcio/Calciomercato/Fiorentina/19-08-2026/fiorentina-100-milioni-dalla-famiglia-commisso-dopo-la-morte-di-rocco.shtml",
+   "https://www.euronews.com/2019/06/06/us-billionaire-commisso-buys-italys-fiorentina",
+   "https://www.ansa.it/english/news/2019/06/06/soccer-commisso-buys-fiorentina_6f624626-8c67-47b4-8da6-c9489320021c.html",
+   "https://www.corriere.it/sport/19_giugno_06/fiorentina-c-closing-atto-firmato-notaio-club-passa-famiglia-valle-rocco-commisso-fa5b116a-8847-11e9-9099-5a05167d4d6a.shtml",
+   "https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Deal terms officially undisclosed. Sources conflict: Reuters reported ~€160m; Sky Sport reported an agreement at €170m; Gazzetta dello Sport (2026) states Commisso paid €143m for the shares with a final deal valuation of €170m including closing costs. No grade-A figure, so price is null with all three reported.",
+   "en": "Use €143m: Gazzetta's August 2026 reconstruction explicitly identifies this as the amount Commisso paid the Della Valle sellers for the shares. Reuters' approximately €160m was an earlier reported deal valuation, while ANSA reported €165m around closing. The €170m figure is the final overall deal valuation including closing costs, which Gazzetta says were incorporated into the club's capital; it is not the amount paid to the sellers for the shares. The €143m is the clearest available seller-consideration figure.",
    "it": ""
   }
  },
@@ -1229,13 +1235,14 @@
   "sources": [
    "https://www.legab.it/news/67530-2",
    "https://borsaefinanza.it/duncan-niederauer-chi-e-presidente-venezia-patrimonio/",
+   "https://www.theringer.com/2022/01/27/soccer/american-investors-european-soccer",
    "https://www.corrieredellosport.it/news/calcio/serie-b/venezia/2020/02/19-66934227/venezia_nuova_proprieta_via_tacopina_ecco_niederauer",
    "https://www.calcioefinanza.it/?p=56742"
   ],
   "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "Club statement (via Lega B) confirms VFC Newco 2020 LLC acquired 100% of Venezia FC on 2020-02-18; no price disclosed. A single grade-C source (Calcio e Finanza/borsaefinanza) says the Newco took over 100% 'for a figure close to €20m overall'; given the vague wording and single source, price is set to null (undisclosed).",
+   "en": "The official announcement confirms that VFC Newco 2020 LLC acquired 100% of Venezia but publishes no price. Borsa&Finanza reports a figure close to €20m overall, without an independently verifiable breakdown or an exact seller consideration. It is insufficient to enter as a purchase price. The Ringer quotes Niederauer describing €25m-€35m spent between acquisition and subsequent cash injections; this is cumulative ownership spending, not the consideration for the original shares. The €20m figure is therefore left unrecorded.",
    "it": ""
   }
  },
@@ -5012,20 +5019,24 @@
    "amount": null,
    "currency": "GBP"
   },
-  "includes_debt": false,
+  "includes_debt": true,
   "structure": "share_purchase",
   "sources": [
-   "https://www.bbc.com/sport/football/23297785",
-   "https://www.nytimes.com/athletic/5923137/2024/11/18/premier-league-investment-owner-ranking/",
-   "https://edition.cnn.com/2013/07/12/sport/football/fulham-al-fayed-khan/index.html",
-   "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/",
-   "https://www.fulhamweb.co.uk/mohamed-al-fayed-sells-fulham-fc-to-shahid-khan.aspx"
+   "https://www.standard.co.uk/sport/football/new-fulham-owner-shahid-khan-praises-incredible-work-of-fayed-8707268.html",
+   "https://www.standard.co.uk/sport/football/martin-jol-will-be-in-charge-of-transfers-assures-new-fulham-owner-8708592.html",
+   "https://www.standardmedia.co.ke/amp/business/world/article/2000088286/fulham-mohamed-al-fayed-sells-club-to-shahid-khan",
+   "https://www.theguardian.com/football/2013/jul/12/fulham-takeover-shahid-khan-jacksonville",
+   "https://tollbit.forbes.com/sites/mikeozanian/2013/07/13/shahid-khan-buys-fulham-soccer-team-for-300-million/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Officially undisclosed: Khan called the price 'highly confidential'. Sources disagree: BBC reported £150m–£200m; The Athletic states £150m; CNN reported ~$225–230m. Per conflict rule price is null; the £150m–£200m range and The Athletic's £150m are reported here without adopting either.",
+   "en": "The acquisition of 100% of the share capital is confirmed, but the consideration is not disclosed. Khan explicitly described the price as highly confidential when asked directly. The £150m figure reported by The Athletic and the BBC's £150m-£200m range are media estimates; the Guardian reported a deal understood to be worth up to £200m. Forbes reported $300m as enterprise value, not as the price paid to the seller for the shares. It is therefore recorded only as a reported 100% enterprise valuation, including debt, not as purchase consideration. No defensible exact share price can be selected.",
    "it": ""
+  },
+  "implied_value_100pct": {
+   "amount": 300000000,
+   "currency": "USD"
   }
  },
  {
@@ -6711,26 +6722,31 @@
   "seller": [
    "Moreirense FC"
   ],
-  "stake_pct": 62.5,
+  "stake_pct": 70.0,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 3241000,
+   "currency": "GBP"
   },
-  "includes_debt": null,
-  "structure": "share_purchase",
+  "includes_debt": false,
+  "structure": "mixed",
   "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/14396637/filing-history/MzUxMzk0MTYwOWFkaXF6a2N4/document#page=71",
    "https://www.cannaeholdings.com/news-releases/news-release-details/cannae-holdings-inc-announces-black-knight-football-clubs",
-   "https://www.nhl.com/goldenknights/news/black-knight-football-club-acquires-a-majority-interest-in-moreirense-futebol-clube-a-portuguese-primeira-football-club",
-   "https://www.orclandfc.com/moreirense-fc-joins-black-knight-football-club/",
-   "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
+   "https://www.rtp.pt/noticias/futebol-nacional/socios-do-moreirense-aprovam-venda-da-maioria-da-sad_d1659028",
+   "https://www.abola.pt/noticias/moreirense-socios-aprovam-por-maioria-venda-da-sad-2025053118413152888",
+   "https://www.theportugalnews.com/news/2025-06-08/football-stadium-expansion/98378"
   ],
-  "confidence": "C",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Price conflicts across sources and is set to null: a grade-C ownership database (BrandsOwnedBy) says BKFC UK paid £13.035m for 70% in June 2025; MCO Insights describes £15.8m as a commitment; OrlandFC describes a '€15.8m investment' for 62.5% of the SAD rising to 70%. Official Cannae/BKFC press releases disclose no figure. Stake: 62.5% of Moreirense FC – Futebol SAD at closing with a path to 70% (our database's figure is unstated in official sources).",
+   "en": "The Companies House audited accounts confirm the 70% equity stake and distinguish £3.241m of initial cash consideration from £9.794m present value of future share-capital subscriptions. For this database, only the £3.241m cash consideration is recorded as the share-purchase price: the £9.794m subscription is a future capital contribution, not cash paid to the sellers. The accounts nevertheless label their combined £13.035m as total purchase consideration; that accounting total should not be mistaken for cash consideration paid to the vendors. The €15.8m reported by the club president is a separate investment programme, allocated to facilities and the first team, not a seller payment. The initial transfer was reported as 62.5%, with the agreement providing for the eventual 70% holding. Structure is therefore mixed. The €15.8m commitment and the £9.794m accounting value should not be added together without establishing whether their scopes overlap.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 15800000,
+   "currency": "EUR"
   }
  },
  {
@@ -6830,27 +6846,31 @@
   "seller": [
    "Shareholders accepting the voluntary public offer"
   ],
-  "stake_pct": 50,
+  "stake_pct": 50.00000001,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
    "amount": 0.55,
    "currency": "DKK per share"
   },
-  "includes_debt": null,
+  "includes_debt": false,
   "structure": "share_purchase",
   "sources": [
-   "https://www.reuters.com/lifestyle/sports/danish-soccer-club-brondby-receives-offer-global-football-holdings-2022-10-28/",
-   "https://in.marketscreener.com/quote/stock/BRONDBYERNES-IF-FODBOLD-A-1412847/news/GFH-gains-majority-ownership-in-Danish-football-club-Brondby-IF-47082830/",
-   "https://accura.dk/en/cases/public-takeover-of-brondby-if/",
-   "https://brondby.com/klubben/investor/aktionaerbogen",
-   "https://brondby.com/nyheder/herrer/2022/oktober/brondby-if-og-jan-bech-andersen-indgar-aftale-med-global-football-holdings"
+   "https://brondby.com/nyheder/herrer/2022/oktober/brondby-if-og-jan-bech-andersen-indgar-aftale-med-global-football-holdings",
+   "https://brondby.com/klubben/investor/kobstilbud-til-aktionaerer/selskabsmeddelelse-nr-22-2022-offentliggorelse-af-det-endelige-resultat-af-global-football-holdings-l-p-s-betingede-frivillige-offentlige-tilbud-vedrorende-aktier-i-brondby-if",
+   "https://brondby.com/klubben/investor/kobstilbud-til-aktionaerer/selskabsmeddelelse-nr-2-2023-storaktionaermeddelelse-samt-indberetning-og-offentliggorelse-af-ledende-medarbejderes-og-disses-naertstaendes-transaktioner-med-aktier-i-brondby-if",
+   "https://regnskaber.cvrapi.dk/xhtml/01433938/amNsb3VkczovLzAyLzYwLzg1LzY1L2NjLzQ3Y2MtNDY0MS1hZDAxLThlOGM5ZWZjMTE2Yw.pdf#page=65",
+   "https://www.reuters.com/lifestyle/sports/danish-soccer-club-brondby-receives-offer-global-football-holdings-2022-10-28/"
   ],
-  "confidence": "B",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Public takeover offer priced at DKK 0.55 per share (Reuters, 2022-10-28); GFH (Blitzer's Global Football Holdings) completed the bid and gained just over 50% of capital and votes (MarketScreener/Finwire, 2022-12-28). No aggregate total consideration for the stake was disclosed in the sources found, so price is null; only the per-share offer price of DKK 0.55 is documented.",
+   "en": "The official tender offer states DKK 0.55 per share. The official final result confirms 285,166,367 accepted shares, representing 50.00000001% of the share capital. The consideration is therefore DKK 156,841,501.85, computed from per-share price. The acquisition was completed on 4 January 2023. The separate commitment of up to €30m was a convertible loan to Brøndby, jointly involving GFH and Jan Bech Andersen; it is club financing, not consideration paid to selling shareholders.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 30000000,
+   "currency": "EUR"
   }
  },
  {

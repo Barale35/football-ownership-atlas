@@ -19,7 +19,10 @@ function useMix() {
       const t = ultimate(s.owner).type
       counts[t] = (counts[t] ?? 0) + 1
     })
-    return { y, counts, total: Object.values(counts).reduce((a, b) => a + b, 0) }
+    const total = Object.values(counts).reduce((a, b) => a + b, 0)
+    // Clubs in the database (outside MLS, whose clubs were mostly founded later) with no documented controller that year
+    const scope = clubs.filter((c) => c.league !== 'usa-1').length + clubs.filter((c) => c.league === 'usa-1' && stakes.some((x) => x.target === c.id && x.control && x.start && Number(x.start.slice(0, 4)) <= y)).length
+    return { y, counts, total, missing: Math.max(0, scope - total) }
   }), [])
 }
 
@@ -28,7 +31,7 @@ function OwnershipMix() {
   const it = lang === 'it'
   const mix = useMix()
   const [abs, setAbs] = useState(false)
-  const maxTotal = Math.max(...mix.map((m) => m.total))
+  const maxTotal = Math.max(...mix.map((m) => m.total + m.missing))
   return (
     <Panel title={it ? 'Proprietà per tipo, anno per anno' : 'Ownership mix over time'} action={
       <div className="flex rounded-md border border-line p-0.5">{[[false, '%'], [true, it ? 'Numero' : 'Count']].map(([v, l]) => <button key={String(v)} onClick={() => setAbs(v as boolean)} className={`num rounded px-2 py-0.5 text-[11px] ${abs === v ? 'bg-navy text-white' : 'text-muted'}`}>{l as string}</button>)}</div>
@@ -36,8 +39,9 @@ function OwnershipMix() {
       <div className="px-5 pt-5">
         <div className="flex h-56 items-end gap-[3px]">
           {mix.map((m) => (
-            <div key={m.y} className="group relative flex h-full flex-1 flex-col justify-end" title={`${m.y}: ${m.total} clubs`}>
-              <div className="flex flex-col-reverse overflow-hidden rounded-t-[2px]" style={{ height: abs ? `${(m.total / maxTotal) * 100}%` : m.total ? '100%' : '0%' }}>
+            <div key={m.y} className="group relative flex h-full flex-1 flex-col justify-end" title={`${m.y}: ${m.total} ${it ? 'club documentati' : 'documented clubs'}, ${m.missing} ${it ? 'senza proprietario documentato' : 'without a documented owner'}`}>
+              {abs && m.missing > 0 && <span className="rounded-t-[2px] border border-dashed border-line-strong bg-canvas" style={{ height: `${(m.missing / maxTotal) * 100}%` }} title={`${m.y} · ${it ? 'Proprietario non documentato' : 'Owner not documented'}: ${m.missing}`} />}
+              <div className={`flex flex-col-reverse overflow-hidden ${abs && m.missing ? '' : 'rounded-t-[2px]'}`} style={{ height: abs ? `${(m.total / maxTotal) * 100}%` : m.total ? '100%' : '0%' }}>
                 {TYPES.map((t) => m.counts[t] ? <span key={t} style={{ height: `${(m.counts[t] / m.total) * 100}%`, background: TYPE_COLOR[t] }} title={`${m.y} · ${TYPE[t]?.[lang] ?? t}: ${m.counts[t]}`} /> : null)}
               </div>
             </div>
@@ -46,9 +50,10 @@ function OwnershipMix() {
         <div className="mt-1 flex gap-[3px]">{mix.map((m) => <span key={m.y} className="num flex-1 text-center text-[10px] text-muted">{m.y % 5 === 0 ? m.y : ''}</span>)}</div>
         <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 pb-4 text-[12px]">
           {TYPES.filter((t) => mix.some((m) => m.counts[t])).map((t) => <li key={t} className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-[2px]" style={{ background: TYPE_COLOR[t] }} />{TYPE[t]?.[lang] ?? t}</li>)}
+          {abs && <li className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-[2px] border border-dashed border-line-strong bg-canvas" />{it ? 'Proprietario non documentato' : 'Owner not documented'}</li>}
         </ul>
       </div>
-      <p className="border-t border-line px-5 py-2.5 text-[11px] text-muted">{it ? 'Club con un periodo di controllo datato nell’anno. I primi anni coprono meno club perché la storia è più incompleta: leggere le quote con cautela prima del 2010.' : 'Clubs with a dated control period in that year. Early years cover fewer clubs because history is less complete: read shares before 2010 with care.'}</p>
+      <p className="border-t border-line px-5 py-2.5 text-[11px] text-muted">{it ? `Ogni barra conta i club per cui il database ha un controllante con data di inizio che copre quell’anno. Gli altri club esistevano, ma la loro proprietà in quell’anno non è ancora documentata (in “Numero” è la parte tratteggiata; i club MLS sono contati solo dal primo proprietario datato). Nel ${mix[0].y} è documentato il ${Math.round((mix[0].total / (mix[0].total + mix[0].missing)) * 100)}% dei club, nel ${mix[mix.length - 1].y} il ${Math.round((mix[mix.length - 1].total / (mix[mix.length - 1].total + mix[mix.length - 1].missing)) * 100)}%: le percentuali dei primi anni descrivono solo i club documentati.` : `Each bar counts the clubs for which the database has a controller whose start date covers that year. The other clubs existed, but their ownership in that year is not documented yet (dashed in “Count”; MLS clubs only count from their first dated owner). In ${mix[0].y} ${Math.round((mix[0].total / (mix[0].total + mix[0].missing)) * 100)}% of clubs are documented, in ${mix[mix.length - 1].y} ${Math.round((mix[mix.length - 1].total / (mix[mix.length - 1].total + mix[mix.length - 1].missing)) * 100)}%: early-year shares describe documented clubs only.`}</p>
     </Panel>
   )
 }

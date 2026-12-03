@@ -11599,5 +11599,673 @@
   "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ad-ceuta-luhay-hamido-",
+  "owner": "luhay-hamido",
+  "target_type": "club",
+  "target": "ad-ceuta",
+  "pct": null,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "albacete-balompie-skyline-spain-2016-s-l-2017-07-18",
+  "owner": "skyline-spain-2016-s-l",
+  "target_type": "club",
+  "target": "albacete-balompie",
+  "pct": null,
+  "control": true,
+  "start": "2017-07-18",
+  "end": null,
+  "vehicle": "Skyline Spain 2016 S.L.",
+  "sources": [
+   "https://www.albacetebalompie.es/consejo-de-administracion",
+   "https://www.albacetebalompie.es/noticias/anuncio-de-convocatoria-de-junta-general-ordinaria_2026"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "skyline-spain-2016-s-l-georges-david-kabchi-zakia",
+  "owner": "georges-david-kabchi-zakia",
+  "target_type": "owner",
+  "target": "skyline-spain-2016-s-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.albacetebalompie.es/consejo-de-administracion",
+   "https://www.albacetebalompie.es/actualidad"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burgos-cf-fenix-entertainment-grupo-360-",
+  "owner": "fenix-entertainment-grupo-360",
+  "target_type": "club",
+  "target": "burgos-cf",
+  "pct": 99.304,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Fénix Entertainment",
+  "sources": [
+   "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones",
+   "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fenix-entertainment-grupo-360-marcelo-figoli",
+  "owner": "marcelo-figoli",
+  "target_type": "owner",
+  "target": "fenix-entertainment-grupo-360",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360",
+   "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-castellon-haralabos-voulgaris-2022-09-08",
+  "owner": "haralabos-voulgaris",
+  "target_type": "club",
+  "target": "cd-castellon",
+  "pct": 96,
+  "control": true,
+  "start": "2022-09-08",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://cadenaser.com/comunitat-valenciana/2022/09/08/haralabos-voulgaris-ya-es-el-maximo-accionista-y-presidente-del-cdcastellon-radio-castellon/?primarySection=%2Fradio-castellon"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-eldense-el-flautista-s-l-2021-05-26",
+  "owner": "el-flautista-s-l",
+  "target_type": "club",
+  "target": "cd-eldense",
+  "pct": 100,
+  "control": true,
+  "start": "2021-05-26",
+  "end": null,
+  "vehicle": "El Flautista S.L.",
+  "sources": [
+   "https://cadenaser.com/comunitat-valenciana/2024/09/26/pascual-perez-vuelve-a-salvar-al-eldense-con-una-nueva-ampliacion-de-capital-radio-elda/",
+   "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-117-03"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-leganes-885-capital-2026-06-01",
+  "owner": "885-capital",
+  "target_type": "club",
+  "target": "cd-leganes",
+  "pct": 99.1,
+  "control": true,
+  "start": "2026-06-01",
+  "end": null,
+  "vehicle": "885 Capital",
+  "sources": [
+   "https://www.885cap.com/",
+   "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-leganes-blue-crow-sports-group-2022-06-23",
+  "owner": "blue-crow-sports-group",
+  "target_type": "club",
+  "target": "cd-leganes",
+  "pct": null,
+  "control": true,
+  "start": "2022-06-23",
+  "end": "2026-06-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.cdleganes.com/noticias/comunicado-oficial-blue-crow-adquiere-el-991-de-las-acciones-del-c-d-leganes",
+   "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celta-fortuna-carlos-mourino-mourino-family-",
+  "owner": "carlos-mourino-mourino-family",
+  "target_type": "club",
+  "target": "celta-fortuna",
+  "pct": 67.92,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Grupo Corporativo GES S.L.",
+  "sources": [
+   "https://rccelta.es/app/uploads/2026/04/INFORME-CUENTAS-ANUALES-FORMULADAS-individuales-INFORME-AUDITOR..pdf#page=47"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cordoba-cf-strive-sports-and-entertainment-wll-2019",
+  "owner": "strive-sports-and-entertainment-wll",
+  "target_type": "club",
+  "target": "cordoba-cf",
+  "pct": 63,
+  "control": true,
+  "start": "2019",
+  "end": null,
+  "vehicle": "Strive Sports and Entertainment WLL",
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha",
+   "https://www.cordobacf.com/liderazgo-corporativo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "strive-sports-and-entertainment-wll-sheikh-nasser-bin-hamad-al-khalifa",
+  "owner": "sheikh-nasser-bin-hamad-al-khalifa",
+  "target_type": "owner",
+  "target": "strive-sports-and-entertainment-wll",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp",
+   "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cordoba-cf-park-bench-cf-llc-2024",
+  "owner": "park-bench-cf-llc",
+  "target_type": "club",
+  "target": "cordoba-cf",
+  "pct": 37,
+  "control": false,
+  "start": "2024",
+  "end": null,
+  "vehicle": "Park Bench CF LLC",
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-andorra-kosmos-2018-12",
+  "owner": "kosmos",
+  "target_type": "club",
+  "target": "fc-andorra",
+  "pct": 90,
+  "control": true,
+  "start": "2018-12",
+  "end": null,
+  "vehicle": "Kosmos",
+  "sources": [
+   "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp",
+   "https://www.fcandorra.com/en/history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kosmos-gerard-pique",
+  "owner": "gerard-pique",
+  "target_type": "owner",
+  "target": "kosmos",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.fcandorra.com/en/history",
+   "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-andorra-grupo-cierco-2018-12",
+  "owner": "grupo-cierco",
+  "target_type": "club",
+  "target": "fc-andorra",
+  "pct": 10,
+  "control": false,
+  "start": "2018-12",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp",
+   "https://www.fcandorra.com/en/history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-andorra-fc-andorra-association-members-2000",
+  "owner": "fc-andorra-association-members",
+  "target_type": "club",
+  "target": "fc-andorra",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2018-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.fcandorra.com/en/history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "granada-cf-daxian-2009-s-l-",
+  "owner": "daxian-2009-s-l",
+  "target_type": "club",
+  "target": "granada-cf",
+  "pct": 98.13,
+  "control": true,
+  "start": "",
+  "end": null,
+  "vehicle": "Daxian 2009 S.L.",
+  "sources": [
+   "https://statics-maker.llt-services.com/gra/documents/2026/04/10/a01ef969-ca42-41a1-9f73-f6b08d3768b3-148.pdf#page=50"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "daxian-2009-s-l-wuhan-ddmc-football-club-management-co-ltd",
+  "owner": "wuhan-ddmc-football-club-management-co-ltd",
+  "target_type": "owner",
+  "target": "daxian-2009-s-l",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://statics-maker.llt-services.com/gra/documents/2026/04/10/a01ef969-ca42-41a1-9f73-f6b08d3768b3-148.pdf#page=50"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rcd-mallorca-andy-kohlberg-led-shareholder-group-2026-06-30",
+  "owner": "andy-kohlberg-led-shareholder-group",
+  "target_type": "club",
+  "target": "rcd-mallorca",
+  "pct": null,
+  "control": true,
+  "start": "2026-06-30",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rcd-mallorca-robert-sarver-2016",
+  "owner": "robert-sarver",
+  "target_type": "club",
+  "target": "rcd-mallorca",
+  "pct": null,
+  "control": true,
+  "start": "2016",
+  "end": "2026-06-30",
+  "vehicle": null,
+  "sources": [
+   "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-oviedo-grupo-pachuca-2022-07-12",
+  "owner": "grupo-pachuca",
+  "target_type": "club",
+  "target": "real-oviedo",
+  "pct": 51,
+  "control": true,
+  "start": "2022-07-12",
+  "end": null,
+  "vehicle": "Grupo Pachuca",
+  "sources": [
+   "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grupo-pachuca-jesus-martinez-patino",
+  "owner": "jesus-martinez-patino",
+  "target_type": "owner",
+  "target": "grupo-pachuca",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-oviedo-grupo-carso-2022-07-12",
+  "owner": "grupo-carso",
+  "target_type": "club",
+  "target": "real-oviedo",
+  "pct": 20,
+  "control": false,
+  "start": "2022-07-12",
+  "end": null,
+  "vehicle": "Grupo Carso",
+  "sources": [
+   "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-oviedo-grupo-carso-previous-investor-group-na",
+  "owner": "grupo-carso-previous-investor-group",
+  "target_type": "club",
+  "target": "real-oviedo",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-07-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-sporting-orlegi-sports-2022-06",
+  "owner": "orlegi-sports",
+  "target_type": "club",
+  "target": "real-sporting",
+  "pct": 73,
+  "control": true,
+  "start": "2022-06",
+  "end": null,
+  "vehicle": "Orlegi Sports",
+  "sources": [
+   "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon",
+   "https://www.realsporting.com/consejo-de-administracion"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "orlegi-sports-alejandro-irarragorri",
+  "owner": "alejandro-irarragorri",
+  "target_type": "owner",
+  "target": "orlegi-sports",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.realsporting.com/consejo-de-administracion",
+   "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-sporting-fernandez-family-previous-ownership-group-na",
+  "owner": "fernandez-family-previous-ownership-group",
+  "target_type": "club",
+  "target": "real-sporting",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.realsporting.com/consejo-de-administracion",
+   "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-valladolid-ignite-sports-spain-s-l-u-2025-06-25",
+  "owner": "ignite-sports-spain-s-l-u",
+  "target_type": "club",
+  "target": "real-valladolid",
+  "pct": 54.36,
+  "control": true,
+  "start": "2025-06-25",
+  "end": null,
+  "vehicle": "Ignite Sports Spain S.L.U.",
+  "sources": [
+   "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50",
+   "https://www.diariodevalladolid.es/deportes/real-valladolid/250613/271932/capital-nuevos-duenos-estara-en-ignite-sports-spain.html"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ignite-sports-spain-s-l-u-gabriel-solares",
+  "owner": "gabriel-solares",
+  "target_type": "owner",
+  "target": "ignite-sports-spain-s-l-u",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.diariodevalladolid.es/deportes/real-valladolid/250613/271932/capital-nuevos-duenos-estara-en-ignite-sports-spain.html",
+   "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-24-47"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-valladolid-ben-oldman-loan-partners-sarl-2025-06-25",
+  "owner": "ben-oldman-loan-partners-sarl",
+  "target_type": "club",
+  "target": "real-valladolid",
+  "pct": 33.26,
+  "control": false,
+  "start": "2025-06-25",
+  "end": null,
+  "vehicle": "Ben Oldman Loan Partners SARL",
+  "sources": [
+   "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-valladolid-tara-sports-2018-s-l-ronaldo-led-investor-group-2018",
+  "owner": "tara-sports-2018-s-l-ronaldo-led-investor-group",
+  "target_type": "club",
+  "target": "real-valladolid",
+  "pct": null,
+  "control": true,
+  "start": "2018",
+  "end": "2025-06-25",
+  "vehicle": null,
+  "sources": [
+   "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-almeria-saudi-investment-group-led-by-smc-group-2025-05",
+  "owner": "saudi-investment-group-led-by-smc-group",
+  "target_type": "club",
+  "target": "ud-almeria",
+  "pct": 75,
+  "control": true,
+  "start": "2025-05",
+  "end": null,
+  "vehicle": "SMC Group-led investment consortium",
+  "sources": [
+   "https://apnews.com/article/2c1e499ee247186f62912c60f1931910",
+   "https://www.udalmeriasad.com/en/history",
+   "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "saudi-investment-group-led-by-smc-group-mohamed-al-khereiji",
+  "owner": "mohamed-al-khereiji",
+  "target_type": "owner",
+  "target": "saudi-investment-group-led-by-smc-group",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group",
+   "https://www.udalmeriasad.com/en/news/nuevo-consejo-de-administracion-con-la-presidencia-de-mohamed-al-khereiji"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-almeria-cr7-sports-investments-2026-02-26",
+  "owner": "cr7-sports-investments",
+  "target_type": "club",
+  "target": "ud-almeria",
+  "pct": 25,
+  "control": false,
+  "start": "2026-02-26",
+  "end": null,
+  "vehicle": "CR7 Sports Investments",
+  "sources": [
+   "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cr7-sports-investments-cristiano-ronaldo",
+  "owner": "cristiano-ronaldo",
+  "target_type": "owner",
+  "target": "cr7-sports-investments",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-almeria-turki-al-alsheikh-2019",
+  "owner": "turki-al-alsheikh",
+  "target_type": "club",
+  "target": "ud-almeria",
+  "pct": null,
+  "control": true,
+  "start": "2019",
+  "end": "2025-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/history",
+   "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-las-palmas-miguel-angel-ramirez-alonso-2005",
+  "owner": "miguel-angel-ramirez-alonso",
+  "target_type": "club",
+  "target": "ud-las-palmas",
+  "pct": null,
+  "control": true,
+  "start": "2005",
+  "end": null,
+  "vehicle": "Investment company not identified in the opened source",
+  "sources": [
+   "https://statics-maker.llt-services.com/lpa/documents/2024/04/24/14df49b7-e4bf-4631-86ae-b2d3f5d99d6f-993.pdf",
+   "https://www.udlaspalmas.es/miguel-angel-ramirez-alonso"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
  }
 ]

@@ -1,0 +1,1659 @@
+{
+ "scope": "All 22 clubs participating in the 2026-27 LaLiga Hypermotion season, as listed by LaLiga on 2026-12-03.",
+ "researched_on": "2026-12-03",
+ "researched_by": "GPT-6",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "ad-ceuta",
+   "name": "AD Ceuta FC",
+   "city": "Ceuta",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Alfonso Murube",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://stadiumcapacities.com/spain/segunda-division/"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Luhay Hamido",
+     "owner_type": "individual",
+     "hq_country": null,
+     "ubo_country": "ESP",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+     ],
+     "confidence": "B",
+     "note": "AS identifies Luhay Hamido as the club owner. His exact shareholding and any intermediate corporate vehicle were not established."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "albacete-balompie",
+   "name": "Albacete Balompié",
+   "city": "Albacete",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Carlos Belmonte",
+    "capacity": 16998,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.albacetebalompie.es/contacto"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Skyline Spain 2016 S.L.",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": "VEN",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2017-07-18",
+     "end": null,
+     "vehicle": "Skyline Spain 2016 S.L.",
+     "chain": [
+      {
+       "owner_name": "Georges David Kabchi Zakia",
+       "owner_type": "individual",
+       "hq_country": null,
+       "ubo_country": "VEN",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.albacetebalompie.es/consejo-de-administracion",
+        "https://www.albacetebalompie.es/actualidad"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.albacetebalompie.es/consejo-de-administracion",
+      "https://www.albacetebalompie.es/noticias/anuncio-de-convocatoria-de-junta-general-ordinaria_2026"
+     ],
+     "confidence": "A",
+     "note": "The club identifies Georges David Kabchi as majority shareholder and president. The 2026 shareholder-meeting notice identifies Skyline Spain 2016 S.L. as a shareholder-creditor. The precise current percentage and full UBO chain are not disclosed. The proposed December 2026 capital increase had not yet been completed on the research date."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Skyline Group / Georges David Kabchi",
+     "ubo_country": "VEN",
+     "start": "2017-07-18",
+     "end": null,
+     "sources": [
+      "https://www.albacetebalompie.es/actualidad",
+      "https://www.albacetebalompie.es/consejo-de-administracion"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-07-18",
+     "buyer": "Skyline Spain 2016 S.L.",
+     "seller": "Previous Albacete shareholders; exact sellers not identified",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of control by the Skyline investment group.",
+     "sources": [
+      "https://www.albacetebalompie.es/actualidad",
+      "https://www.albacetebalompie.es/consejo-de-administracion"
+     ],
+     "confidence": "A",
+     "note": "The club records the arrival of the Skyline group on 18 July 2017. Purchase price and exact stake were not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "burgos-cf",
+   "name": "Burgos CF",
+   "city": "Burgos",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio El Plantío",
+    "capacity": 16000,
+    "opened": 1964,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://burgoscf.com/plantio.asp?Menu=1",
+     "https://www.burgoscf.es/el-plantio-historia"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Fénix Entertainment (Grupo 360)",
+     "owner_type": "corporate",
+     "hq_country": "ARG",
+     "ubo_country": "ARG",
+     "state_link": false,
+     "pct": 99.304,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Fénix Entertainment",
+     "chain": [
+      {
+       "owner_name": "Marcelo Fígoli",
+       "owner_type": "individual",
+       "hq_country": "ARG",
+       "ubo_country": "ARG",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360",
+        "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360",
+      "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones"
+     ],
+     "confidence": "A",
+     "note": "The club confirms that the Group 360 ownership structure reached 99.304%. The remaining 0.696% is held by minority shareholders. Marcelo Fígoli is identified as the owner of Grupo 360."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Grupo Yucon / local shareholders",
+     "ubo_country": "ESP",
+     "start": "",
+     "end": null,
+     "sources": [
+      "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Grupo 360 / Marcelo Fígoli",
+     "ubo_country": "ARG",
+     "start": "",
+     "end": null,
+     "sources": [
+      "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "cadiz-cf",
+   "name": "Cádiz CF",
+   "city": "Cádiz",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Nuevo Mirandilla",
+    "capacity": 20000,
+    "opened": 1955,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://deporte.cadiz.es/instalaciones/estadio-municipal-nuevo-mirandilla"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [
+    {
+     "date": "2026-11",
+     "buyer": null,
+     "seller": "Cádiz CF through a capital increase",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Capital increase completed and fully subscribed. The club's share capital reached EUR 8,243,752.",
+     "sources": [
+      "https://www.cadizcf.com/noticias/completada-la-ampliacion-de-capital-2026"
+     ],
+     "confidence": "A",
+     "note": "The club confirms completion of the capital increase but does not publish the allocation of shares among subscribers or the amount subscribed by each shareholder."
+    }
+   ]
+  },
+  {
+   "id": "cd-castellon",
+   "name": "CD Castellón",
+   "city": "Castellón de la Plana",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio SkyFi Castalia",
+    "capacity": 15000,
+    "opened": 1987,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.cdcastellon.com/estadio/"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Haralabos Voulgaris",
+     "owner_type": "individual",
+     "hq_country": "CAN",
+     "ubo_country": "CAN",
+     "state_link": false,
+     "pct": 96,
+     "control": true,
+     "start": "2022-09-08",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://cadenaser.com/comunitat-valenciana/2022/09/08/haralabos-voulgaris-ya-es-el-maximo-accionista-y-presidente-del-cdcastellon-radio-castellon/?primarySection=%2Fradio-castellon"
+     ],
+     "confidence": "B",
+     "note": "Cadena SER reported that Voulgaris became the majority shareholder with 96%. He is described as Greek-Canadian; his precise nationality and any holding vehicle were not established."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Haralabos Voulgaris",
+     "ubo_country": "CAN",
+     "start": "2022-09-08",
+     "end": null,
+     "sources": [
+      "https://cadenaser.com/comunitat-valenciana/2022/09/08/haralabos-voulgaris-ya-es-el-maximo-accionista-y-presidente-del-cdcastellon-radio-castellon/?primarySection=%2Fradio-castellon"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-09-08",
+     "buyer": "Haralabos Voulgaris",
+     "seller": "Previous CD Castellón shareholders; exact sellers not identified",
+     "stake_pct": 96,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a controlling 96% shareholding.",
+     "sources": [
+      "https://cadenaser.com/comunitat-valenciana/2022/09/08/haralabos-voulgaris-ya-es-el-maximo-accionista-y-presidente-del-cdcastellon-radio-castellon/?primarySection=%2Fradio-castellon"
+     ],
+     "confidence": "B",
+     "note": "The reported 96% holding and appointment as president are confirmed by the article. The price was not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "cd-eldense",
+   "name": "CD Eldense",
+   "city": "Elda",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Nuevo Pepico Amat",
+    "capacity": 5776,
+    "opened": 2012,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.cdeldense.es/estadio-nuevo-pepico-amat"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "El Flautista S.L.",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 100,
+     "control": true,
+     "start": "2021-05-26",
+     "end": null,
+     "vehicle": "El Flautista S.L.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-117-03",
+      "https://cadenaser.com/comunitat-valenciana/2024/09/26/pascual-perez-vuelve-a-salvar-al-eldense-con-una-nueva-ampliacion-de-capital-radio-elda/"
+     ],
+     "confidence": "A",
+     "note": "The official BORME record identifies El Flautista S.L. as sole shareholder. The ultimate beneficial owner of this company at the research date was not confirmed. Earlier reporting identified Pascual Pérez as the investor behind the vehicle, but current UBO continuity has not been independently established."
+    }
+   ],
+   "history": [],
+   "deals": [
+    {
+     "date": "2024-09-23",
+     "buyer": "El Flautista S.L.",
+     "seller": "CD Eldense, through a new share issue",
+     "stake_pct": null,
+     "price_eur": 4346000,
+     "price_original": {
+      "amount": 4346000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Equity capital increase subscribed by El Flautista S.L.",
+     "sources": [
+      "https://cadenaser.com/comunitat-valenciana/2024/09/26/pascual-perez-vuelve-a-salvar-al-eldense-con-una-nueva-ampliacion-de-capital-radio-elda/",
+      "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-117-03"
+     ],
+     "confidence": "B",
+     "note": "The EUR 4.346 million is the reported amount of the capital increase, not a purchase price for existing shares. The current ultimate owner of El Flautista remains to be verified."
+    }
+   ]
+  },
+  {
+   "id": "cd-leganes",
+   "name": "CD Leganés",
+   "city": "Leganés",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Ontime Butarque",
+    "capacity": 14422,
+    "opened": 1998,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://fundacion.cdleganes.com/club/estadio",
+     "https://www.cdleganes.com/noticias/butarque-resplandece-en-su-21-cumpleanos"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "885 Capital",
+     "owner_type": "private_equity",
+     "hq_country": null,
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 99.1,
+     "control": true,
+     "start": "2026-06-01",
+     "end": null,
+     "vehicle": "885 Capital",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes",
+      "https://www.885cap.com/"
+     ],
+     "confidence": "A",
+     "note": "885 Capital acquired 84.24% from Blue Crow on 1 June 2026 and increased its total ownership to 99.1%, having previously held 14.86%. Its website identifies Jai Mahtani and Sudeep Ramnani as founders but does not establish their respective beneficial ownership percentages or the ultimate UBO."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Blue Crow Sports Group",
+     "ubo_country": "USA",
+     "start": "2022-06-23",
+     "end": "2026-06-01",
+     "sources": [
+      "https://www.cdleganes.com/noticias/comunicado-oficial-blue-crow-adquiere-el-991-de-las-acciones-del-c-d-leganes",
+      "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "885 Capital",
+     "ubo_country": null,
+     "start": "2026-06-01",
+     "end": null,
+     "sources": [
+      "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-06-23",
+     "buyer": "Blue Crow Sports Group",
+     "seller": "Previous shareholders, including Felipe Moreno and Victoria Pavón",
+     "stake_pct": 99.1,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a 99.1% controlling shareholding.",
+     "sources": [
+      "https://www.cdleganes.com/noticias/comunicado-oficial-blue-crow-adquiere-el-991-de-las-acciones-del-c-d-leganes"
+     ],
+     "confidence": "A",
+     "note": "The club confirms the shareholding acquired by Blue Crow. The transaction price was not disclosed."
+    },
+    {
+     "date": "2026-06-01",
+     "buyer": "885 Capital",
+     "seller": "Blue Crow Sports Group",
+     "stake_pct": 84.24,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of 84.24% from Blue Crow. Together with its previous 14.86% holding, 885 Capital reached 99.1%.",
+     "sources": [
+      "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+     ],
+     "confidence": "A",
+     "note": "Closing date and stake acquired are confirmed by the club. The consideration was not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "cd-tenerife",
+   "name": "CD Tenerife",
+   "city": "Santa Cruz de Tenerife",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Heliodoro Rodríguez López",
+    "capacity": null,
+    "opened": 1925,
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.clubdeportivotenerife.es/noticias/el-estadio-heliodoro-rodriguez-lopez-ya-cuenta-con-100-anos-de-historia"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [],
+   "open_questions": [
+    "The Consejo Superior de Deportes reportedly has information on the current shareholder structure, but the identity and percentages of shareholders have not been made publicly available. The ownership chain and historical controlling shareholders remain unverified.",
+    "The Heliodoro Rodríguez López stadium is owned by the Cabildo Insular de Tenerife, which acquired it in 1971. The opened official source did not establish its current capacity."
+   ]
+  },
+  {
+   "id": "ce-sabadell",
+   "name": "CE Sabadell",
+   "city": "Sabadell",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadi de la Nova Creu Alta",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [
+    {
+     "date": "2026-08-31",
+     "buyer": "Quim Domènech",
+     "seller": "Not disclosed",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Entry of Quim Domènech into the CE Sabadell shareholder base.",
+     "sources": [
+      "https://www.cesabadellfc.com/es/el-sabadellense-quim-domenech-se-incorpora-al-accionariado-del-ce-sabadell/"
+     ],
+     "confidence": "A",
+     "note": "The club announced the new shareholder but did not disclose the stake, consideration or selling shareholder. It is not possible to determine whether the holding exceeds 10%."
+    }
+   ]
+  },
+  {
+   "id": "celta-fortuna",
+   "name": "Celta Fortuna",
+   "city": "Vigo",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Campo Municipal de Barreiro",
+    "capacity": null,
+    "opened": null,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://rccelta.es/club/actualidad/el-celta-fortuna-sc-torreense-sera-a-puerta-abierta-en-barreiro/"
+    ],
+    "confidence": "B"
+   },
+   "ownership": [
+    {
+     "owner_name": "Carlos Mourino / Mourino family",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 67.92,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Grupo Corporativo GES S.L.",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://rccelta.es/app/uploads/2026/04/INFORME-CUENTAS-ANUALES-FORMULADAS-individuales-INFORME-AUDITOR..pdf#page=47"
+     ],
+     "confidence": "A",
+     "note": "Celta Fortuna is the reserve team of Real Club Celta de Vigo and has no separate independent shareholding structure. The parent club's 2024-25 financial report identifies Grupo Corporativo GES S.L. as holding 67.92% of the club company. The ultimate beneficial owner of GES was not established."
+    }
+   ],
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "cordoba-cf",
+   "name": "Córdoba CF",
+   "city": "Córdoba",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Nuevo Arcángel",
+    "capacity": 20989,
+    "opened": 1993,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://stadiumcapacities.com/spain/segunda-division/"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Strive Sports and Entertainment WLL",
+     "owner_type": "corporate",
+     "hq_country": "BHR",
+     "ubo_country": "BHR",
+     "state_link": true,
+     "pct": 63,
+     "control": true,
+     "start": "2019",
+     "end": null,
+     "vehicle": "Strive Sports and Entertainment WLL",
+     "chain": [
+      {
+       "owner_name": "Sheikh Nasser bin Hamad Al Khalifa",
+       "owner_type": "individual",
+       "hq_country": "BHR",
+       "ubo_country": "BHR",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp",
+        "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.cordobacf.com/liderazgo-corporativo",
+      "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+     ],
+     "confidence": "B",
+     "note": "The club identifies Strive as majority shareholder. Palco23 reports a 63% stake. Sheikh Nasser bin Hamad Al Khalifa is identified by press as the ultimate controlling figure behind Strive."
+    },
+    {
+     "owner_name": "Park Bench CF LLC",
+     "owner_type": "corporate",
+     "hq_country": "USA",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 37,
+     "control": false,
+     "start": "2024",
+     "end": null,
+     "vehicle": "Park Bench CF LLC",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+     ],
+     "confidence": "B",
+     "note": "Palco23 reports a 37% stake held by Park Bench CF LLC. Its ultimate beneficial owner was not established."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Strive Sports and Entertainment WLL / Sheikh Nasser bin Hamad Al Khalifa",
+     "ubo_country": "BHR",
+     "start": "2019",
+     "end": null,
+     "sources": [
+      "https://www.cordobacf.com/liderazgo-corporativo",
+      "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019",
+     "buyer": "Strive Sports and Entertainment WLL",
+     "seller": "Previous Córdoba CF shareholders",
+     "stake_pct": 63,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a controlling shareholding.",
+     "sources": [
+      "https://www.cordobacf.com/liderazgo-corporativo",
+      "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+     ],
+     "confidence": "B",
+     "note": "The 63% figure is the reported current stake. The original acquisition terms and consideration were not disclosed."
+    },
+    {
+     "date": "2024",
+     "buyer": "Park Bench CF LLC",
+     "seller": "Previous Córdoba CF shareholders; exact sellers not identified",
+     "stake_pct": 37,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a minority shareholding.",
+     "sources": [
+      "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+     ],
+     "confidence": "B",
+     "note": "The current 37% holding is reported by Palco23. The exact closing date, price and selling shareholder were not identified."
+    }
+   ]
+  },
+  {
+   "id": "fc-andorra",
+   "name": "FC Andorra",
+   "city": "Encamp",
+   "country": "AND",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadi de la FAF",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Kosmos",
+     "owner_type": "mco_holding",
+     "hq_country": "ESP",
+     "ubo_country": "ESP",
+     "state_link": false,
+     "pct": 90,
+     "control": true,
+     "start": "2018-12",
+     "end": null,
+     "vehicle": "Kosmos",
+     "chain": [
+      {
+       "owner_name": "Gerard Piqué",
+       "owner_type": "individual",
+       "hq_country": "ESP",
+       "ubo_country": "ESP",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.fcandorra.com/en/history",
+        "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.fcandorra.com/en/history",
+      "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+     ],
+     "confidence": "B",
+     "note": "AS reports a 90% holding for Gerard Piqué. The club's official history confirms the transformation into a private company and the entry of Kosmos-led investors in December 2018. The precise registered shareholding vehicle requires confirmation."
+    },
+    {
+     "owner_name": "Grupo Cierco",
+     "owner_type": "corporate",
+     "hq_country": "AND",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 10,
+     "control": false,
+     "start": "2018-12",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp",
+      "https://www.fcandorra.com/en/history"
+     ],
+     "confidence": "B",
+     "note": "AS reports a 10% holding for Grupo Cierco. Its ultimate beneficial owners were not established."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "FC Andorra association / members",
+     "ubo_country": "AND",
+     "start": "2000",
+     "end": "2018-12",
+     "sources": [
+      "https://www.fcandorra.com/en/history"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Kosmos / Gerard Piqué and Grupo Cierco",
+     "ubo_country": "ESP",
+     "start": "2018-12",
+     "end": null,
+     "sources": [
+      "https://www.fcandorra.com/en/history",
+      "https://as.com/futbol/fotorrelato/estos-son-los-duenos-de-los-equipos-de-segunda-division-f202605-f/?outputType=amp"
+     ],
+     "confidence": "B"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-12",
+     "buyer": "Kosmos",
+     "seller": "FC Andorra association",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Conversion of the club into a private sports company and entry of new investors.",
+     "sources": [
+      "https://www.fcandorra.com/en/history"
+     ],
+     "confidence": "A",
+     "note": "The club confirms the corporate conversion and entry of Kosmos and other investors, but does not publish the transaction price or exact acquisition percentages."
+    }
+   ]
+  },
+  {
+   "id": "granada-cf",
+   "name": "Granada CF",
+   "city": "Granada",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Nuevo Los Cármenes",
+    "capacity": 19336,
+    "opened": 1995,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.granadacf.es/noticias/una-nueva-casa-para-los-nuevos-tiempos"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Daxian 2009 S.L.",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": "CHN",
+     "state_link": false,
+     "pct": 98.13,
+     "control": true,
+     "start": "",
+     "end": null,
+     "vehicle": "Daxian 2009 S.L.",
+     "chain": [
+      {
+       "owner_name": "Wuhan DDMC Football Club Management Co. Ltd.",
+       "owner_type": "corporate",
+       "hq_country": "CHN",
+       "ubo_country": "CHN",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://statics-maker.llt-services.com/gra/documents/2026/04/10/a01ef969-ca42-41a1-9f73-f6b08d3768b3-148.pdf#page=50"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://statics-maker.llt-services.com/gra/documents/2026/04/10/a01ef969-ca42-41a1-9f73-f6b08d3768b3-148.pdf#page=50"
+     ],
+     "confidence": "A",
+     "note": "The latest audited accounts opened identify Daxian 2009 S.L. as holder of 98.13%, within the Wuhan DDMC group. Press reports in 2026 describe a transition to Big League Advantage, but the legal completion and updated registered shareholding were not independently confirmed in the opened official accounts."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Wuhan DDMC / Daxian 2009 S.L.",
+     "ubo_country": "CHN",
+     "start": "",
+     "end": null,
+     "sources": [
+      "https://statics-maker.llt-services.com/gra/documents/2026/04/10/a01ef969-ca42-41a1-9f73-f6b08d3768b3-148.pdf#page=50"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "r-sociedad-b",
+   "name": "Real Sociedad B",
+   "city": "San Sebastián",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "listed",
+   "stadium": {
+    "name": "Zubieta",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [],
+   "open_questions": [
+    "Real Sociedad B is the reserve side of Real Sociedad and does not have a separate, independently verified ownership chain. The opened club information indicates that no individual shareholder exceeds 2%, but the exact current parent-company ownership percentages were not reconstructed."
+   ]
+  },
+  {
+   "id": "rcd-mallorca",
+   "name": "RCD Mallorca",
+   "city": "Palma",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadi Mallorca Son Moix",
+    "capacity": 25736,
+    "opened": 1999,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.rcdmallorca.es/estadi-mallorca-sonmoix"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Andy Kohlberg-led shareholder group",
+     "owner_type": "us_sports_group",
+     "hq_country": "USA",
+     "ubo_country": "USA",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2026-06-30",
+     "end": null,
+     "vehicle": null,
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+     ],
+     "confidence": "A",
+     "note": "The club announced that an Andy Kohlberg-led group acquired shares from Robert Sarver and additional investors and that Kohlberg became majority shareholder. The exact post-transaction percentage and individual shareholder breakdown were not disclosed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Robert Sarver",
+     "ubo_country": "USA",
+     "start": "2016",
+     "end": "2026-06-30",
+     "sources": [
+      "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Andy Kohlberg-led shareholder group",
+     "ubo_country": "USA",
+     "start": "2026-06-30",
+     "end": null,
+     "sources": [
+      "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-30",
+     "buyer": "Andy Kohlberg-led shareholder group",
+     "seller": "Robert Sarver and additional previous investors",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of shares from the previous investor group, resulting in Andy Kohlberg becoming majority shareholder.",
+     "sources": [
+      "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+     ],
+     "confidence": "A",
+     "note": "The club confirmed the change of majority ownership but did not disclose the exact stake transferred or purchase consideration."
+    }
+   ]
+  },
+  {
+   "id": "real-oviedo",
+   "name": "Real Oviedo",
+   "city": "Oviedo",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Carlos Tartiere",
+    "capacity": 30500,
+    "opened": 2000,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://www.realoviedo.es/estadio/carlos-tartiere"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Grupo Pachuca",
+     "owner_type": "mco_holding",
+     "hq_country": "MEX",
+     "ubo_country": "MEX",
+     "state_link": false,
+     "pct": 51,
+     "control": true,
+     "start": "2022-07-12",
+     "end": null,
+     "vehicle": "Grupo Pachuca",
+     "chain": [
+      {
+       "owner_name": "Jesús Martínez Patiño",
+       "owner_type": "individual",
+       "hq_country": "MEX",
+       "ubo_country": "MEX",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+     ],
+     "confidence": "A",
+     "note": "The club confirmed that Grupo Pachuca acquired 51% of the shares and became controlling shareholder. The group is led by Jesús Martínez Patiño."
+    },
+    {
+     "owner_name": "Grupo Carso",
+     "owner_type": "corporate",
+     "hq_country": "MEX",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 20,
+     "control": false,
+     "start": "2022-07-12",
+     "end": null,
+     "vehicle": "Grupo Carso",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+     ],
+     "confidence": "A",
+     "note": "The club confirmed that Grupo Carso retained 20% following the transaction. Its ultimate beneficial ownership was not established from the opened source."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Grupo Carso / previous investor group",
+     "ubo_country": "MEX",
+     "start": "",
+     "end": "2022-07-12",
+     "sources": [
+      "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Grupo Pachuca",
+     "ubo_country": "MEX",
+     "start": "2022-07-12",
+     "end": null,
+     "sources": [
+      "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-07-12",
+     "buyer": "Grupo Pachuca",
+     "seller": "Previous shareholders; Grupo Carso retained 20%",
+     "stake_pct": 51,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a 51% controlling shareholding and agreement to share management with the existing Mexican investor group.",
+     "sources": [
+      "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+     ],
+     "confidence": "A",
+     "note": "The club disclosed the 51% shareholding and the 20% retained by Grupo Carso. Purchase price was not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "real-sporting",
+   "name": "Real Sporting de Gijón",
+   "city": "Gijón",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio El Molinón-Enrique Castro Quini",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Orlegi Sports",
+     "owner_type": "mco_holding",
+     "hq_country": "MEX",
+     "ubo_country": "MEX",
+     "state_link": false,
+     "pct": 73,
+     "control": true,
+     "start": "2022-06",
+     "end": null,
+     "vehicle": "Orlegi Sports",
+     "chain": [
+      {
+       "owner_name": "Alejandro Irarragorri",
+       "owner_type": "individual",
+       "hq_country": "MEX",
+       "ubo_country": "MEX",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.realsporting.com/consejo-de-administracion",
+        "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [
+      "Santos Laguna",
+      "Atlas FC"
+     ],
+     "sources": [
+      "https://www.realsporting.com/consejo-de-administracion",
+      "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+     ],
+     "confidence": "B",
+     "note": "Orlegi Sports acquired control in June 2022. Reputable reporting identifies a 73% stake and lists Santos Laguna and Atlas FC in the group's portfolio."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Fernández family / previous ownership group",
+     "ubo_country": "ESP",
+     "start": "",
+     "end": "2022-06",
+     "sources": [
+      "https://www.realsporting.com/consejo-de-administracion",
+      "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+     ],
+     "confidence": "B"
+    },
+    {
+     "owner_name": "Orlegi Sports / Alejandro Irarragorri",
+     "ubo_country": "MEX",
+     "start": "2022-06",
+     "end": null,
+     "sources": [
+      "https://www.realsporting.com/consejo-de-administracion"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-06",
+     "buyer": "Orlegi Sports",
+     "seller": "Fernández family / previous shareholders",
+     "stake_pct": 73,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a 73% controlling stake in the club.",
+     "sources": [
+      "https://www.realsporting.com/consejo-de-administracion",
+      "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon"
+     ],
+     "confidence": "B",
+     "note": "The control change is confirmed by the club. The 73% figure is reported by specialist press; price and debt treatment were not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "real-valladolid",
+   "name": "Real Valladolid CF",
+   "city": "Valladolid",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio José Zorrilla",
+    "capacity": 27618,
+    "opened": 1982,
+    "club_owned": "no",
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.realvalladolid.es/estadio/jose-zorrilla"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Ignite Sports Spain S.L.U.",
+     "owner_type": "corporate",
+     "hq_country": "ESP",
+     "ubo_country": "MEX",
+     "state_link": false,
+     "pct": 54.36,
+     "control": true,
+     "start": "2025-06-25",
+     "end": null,
+     "vehicle": "Ignite Sports Spain S.L.U.",
+     "chain": [
+      {
+       "owner_name": "Gabriel Solares",
+       "owner_type": "individual",
+       "hq_country": "MEX",
+       "ubo_country": "MEX",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.diariodevalladolid.es/deportes/real-valladolid/250613/271932/capital-nuevos-duenos-estara-en-ignite-sports-spain.html",
+        "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-24-47"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50",
+      "https://www.diariodevalladolid.es/deportes/real-valladolid/250613/271932/capital-nuevos-duenos-estara-en-ignite-sports-spain.html"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 accounts identify Ignite Sports Spain S.L.U. as holder of 54.36%. Local reporting identified Gabriel Solares as the original sole owner of the Spanish vehicle, but additional investors subsequently entered; the full current UBO breakdown is not public."
+    },
+    {
+     "owner_name": "Ben Oldman Loan Partners SARL",
+     "owner_type": "private_equity",
+     "hq_country": "LUX",
+     "ubo_country": null,
+     "state_link": false,
+     "pct": 33.26,
+     "control": false,
+     "start": "2025-06-25",
+     "end": null,
+     "vehicle": "Ben Oldman Loan Partners SARL",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+     ],
+     "confidence": "A",
+     "note": "The 2024-25 accounts identify the Luxembourg entity as holding 33.26%. Its ultimate beneficial owners were not established."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Tara Sports 2018 S.L. / Ronaldo-led investor group",
+     "ubo_country": "PRT",
+     "start": "2018",
+     "end": "2025-06-25",
+     "sources": [
+      "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Ignite Sports Spain S.L.U. and Ben Oldman Loan Partners SARL",
+     "ubo_country": "MEX",
+     "start": "2025-06-25",
+     "end": null,
+     "sources": [
+      "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50",
+      "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-24-47"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-06-25",
+     "buyer": "Ignite Sports Spain S.L.U.",
+     "seller": "Tara Sports 2018 S.L.",
+     "stake_pct": 87.62,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of 54.36% to Ignite Sports Spain S.L.U. and 33.26% to Ben Oldman Loan Partners SARL.",
+     "sources": [
+      "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+     ],
+     "confidence": "A",
+     "note": "The audited accounts identify the stake percentages and transaction date. Purchase consideration was not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "sd-eibar",
+   "name": "SD Eibar",
+   "city": "Eibar",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Municipal de Ipurua",
+    "capacity": null,
+    "opened": null,
+    "club_owned": null,
+    "owner_type": "municipality",
+    "sources": [
+     "https://www.sdeibar.com/accionistas"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [],
+   "history": [],
+   "deals": [
+    {
+     "date": "2014",
+     "buyer": null,
+     "seller": "SD Eibar through a new share issue",
+     "stake_pct": null,
+     "price_eur": 1900000,
+     "price_original": {
+      "amount": 1900000,
+      "currency": "EUR"
+     },
+     "includes_debt": false,
+     "implied_value_eur": null,
+     "structure": "Public capital increase and share subscription to meet the club's statutory capital requirement. The shares were acquired by a widely distributed shareholder base.",
+     "sources": [
+      "https://www.sdeibar.com/accionistas"
+     ],
+     "confidence": "A",
+     "note": "The club reports that EUR 1.9 million was raised in the 2014 capital increase. This was an equity issue, not a purchase price for an existing controlling shareholder. The club subsequently reported more than 11,130 shareholders across 65 countries."
+    }
+   ]
+  },
+  {
+   "id": "ud-almeria",
+   "name": "UD Almería",
+   "city": "Almería",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Power Horse Stadium - Estadio de los Juegos Mediterráneos",
+    "capacity": 17400,
+    "opened": 2004,
+    "club_owned": null,
+    "owner_type": "other",
+    "sources": [
+     "https://stadiumcapacities.com/spain/segunda-division/"
+    ],
+    "confidence": "C"
+   },
+   "ownership": [
+    {
+     "owner_name": "Saudi investment group led by SMC Group",
+     "owner_type": "corporate",
+     "hq_country": "SAU",
+     "ubo_country": "SAU",
+     "state_link": false,
+     "pct": 75,
+     "control": true,
+     "start": "2025-05",
+     "end": null,
+     "vehicle": "SMC Group-led investment consortium",
+     "chain": [
+      {
+       "owner_name": "Mohamed Al-Khereiji",
+       "owner_type": "individual",
+       "hq_country": "SAU",
+       "ubo_country": "SAU",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group",
+        "https://www.udalmeriasad.com/en/news/nuevo-consejo-de-administracion-con-la-presidencia-de-mohamed-al-khereiji"
+       ],
+       "confidence": "A"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group",
+      "https://www.udalmeriasad.com/en/history",
+      "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+     ],
+     "confidence": "A",
+     "note": "The Saudi investment group led by Mohamed Al-Khereiji acquired control from Turki Al Alsheikh in 2025. AP reported that Cristiano Ronaldo later acquired 25% through CR7 Sports Investments, leaving an implied 75% with the existing Saudi group. The club has not published the full shareholder register or the individual consortium percentages."
+    },
+    {
+     "owner_name": "CR7 Sports Investments",
+     "owner_type": "corporate",
+     "hq_country": null,
+     "ubo_country": "PRT",
+     "state_link": false,
+     "pct": 25,
+     "control": false,
+     "start": "2026-02-26",
+     "end": null,
+     "vehicle": "CR7 Sports Investments",
+     "chain": [
+      {
+       "owner_name": "Cristiano Ronaldo",
+       "owner_type": "individual",
+       "hq_country": "PRT",
+       "ubo_country": "PRT",
+       "pct_of_layer_below": null,
+       "control": true,
+       "sources": [
+        "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+       ],
+       "confidence": "B"
+      }
+     ],
+     "other_clubs": [],
+     "sources": [
+      "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+     ],
+     "confidence": "B",
+     "note": "AP reports a 25% stake acquired through CR7 Sports Investments. The announcement did not disclose the purchase price or the exact legal registration country of the investment subsidiary."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Turki Al Alsheikh",
+     "ubo_country": "SAU",
+     "start": "2019",
+     "end": "2025-05",
+     "sources": [
+      "https://www.udalmeriasad.com/en/history",
+      "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+     ],
+     "confidence": "A"
+    },
+    {
+     "owner_name": "Saudi investment group led by Mohamed Al-Khereiji",
+     "ubo_country": "SAU",
+     "start": "2025-05",
+     "end": null,
+     "sources": [
+      "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group",
+      "https://www.udalmeriasad.com/en/history"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-05-16",
+     "buyer": "Saudi investment group led by SMC Group",
+     "seller": "Turki Al Alsheikh",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Transfer of the club's ownership to a Saudi investment group led by SMC Group. The transaction announcement described the transfer of the full ownership, subject to regulatory completion.",
+     "sources": [
+      "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group",
+      "https://www.udalmeriasad.com/en/history"
+     ],
+     "confidence": "A",
+     "note": "The club later confirmed the new ownership and Mohamed Al-Khereiji as president. Purchase price and debt treatment were not disclosed."
+    },
+    {
+     "date": "2026-02-26",
+     "buyer": "CR7 Sports Investments",
+     "seller": "Saudi investment group led by Mohamed Al-Khereiji; exact seller not disclosed",
+     "stake_pct": 25,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Acquisition of a 25% minority shareholding through CR7 Sports Investments.",
+     "sources": [
+      "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+     ],
+     "confidence": "B",
+     "note": "AP reports the 25% stake and confirms that financial details were not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "ud-las-palmas",
+   "name": "UD Las Palmas",
+   "city": "Las Palmas de Gran Canaria",
+   "country": "ESP",
+   "league": "LaLiga Hypermotion",
+   "ownership_model": "private",
+   "stadium": {
+    "name": "Estadio Gran Canaria",
+    "capacity": 32400,
+    "opened": 2003,
+    "club_owned": "no",
+    "owner_type": "state",
+    "sources": [
+     "https://www.udlaspalmas.es/estadio"
+    ],
+    "confidence": "A"
+   },
+   "ownership": [
+    {
+     "owner_name": "Miguel Ángel Ramírez Alonso",
+     "owner_type": "individual",
+     "hq_country": null,
+     "ubo_country": "ESP",
+     "state_link": false,
+     "pct": null,
+     "control": true,
+     "start": "2005",
+     "end": null,
+     "vehicle": "Investment company not identified in the opened source",
+     "chain": [],
+     "other_clubs": [],
+     "sources": [
+      "https://statics-maker.llt-services.com/lpa/documents/2024/04/24/14df49b7-e4bf-4631-86ae-b2d3f5d99d6f-993.pdf",
+      "https://www.udlaspalmas.es/miguel-angel-ramirez-alonso"
+     ],
+     "confidence": "A",
+     "note": "The club foundation's official profile identifies Miguel Ángel Ramírez as majority shareholder through one of his investment companies and president since 2005. The investment vehicle and exact percentage are not disclosed."
+    }
+   ],
+   "history": [
+    {
+     "owner_name": "Miguel Ángel Ramírez Alonso",
+     "ubo_country": "ESP",
+     "start": "2005",
+     "end": null,
+     "sources": [
+      "https://statics-maker.llt-services.com/lpa/documents/2024/04/24/14df49b7-e4bf-4631-86ae-b2d3f5d99d6f-993.pdf",
+      "https://www.udlaspalmas.es/miguel-angel-ramirez-alonso"
+     ],
+     "confidence": "A"
+    }
+   ],
+   "deals": [
+    {
+     "date": "2005",
+     "buyer": "Miguel Ángel Ramírez Alonso through an investment company",
+     "seller": "Previous UD Las Palmas shareholders; exact sellers not identified",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "implied_value_eur": null,
+     "structure": "Assumption of control during the club's insolvency proceedings.",
+     "sources": [
+      "https://statics-maker.llt-services.com/lpa/documents/2024/04/24/14df49b7-e4bf-4631-86ae-b2d3f5d99d6f-993.pdf"
+     ],
+     "confidence": "A",
+     "note": "The foundation profile identifies Ramírez as majority shareholder since 2005 and notes the club's insolvency at that time. The exact transaction date, share percentage and consideration were not disclosed."
+    }
+   ]
+  }
+ ],
+ "open_questions": [
+  "League population was checked against the official LaLiga club directory: https://www.laliga.com/laliga-hypermotion/clubes. The 22 clubs are AD Ceuta, Albacete, Burgos, Cádiz, Castellón, Eldense, Leganés, Tenerife, Sabadell, Celta Fortuna, Córdoba, FC Andorra, Girona, Granada, Real Sociedad B, Mallorca, Real Oviedo, Sporting Gijón, Real Valladolid, Eibar, Almería and Las Palmas.",
+  "AD Ceuta: Luhay Hamido is identified as owner by AS, but the registered shareholding, holding vehicle, UBO chain and ownership start date were not verified.",
+  "Albacete: the current exact stake of Skyline Spain 2016 S.L. and the full ownership above Georges David Kabchi are not disclosed. The proposed December 2026 capital increase had not been completed as of the research date and is not included as a closed transaction.",
+  "Burgos: the official sources confirm the final 99.304% shareholding and Marcelo Fígoli's control of Grupo 360, but do not provide the precise date and financial terms of the final acquisition.",
+  "Cádiz: a 2026 capital increase was completed, but the new share allocation is not public. The proposed corporate split to make ownership of Sport City Cádiz direct was approved by shareholders but its registration was suspended following legal action. The pre-restructuring ownership information should not be treated as a verified current register.",
+  "Castellón: the 96% holding of Haralabos Voulgaris is reported by Cadena SER. The vehicle, precise beneficial ownership country and the remaining 4% shareholder structure were not established.",
+  "Eldense: El Flautista S.L. is identified as sole shareholder by BORME. Reporting from 2024 associated the company with Pascual Pérez, but the current ultimate beneficial owner and the complete 2026 chain require fresh company-register confirmation.",
+  "Leganés: 885 Capital's acquisition of 84.24% from Blue Crow on 1 June 2026 is confirmed by the club. The ultimate beneficial ownership and the respective interests of founders Jai Mahtani and Sudeep Ramnani remain unverified.",
+  "Tenerife: public sources did not reveal the current shareholder identities or percentages. The CSD reportedly holds information on the shareholding but it is not publicly available.",
+  "Sabadell: Quim Domènech's entry into the shareholder base is confirmed, but the club did not disclose his stake or the identities of other significant shareholders.",
+  "Celta Fortuna: this is a reserve team rather than an independently shareholding company. The 67.92% figure refers to Grupo Corporativo GES S.L.'s participation in the parent Celta company, not a separate Celta Fortuna entity. The UBO of GES was not established.",
+  "Córdoba: the 63% Strive and 37% Park Bench figures are reported by Palco23. Strive's UBO is identified in press as Sheikh Nasser bin Hamad Al Khalifa, but the complete legal chain and the UBO of Park Bench CF LLC remain unverified.",
+  "FC Andorra: Gerard Piqué's 90% and Grupo Cierco's 10% are press-reported figures. The exact legal vehicle, the current shareholder register and Grupo Cierco's UBO chain require confirmation from Andorran company records.",
+  "Girona: the annual accounts identify three current holders above 10% and the indirect chains for CFG and MC Girona LLC. Montilivi Ltd's UBO remains unknown. The accounts do not identify a natural-person UBO for the CFG chain in the disclosed shareholder table.",
+  "Granada: the latest audited accounts opened show Daxian 2009 S.L. holding 98.13% within the Wuhan DDMC group. Press reports in 2026 describe a transition to Big League Advantage and Michael Schwimer, but a completed legal transfer was not independently confirmed in the opened official accounts. The current registered ownership therefore needs immediate re-verification.",
+  "Real Sociedad B: the reserve team has no separate verified ownership structure. Its parent club is a widely held Sociedad Anónima Deportiva, with no individual shareholder reported above 2% in the opened source.",
+  "Mallorca: the club confirmed the 2026 transfer of majority control to an Andy Kohlberg-led group, but the exact percentages, direct shareholding vehicles and complete investor list were not disclosed.",
+  "Real Oviedo: the club confirms Grupo Pachuca's 51% and Grupo Carso's retained 20%. The full UBO chain of Grupo Carso and a complete list of Grupo Pachuca's other current club investments were not verified from the opened source.",
+  "Sporting Gijón: Orlegi Sports' 73% control and links to Santos Laguna and Atlas FC are supported by specialist reporting. The complete company-level chain above Orlegi and the purchase price were not disclosed in the opened sources.",
+  "Real Valladolid: audited accounts confirm the 54.36% Ignite Sports Spain S.L.U. and 33.26% Ben Oldman Loan Partners SARL holdings. The UBO of Ben Oldman and the full current investor breakdown above Ignite remain incomplete.",
+  "Eibar: the club confirms a widely distributed shareholder base and the EUR 1.9 million 2014 capital increase. The current register of shareholders and any potential holders exceeding 10% were not reconstructed.",
+  "Almería: the club confirms the 2025 Saudi acquisition and AP confirms Cristiano Ronaldo's 25% purchase through CR7 Sports Investments. The identities and exact percentages of the Saudi consortium's individual members are not public. Transaction prices were not disclosed.",
+  "Las Palmas: the foundation's profile identifies Miguel Ángel Ramírez as majority shareholder since 2005 through an investment company. The company name, exact stake and full chain above it were not disclosed.",
+  "Stadium ownership, capacities and opening years remain unverified for several clubs. Where the source only provided a stadium name or a non-official capacity estimate, fields were left null or graded C rather than treating estimates as confirmed facts.",
+  "Several historical ownership chains and older transactions require company-register extracts and archived annual reports. Blank dates and missing deals are intentional where the opened sources did not establish the fact."
+ ]
+}

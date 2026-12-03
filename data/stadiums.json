@@ -3013,5 +3013,260 @@
   },
   "capacity_source": "https://www.transfermarkt.us/stade-laval/stadion/verein/1080",
   "verification": "to_verify"
+ },
+ {
+  "id": "ad-ceuta-stadium",
+  "name": "Estadio Alfonso Murube",
+  "city": "Ceuta",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumcapacities.com/spain/segunda-division/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "albacete-balompie-stadium",
+  "name": "Estadio Carlos Belmonte",
+  "city": "Albacete",
+  "capacity": 16998,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.albacetebalompie.es/contacto",
+  "verification": "to_verify"
+ },
+ {
+  "id": "burgos-cf-stadium",
+  "name": "Estadio El Plantío",
+  "city": "Burgos",
+  "capacity": 16000,
+  "opened": 1964,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://burgoscf.com/plantio.asp?Menu=1",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cadiz-cf-stadium",
+  "name": "Estadio Nuevo Mirandilla",
+  "city": "Cádiz",
+  "capacity": 20000,
+  "opened": 1955,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://deporte.cadiz.es/instalaciones/estadio-municipal-nuevo-mirandilla",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cd-castellon-stadium",
+  "name": "Estadio SkyFi Castalia",
+  "city": "Castellón de la Plana",
+  "capacity": 15000,
+  "opened": 1987,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cdcastellon.com/estadio/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cd-eldense-stadium",
+  "name": "Nuevo Pepico Amat",
+  "city": "Elda",
+  "capacity": 5776,
+  "opened": 2012,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.cdeldense.es/estadio-nuevo-pepico-amat",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cd-leganes-stadium",
+  "name": "Ontime Butarque",
+  "city": "Leganés",
+  "capacity": 14422,
+  "opened": 1998,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://fundacion.cdleganes.com/club/estadio",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cd-tenerife-stadium",
+  "name": "Estadio Heliodoro Rodríguez López",
+  "city": "Santa Cruz de Tenerife",
+  "capacity": null,
+  "opened": 1925,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.clubdeportivotenerife.es/noticias/el-estadio-heliodoro-rodriguez-lopez-ya-cuenta-con-100-anos-de-historia",
+  "verification": "to_verify"
+ },
+ {
+  "id": "celta-fortuna-stadium",
+  "name": "Campo Municipal de Barreiro",
+  "city": "Vigo",
+  "capacity": null,
+  "opened": null,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://rccelta.es/club/actualidad/el-celta-fortuna-sc-torreense-sera-a-puerta-abierta-en-barreiro/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "cordoba-cf-stadium",
+  "name": "Estadio Nuevo Arcángel",
+  "city": "Córdoba",
+  "capacity": 20989,
+  "opened": 1993,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumcapacities.com/spain/segunda-division/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "granada-cf-stadium",
+  "name": "Estadio Nuevo Los Cármenes",
+  "city": "Granada",
+  "capacity": 19336,
+  "opened": 1995,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.granadacf.es/noticias/una-nueva-casa-para-los-nuevos-tiempos",
+  "verification": "to_verify"
+ },
+ {
+  "id": "rcd-mallorca-stadium",
+  "name": "Estadi Mallorca Son Moix",
+  "city": "Palma",
+  "capacity": 25736,
+  "opened": 1999,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.rcdmallorca.es/estadi-mallorca-sonmoix",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-oviedo-stadium",
+  "name": "Estadio Carlos Tartiere",
+  "city": "Oviedo",
+  "capacity": 30500,
+  "opened": 2000,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.realoviedo.es/estadio/carlos-tartiere",
+  "verification": "to_verify"
+ },
+ {
+  "id": "real-valladolid-stadium",
+  "name": "Estadio José Zorrilla",
+  "city": "Valladolid",
+  "capacity": 27618,
+  "opened": 1982,
+  "club_owned": "no",
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.realvalladolid.es/estadio/jose-zorrilla",
+  "verification": "to_verify"
+ },
+ {
+  "id": "sd-eibar-stadium",
+  "name": "Estadio Municipal de Ipurua",
+  "city": "Eibar",
+  "capacity": null,
+  "opened": null,
+  "club_owned": null,
+  "owner_type": "municipality",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.sdeibar.com/accionistas",
+  "verification": "to_verify"
+ },
+ {
+  "id": "ud-almeria-stadium",
+  "name": "Power Horse Stadium - Estadio de los Juegos Mediterráneos",
+  "city": "Almería",
+  "capacity": 17400,
+  "opened": 2004,
+  "club_owned": null,
+  "owner_type": "other",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://stadiumcapacities.com/spain/segunda-division/",
+  "verification": "to_verify"
+ },
+ {
+  "id": "ud-las-palmas-stadium",
+  "name": "Estadio Gran Canaria",
+  "city": "Las Palmas de Gran Canaria",
+  "capacity": 32400,
+  "opened": 2003,
+  "club_owned": "no",
+  "owner_type": "state",
+  "note": {
+   "en": "",
+   "it": ""
+  },
+  "capacity_source": "https://www.udlaspalmas.es/estadio",
+  "verification": "to_verify"
  }
 ]

@@ -6922,5 +6922,437 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "luhay-hamido",
+  "name": "Luhay Hamido",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "AS identifies Luhay Hamido as the club owner. His exact shareholding and any intermediate corporate vehicle were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "skyline-spain-2016-s-l",
+  "name": "Skyline Spain 2016 S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "VEN",
+  "state_link": false,
+  "note": {
+   "en": "The club identifies Georges David Kabchi as majority shareholder and president. The 2026 shareholder-meeting notice identifies Skyline Spain 2016 S.L. as a shareholder-creditor. The precise current percentage and full UBO chain are not disclosed. The proposed December 2026 capital increase had not yet been completed on the research date.",
+   "it": ""
+  }
+ },
+ {
+  "id": "georges-david-kabchi-zakia",
+  "name": "Georges David Kabchi Zakia",
+  "type": "individual",
+  "hq_country": "VEN",
+  "ubo_country": "VEN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fenix-entertainment-grupo-360",
+  "name": "Fénix Entertainment (Grupo 360)",
+  "type": "corporate",
+  "hq_country": "ARG",
+  "ubo_country": "ARG",
+  "state_link": false,
+  "note": {
+   "en": "The club confirms that the Group 360 ownership structure reached 99.304%. The remaining 0.696% is held by minority shareholders. Marcelo Fígoli is identified as the owner of Grupo 360.",
+   "it": ""
+  }
+ },
+ {
+  "id": "marcelo-figoli",
+  "name": "Marcelo Fígoli",
+  "type": "individual",
+  "hq_country": "ARG",
+  "ubo_country": "ARG",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "haralabos-voulgaris",
+  "name": "Haralabos Voulgaris",
+  "type": "individual",
+  "hq_country": "CAN",
+  "ubo_country": "CAN",
+  "state_link": false,
+  "note": {
+   "en": "Cadena SER reported that Voulgaris became the majority shareholder with 96%. He is described as Greek-Canadian; his precise nationality and any holding vehicle were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "el-flautista-s-l",
+  "name": "El Flautista S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "The official BORME record identifies El Flautista S.L. as sole shareholder. The ultimate beneficial owner of this company at the research date was not confirmed. Earlier reporting identified Pascual Pérez as the investor behind the vehicle, but current UBO continuity has not been independently established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "885-capital",
+  "name": "885 Capital",
+  "type": "private_equity",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": false,
+  "note": {
+   "en": "885 Capital acquired 84.24% from Blue Crow on 1 June 2026 and increased its total ownership to 99.1%, having previously held 14.86%. Its website identifies Jai Mahtani and Sudeep Ramnani as founders but does not establish their respective beneficial ownership percentages or the ultimate UBO.",
+   "it": ""
+  }
+ },
+ {
+  "id": "strive-sports-and-entertainment-wll",
+  "name": "Strive Sports and Entertainment WLL",
+  "type": "corporate",
+  "hq_country": "BHR",
+  "ubo_country": "BHR",
+  "state_link": true,
+  "note": {
+   "en": "The club identifies Strive as majority shareholder. Palco23 reports a 63% stake. Sheikh Nasser bin Hamad Al Khalifa is identified by press as the ultimate controlling figure behind Strive.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sheikh-nasser-bin-hamad-al-khalifa",
+  "name": "Sheikh Nasser bin Hamad Al Khalifa",
+  "type": "individual",
+  "hq_country": "BHR",
+  "ubo_country": "BHR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "park-bench-cf-llc",
+  "name": "Park Bench CF LLC",
+  "type": "corporate",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "Palco23 reports a 37% stake held by Park Bench CF LLC. Its ultimate beneficial owner was not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kosmos",
+  "name": "Kosmos",
+  "type": "mco_holding",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "AS reports a 90% holding for Gerard Piqué. The club's official history confirms the transformation into a private company and the entry of Kosmos-led investors in December 2018. The precise registered shareholding vehicle requires confirmation.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gerard-pique",
+  "name": "Gerard Piqué",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-cierco",
+  "name": "Grupo Cierco",
+  "type": "corporate",
+  "hq_country": "AND",
+  "ubo_country": "AND",
+  "state_link": false,
+  "note": {
+   "en": "AS reports a 10% holding for Grupo Cierco. Its ultimate beneficial owners were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-andorra-association-members",
+  "name": "FC Andorra association / members",
+  "type": "individual",
+  "hq_country": "AND",
+  "ubo_country": "AND",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "daxian-2009-s-l",
+  "name": "Daxian 2009 S.L.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "CHN",
+  "state_link": false,
+  "note": {
+   "en": "The latest audited accounts opened identify Daxian 2009 S.L. as holder of 98.13%, within the Wuhan DDMC group. Press reports in 2026 describe a transition to Big League Advantage, but the legal completion and updated registered shareholding were not independently confirmed in the opened official accounts.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wuhan-ddmc-football-club-management-co-ltd",
+  "name": "Wuhan DDMC Football Club Management Co. Ltd.",
+  "type": "corporate",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "andy-kohlberg-led-shareholder-group",
+  "name": "Andy Kohlberg-led shareholder group",
+  "type": "us_sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": false,
+  "note": {
+   "en": "The club announced that an Andy Kohlberg-led group acquired shares from Robert Sarver and additional investors and that Kohlberg became majority shareholder. The exact post-transaction percentage and individual shareholder breakdown were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "robert-sarver",
+  "name": "Robert Sarver",
+  "type": "individual",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-pachuca",
+  "name": "Grupo Pachuca",
+  "type": "mco_holding",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": false,
+  "note": {
+   "en": "The club confirmed that Grupo Pachuca acquired 51% of the shares and became controlling shareholder. The group is led by Jesús Martínez Patiño.",
+   "it": ""
+  }
+ },
+ {
+  "id": "jesus-martinez-patino",
+  "name": "Jesús Martínez Patiño",
+  "type": "individual",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-carso",
+  "name": "Grupo Carso",
+  "type": "corporate",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": false,
+  "note": {
+   "en": "The club confirmed that Grupo Carso retained 20% following the transaction. Its ultimate beneficial ownership was not established from the opened source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-carso-previous-investor-group",
+  "name": "Grupo Carso / previous investor group",
+  "type": "individual",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "orlegi-sports",
+  "name": "Orlegi Sports",
+  "type": "mco_holding",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": false,
+  "note": {
+   "en": "Orlegi Sports acquired control in June 2022. Reputable reporting identifies a 73% stake and lists Santos Laguna and Atlas FC in the group's portfolio.",
+   "it": ""
+  }
+ },
+ {
+  "id": "alejandro-irarragorri",
+  "name": "Alejandro Irarragorri",
+  "type": "individual",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fernandez-family-previous-ownership-group",
+  "name": "Fernández family / previous ownership group",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ignite-sports-spain-s-l-u",
+  "name": "Ignite Sports Spain S.L.U.",
+  "type": "corporate",
+  "hq_country": "ESP",
+  "ubo_country": "MEX",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 accounts identify Ignite Sports Spain S.L.U. as holder of 54.36%. Local reporting identified Gabriel Solares as the original sole owner of the Spanish vehicle, but additional investors subsequently entered; the full current UBO breakdown is not public.",
+   "it": ""
+  }
+ },
+ {
+  "id": "gabriel-solares",
+  "name": "Gabriel Solares",
+  "type": "individual",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ben-oldman-loan-partners-sarl",
+  "name": "Ben Oldman Loan Partners SARL",
+  "type": "private_equity",
+  "hq_country": "LUX",
+  "ubo_country": "LUX",
+  "state_link": false,
+  "note": {
+   "en": "The 2024-25 accounts identify the Luxembourg entity as holding 33.26%. Its ultimate beneficial owners were not established.",
+   "it": ""
+  }
+ },
+ {
+  "id": "tara-sports-2018-s-l-ronaldo-led-investor-group",
+  "name": "Tara Sports 2018 S.L. / Ronaldo-led investor group",
+  "type": "individual",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "saudi-investment-group-led-by-smc-group",
+  "name": "Saudi investment group led by SMC Group",
+  "type": "corporate",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": false,
+  "note": {
+   "en": "The Saudi investment group led by Mohamed Al-Khereiji acquired control from Turki Al Alsheikh in 2025. AP reported that Cristiano Ronaldo later acquired 25% through CR7 Sports Investments, leaving an implied 75% with the existing Saudi group. The club has not published the full shareholder register or the individual consortium percentages.",
+   "it": ""
+  }
+ },
+ {
+  "id": "mohamed-al-khereiji",
+  "name": "Mohamed Al-Khereiji",
+  "type": "individual",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cr7-sports-investments",
+  "name": "CR7 Sports Investments",
+  "type": "corporate",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": false,
+  "note": {
+   "en": "AP reports a 25% stake acquired through CR7 Sports Investments. The announcement did not disclose the purchase price or the exact legal registration country of the investment subsidiary.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cristiano-ronaldo",
+  "name": "Cristiano Ronaldo",
+  "type": "individual",
+  "hq_country": "PRT",
+  "ubo_country": "PRT",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "turki-al-alsheikh",
+  "name": "Turki Al Alsheikh",
+  "type": "individual",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "miguel-angel-ramirez-alonso",
+  "name": "Miguel Ángel Ramírez Alonso",
+  "type": "individual",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": false,
+  "note": {
+   "en": "The club foundation's official profile identifies Miguel Ángel Ramírez as majority shareholder through one of his investment companies and president since 2005. The investment vehicle and exact percentage are not disclosed.",
+   "it": ""
+  }
  }
 ]

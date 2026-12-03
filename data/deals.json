@@ -8677,5 +8677,524 @@
    "en": "Price not disclosed in sources opened.",
    "it": ""
   }
+ },
+ {
+  "id": "albacete-balompie-2017-07-18-0",
+  "date": "2017-07-18",
+  "club": "albacete-balompie",
+  "buyer": [
+   "skyline-spain-2016-s-l"
+  ],
+  "seller": [
+   "Previous Albacete shareholders; exact sellers not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of control by the Skyline investment group.",
+  "sources": [
+   "https://www.albacetebalompie.es/actualidad",
+   "https://www.albacetebalompie.es/consejo-de-administracion"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club records the arrival of the Skyline group on 18 July 2017. Purchase price and exact stake were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cadiz-cf-2026-11-0",
+  "date": "2026-11",
+  "club": "cadiz-cf",
+  "buyer": [],
+  "seller": [
+   "Cádiz CF through a capital increase"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": false,
+  "structure": "Capital increase completed and fully subscribed. The club's share capital reached EUR 8,243,752.",
+  "sources": [
+   "https://www.cadizcf.com/noticias/completada-la-ampliacion-de-capital-2026"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms completion of the capital increase but does not publish the allocation of shares among subscribers or the amount subscribed by each shareholder.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-castellon-2022-09-08-0",
+  "date": "2022-09-08",
+  "club": "cd-castellon",
+  "buyer": [
+   "haralabos-voulgaris"
+  ],
+  "seller": [
+   "Previous CD Castellón shareholders; exact sellers not identified"
+  ],
+  "stake_pct": 96,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a controlling 96% shareholding.",
+  "sources": [
+   "https://cadenaser.com/comunitat-valenciana/2022/09/08/haralabos-voulgaris-ya-es-el-maximo-accionista-y-presidente-del-cdcastellon-radio-castellon/?primarySection=%2Fradio-castellon"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The reported 96% holding and appointment as president are confirmed by the article. The price was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-eldense-2024-09-23-0",
+  "date": "2024-09-23",
+  "club": "cd-eldense",
+  "buyer": [
+   "el-flautista-s-l"
+  ],
+  "seller": [
+   "CD Eldense, through a new share issue"
+  ],
+  "stake_pct": null,
+  "price_eur": 4346000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 4346000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Equity capital increase subscribed by El Flautista S.L.",
+  "sources": [
+   "https://cadenaser.com/comunitat-valenciana/2024/09/26/pascual-perez-vuelve-a-salvar-al-eldense-con-una-nueva-ampliacion-de-capital-radio-elda/",
+   "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2022-117-03"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The EUR 4.346 million is the reported amount of the capital increase, not a purchase price for existing shares. The current ultimate owner of El Flautista remains to be verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-leganes-2022-06-23-0",
+  "date": "2022-06-23",
+  "club": "cd-leganes",
+  "buyer": [
+   "blue-crow-sports-group"
+  ],
+  "seller": [
+   "Previous shareholders, including Felipe Moreno and Victoria Pavón"
+  ],
+  "stake_pct": 99.1,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a 99.1% controlling shareholding.",
+  "sources": [
+   "https://www.cdleganes.com/noticias/comunicado-oficial-blue-crow-adquiere-el-991-de-las-acciones-del-c-d-leganes"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms the shareholding acquired by Blue Crow. The transaction price was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-leganes-2026-06-01-1",
+  "date": "2026-06-01",
+  "club": "cd-leganes",
+  "buyer": [
+   "885-capital"
+  ],
+  "seller": [
+   "Blue Crow Sports Group"
+  ],
+  "stake_pct": 84.24,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of 84.24% from Blue Crow. Together with its previous 14.86% holding, 885 Capital reached 99.1%.",
+  "sources": [
+   "https://www.cdleganes.com/comunicado-oficial-885-capital-se-convierte-en-accionista-mayoritario-del-cd-leganes"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Closing date and stake acquired are confirmed by the club. The consideration was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ce-sabadell-2026-08-31-0",
+  "date": "2026-08-31",
+  "club": "ce-sabadell",
+  "buyer": [],
+  "seller": [
+   "Not disclosed"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Entry of Quim Domènech into the CE Sabadell shareholder base.",
+  "sources": [
+   "https://www.cesabadellfc.com/es/el-sabadellense-quim-domenech-se-incorpora-al-accionariado-del-ce-sabadell/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club announced the new shareholder but did not disclose the stake, consideration or selling shareholder. It is not possible to determine whether the holding exceeds 10%.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cordoba-cf-2019-0",
+  "date": "2019",
+  "club": "cordoba-cf",
+  "buyer": [
+   "strive-sports-and-entertainment-wll"
+  ],
+  "seller": [
+   "Previous Córdoba CF shareholders"
+  ],
+  "stake_pct": 63,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a controlling shareholding.",
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha",
+   "https://www.cordobacf.com/liderazgo-corporativo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The 63% figure is the reported current stake. The original acquisition terms and consideration were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cordoba-cf-2024-1",
+  "date": "2024",
+  "club": "cordoba-cf",
+  "buyer": [
+   "park-bench-cf-llc"
+  ],
+  "seller": [
+   "Previous Córdoba CF shareholders; exact sellers not identified"
+  ],
+  "stake_pct": 37,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a minority shareholding.",
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The current 37% holding is reported by Palco23. The exact closing date, price and selling shareholder were not identified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-andorra-2018-12-0",
+  "date": "2018-12",
+  "club": "fc-andorra",
+  "buyer": [
+   "kosmos"
+  ],
+  "seller": [
+   "FC Andorra association"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Conversion of the club into a private sports company and entry of new investors.",
+  "sources": [
+   "https://www.fcandorra.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirms the corporate conversion and entry of Kosmos and other investors, but does not publish the transaction price or exact acquisition percentages.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rcd-mallorca-2026-06-30-0",
+  "date": "2026-06-30",
+  "club": "rcd-mallorca",
+  "buyer": [
+   "andy-kohlberg-led-shareholder-group"
+  ],
+  "seller": [
+   "Robert Sarver and additional previous investors"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of shares from the previous investor group, resulting in Andy Kohlberg becoming majority shareholder.",
+  "sources": [
+   "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club confirmed the change of majority ownership but did not disclose the exact stake transferred or purchase consideration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-oviedo-2022-07-12-0",
+  "date": "2022-07-12",
+  "club": "real-oviedo",
+  "buyer": [
+   "grupo-pachuca"
+  ],
+  "seller": [
+   "Previous shareholders; Grupo Carso retained 20%"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a 51% controlling shareholding and agreement to share management with the existing Mexican investor group.",
+  "sources": [
+   "https://www.realoviedo.es/noticias/comunicado-oficial-29"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club disclosed the 51% shareholding and the 20% retained by Grupo Carso. Purchase price was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-sporting-2022-06-0",
+  "date": "2022-06",
+  "club": "real-sporting",
+  "buyer": [
+   "orlegi-sports"
+  ],
+  "seller": [
+   "Fernández family / previous shareholders"
+  ],
+  "stake_pct": 73,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a 73% controlling stake in the club.",
+  "sources": [
+   "https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon",
+   "https://www.realsporting.com/consejo-de-administracion"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "The control change is confirmed by the club. The 73% figure is reported by specialist press; price and debt treatment were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-valladolid-2025-06-25-0",
+  "date": "2025-06-25",
+  "club": "real-valladolid",
+  "buyer": [
+   "ignite-sports-spain-s-l-u"
+  ],
+  "seller": [
+   "Tara Sports 2018 S.L."
+  ],
+  "stake_pct": 87.62,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of 54.36% to Ignite Sports Spain S.L.U. and 33.26% to Ben Oldman Loan Partners SARL.",
+  "sources": [
+   "https://statics-maker.llt-services.com/vll/documents/2026/02/23/3d2ec435-c63f-477b-9f4d-fc022e3c38a6-814.pdf#page=50"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The audited accounts identify the stake percentages and transaction date. Purchase consideration was not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sd-eibar-2014-0",
+  "date": "2014",
+  "club": "sd-eibar",
+  "buyer": [],
+  "seller": [
+   "SD Eibar through a new share issue"
+  ],
+  "stake_pct": null,
+  "price_eur": 1900000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1900000,
+   "currency": "EUR"
+  },
+  "includes_debt": false,
+  "structure": "Public capital increase and share subscription to meet the club's statutory capital requirement. The shares were acquired by a widely distributed shareholder base.",
+  "sources": [
+   "https://www.sdeibar.com/accionistas"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club reports that EUR 1.9 million was raised in the 2014 capital increase. This was an equity issue, not a purchase price for an existing controlling shareholder. The club subsequently reported more than 11,130 shareholders across 65 countries.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ud-almeria-2025-05-16-0",
+  "date": "2025-05-16",
+  "club": "ud-almeria",
+  "buyer": [
+   "saudi-investment-group-led-by-smc-group"
+  ],
+  "seller": [
+   "Turki Al Alsheikh"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Transfer of the club's ownership to a Saudi investment group led by SMC Group. The transaction announcement described the transfer of the full ownership, subject to regulatory completion.",
+  "sources": [
+   "https://www.udalmeriasad.com/en/history",
+   "https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The club later confirmed the new ownership and Mohamed Al-Khereiji as president. Purchase price and debt treatment were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ud-almeria-2026-02-26-1",
+  "date": "2026-02-26",
+  "club": "ud-almeria",
+  "buyer": [
+   "cr7-sports-investments"
+  ],
+  "seller": [
+   "Saudi investment group led by Mohamed Al-Khereiji; exact seller not disclosed"
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Acquisition of a 25% minority shareholding through CR7 Sports Investments.",
+  "sources": [
+   "https://apnews.com/article/2c1e499ee247186f62912c60f1931910"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "AP reports the 25% stake and confirms that financial details were not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ud-las-palmas-2005-0",
+  "date": "2005",
+  "club": "ud-las-palmas",
+  "buyer": [],
+  "seller": [
+   "Previous UD Las Palmas shareholders; exact sellers not identified"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": "Assumption of control during the club's insolvency proceedings.",
+  "sources": [
+   "https://statics-maker.llt-services.com/lpa/documents/2024/04/24/14df49b7-e4bf-4631-86ae-b2d3f5d99d6f-993.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "The foundation profile identifies Ramírez as majority shareholder since 2005 and notes the club's insolvency at that time. The exact transaction date, share percentage and consideration were not disclosed.",
+   "it": ""
+  }
  }
 ]

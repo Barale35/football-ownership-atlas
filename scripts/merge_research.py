@@ -15,6 +15,12 @@ D = lambda n: os.path.join(ROOT, "data", f"{n}.json")
 load = lambda n: json.load(open(D(n)))
 OK = {"confirmed", "corrected"}
 
+LEGACY_TYPES = {"family": "entrepreneur", "individual": "entrepreneur", "us_sports_group": "sports_group", "mco_holding": "sports_group"}
+VALID_TYPES = {"entrepreneur", "corporate", "private_equity", "sports_group", "state_linked", "members", "vehicle", "other"}
+def norm_type(t):
+    t = LEGACY_TYPES.get(t or "", t)
+    return t if t in VALID_TYPES else "entrepreneur"
+
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
@@ -51,7 +57,7 @@ def main(path, league, replace):
         if short(name) in by_name: return by_name[short(name)]
         oid = k if k not in owner_ids else f"{k}-2"
         if isinstance(r, dict):
-            owners.append({"id": oid, "name": name, "type": r.get("owner_type") or "individual",
+            owners.append({"id": oid, "name": name, "type": norm_type(r.get("owner_type")),
                            "hq_country": r.get("hq_country") or r.get("ubo_country") or None, "ubo_country": r.get("ubo_country") or r.get("hq_country") or None,
                            "state_link": r.get("state_link"), "note": {"en": r.get("note") or "", "it": ""}})
         else:
@@ -109,7 +115,7 @@ def main(path, league, replace):
         # Closed history entries -> closed controlling stakes (history rule: never edit, only close).
         for h in c.get("history", []):
             if not h.get("end") or not ok(h): continue
-            hid = owner_id({"owner_name": h["owner_name"], "owner_type": "individual", "ubo_country": h.get("ubo_country") or None})
+            hid = owner_id({"owner_name": h["owner_name"], "owner_type": h.get("owner_type"), "ubo_country": h.get("ubo_country") or None})
             sid = f"{cid}-{hid}-{h.get('start') or 'na'}"
             if any(s["id"] == sid or (s["target"] == cid and s["owner"] == hid) for s in stakes): continue
             stakes.append({"id": sid, "owner": hid, "target_type": "club", "target": cid, "pct": None, "control": True,

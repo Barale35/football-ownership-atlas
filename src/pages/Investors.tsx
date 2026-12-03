@@ -1,13 +1,13 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, indirectClubs, fmtPct, exposuresOfOwner, matches, type Owner } from '@/lib/atlas'
+import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, indirectClubs, fmtPct, exposuresOfOwner, matches, isMultiClub, ownerTags, type Owner } from '@/lib/atlas'
 import { useHolding, HoldingFilterBar, HoldingTags, holdingLabel } from '@/lib/holding'
-import { useLang, country, TYPE, TYPE_COLOR } from '@/lib/i18n'
+import { useLang, country, TYPE, TYPE_COLOR, TAG } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
 import { priceText } from '@/pages/Overview'
 
 const YEARS = Array.from({ length: 2026 - 2000 + 1 }, (_, i) => 2000 + i)
-const TYPES = ['family', 'individual', 'corporate', 'members', 'private_equity', 'us_sports_group', 'mco_holding', 'state_linked', 'other']
+const TYPES = ['entrepreneur', 'corporate', 'private_equity', 'sports_group', 'state_linked', 'members', 'vehicle', 'other']
 
 /** For each year, the type of the controlling owner of every club with a dated control period covering that year. */
 function useMix() {
@@ -98,7 +98,7 @@ function Network({ root }: { root: Owner }) {
 export function InvestorsPage() {
   const { lang } = useLang()
   const it = lang === 'it'
-  const [q, setQ] = useState(''); const [type, setType] = useState(''); const [ubo, setUbo] = useState('')
+  const [q, setQ] = useState(''); const [type, setType] = useState(''); const [tag, setTag] = useState(''); const [ubo, setUbo] = useState('')
   const [sort, setSort] = useState<{ k: 'name' | 'cur' | 'past'; dir: 1 | -1 }>({ k: 'cur', dir: -1 })
   const hf = useHolding()
   const rows = useMemo(() => owners.map((o) => {
@@ -108,9 +108,9 @@ export function InvestorsPage() {
     const n = { dir: ex.filter((e) => e.mode === 'direct').length, ind: ex.filter((e) => e.mode === 'indirect').length, maj: ex.filter((e) => e.level === 'majority').length, min: ex.filter((e) => e.level === 'minority').length }
     return { o, cur, past, n, leagues: [...new Set(cur.map((s) => clubById[s.target]?.league).filter(Boolean))] }
   }).filter((r) => r.cur.length || (hf.mode === 'all' && hf.level === 'all' && r.past.length)), [hf])
-  const shown = rows.filter((r) => (!q || r.o.name.toLowerCase().includes(q.toLowerCase())) && (!type || r.o.type === type) && (!ubo || r.o.ubo_country === ubo))
+  const shown = rows.filter((r) => (!q || r.o.name.toLowerCase().includes(q.toLowerCase())) && (!type || r.o.type === type) && (!tag || ownerTags(r.o).includes(tag as 'multi')) && (!ubo || r.o.ubo_country === ubo))
     .sort((a, b) => (sort.k === 'name' ? a.o.name.localeCompare(b.o.name) : sort.k === 'cur' ? a.cur.length - b.cur.length : a.past.length - b.past.length) * sort.dir)
-  const mco = rows.filter((r) => r.cur.length >= 2 || r.o.type === 'mco_holding').sort((a, b) => b.cur.length - a.cur.length)
+  const mco = rows.filter((r) => isMultiClub(r.o.id)).sort((a, b) => b.cur.length - a.cur.length)
   const [net, setNet] = useState<string>(mco[0]?.o.id ?? '')
   const sel_ = 'h-8 max-w-[200px] rounded-md border border-line bg-white px-2 text-[13px]'
   const Th = ({ k, children }: { k: 'name' | 'cur' | 'past'; children: React.ReactNode }) => <th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted"><button onClick={() => setSort({ k, dir: sort.k === k ? (-sort.dir as 1 | -1) : -1 })} className="inline-flex items-center gap-1 hover:text-navy">{children}<ArrowUpDown size={11} className={sort.k === k ? 'text-navy' : 'opacity-40'} /></button></th>
@@ -135,6 +135,7 @@ export function InvestorsPage() {
         <div className="flex flex-wrap gap-2 border-b border-line px-4 py-3">
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={it ? 'Cerca investitore' : 'Search investor'} className={`${sel_} w-56`} />
           <select className={sel_} value={type} onChange={(e) => setType(e.target.value)}><option value="">{it ? 'Tipo' : 'Owner type'}</option>{Object.keys(TYPE).map((t) => <option key={t} value={t}>{TYPE[t][lang]}</option>)}</select>
+          <select className={sel_} value={tag} onChange={(e) => setTag(e.target.value)}><option value="">{it ? 'Etichetta' : 'Tag'}</option>{(['multi', 'franchise'] as const).map((k) => <option key={k} value={k}>{TAG[k][lang]}</option>)}</select>
           <select className={sel_} value={ubo} onChange={(e) => setUbo(e.target.value)}><option value="">{it ? 'Paese UBO' : 'UBO country'}</option>{[...new Set(rows.map((r) => r.o.ubo_country).filter(Boolean))].sort().map((c) => <option key={c} value={c}>{country(c, lang)}</option>)}</select>
           <span className="ml-auto self-center text-[12px] text-muted">{shown.length} / {rows.length}</span>
         </div>
@@ -144,7 +145,7 @@ export function InvestorsPage() {
             <tbody>
               {shown.map((r) => (
                 <tr key={r.o.id} className="border-b border-line hover:bg-canvas">
-                  <td className="max-w-[320px] truncate px-4 py-2.5"><EntityLink href={`#/owner/${r.o.id}`}>{r.o.name}</EntityLink></td>
+                  <td className="max-w-[320px] truncate px-4 py-2.5"><EntityLink href={`#/owner/${r.o.id}`}>{r.o.name}</EntityLink><OwnerTags o={r.o} /></td>
                   <td className="px-4 py-2.5"><span className="mr-1.5 inline-block h-2 w-2 rounded-full" style={{ background: TYPE_COLOR[r.o.type] }} />{TYPE[r.o.type]?.[lang] ?? r.o.type}</td>
                   <td className="px-4 py-2.5"><span className="num text-[12px]">{r.o.ubo_country ?? '—'}</span></td>
                   <td className="max-w-[260px] truncate px-4 py-2.5">{r.cur.map((s) => clubById[s.target]?.name).join(', ') || '—'}</td>
@@ -224,7 +225,7 @@ export function InvestorPage({ id }: { id: string }) {
   return (
     <div>
       <div className="mb-8 border-b border-line pb-6">
-        <Label><span className="mr-1.5 inline-block h-2 w-2 rounded-full align-middle" style={{ background: TYPE_COLOR[o.type] }} />{TYPE[o.type]?.[lang] ?? o.type} · {country(o.hq_country, lang)}{o.ubo_country && o.ubo_country !== o.hq_country ? ` → UBO ${country(o.ubo_country, lang)}` : ''}</Label>
+        <Label><span className="mr-1.5 inline-block h-2 w-2 rounded-full align-middle" style={{ background: TYPE_COLOR[o.type] }} />{TYPE[o.type]?.[lang] ?? o.type} · {country(o.hq_country, lang)}{o.ubo_country && o.ubo_country !== o.hq_country ? ` → UBO ${country(o.ubo_country, lang)}` : ''}<OwnerTags o={o} /></Label>
         <h1 className="mt-2 text-[40px] font-medium leading-none tracking-[-0.04em]">{o.name}</h1>
         {note && <p className="mt-3 max-w-3xl text-[14px] leading-relaxed text-muted">{note}</p>}
       </div>
@@ -268,4 +269,9 @@ export function InvestorPage({ id }: { id: string }) {
       </div>
     </div>
   )
+}
+
+export function OwnerTags({ o }: { o: Owner }) {
+  const { lang } = useLang()
+  return <>{ownerTags(o).map((k) => <span key={k} title={TAG[k].hint[lang]} className={`ml-1.5 inline-block rounded px-1.5 py-px align-middle font-mono text-[10px] uppercase tracking-[0.04em] ${k === 'franchise' ? 'bg-[#0EA5A4]/10 text-[#0B7C7B]' : 'bg-navy/5 text-navy'}`}>{TAG[k][lang]}</span>)}</>
 }

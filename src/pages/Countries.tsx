@@ -223,7 +223,7 @@ export function CountryPage({ iso }: { iso: string }) {
                       <tr key={l.id} className="border-b border-line">
                         <td className="px-4 py-3">{l.name}</td><td className="num px-4 py-3">{xs.length}</td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.fx)} color="#0A0A0A" /></td>
-                        <td className="px-4 py-3"><Bar v={share(xs, (x) => x.cs.includes('USA'))} color={TYPE_COLOR.us_sports_group} /></td>
+                        <td className="px-4 py-3"><Bar v={share(xs, (x) => x.cs.includes('USA'))} color={TYPE_COLOR.sports_group} /></td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.p.top?.type === 'private_equity')} color={TYPE_COLOR.private_equity} /></td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.p.top?.type === 'state_linked')} color={TYPE_COLOR.state_linked} /></td>
                       </tr>

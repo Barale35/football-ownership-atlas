@@ -63,15 +63,18 @@ export type Key = keyof typeof D
 export const tr = (k: Key, lang: Lang) => D[k][lang]
 
 export const TYPE: Record<string, { en: string; it: string }> = {
-  state_linked: { en: 'State-linked', it: 'Legato a uno Stato' },
-  private_equity: { en: 'Investment fund', it: 'Fondo d’investimento' },
-  us_sports_group: { en: 'Sports group', it: 'Gruppo sportivo' },
-  mco_holding: { en: 'Multi-club holding', it: 'Holding multi-club' },
-  family: { en: 'Family', it: 'Famiglia' },
-  individual: { en: 'Individual', it: 'Persona fisica' },
-  corporate: { en: 'Company', it: 'Azienda' },
-  members: { en: 'Members', it: 'Soci' },
-  other: { en: 'Other', it: 'Altro' },
+  entrepreneur: { en: 'Entrepreneurs & families', it: 'Imprenditori e famiglie' },
+  corporate: { en: 'Companies', it: 'Aziende' },
+  private_equity: { en: 'Investment funds', it: 'Fondi d’investimento' },
+  sports_group: { en: 'Sports groups', it: 'Gruppi sportivi' },
+  state_linked: { en: 'States & sovereign funds', it: 'Stati e fondi sovrani' },
+  members: { en: 'Members & foundations', it: 'Soci e fondazioni' },
+  vehicle: { en: 'Holding vehicle', it: 'Società veicolo' },
+  other: { en: 'Undefined', it: 'Non definito' },
+}
+export const TAG: Record<'multi' | 'franchise', { en: string; it: string; hint: { en: string; it: string } }> = {
+  multi: { en: 'Multi-club', it: 'Multi-club', hint: { en: 'Holds stakes in 2+ clubs, controlling at least one (computed from the data).', it: 'Ha quote in 2 o più club e ne controlla almeno uno (calcolato dai dati).' } },
+  franchise: { en: 'US franchise', it: 'Franchigia USA', hint: { en: 'Also owns a team in the NFL, NBA, MLB or NHL.', it: 'Possiede anche una squadra di NFL, NBA, MLB o NHL.' } },
 }
 export const STADIUM: Record<string, { en: string; it: string }> = {
   yes: { en: 'Yes', it: 'Sì' }, no: { en: 'No', it: 'No' }, partial: { en: 'Partial', it: 'Parziale' },
@@ -94,6 +97,6 @@ export const COUNTRY: Record<string, { en: string; it: string }> = {
 }
 export const country = (c: string | null, lang: Lang) => (c ? COUNTRY[c]?.[lang] ?? c : '—')
 
-export const TYPE_COLOR: Record<string, string> = { family: '#334155', individual: '#94A3B8', private_equity: '#2563EB', us_sports_group: '#0EA5A4', mco_holding: '#7C5CDB', state_linked: '#E8932B', corporate: '#C2A878', members: '#3BA55C', other: '#E2E8F0' }
+export const TYPE_COLOR: Record<string, string> = { entrepreneur: '#334155', corporate: '#C2A878', private_equity: '#2563EB', sports_group: '#0EA5A4', state_linked: '#E8932B', members: '#3BA55C', vehicle: '#CBD5E1', other: '#E2E8F0' }
 export const FLOW_OUT = '#2563EB'
 export const FLOW_IN = '#F06A3A'

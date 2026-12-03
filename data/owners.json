@@ -2,19 +2,20 @@
  {
   "id": "pagliuca",
   "name": "Stephen Pagliuca (investor group, via La Dea Srl)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Co-chairman of Bain Capital; also part-owner of the Boston Celtics.",
    "it": "Co-chairman di Bain Capital; socio anche dei Boston Celtics."
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "percassi",
   "name": "Percassi family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -26,7 +27,7 @@
  {
   "id": "saputo",
   "name": "Joey Saputo (Saputo family)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": null,
@@ -38,7 +39,7 @@
  {
   "id": "giulini",
   "name": "Tommaso Giulini (Fluorsid)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -50,7 +51,7 @@
  {
   "id": "hartono",
   "name": "Hartono family (Djarum, via SENT Entertainment)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "IDN",
   "state_link": null,
@@ -62,7 +63,7 @@
  {
   "id": "commisso",
   "name": "Commisso family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -74,7 +75,7 @@
  {
   "id": "sucu",
   "name": "Dan Șucu",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ROU",
   "ubo_country": "ROU",
   "state_link": null,
@@ -98,7 +99,7 @@
  {
   "id": "exor",
   "name": "Agnelli family (Exor)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "ITA",
   "state_link": null,
@@ -110,7 +111,7 @@
  {
   "id": "lotito",
   "name": "Claudio Lotito",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -122,7 +123,7 @@
  {
   "id": "sticchi",
   "name": "Saverio Sticchi Damiani",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -146,7 +147,7 @@
  {
   "id": "filmauro",
   "name": "Aurelio De Laurentiis (Filmauro)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -158,7 +159,7 @@
  {
   "id": "krause",
   "name": "Krause Group (Kyle Krause)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -170,7 +171,7 @@
  {
   "id": "friedkin",
   "name": "The Friedkin Group (Dan Friedkin)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -182,7 +183,7 @@
  {
   "id": "mapei",
   "name": "Squinzi family (Mapei)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -194,7 +195,7 @@
  {
   "id": "cairo",
   "name": "Urbano Cairo (Cairo Communication)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -206,7 +207,7 @@
  {
   "id": "pozzo",
   "name": "Pozzo family (Gesapar)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -242,7 +243,7 @@
  {
   "id": "stirpe",
   "name": "Maurizio Stirpe",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -254,7 +255,7 @@
  {
   "id": "moratti",
   "name": "Massimo Moratti",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -266,7 +267,7 @@
  {
   "id": "thohir",
   "name": "Erick Thohir (International Sports Capital)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "IDN",
   "ubo_country": "IDN",
   "state_link": null,
@@ -290,7 +291,7 @@
  {
   "id": "fininvest",
   "name": "Fininvest (Berlusconi family)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -302,7 +303,7 @@
  {
   "id": "li",
   "name": "Li Yonghong (Rossoneri Sport Investment Lux)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -326,7 +327,7 @@
  {
   "id": "pallotta",
   "name": "James Pallotta (US investor group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -338,7 +339,7 @@
  {
   "id": "sensi",
   "name": "Sensi family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -350,7 +351,7 @@
  {
   "id": "dellavalle",
   "name": "Della Valle family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -362,7 +363,7 @@
  {
   "id": "preziosi",
   "name": "Enrico Preziosi",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -386,7 +387,7 @@
  {
   "id": "tacopina",
   "name": "Joe Tacopina (US investor group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -398,7 +399,7 @@
  {
   "id": "cfg",
   "name": "City Football Group",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "GBR",
   "ubo_country": "ARE",
   "state_link": null,
@@ -434,7 +435,7 @@
  {
   "id": "cmc",
   "name": "China Media Capital & CITIC Capital",
-  "type": "corporate",
+  "type": "private_equity",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -458,43 +459,46 @@
  {
   "id": "kroenke",
   "name": "Kroenke Sports & Entertainment (Stan Kroenke)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "vsports",
   "name": "V Sports (Nassef Sawiris, Wes Edens)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "EGY",
   "state_link": null,
   "note": {
    "en": "Sawiris (Egypt) is the largest shareholder alongside Wes Edens (USA).",
    "it": "Sawiris (Egitto) è il primo azionista insieme a Wes Edens (USA)."
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "foley",
   "name": "Black Knight Football (Bill Foley)",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Multi-club group: also Lorient, Hibernian (minority), Auckland FC.",
    "it": "Gruppo multi-club: anche Lorient, Hibernian (minoranza), Auckland FC."
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "benham",
   "name": "Matthew Benham",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -506,7 +510,7 @@
  {
   "id": "bloom",
   "name": "Tony Bloom",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -525,12 +529,13 @@
   "note": {
    "en": "Multi-club group: also Strasbourg.",
    "it": "Gruppo multi-club: anche lo Strasburgo."
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "king",
   "name": "Doug King",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -542,19 +547,20 @@
  {
   "id": "johnson",
   "name": "Woody Johnson",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "parish",
   "name": "Steve Parish",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -566,19 +572,20 @@
  {
   "id": "khan",
   "name": "Shahid Khan",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "ilicali",
   "name": "Acun Ilıcalı (Acun Medya)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "TUR",
   "ubo_country": "TUR",
   "state_link": null,
@@ -602,43 +609,46 @@
  {
   "id": "49ers",
   "name": "49ers Enterprises",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "fsg",
   "name": "Fenway Sports Group (John W. Henry, Tom Werner)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "glazer",
   "name": "Glazer family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "ineos",
   "name": "INEOS (Jim Ratcliffe)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -662,7 +672,7 @@
  {
   "id": "marinakis",
   "name": "Evangelos Marinakis",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GRC",
   "ubo_country": "GRC",
   "state_link": null,
@@ -674,7 +684,7 @@
  {
   "id": "kld",
   "name": "Kyril Louis-Dreyfus",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -686,7 +696,7 @@
  {
   "id": "lewis",
   "name": "Lewis family trust (ENIC)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -698,7 +708,7 @@
  {
   "id": "abramovich",
   "name": "Roman Abramovich",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "RUS",
   "ubo_country": "RUS",
   "state_link": null,
@@ -710,7 +720,7 @@
  {
   "id": "moshiri",
   "name": "Farhad Moshiri",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "IRN",
   "state_link": null,
@@ -722,7 +732,7 @@
  {
   "id": "ashley",
   "name": "Mike Ashley",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -734,7 +744,7 @@
  {
   "id": "thaksin",
   "name": "Thaksin Shinawatra",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "THA",
   "ubo_country": "THA",
   "state_link": null,
@@ -746,7 +756,7 @@
  {
   "id": "hicks",
   "name": "Tom Hicks & George Gillett",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -758,7 +768,7 @@
  {
   "id": "xia",
   "name": "Tony Xia (Recon Group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -770,7 +780,7 @@
  {
   "id": "hasawi",
   "name": "Fawaz Al-Hasawi",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "KWT",
   "ubo_country": "KWT",
   "state_link": null,
@@ -794,7 +804,7 @@
  {
   "id": "venkys",
   "name": "Venky's (Rao family)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "IND",
   "ubo_country": "IND",
   "state_link": null,
@@ -806,7 +816,7 @@
  {
   "id": "lansdown",
   "name": "Stephen Lansdown",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -830,7 +840,7 @@
  {
   "id": "charlton",
   "name": "Charlton consortium (Methven, Brener, Friedman)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -842,7 +852,7 @@
  {
   "id": "clowes",
   "name": "David Clowes",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -854,7 +864,7 @@
  {
   "id": "kingpower",
   "name": "Srivaddhanaprabha family (King Power)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "THA",
   "ubo_country": "THA",
   "state_link": null,
@@ -866,7 +876,7 @@
  {
   "id": "gibson",
   "name": "Steve Gibson",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -878,7 +888,7 @@
  {
   "id": "berylson",
   "name": "Berylson family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -890,19 +900,20 @@
  {
   "id": "attanasio",
   "name": "Mark Attanasio",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "eisner",
   "name": "Michael Eisner (Tornante)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -914,7 +925,7 @@
  {
   "id": "hemmings",
   "name": "Hemmings family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -926,7 +937,7 @@
  {
   "id": "qpr",
   "name": "QPR shareholders (Mittal family et al.)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "IND",
   "state_link": null,
@@ -962,7 +973,7 @@
  {
   "id": "sportrepublic",
   "name": "Sport Republic",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -974,7 +985,7 @@
  {
   "id": "coates",
   "name": "Coates family (bet365)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -986,7 +997,7 @@
  {
   "id": "kaplan",
   "name": "Jason Levien & Steve Kaplan",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -998,7 +1009,7 @@
  {
   "id": "patel",
   "name": "Bilkul Football WBA (Shilen Patel)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1010,7 +1021,7 @@
  {
   "id": "kretinsky",
   "name": "Daniel Křetínský",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CZE",
   "ubo_country": "CZE",
   "state_link": null,
@@ -1022,7 +1033,7 @@
  {
   "id": "sullivan",
   "name": "David Sullivan",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -1046,7 +1057,7 @@
  {
   "id": "wrexham",
   "name": "Ryan Reynolds & Rob McElhenney",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1106,7 +1117,7 @@
  {
   "id": "miguel-angel-gil-marin-and-enrique-cerezo",
   "name": "Miguel Angel Gil Marin and Enrique Cerezo",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1130,7 +1141,7 @@
  {
   "id": "quantum-pacific-group-idan-ofer",
   "name": "Quantum Pacific Group (Idan Ofer)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": "ISR",
   "state_link": null,
@@ -1166,7 +1177,7 @@
  {
   "id": "fernando-roig",
   "name": "Fernando Roig",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1178,7 +1189,7 @@
  {
   "id": "manuel-ruiz-de-lopera-incl-farusa",
   "name": "Manuel Ruiz de Lopera (incl. Farusa)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1202,7 +1213,7 @@
  {
   "id": "touzi-soccer-s-l",
   "name": "Touzi Soccer, S.L.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1214,7 +1225,7 @@
  {
   "id": "lc-balompie-s-l",
   "name": "LC Balompie, S.L.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1238,7 +1249,7 @@
  {
   "id": "jose-maria-del-nido-benavente-and-family",
   "name": "Jose Maria del Nido Benavente (and family)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1250,7 +1261,7 @@
  {
   "id": "dispersed-shareholders-juan-soler-largest-up-to-",
   "name": "Dispersed shareholders (Juan Soler largest, up to 37%)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1262,7 +1273,7 @@
  {
   "id": "fundacion-valencia-cf",
   "name": "Fundacion Valencia CF",
-  "type": "other",
+  "type": "members",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1274,7 +1285,7 @@
  {
   "id": "meriton-holdings-peter-lim",
   "name": "Meriton Holdings (Peter Lim)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "SGP",
   "ubo_country": "SGP",
   "state_link": null,
@@ -1298,7 +1309,7 @@
  {
   "id": "velocity-sports-partners-alk-capital-alan-pace",
   "name": "Velocity Sports Partners (ALK Capital, Alan Pace)",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1322,7 +1333,7 @@
  {
   "id": "angel-torres",
   "name": "Angel Torres",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1334,7 +1345,7 @@
  {
   "id": "ruiz-mateos-family-nueva-rumasa",
   "name": "Ruiz-Mateos family (Nueva Rumasa)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1346,7 +1357,7 @@
  {
   "id": "raul-martin-presa",
   "name": "Raul Martin Presa",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1358,7 +1369,7 @@
  {
   "id": "fundacion-elche-cf",
   "name": "Fundacion Elche CF",
-  "type": "other",
+  "type": "members",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -1394,7 +1405,7 @@
  {
   "id": "randy-lerner",
   "name": "Randy Lerner",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1406,7 +1417,7 @@
  {
   "id": "maxim-demin",
   "name": "Maxim Demin",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -1466,7 +1477,7 @@
  {
   "id": "frank-mccourt-mccourt-global",
   "name": "Frank McCourt (McCourt Global)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1478,7 +1489,7 @@
  {
   "id": "margarita-louis-dreyfus",
   "name": "Margarita Louis-Dreyfus",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -1490,7 +1501,7 @@
  {
   "id": "robert-louis-dreyfus",
   "name": "Robert Louis-Dreyfus",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1502,7 +1513,7 @@
  {
   "id": "dmitry-rybolovlev",
   "name": "Dmitry Rybolovlev",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MCO",
   "ubo_country": "RUS",
   "state_link": null,
@@ -1526,7 +1537,7 @@
  {
   "id": "michele-kang-olympe-bidco-sas-via-ymk-holdings-l",
   "name": "Michele Kang (Olympe Bidco SAS, via YMK Holdings LLC)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "USA",
   "state_link": null,
@@ -1550,7 +1561,7 @@
  {
   "id": "eagle-football-holdings-bidco-john-textor",
   "name": "Eagle Football Holdings Bidco (John Textor)",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "GBR",
   "ubo_country": "USA",
   "state_link": null,
@@ -1562,7 +1573,7 @@
  {
   "id": "jean-michel-aulas-holnest-in-concert-with-pathe",
   "name": "Jean-Michel Aulas (Holnest) in concert with Pathé",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1586,7 +1597,7 @@
  {
   "id": "gerard-lopez",
   "name": "Gérard Lopez",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "LUX",
   "ubo_country": "LUX",
   "state_link": null,
@@ -1598,7 +1609,7 @@
  {
   "id": "michel-seydoux",
   "name": "Michel Seydoux",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1610,7 +1621,7 @@
  {
   "id": "joseph-oughourlian-solferino-j4a-holdings-ii",
   "name": "Joseph Oughourlian (Solferino / J4A Holdings II)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "LUX",
   "ubo_country": "LUX",
   "state_link": null,
@@ -1646,7 +1657,7 @@
  {
   "id": "hafiz-mammadov",
   "name": "Hafiz Mammadov",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "AZE",
   "ubo_country": "AZE",
   "state_link": null,
@@ -1670,7 +1681,7 @@
  {
   "id": "marc-keller-and-partner-shareholders",
   "name": "Marc Keller and partner shareholders",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1682,7 +1693,7 @@
  {
   "id": "olivier-sadran",
   "name": "Olivier Sadran",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1694,7 +1705,7 @@
  {
   "id": "pinault-family-francois-pinault",
   "name": "Pinault family (François Pinault)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1706,7 +1717,7 @@
  {
   "id": "le-saint-family-gerard-and-denis-le-saint",
   "name": "Le Saint family (Gérard and Denis Le Saint)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1718,7 +1729,7 @@
  {
   "id": "loic-fery",
   "name": "Loïc Féry",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1742,7 +1753,7 @@
  {
   "id": "thierry-gomez",
   "name": "Thierry Gomez",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -1802,7 +1813,7 @@
  {
   "id": "viessmann-generations-group",
   "name": "Viessmann Generations Group",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1826,7 +1837,7 @@
  {
   "id": "bernd-geske",
   "name": "Bernd Geske",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1874,7 +1885,7 @@
  {
   "id": "ralph-dommermuth",
   "name": "Ralph Dommermuth",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1958,7 +1969,7 @@
  {
   "id": "freunde-des-adlers-gmbh",
   "name": "Freunde des Adlers GmbH",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1970,7 +1981,7 @@
  {
   "id": "freunde-der-eintracht-frankfurt-ag",
   "name": "Freunde der Eintracht Frankfurt AG",
-  "type": "corporate",
+  "type": "members",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1982,7 +1993,7 @@
  {
   "id": "herzschlag-eintracht-gmbh",
   "name": "Herzschlag Eintracht GmbH",
-  "type": "corporate",
+  "type": "members",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -1994,7 +2005,7 @@
  {
   "id": "wolfgang-steubing",
   "name": "Wolfgang Steubing",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2006,7 +2017,7 @@
  {
   "id": "gude-eintracht-gmbh",
   "name": "Gude Eintracht GmbH",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2126,7 +2137,7 @@
  {
   "id": "dietmar-hopp",
   "name": "Dietmar Hopp",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2174,19 +2185,20 @@
  {
   "id": "arthur-blank-amb-sports-entertainment",
   "name": "Arthur Blank (AMB Sports & Entertainment)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Blank (owner of NFL Atlanta Falcons) was awarded the Atlanta expansion team on 16 Apr 2014; first season 2017. Operating vehicle name (AMB Sports & Entertainment) not confirmed by an opened source.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "anthony-precourt-two-oak-ventures",
   "name": "Anthony Precourt (Two Oak Ventures)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2198,31 +2210,33 @@
  {
   "id": "david-tepper-tepper-sports-entertainment",
   "name": "David Tepper (Tepper Sports & Entertainment)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Tepper (owner of NFL Carolina Panthers) awarded expansion team 17 Dec 2019; first season 2022 (originally planned 2021). Stadium owned by TSE per City of Charlotte FAQ (Jun 2024); capacity is the reduced MLS configuration (~38,000) per SI, full capacity 75,412.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "anschutz-entertainment-group-philip-anschutz",
   "name": "Anschutz Entertainment Group (Philip Anschutz)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette Sports Facility Report (2000) lists Philip F. Anschutz as owner (operating rights bought for $5M in 1997); AP says Hauptman bought the Fire from AEG in 2007.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "andrew-hauptman-andell-holdings",
   "name": "Andrew Hauptman (Andell Holdings)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2234,7 +2248,7 @@
  {
   "id": "joe-mansueto",
   "name": "Joe Mansueto",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2246,7 +2260,7 @@
  {
   "id": "carl-h-lindner-iii-and-lindner-family",
   "name": "Carl H. Lindner III and Lindner family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2258,19 +2272,20 @@
  {
   "id": "hunt-sports-group-hunt-family",
   "name": "Hunt Sports Group (Hunt family)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Charter club founded 1996 by Lamar Hunt; family held operating rights until July 2013.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "precourt-sports-ventures-anthony-precourt",
   "name": "Precourt Sports Ventures (Anthony Precourt)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2282,19 +2297,20 @@
  {
   "id": "haslam-sports-group-jimmy-dee-haslam",
   "name": "Haslam Sports Group (Jimmy & Dee Haslam)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Agreement in principle Dec 2018, operating from Jan 2019. 70% after selling 10% to the Edwards family (Sportico via Field Level Media, Jul 2025). HSG also owns NFL Cleveland Browns.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "edwards-family-dr-pete-edwards",
   "name": "Edwards family (Dr. Pete Edwards)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2306,7 +2322,7 @@
  {
   "id": "victor-b-macfarlane-macfarlane-chang-d-c-soccer-",
   "name": "Victor B. MacFarlane (MacFarlane-Chang D.C. Soccer LLC)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2318,7 +2334,7 @@
  {
   "id": "william-h-c-will-chang",
   "name": "William H.C. (Will) Chang",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2330,7 +2346,7 @@
  {
   "id": "jason-levien-and-stephen-kaplan",
   "name": "Jason Levien and Stephen Kaplan",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2342,7 +2358,7 @@
  {
   "id": "major-league-soccer-league-operated-dallas-burn",
   "name": "Major League Soccer (league-operated Dallas Burn)",
-  "type": "corporate",
+  "type": "other",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2354,7 +2370,7 @@
  {
   "id": "gabriel-brener",
   "name": "Gabriel Brener",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "MEX",
   "state_link": null,
@@ -2366,7 +2382,7 @@
  {
   "id": "oscar-de-la-hoya",
   "name": "Oscar De La Hoya",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2378,7 +2394,7 @@
  {
   "id": "ted-segal-ejs-group",
   "name": "Ted Segal (EJS Group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2390,7 +2406,7 @@
  {
   "id": "jorge-mas-jose-mas-and-david-beckham",
   "name": "Jorge Mas, Jose Mas and David Beckham",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2402,7 +2418,7 @@
  {
   "id": "marcelo-claure",
   "name": "Marcelo Claure",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2414,7 +2430,7 @@
  {
   "id": "masayoshi-son",
   "name": "Masayoshi Son",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "JPN",
   "ubo_country": "JPN",
   "state_link": null,
@@ -2426,7 +2442,7 @@
  {
   "id": "henry-nguyen-managing-partner-and-founding-group",
   "name": "Henry Nguyen (managing partner) and founding group",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2438,7 +2454,7 @@
  {
   "id": "larry-berg-lead-managing-owner",
   "name": "Larry Berg (lead managing owner)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2450,7 +2466,7 @@
  {
   "id": "bennett-rosenthal-lead-managing-owner-with-brand",
   "name": "Bennett Rosenthal (lead managing owner) with Brandon Beck (co-managing owner)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2462,7 +2478,7 @@
  {
   "id": "vincent-tan",
   "name": "Vincent Tan",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MYS",
   "ubo_country": "MYS",
   "state_link": null,
@@ -2474,7 +2490,7 @@
  {
   "id": "dr-bill-mcguire",
   "name": "Dr. Bill McGuire",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2486,7 +2502,7 @@
  {
   "id": "john-r-ingram-nashville-soccer-holdings-llc",
   "name": "John R. Ingram (Nashville Soccer Holdings LLC)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2498,31 +2514,33 @@
  {
   "id": "kraft-family-the-kraft-group",
   "name": "Kraft family (The Kraft Group)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Kraft family as owner with rights bought for $5M in 1995. Continued ownership to 2026 not re-verified in this session (no change known). Revolution games usually use a reduced ~20,000 configuration (SI).",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "yankee-global-enterprises",
   "name": "Yankee Global Enterprises",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Founding partner; ~10% after the Sep 2024 Claure deal (pre-deal stake ~20% implied, not stated in opened sources).",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "flavio-augusto-da-silva",
   "name": "Flávio Augusto da Silva",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BRA",
   "ubo_country": "BRA",
   "state_link": null,
@@ -2534,31 +2552,33 @@
  {
   "id": "wilf-family-mark-zygi-leonard-wilf",
   "name": "Wilf family (Mark, Zygi, Leonard Wilf)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Majority owners from 21 Jul 2021 (also NFL Minnesota Vikings); DeVos family joined as limited partner (stake not disclosed). Deal included Orlando Pride, the stadium and training facilities.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "john-fisher-and-lew-wolff",
   "name": "John Fisher and Lew Wolff",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Current franchise is a 2007 expansion club (original Earthquakes moved to Houston after 2005). Fisher (also MLB Athletics owner) privately financed PayPal Park; Wolff's later role not verified. Original 1996-2005 franchise history (SVS&E per Marquette 2000) belongs to Houston's lineage.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "heath-freeman",
   "name": "Heath Freeman",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2570,19 +2590,20 @@
  {
   "id": "hunt-family-kansas-city-wizards",
   "name": "Hunt family (Kansas City Wizards)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "MLS is a single-entity league: Major League Soccer LLC owns all clubs and player contracts; investor-operators hold equity in the league and the right to operate a club. Rows below record the investor-operator(s) of the club's operating rights; 'pct' refers to their share of the operator entity, not of MLS LLC. Marquette (2000) lists the Hunt family as Wizards owner; sold to OnGoal in 2006.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "ongoal-llc-illig-family-lead-neal-patterson-pat-",
   "name": "OnGoal LLC (Illig family lead; Neal Patterson, Pat Curran, Greg Maday, Robb Heineman)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2594,7 +2615,7 @@
  {
   "id": "peter-mallouk",
   "name": "Peter Mallouk",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2606,7 +2627,7 @@
  {
   "id": "greg-kerfoot-steve-luczo-jeff-mallett-steve-nash",
   "name": "Greg Kerfoot, Steve Luczo, Jeff Mallett, Steve Nash",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": null,
@@ -2618,7 +2639,7 @@
  {
   "id": "hofmann-investoren-gmbh",
   "name": "Hofmann Investoren GmbH",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2630,19 +2651,20 @@
  {
   "id": "david-blitzer-bolt-football-holdings",
   "name": "David Blitzer (Bolt Football Holdings)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "Börsen-Zeitung citing Kicker: Blitzer (Blackstone) entered in spring 2021 through Bolt Football Holdings and holds 45% of Hofmann Investoren GmbH, its largest shareholder; his indirect % of the club is therefore not computable. Bloomberg (Jun 2024): consortium led by Blitzer is the key investor and hired Lazard to explore a sale that could value the club at more than EUR 150m (early talks). Outcome of that process not found. owner_type could arguably be us_sports_group; left 'individual' because opened sources only describe him as a Blackstone executive.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "kuhne-holding-ag",
   "name": "Kühne Holding AG",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -2666,7 +2688,7 @@
  {
   "id": "hanse-raute-gmbh",
   "name": "Hanse & Raute GmbH",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2690,7 +2712,7 @@
  {
   "id": "calejo-gmbh",
   "name": "Calejo GmbH",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -2738,7 +2760,7 @@
  {
   "id": "sir-jim-ratcliffe-trawlers-ltd-ineos",
   "name": "Sir Jim Ratcliffe (Trawlers Ltd / INEOS)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2750,7 +2772,7 @@
  {
   "id": "david-moores",
   "name": "David Moores",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2762,7 +2784,7 @@
  {
   "id": "tom-hicks-and-george-gillett",
   "name": "Tom Hicks and George Gillett",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -2774,7 +2796,7 @@
  {
   "id": "sir-john-hall-family-freddy-shepherd-newcastle-u",
   "name": "Sir John Hall family / Freddy Shepherd (Newcastle United plc)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2786,7 +2808,7 @@
  {
   "id": "rb-sports-media-reuben-family",
   "name": "RB Sports & Media (Reuben family)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2810,7 +2832,7 @@
  {
   "id": "sir-alan-sugar",
   "name": "Sir Alan Sugar",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2822,7 +2844,7 @@
  {
   "id": "enic-lewis-family-trust-75-daniel-levy-family-tr",
   "name": "ENIC (Lewis family trust 75%, Daniel Levy family trust 25%)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -2834,7 +2856,7 @@
  {
   "id": "ortiz-de-zarate-family",
   "name": "Ortiz de Zarate family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2846,7 +2868,7 @@
  {
   "id": "grupo-baskonia-alaves-saski-baskonia-avtibask-sh",
   "name": "Grupo Baskonia-Alaves (Saski Baskonia / AVTIBASK shareholder group, led by Josean Querejeta)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2858,7 +2880,7 @@
  {
   "id": "horacio-gomez",
   "name": "Horacio Gomez",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2870,7 +2892,7 @@
  {
   "id": "carlos-mourino-mourino-family",
   "name": "Carlos Mourino / Mourino family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "MEX",
   "state_link": null,
@@ -2882,7 +2904,7 @@
  {
   "id": "fundacion-levante-ud",
   "name": "Fundacion Levante UD",
-  "type": "other",
+  "type": "members",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2894,7 +2916,7 @@
  {
   "id": "jose-danvila",
   "name": "Jose Danvila",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2918,7 +2940,7 @@
  {
   "id": "grupo-pitma-alfredo-perez-pedro-ortiz",
   "name": "Grupo Pitma (Alfredo Perez, Pedro Ortiz)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2930,7 +2952,7 @@
  {
   "id": "sebman-sports-international-sebastian-ceria-and-",
   "name": "Sebman Sports International (Sebastian Ceria and Manuel Higuera)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ARG",
   "state_link": null,
@@ -2942,7 +2964,7 @@
  {
   "id": "abdullah-bin-nasser-al-thani",
   "name": "Abdullah Bin Nasser Al-Thani",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "QAT",
   "ubo_country": "QAT",
   "state_link": null,
@@ -2966,7 +2988,7 @@
  {
   "id": "jose-sepulcre",
   "name": "Jose Sepulcre",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -2978,7 +3000,7 @@
  {
   "id": "christian-bragarnik",
   "name": "Christian Bragarnik",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ARG",
   "state_link": null,
@@ -2990,7 +3012,7 @@
  {
   "id": "raul-aquino",
   "name": "Raúl Aquino",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "URY",
   "ubo_country": "URY",
   "state_link": false,
@@ -3002,7 +3024,7 @@
  {
   "id": "mc-girona-llc",
   "name": "MC Girona LLC",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3014,7 +3036,7 @@
  {
   "id": "montilivi-ltd",
   "name": "Montilivi Ltd",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": false,
@@ -3026,7 +3048,7 @@
  {
   "id": "udi-shochatovitch",
   "name": "Udi Shochatovitch",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ISR",
   "ubo_country": "ISR",
   "state_link": false,
@@ -3038,7 +3060,7 @@
  {
   "id": "maxime-ray",
   "name": "Maxime Ray",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": false,
@@ -3050,7 +3072,7 @@
  {
   "id": "daniel-masoni",
   "name": "Daniel Masoni",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": false,
@@ -3062,7 +3084,7 @@
  {
   "id": "dario-mirri",
   "name": "Dario Mirri",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3086,7 +3108,7 @@
  {
   "id": "ranbir-kapoor-e-bimal-parekh",
   "name": "Ranbir Kapoor e Bimal Parekh",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "IND",
   "ubo_country": "IND",
   "state_link": false,
@@ -3110,7 +3132,7 @@
  {
   "id": "mohamed-al-fayed",
   "name": "Mohamed Al Fayed",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "EGY",
   "ubo_country": "EGY",
   "state_link": null,
@@ -3122,7 +3144,7 @@
  {
   "id": "acun-ilicali-via-acun-medya-holdings-a-s-acm-spo",
   "name": "Acun Ilicali (via Acun Medya Holdings A.Ş. / ACM Sports BV)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "TUR",
   "ubo_country": "TUR",
   "state_link": null,
@@ -3134,7 +3156,7 @@
  {
   "id": "allam-family",
   "name": "Allam family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "EGY",
   "state_link": null,
@@ -3146,7 +3168,7 @@
  {
   "id": "andrea-radrizzani-aser-group",
   "name": "Andrea Radrizzani (Aser Group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3158,7 +3180,7 @@
  {
   "id": "juan-sartori",
   "name": "Juan Sartori",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "URY",
   "ubo_country": "URY",
   "state_link": null,
@@ -3170,7 +3192,7 @@
  {
   "id": "stewart-donald-et-al",
   "name": "Stewart Donald et al.",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -3182,19 +3204,20 @@
  {
   "id": "josh-harris",
   "name": "Josh Harris",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "[external AI research]",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "john-textor-eagle-football-holdings",
   "name": "John Textor (Eagle Football Holdings)",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -3206,7 +3229,7 @@
  {
   "id": "dave-checketts-scp-worldwide",
   "name": "Dave Checketts / SCP Worldwide",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3218,7 +3241,7 @@
  {
   "id": "dell-loy-hansen",
   "name": "Dell Loy Hansen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3230,19 +3253,20 @@
  {
   "id": "david-blitzer-e-smith-entertainment-group-ryan-s",
   "name": "David Blitzer e Smith Entertainment Group (Ryan Smith)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
   "note": {
    "en": "[external AI research] Gruppo subentrato a Hansen nel 2022. Nel 2025 Ryan Smith è uscito dalla proprietà; David Blitzer ha mantenuto una partecipazione ed è rimasto secondo maggiore azionista. Le percentuali individuali non sono state divulgate.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "miller-family-miller-sports-entertainment",
   "name": "Miller family / Miller Sports + Entertainment",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3254,7 +3278,7 @@
  {
   "id": "sir-mohamed-mansour",
   "name": "Sir Mohamed Mansour",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": false,
@@ -3278,7 +3302,7 @@
  {
   "id": "adrian-hanauer",
   "name": "Adrian Hanauer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3290,7 +3314,7 @@
  {
   "id": "joe-roth",
   "name": "Joe Roth",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3302,7 +3326,7 @@
  {
   "id": "taylor-e-kavanaugh-families",
   "name": "Taylor e Kavanaugh families",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3314,7 +3338,7 @@
  {
   "id": "steve-stavro",
   "name": "Steve Stavro",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": false,
@@ -3345,7 +3369,8 @@
   "note": {
    "en": "[external AI research] Partecipazione del 37,5% detenuta congiuntamente a Rogers nel gruppo di controllo di MLSE. Rogers ha acquisito la quota Bell con efficacia dal 1 luglio 2025.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "rogers-communications-inc",
@@ -3357,12 +3382,13 @@
   "note": {
    "en": "[external AI research] Partecipazione del 37,5% acquisita nella transazione completata il 22 agosto 2012, con controllo congiunto insieme a BCE.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "blue-crow-sports-group",
   "name": "Blue Crow Sports Group",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -3374,7 +3400,7 @@
  {
   "id": "vincent-volpe",
   "name": "Vincent Volpe",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -3386,7 +3412,7 @@
  {
   "id": "agache-sport-famille-arnault",
   "name": "Agache Sport (famille Arnault)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3398,7 +3424,7 @@
  {
   "id": "alter-paris-pierre-ferracci",
   "name": "Alter Paris (Pierre Ferracci)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3410,7 +3436,7 @@
  {
   "id": "pierre-ferracci-alter-paris",
   "name": "Pierre Ferracci (Alter Paris)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3422,7 +3448,7 @@
  {
   "id": "said-chabane",
   "name": "Saïd Chabane",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3434,7 +3460,7 @@
  {
   "id": "willy-bernard",
   "name": "Willy Bernard",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3446,7 +3472,7 @@
  {
   "id": "patrick-norbert",
   "name": "Patrick Norbert",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3458,7 +3484,7 @@
  {
   "id": "james-zhou",
   "name": "James Zhou",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -3470,7 +3496,7 @@
  {
   "id": "famille-limido",
   "name": "Famille Limido",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -3494,7 +3520,7 @@
  {
   "id": "jay-sugarman",
   "name": "Jay Sugarman",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -3506,7 +3532,7 @@
  {
   "id": "merritt-paulson",
   "name": "Merritt Paulson",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -3530,7 +3556,7 @@
  {
   "id": "wf12-gbr",
   "name": "WF12 GbR",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -3650,7 +3676,7 @@
  {
   "id": "gelmax-s-r-l",
   "name": "Gelmax S.r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3662,7 +3688,7 @@
  {
   "id": "guglielmo-manzo",
   "name": "Guglielmo Manzo",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3674,7 +3700,7 @@
  {
   "id": "giorgio-la-cava",
   "name": "Giorgio La Cava",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3686,7 +3712,7 @@
  {
   "id": "passeri-impresa-s-r-l",
   "name": "Passeri Impresa S.r.l.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3698,7 +3724,7 @@
  {
   "id": "alo-partners-s-r-l",
   "name": "Alo & Partners S.r.l.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3710,7 +3736,7 @@
  {
   "id": "ferinvest-italia-s-r-l",
   "name": "Ferinvest Italia S.r.l.",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -3722,7 +3748,7 @@
  {
   "id": "gruppo-d-agostino",
   "name": "Gruppo D'Agostino",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3734,7 +3760,7 @@
  {
   "id": "colonna-s-r-l",
   "name": "Colonna S.r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3746,7 +3772,7 @@
  {
   "id": "sa-ge-van-investments-s-r-l",
   "name": "Sa.Ge.Van Investments S.r.l.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3758,7 +3784,7 @@
  {
   "id": "noto-family-led-business-group",
   "name": "Noto family-led business group",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3770,7 +3796,7 @@
  {
   "id": "giuseppe-cosentino",
   "name": "Giuseppe Cosentino",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3782,7 +3808,7 @@
  {
   "id": "jrl-investment-partners-llc",
   "name": "JRL Investment Partners LLC",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -3794,7 +3820,7 @@
  {
   "id": "holding-cfc-s-p-a",
   "name": "Holding CFC S.p.A.",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3806,7 +3832,7 @@
  {
   "id": "usc-holding",
   "name": "USC Holding",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3830,7 +3856,7 @@
  {
   "id": "maurizio-setti",
   "name": "Maurizio Setti",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3842,7 +3868,7 @@
  {
   "id": "domus-s-r-l",
   "name": "Domus S.r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3854,7 +3880,7 @@
  {
   "id": "alfredo-guerri",
   "name": "Alfredo Guerri",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3866,7 +3892,7 @@
  {
   "id": "xx-settembre-holding-s-r-l",
   "name": "XX Settembre Holding S.r.l.",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3878,7 +3904,7 @@
  {
   "id": "brera-holdings-plc",
   "name": "Brera Holdings PLC",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -3890,7 +3916,7 @@
  {
   "id": "stabia-capital-s-r-l",
   "name": "Stabia Capital S.r.l.",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3902,7 +3928,7 @@
  {
   "id": "fp73-s-r-l",
   "name": "FP73 S.r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3914,7 +3940,7 @@
  {
   "id": "filippo-piccoli",
   "name": "Filippo Piccoli",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3926,7 +3952,7 @@
  {
   "id": "rivetex-s-r-l",
   "name": "Rivetex S.r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3938,7 +3964,7 @@
  {
   "id": "rivetti-family",
   "name": "Rivetti family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3950,7 +3976,7 @@
  {
   "id": "kerakoll-s-p-a-romano-sghedoni",
   "name": "Kerakoll S.p.A. / Romano Sghedoni",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -3962,7 +3988,7 @@
  {
   "id": "alessandro-banzato",
   "name": "Alessandro Banzato",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3974,7 +4000,7 @@
  {
   "id": "francesco-peghin",
   "name": "Francesco Peghin",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -3986,7 +4012,7 @@
  {
   "id": "alexander-knaster",
   "name": "Alexander Knaster",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": "USA",
   "state_link": false,
@@ -3998,7 +4024,7 @@
  {
   "id": "ma-gi-co-holding-corrado-family",
   "name": "Ma.Gi.Co. Holding / Corrado family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -4010,7 +4036,7 @@
  {
   "id": "ricci-and-paletti-families",
   "name": "Ricci and Paletti families",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -4022,7 +4048,7 @@
  {
   "id": "joseph-tey",
   "name": "Joseph Tey",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "SGP",
   "ubo_country": "SGP",
   "state_link": false,
@@ -4034,7 +4060,7 @@
  {
   "id": "massimo-ferrero-previous-ownership",
   "name": "Massimo Ferrero / previous ownership",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -4046,7 +4072,7 @@
  {
   "id": "matteo-manfredi-gestio-lux",
   "name": "Matteo Manfredi / Gestio Lux",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": null,
@@ -4058,7 +4084,7 @@
  {
   "id": "renzo-rosso",
   "name": "Renzo Rosso",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -4070,7 +4096,7 @@
  {
   "id": "duferco-italia-holding-s-p-a",
   "name": "Duferco Italia Holding S.p.A.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ITA",
   "ubo_country": "ITA",
   "state_link": false,
@@ -4082,7 +4108,7 @@
  {
   "id": "duferco-participations-holding-s-a",
   "name": "Duferco Participations Holding S.A.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4094,7 +4120,7 @@
  {
   "id": "btb-holding-investments-s-a",
   "name": "BTB Holding Investments S.A.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4106,7 +4132,7 @@
  {
   "id": "ultima-holding-s-a",
   "name": "Ultima Holding S.A.",
-  "type": "corporate",
+  "type": "other",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4118,7 +4144,7 @@
  {
   "id": "bb-holding-investments-s-a-r-l",
   "name": "BB Holding Investments S.à r.l.",
-  "type": "corporate",
+  "type": "other",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4130,7 +4156,7 @@
  {
   "id": "deeside-2008-family-trust",
   "name": "Deeside 2008 Family Trust",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -4142,7 +4168,7 @@
  {
   "id": "david-alexander-cormack",
   "name": "David Alexander Cormack",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4154,7 +4180,7 @@
  {
   "id": "stewart-milne",
   "name": "Stewart Milne",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4166,7 +4192,7 @@
  {
   "id": "bank-of-new-york-nominees-limited",
   "name": "Bank of New York (Nominees) Limited",
-  "type": "corporate",
+  "type": "other",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4178,7 +4204,7 @@
  {
   "id": "christopher-d-trainer",
   "name": "Christopher D. Trainer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4190,7 +4216,7 @@
  {
   "id": "telstar-holdings-sa-depfyffer-and-associates",
   "name": "Telstar Holdings SA / Depfyffer and Associates",
-  "type": "corporate",
+  "type": "other",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4202,7 +4228,7 @@
  {
   "id": "football-partners-scotland-l-p",
   "name": "Football Partners Scotland L.P.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "GBR",
   "ubo_country": "USA",
   "state_link": false,
@@ -4214,7 +4240,7 @@
  {
   "id": "tim-keyes",
   "name": "Tim Keyes",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4226,7 +4252,7 @@
  {
   "id": "mark-ogren",
   "name": "Mark Ogren",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -4238,7 +4264,7 @@
  {
   "id": "mike-martin-and-james-fyffe",
   "name": "Mike Martin and James Fyffe",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4274,7 +4300,7 @@
  {
   "id": "bidco-1874-limited",
   "name": "Bidco (1874) Limited",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": false,
@@ -4286,7 +4312,7 @@
  {
   "id": "ann-budge",
   "name": "Ann Budge",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4298,7 +4324,7 @@
  {
   "id": "bydand-sports-llc",
   "name": "Bydand Sports LLC",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -4310,7 +4336,7 @@
  {
   "id": "bydand-enterprises-llc",
   "name": "Bydand Enterprises LLC",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4322,7 +4348,7 @@
  {
   "id": "katherine-campbell-gordon",
   "name": "Katherine Campbell Gordon",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4334,7 +4360,7 @@
  {
   "id": "hfc-holdings-limited-sir-tom-farmer",
   "name": "HFC Holdings Limited / Sir Tom Farmer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4346,7 +4372,7 @@
  {
   "id": "ronald-gordon",
   "name": "Ronald Gordon",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4358,7 +4384,7 @@
  {
   "id": "bowie-ventures-limited",
   "name": "Bowie Ventures Limited",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": false,
@@ -4370,7 +4396,7 @@
  {
   "id": "bowie-football-limited",
   "name": "Bowie Football Limited",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4382,7 +4408,7 @@
  {
   "id": "william-davidson-bowie",
   "name": "William Davidson Bowie",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4406,7 +4432,7 @@
  {
   "id": "john-boyle",
   "name": "John Boyle",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4418,7 +4444,7 @@
  {
   "id": "les-hutchison",
   "name": "Les Hutchison",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4430,7 +4456,7 @@
  {
   "id": "andrew-cavenagh",
   "name": "Andrew Cavenagh",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -4442,7 +4468,7 @@
  {
   "id": "saints-in-america-llc",
   "name": "Saints in America LLC",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -4454,7 +4480,7 @@
  {
   "id": "edward-adam-webb",
   "name": "Edward Adam Webb",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4466,7 +4492,7 @@
  {
   "id": "geoff-brown",
   "name": "Geoff Brown",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -4490,7 +4516,7 @@
  {
   "id": "kibble",
   "name": "Kibble",
-  "type": "corporate",
+  "type": "other",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": false,
@@ -4502,7 +4528,7 @@
  {
   "id": "hobra-gmbh-co-kg",
   "name": "Hobra GmbH & Co. KG",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -4526,7 +4552,7 @@
  {
   "id": "universo-big-7-s-l",
   "name": "Universo BIG 7 S.L.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -4550,7 +4576,7 @@
  {
   "id": "futebol-clube-de-alverca-consulting-lda",
   "name": "Futebol Clube de Alverca Consulting, Lda",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4562,7 +4588,7 @@
  {
   "id": "ribatejo-sports-internacional-s-a",
   "name": "Ribatejo Sports Internacional S.A.",
-  "type": "corporate",
+  "type": "other",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4598,7 +4624,7 @@
  {
   "id": "sport-lisboa-e-benfica-sgps-sa",
   "name": "Sport Lisboa e Benfica SGPS, SA",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4610,7 +4636,7 @@
  {
   "id": "unnamed-individual-sport-lisboa-e-benfica",
   "name": "Unnamed individual (Sport Lisboa e Benfica)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4646,7 +4672,7 @@
  {
   "id": "sundown-investments-limited",
   "name": "Sundown Investments Limited",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4658,7 +4684,7 @@
  {
   "id": "inaete-merali",
   "name": "Inaete Merali",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4670,7 +4696,7 @@
  {
   "id": "casa-pia-ac-sduq-founding-club",
   "name": "Casa Pia AC (SDUQ, founding club)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4682,7 +4708,7 @@
  {
   "id": "pitville-three-limited",
   "name": "Pitville Three Limited",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4694,7 +4720,7 @@
  {
   "id": "gl-globalon-luxembourg-s-a-r-l",
   "name": "GL Globalon Luxembourg S.à r.l.",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "LUX",
   "ubo_country": "USA",
   "state_link": null,
@@ -4706,7 +4732,7 @@
  {
   "id": "gl-sof-holdings-s-a-r-l",
   "name": "GL SOF Holdings S.à r.l.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "LUX",
   "ubo_country": "LUX",
   "state_link": null,
@@ -4766,7 +4792,7 @@
  {
   "id": "ki-capital-ii-gmbh",
   "name": "KI Capital II GmbH",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DEU",
   "ubo_country": "DEU",
   "state_link": null,
@@ -4790,7 +4816,7 @@
  {
   "id": "adventure-domain-lda",
   "name": "Adventure Domain Lda",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4802,7 +4828,7 @@
  {
   "id": "imperium-partners",
   "name": "Imperium Partners",
-  "type": "corporate",
+  "type": "private_equity",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -4850,19 +4876,20 @@
  {
   "id": "black-knight-football-club-us-lp",
   "name": "Black Knight Football Club US, LP",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "cannae-holdings-llc",
   "name": "Cannae Holdings LLC",
-  "type": "corporate",
+  "type": "private_equity",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4874,7 +4901,7 @@
  {
   "id": "bilcar-llc",
   "name": "Bilcar, LLC",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -4886,14 +4913,15 @@
  {
   "id": "william-p-foley-ii",
   "name": "William P. Foley II",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "moreirense-fc-founding-club",
@@ -4910,7 +4938,7 @@
  {
   "id": "cd-nacional-sgps-sa",
   "name": "CD Nacional SGPS, SA",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -4946,7 +4974,7 @@
  {
   "id": "rah-sports-investments-limited",
   "name": "RAH Sports Investments Limited",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "CYP",
   "ubo_country": "GRC",
   "state_link": null,
@@ -4970,7 +4998,7 @@
  {
   "id": "ikarus-business-inc",
   "name": "Ikarus Business Inc",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "BRA",
   "ubo_country": "BRA",
   "state_link": null,
@@ -4982,7 +5010,7 @@
  {
   "id": "bruno-vicintin",
   "name": "Bruno Vicintin",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BRA",
   "ubo_country": "BRA",
   "state_link": null,
@@ -5018,7 +5046,7 @@
  {
   "id": "sporting-sgps-sa",
   "name": "Sporting SGPS, SA",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -5042,7 +5070,7 @@
  {
   "id": "lighthouse-sports-inc",
   "name": "Lighthouse Sports Inc.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -5054,7 +5082,7 @@
  {
   "id": "binnie-family",
   "name": "Binnie family",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5066,7 +5094,7 @@
  {
   "id": "hans-vestergaard",
   "name": "Hans Vestergaard",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5078,7 +5106,7 @@
  {
   "id": "global-football-holdings-lp",
   "name": "Global Football Holdings LP",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -5090,7 +5118,7 @@
  {
   "id": "jan-bech-andersen",
   "name": "Jan Bech Andersen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5102,7 +5130,7 @@
  {
   "id": "parken-sport-entertainment-a-s",
   "name": "PARKEN Sport & Entertainment A/S",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5114,7 +5142,7 @@
  {
   "id": "es-parken-aps",
   "name": "ES-PARKEN ApS",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5126,7 +5154,7 @@
  {
   "id": "erik-jensen-skjrbk",
   "name": "Erik Jensen Skjærbæk",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5138,7 +5166,7 @@
  {
   "id": "seier-capital-a-s",
   "name": "SEIER CAPITAL A/S",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5150,7 +5178,7 @@
  {
   "id": "lars-seier-christensen",
   "name": "Lars Seier Christensen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5162,7 +5190,7 @@
  {
   "id": "sds-invest-2024-aps",
   "name": "SDS Invest 2024 ApS",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5174,7 +5202,7 @@
  {
   "id": "stella-dalgaard-srensen",
   "name": "Stella Dalgaard Sørensen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5186,7 +5214,7 @@
  {
   "id": "kps-invest-a-s",
   "name": "KPS Invest A/S",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5198,7 +5226,7 @@
  {
   "id": "kps-kapital-aps",
   "name": "KPS Kapital ApS",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5210,7 +5238,7 @@
  {
   "id": "heartland-a-s",
   "name": "Heartland A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5222,7 +5250,7 @@
  {
   "id": "anders-holch-povlsen",
   "name": "Anders Holch Povlsen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5234,7 +5262,7 @@
  {
   "id": "pathways-holding-dk-aps",
   "name": "Pathways Holding DK ApS",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "EGY",
   "state_link": false,
@@ -5246,7 +5274,7 @@
  {
   "id": "right-to-dream-limited",
   "name": "Right to Dream Limited",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "GBR",
   "ubo_country": "EGY",
   "state_link": null,
@@ -5258,7 +5286,7 @@
  {
   "id": "a-s-friends-of-lyngby",
   "name": "A/S Friends of Lyngby",
-  "type": "corporate",
+  "type": "members",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5270,7 +5298,7 @@
  {
   "id": "lbk-investor-llc",
   "name": "LBK Investor LLC",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -5282,7 +5310,7 @@
  {
   "id": "union-sports-entertainment",
   "name": "Union Sports & Entertainment",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5294,7 +5322,7 @@
  {
   "id": "odense-sport-event-a-s",
   "name": "Odense Sport & Event A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5306,7 +5334,7 @@
  {
   "id": "3c-sport-event-a-s",
   "name": "3C Sport & Event A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5318,7 +5346,7 @@
  {
   "id": "3c-retail-holding-a-s",
   "name": "3C Retail Holding A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5330,7 +5358,7 @@
  {
   "id": "3c-groups-a-s",
   "name": "3C Groups A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5342,7 +5370,7 @@
  {
   "id": "3c-holding-aps",
   "name": "3C Holding ApS",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5354,7 +5382,7 @@
  {
   "id": "niels-thorborg",
   "name": "Niels Thorborg",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5378,7 +5406,7 @@
  {
   "id": "randers-fc-holding-a-s",
   "name": "Randers FC Holding A/S",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5390,7 +5418,7 @@
  {
   "id": "randers-fc-holding-a-s-local-shareholders",
   "name": "Randers FC Holding A/S / local shareholders",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5402,7 +5430,7 @@
  {
   "id": "trivela-group-v-aps",
   "name": "Trivela Group V ApS",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "DNK",
   "ubo_country": "USA",
   "state_link": false,
@@ -5414,7 +5442,7 @@
  {
   "id": "trivela-group-llc",
   "name": "Trivela Group LLC",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5426,7 +5454,7 @@
  {
   "id": "papirfabrikken-invest-a-s",
   "name": "Papirfabrikken Invest A/S",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5438,7 +5466,7 @@
  {
   "id": "snderjyske-ejendomme-a-s",
   "name": "Sønderjyske Ejendomme A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5450,7 +5478,7 @@
  {
   "id": "mkh-fodbold-a-s",
   "name": "MKH Fodbold A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5462,7 +5490,7 @@
  {
   "id": "euro-steel-1988-aps",
   "name": "EURO STEEL 1988 ApS",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5474,7 +5502,7 @@
  {
   "id": "pdh-aps",
   "name": "PDH ApS",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5486,7 +5514,7 @@
  {
   "id": "davidsen-family-davidsen-holding-i-aps",
   "name": "Davidsen family / Davidsen Holding I ApS",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5498,7 +5526,7 @@
  {
   "id": "robert-platek",
   "name": "Robert Platek",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5510,7 +5538,7 @@
  {
   "id": "better-holding-2012-a-s",
   "name": "Better Holding 2012 A/S",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5522,7 +5550,7 @@
  {
   "id": "chr-dam-holding-aps",
   "name": "CHR. DAM HOLDING ApS",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5534,7 +5562,7 @@
  {
   "id": "christian-kirk-rasmussen",
   "name": "Christian Kirk Rasmussen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5546,7 +5574,7 @@
  {
   "id": "reedtz-fodbold-aps",
   "name": "Reedtz Fodbold ApS",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": false,
@@ -5558,7 +5586,7 @@
  {
   "id": "christoffer-reedtz",
   "name": "Christoffer Reedtz",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5570,7 +5598,7 @@
  {
   "id": "alexander-damgaard-reedtz",
   "name": "Alexander Damgaard Reedtz",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "DNK",
   "ubo_country": "DNK",
   "state_link": null,
@@ -5582,7 +5610,7 @@
  {
   "id": "marc-coucke-and-co-shareholders-joris-ide-mauvea",
   "name": "Marc Coucke and co-shareholders (Joris Ide, Mauveavie, Michael Verschueren, Hans Beerlandt, Étienne Davignon)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5594,7 +5622,7 @@
  {
   "id": "consortium-of-antwerp-based-investors-led-by-wou",
   "name": "Consortium of Antwerp-based investors led by Wouter Vandenhaute (incl. Toby Alderweireld, Jacques Vandermeiren)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5606,7 +5634,7 @@
  {
   "id": "paul-gheysens-gheysens-family",
   "name": "Paul Gheysens / Gheysens family",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5618,7 +5646,7 @@
  {
   "id": "as-monaco-fc-dmitry-rybolovlev",
   "name": "AS Monaco FC (Dmitry Rybolovlev)",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "MCO",
   "ubo_country": "RUS",
   "state_link": null,
@@ -5630,7 +5658,7 @@
  {
   "id": "fabien-debecq-and-mehdi-bayat",
   "name": "Fabien Debecq and Mehdi Bayat",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5642,7 +5670,7 @@
  {
   "id": "david-helmer",
   "name": "David Helmer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5654,7 +5682,7 @@
  {
   "id": "grizzly-sports-bart-verhaeghe-peter-vanhecke-jan",
   "name": "Grizzly Sports (Bart Verhaeghe, Peter Vanhecke, Jan Boone)",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5666,7 +5694,7 @@
  {
   "id": "bart-verhaeghe-peter-vanhecke-jan-boone",
   "name": "Bart Verhaeghe, Peter Vanhecke, Jan Boone",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5690,7 +5718,7 @@
  {
   "id": "krc-genk-n-v-shareholders-local-shareholder-base",
   "name": "KRC Genk N.V. shareholders (local shareholder base) plus NXTPLAY (Thibaut Courtois and partners, minority)",
-  "type": "corporate",
+  "type": "members",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5702,7 +5730,7 @@
  {
   "id": "krospoint",
   "name": "KrosPoint",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5714,7 +5742,7 @@
  {
   "id": "sam-baro",
   "name": "Sam Baro",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5726,7 +5754,7 @@
  {
   "id": "salvatore-curaba-with-300-supporter-shareholders",
   "name": "Salvatore Curaba (with ~300 supporter-shareholders)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5738,7 +5766,7 @@
  {
   "id": "philippe-van-esch",
   "name": "Philippe van Esch",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": null,
@@ -5750,7 +5778,7 @@
  {
   "id": "king-power-international-co-ltd",
   "name": "King Power International Co Ltd",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "THA",
   "ubo_country": "THA",
   "state_link": null,
@@ -5774,7 +5802,7 @@
  {
   "id": "sdl-holding",
   "name": "SDL Holding",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "BEL",
   "ubo_country": "ITA",
   "state_link": null,
@@ -5786,7 +5814,7 @@
  {
   "id": "giacomo-angelini",
   "name": "Giacomo Angelini",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "ITA",
   "state_link": null,
@@ -5798,7 +5826,7 @@
  {
   "id": "bruno-venanzi",
   "name": "Bruno Venanzi",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5810,7 +5838,7 @@
  {
   "id": "advantage-capital-holdings-a-cap",
   "name": "Advantage Capital Holdings (A-CAP)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -5822,7 +5850,7 @@
  {
   "id": "langford-holdings-limited",
   "name": "Langford Holdings Limited",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -5834,7 +5862,7 @@
  {
   "id": "alex-muzio",
   "name": "Alex Muzio",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "GBR",
   "ubo_country": "GBR",
   "state_link": null,
@@ -5846,7 +5874,7 @@
  {
   "id": "oktay-ercan",
   "name": "Oktay Ercan",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "TUR",
   "ubo_country": "TUR",
   "state_link": null,
@@ -5858,7 +5886,7 @@
  {
   "id": "tony-beeuwsaert",
   "name": "Tony Beeuwsaert",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BEL",
   "ubo_country": "BEL",
   "state_link": null,
@@ -5870,7 +5898,7 @@
  {
   "id": "bolt-ado-den-haag-llc",
   "name": "Bolt ADO Den Haag LLC",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -5906,7 +5934,7 @@
  {
   "id": "az-holding-b-v",
   "name": "AZ Holding B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -5966,7 +5994,7 @@
  {
   "id": "noabers-fc-twente-b-v",
   "name": "Noabers FC Twente B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -5990,7 +6018,7 @@
  {
   "id": "frans-van-seumeren-holding-b-v",
   "name": "Frans van Seumeren Holding B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6002,7 +6030,7 @@
  {
   "id": "frans-van-seumeren",
   "name": "Frans van Seumeren",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": null,
@@ -6038,7 +6066,7 @@
  {
   "id": "agd-sports-management",
   "name": "AGD Sports Management",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6050,7 +6078,7 @@
  {
   "id": "principion-holding-b-v",
   "name": "Principion Holding B.V.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6086,7 +6114,7 @@
  {
   "id": "ron-quaedvlieg",
   "name": "Ron Quaedvlieg",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6098,7 +6126,7 @@
  {
   "id": "jos-van-de-mortel",
   "name": "Jos van de Mortel",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6110,7 +6138,7 @@
  {
   "id": "kowet-b-v",
   "name": "KOWET B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6122,7 +6150,7 @@
  {
   "id": "kees-vierhouten-group",
   "name": "Kees Vierhouten Group",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": null,
@@ -6134,7 +6162,7 @@
  {
   "id": "de-vroome-beheer-b-v",
   "name": "De Vroome Beheer B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6146,7 +6174,7 @@
  {
   "id": "hans-de-vroome",
   "name": "Hans de Vroome",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": null,
@@ -6206,7 +6234,7 @@
  {
   "id": "s-c-heerenveen-holding-b-v",
   "name": "S.C. Heerenveen Holding B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6266,7 +6294,7 @@
  {
   "id": "willem-ii-holding-b-v",
   "name": "Willem II Holding B.V.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "NLD",
   "ubo_country": "NLD",
   "state_link": false,
@@ -6290,7 +6318,7 @@
  {
   "id": "fc-basel-holding-ag",
   "name": "FC Basel Holding AG",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6302,7 +6330,7 @@
  {
   "id": "david-degen",
   "name": "David Degen",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6314,7 +6342,7 @@
  {
   "id": "andreas-rey",
   "name": "Andreas Rey",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6326,7 +6354,7 @@
  {
   "id": "ursula-rey-krayer",
   "name": "Ursula Rey-Krayer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6338,7 +6366,7 @@
  {
   "id": "johannes-barth-marco-gadola-dani-buchi-dan-holzm",
   "name": "Johannes Barth, Marco Gadola, Dani Büchi, Dan Holzmann (group)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6350,7 +6378,7 @@
  {
   "id": "manor-ag-j-safra-sarasin-novasearch-ag-mch-group",
   "name": "Manor AG, J. Safra Sarasin, Novasearch AG, MCH Group AG, Weitnauer Holding AG (group)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6362,7 +6390,7 @@
  {
   "id": "bernhard-burgener",
   "name": "Bernhard Burgener",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6374,7 +6402,7 @@
  {
   "id": "bridge-football-group-switzerland-ag",
   "name": "Bridge Football Group Switzerland AG",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "CHE",
   "ubo_country": "CHN",
   "state_link": null,
@@ -6386,7 +6414,7 @@
  {
   "id": "bridge-football-group",
   "name": "Bridge Football Group",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -6398,7 +6426,7 @@
  {
   "id": "champion-union-hk-holding-limited",
   "name": "Champion Union HK Holding Limited",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -6410,7 +6438,7 @@
  {
   "id": "los-angeles-fc",
   "name": "Los Angeles FC",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -6422,7 +6450,7 @@
  {
   "id": "angelo-renzetti",
   "name": "Angelo Renzetti",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6434,7 +6462,7 @@
  {
   "id": "fcl-holding-ag",
   "name": "FCL Holding AG",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6446,7 +6474,7 @@
  {
   "id": "fondation-1890",
   "name": "Fondation 1890",
-  "type": "corporate",
+  "type": "members",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6458,7 +6486,7 @@
  {
   "id": "christian-constantin",
   "name": "Christian Constantin",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6470,7 +6498,7 @@
  {
   "id": "dispersed-private-shareholders-no-controlling-ow",
   "name": "Dispersed private shareholders (no controlling owner identified)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6482,7 +6510,7 @@
  {
   "id": "berner-oberland-united-ag",
   "name": "Berner Oberland United AG",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6494,7 +6522,7 @@
  {
   "id": "alexander-luhr",
   "name": "Alexander Lühr",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6518,7 +6546,7 @@
  {
   "id": "beat-fahrni",
   "name": "Beat Fahrni",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6530,7 +6558,7 @@
  {
   "id": "house-of-liechtenstein-per-secondary-sources",
   "name": "House of Liechtenstein (per secondary sources)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "LIE",
   "ubo_country": "LIE",
   "state_link": null,
@@ -6542,7 +6570,7 @@
  {
   "id": "joggi-rihs-hans-ueli-rihs-and-family-with-stefan",
   "name": "Jöggi Rihs (Hans-Ueli Rihs) and family, with Stefan Rihs and Christoph Spycher as minority co-owners",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6554,31 +6582,33 @@
  {
   "id": "kilmer-sports-ventures-larry-tanenbaum",
   "name": "Kilmer Sports Ventures (Larry Tanenbaum)",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": null,
   "note": {
    "en": "Club statement: Kilmer Sports became sole shareholder of ASSE on 3 June 2024, acquiring the shares of Roland Romeyer and Bernard Caïazzo; Ivan Gazidis appointed president. Tanenbaum's Nov 2026 sale of his MLSE stake to Rogers (C$4.35bn) concerns MLSE, not ASSE.",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "larry-tanenbaum",
   "name": "Larry Tanenbaum",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": null,
   "note": {
    "en": "",
    "it": ""
-  }
+  },
+  "us_franchise": true
  },
  {
   "id": "bernard-caiazzo-and-roland-romeyer",
   "name": "Bernard Caïazzo and Roland Romeyer",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6590,7 +6620,7 @@
  {
   "id": "krishen-sud",
   "name": "Krishen Sud",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -6602,7 +6632,7 @@
  {
   "id": "chien-lee",
   "name": "Chien Lee",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -6614,7 +6644,7 @@
  {
   "id": "sino-american-investment-fund-2020-takeover",
   "name": "Sino-American investment fund (2020 takeover)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": null,
   "ubo_country": null,
   "state_link": null,
@@ -6626,7 +6656,7 @@
  {
   "id": "nicollin-family-laurent-nicollin",
   "name": "Nicollin family (Laurent Nicollin)",
-  "type": "family",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6638,7 +6668,7 @@
  {
   "id": "jean-pierre-caillot",
   "name": "Jean-Pierre Caillot",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6650,7 +6680,7 @@
  {
   "id": "bernard-serin",
   "name": "Bernard Serin",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6662,7 +6692,7 @@
  {
   "id": "carlo-molinari-era",
   "name": "Carlo Molinari era",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6674,7 +6704,7 @@
  {
   "id": "bernard-laporte-fray",
   "name": "Bernard Laporte-Fray",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6686,7 +6716,7 @@
  {
   "id": "patrice-haddad",
   "name": "Patrice Haddad",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6698,7 +6728,7 @@
  {
   "id": "philippe-rey-gorrez",
   "name": "Philippe Rey-Gorrez",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6710,7 +6740,7 @@
  {
   "id": "pierre-henri-deballon",
   "name": "Pierre-Henri Deballon",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6722,7 +6752,7 @@
  {
   "id": "amissos-group-yuksel-yldrm",
   "name": "Amissos Group (Yüksel Yıldırım)",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "TUR",
   "ubo_country": "TUR",
   "state_link": null,
@@ -6734,7 +6764,7 @@
  {
   "id": "yuksel-yldrm",
   "name": "Yüksel Yıldırım",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "TUR",
   "ubo_country": "TUR",
   "state_link": null,
@@ -6746,7 +6776,7 @@
  {
   "id": "pierre-olivier-murat",
   "name": "Pierre-Olivier Murat",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6758,7 +6788,7 @@
  {
   "id": "waldemar-kita",
   "name": "Waldemar Kita",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "POL",
   "state_link": null,
@@ -6782,7 +6812,7 @@
  {
   "id": "stade-lavallois-entrepreneur-collective-lactalis",
   "name": "Stade Lavallois entrepreneur collective (Lactalis, Lucas, Actual, Procogest, Séché, Gruau, SEPAL, V and B)",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6794,7 +6824,7 @@
  {
   "id": "sas-tango",
   "name": "SAS Tango",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6806,7 +6836,7 @@
  {
   "id": "stephane-tessier-abl-finance",
   "name": "Stéphane Tessier (ABL Finance)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6818,7 +6848,7 @@
  {
   "id": "ahmet-schaefer-coresports-alliance",
   "name": "Ahmet Schaefer (Coresports Alliance)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHE",
   "ubo_country": "CHE",
   "state_link": null,
@@ -6830,7 +6860,7 @@
  {
   "id": "fcsm-2028-consortium-local-investors-sociochaux-",
   "name": "FCSM 2028 consortium (local investors + Sociochaux supporters' association)",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6854,7 +6884,7 @@
  {
   "id": "psa-peugeot-citroen",
   "name": "PSA Peugeot Citroën",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6866,7 +6896,7 @@
  {
   "id": "tech-pro-technology",
   "name": "Tech Pro Technology",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -6878,7 +6908,7 @@
  {
   "id": "nenking-group",
   "name": "Nenking Group",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CHN",
   "ubo_country": "CHN",
   "state_link": null,
@@ -6890,7 +6920,7 @@
  {
   "id": "stephane-rosnoblet",
   "name": "Stéphane Rosnoblet",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6902,7 +6932,7 @@
  {
   "id": "index-corporation-japan",
   "name": "Index Corporation (Japan)",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "JPN",
   "ubo_country": "JPN",
   "state_link": null,
@@ -6914,7 +6944,7 @@
  {
   "id": "city-of-grenoble",
   "name": "City of Grenoble",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "FRA",
   "ubo_country": "FRA",
   "state_link": null,
@@ -6926,7 +6956,7 @@
  {
   "id": "luhay-hamido",
   "name": "Luhay Hamido",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,
@@ -6938,7 +6968,7 @@
  {
   "id": "skyline-spain-2016-s-l",
   "name": "Skyline Spain 2016 S.L.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ESP",
   "ubo_country": "VEN",
   "state_link": false,
@@ -6950,7 +6980,7 @@
  {
   "id": "georges-david-kabchi-zakia",
   "name": "Georges David Kabchi Zakia",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "VEN",
   "ubo_country": "VEN",
   "state_link": null,
@@ -6962,7 +6992,7 @@
  {
   "id": "fenix-entertainment-grupo-360",
   "name": "Fénix Entertainment (Grupo 360)",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ARG",
   "ubo_country": "ARG",
   "state_link": false,
@@ -6974,7 +7004,7 @@
  {
   "id": "marcelo-figoli",
   "name": "Marcelo Fígoli",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ARG",
   "ubo_country": "ARG",
   "state_link": null,
@@ -6986,7 +7016,7 @@
  {
   "id": "haralabos-voulgaris",
   "name": "Haralabos Voulgaris",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "CAN",
   "ubo_country": "CAN",
   "state_link": false,
@@ -6998,7 +7028,7 @@
  {
   "id": "el-flautista-s-l",
   "name": "El Flautista S.L.",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,
@@ -7022,7 +7052,7 @@
  {
   "id": "strive-sports-and-entertainment-wll",
   "name": "Strive Sports and Entertainment WLL",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "BHR",
   "ubo_country": "BHR",
   "state_link": true,
@@ -7034,7 +7064,7 @@
  {
   "id": "sheikh-nasser-bin-hamad-al-khalifa",
   "name": "Sheikh Nasser bin Hamad Al Khalifa",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "BHR",
   "ubo_country": "BHR",
   "state_link": null,
@@ -7046,7 +7076,7 @@
  {
   "id": "park-bench-cf-llc",
   "name": "Park Bench CF LLC",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -7058,7 +7088,7 @@
  {
   "id": "kosmos",
   "name": "Kosmos",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,
@@ -7070,7 +7100,7 @@
  {
   "id": "gerard-pique",
   "name": "Gerard Piqué",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -7082,7 +7112,7 @@
  {
   "id": "grupo-cierco",
   "name": "Grupo Cierco",
-  "type": "corporate",
+  "type": "entrepreneur",
   "hq_country": "AND",
   "ubo_country": "AND",
   "state_link": false,
@@ -7094,7 +7124,7 @@
  {
   "id": "fc-andorra-association-members",
   "name": "FC Andorra association / members",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "AND",
   "ubo_country": "AND",
   "state_link": null,
@@ -7106,7 +7136,7 @@
  {
   "id": "daxian-2009-s-l",
   "name": "Daxian 2009 S.L.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ESP",
   "ubo_country": "CHN",
   "state_link": false,
@@ -7130,7 +7160,7 @@
  {
   "id": "andy-kohlberg-led-shareholder-group",
   "name": "Andy Kohlberg-led shareholder group",
-  "type": "us_sports_group",
+  "type": "sports_group",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": false,
@@ -7142,7 +7172,7 @@
  {
   "id": "robert-sarver",
   "name": "Robert Sarver",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "USA",
   "ubo_country": "USA",
   "state_link": null,
@@ -7154,7 +7184,7 @@
  {
   "id": "grupo-pachuca",
   "name": "Grupo Pachuca",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": false,
@@ -7166,7 +7196,7 @@
  {
   "id": "jesus-martinez-patino",
   "name": "Jesús Martínez Patiño",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": null,
@@ -7190,7 +7220,7 @@
  {
   "id": "grupo-carso-previous-investor-group",
   "name": "Grupo Carso / previous investor group",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": null,
@@ -7202,7 +7232,7 @@
  {
   "id": "orlegi-sports",
   "name": "Orlegi Sports",
-  "type": "mco_holding",
+  "type": "sports_group",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": false,
@@ -7214,7 +7244,7 @@
  {
   "id": "alejandro-irarragorri",
   "name": "Alejandro Irarragorri",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": null,
@@ -7226,7 +7256,7 @@
  {
   "id": "fernandez-family-previous-ownership-group",
   "name": "Fernández family / previous ownership group",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": null,
@@ -7238,7 +7268,7 @@
  {
   "id": "ignite-sports-spain-s-l-u",
   "name": "Ignite Sports Spain S.L.U.",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "ESP",
   "ubo_country": "MEX",
   "state_link": false,
@@ -7250,7 +7280,7 @@
  {
   "id": "gabriel-solares",
   "name": "Gabriel Solares",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "MEX",
   "ubo_country": "MEX",
   "state_link": null,
@@ -7274,7 +7304,7 @@
  {
   "id": "tara-sports-2018-s-l-ronaldo-led-investor-group",
   "name": "Tara Sports 2018 S.L. / Ronaldo-led investor group",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -7286,7 +7316,7 @@
  {
   "id": "saudi-investment-group-led-by-smc-group",
   "name": "Saudi investment group led by SMC Group",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "SAU",
   "ubo_country": "SAU",
   "state_link": false,
@@ -7298,7 +7328,7 @@
  {
   "id": "mohamed-al-khereiji",
   "name": "Mohamed Al-Khereiji",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "SAU",
   "ubo_country": "SAU",
   "state_link": null,
@@ -7310,7 +7340,7 @@
  {
   "id": "cr7-sports-investments",
   "name": "CR7 Sports Investments",
-  "type": "corporate",
+  "type": "vehicle",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": false,
@@ -7322,7 +7352,7 @@
  {
   "id": "cristiano-ronaldo",
   "name": "Cristiano Ronaldo",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "PRT",
   "ubo_country": "PRT",
   "state_link": null,
@@ -7334,7 +7364,7 @@
  {
   "id": "turki-al-alsheikh",
   "name": "Turki Al Alsheikh",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "SAU",
   "ubo_country": "SAU",
   "state_link": null,
@@ -7346,7 +7376,7 @@
  {
   "id": "miguel-angel-ramirez-alonso",
   "name": "Miguel Ángel Ramírez Alonso",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,
@@ -7358,7 +7388,7 @@
  {
   "id": "rayco-garcia",
   "name": "Rayco García Cabrera",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,
@@ -7370,7 +7400,7 @@
  {
   "id": "jose-miguel-garrido",
   "name": "José Miguel Garrido",
-  "type": "individual",
+  "type": "entrepreneur",
   "hq_country": "ESP",
   "ubo_country": "ESP",
   "state_link": false,

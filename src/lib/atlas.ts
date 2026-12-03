@@ -8,7 +8,7 @@ import fxJson from '@data/fx_rates.json'
 
 export type L10n = { en: string; it: string }
 export type Club = { id: string; name: string; league: string; country: string; city: string; stadium: string | null; ownership_model: string; coverage: 'full' | 'base' }
-export type Owner = { id: string; name: string; type: string; hq_country: string; ubo_country: string; state_link: string | null; note: L10n }
+export type Owner = { id: string; name: string; type: string; hq_country: string; ubo_country: string; state_link: string | null; note: L10n; us_franchise?: boolean }
 export type Stake = { id: string; owner: string; target_type: 'club' | 'owner'; target: string; pct: number | null; control: boolean; start: string | null; end: string | null; vehicle: string | null; sources: string[]; confidence: 'A' | 'B' | 'C'; verification: 'verified' | 'to_verify'; last_checked: string }
 export type Stadium = { id: string; name: string; city: string; capacity: number; opened: number; club_owned: string; owner_type: string; note: L10n; verification: string }
 export type League = { id: string; name: string; country: string | null; tier: number | null; coverage: string }
@@ -147,6 +147,12 @@ export type HoldingFilter = { mode: 'all' | Mode; level: 'all' | Level }
 export const matches = (e: Exposure, f: HoldingFilter) => (f.mode === 'all' || e.mode === f.mode) && (f.level === 'all' || e.level === f.level)
 export const exposuresOfClub = (clubId: string) => exposures().filter((e) => e.club === clubId)
 export const exposuresOfOwner = (ownerId: string) => exposures().filter((e) => e.owner === ownerId)
+/** Multi-club: current stakes (direct or indirect) in 2+ clubs, controlling at least one. Computed, never stored. */
+export function isMultiClub(ownerId: string) {
+  const ex = exposuresOfOwner(ownerId)
+  return new Set(ex.map((e) => e.club)).size >= 2 && ex.some((e) => e.level === 'majority')
+}
+export const ownerTags = (o: Owner) => [...(isMultiClub(o.id) ? ['multi' as const] : []), ...(o.us_franchise ? ['franchise' as const] : [])]
 /** Country of the capital behind an exposure. */
 export const capitalCountry = (e: Exposure) => { const c = ownerById[e.owner]?.ubo_country; return c ? nation(c) : null }
 /** Countries whose capital reaches a club under the filter. */

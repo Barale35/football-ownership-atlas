@@ -473,12 +473,12 @@
   "id": "vsports",
   "name": "V Sports (Nassef Sawiris, Wes Edens)",
   "type": "entrepreneur",
-  "hq_country": "GBR",
+  "hq_country": "LUX",
   "ubo_country": "EGY",
   "state_link": null,
   "note": {
-   "en": "Sawiris (Egypt) is the largest shareholder alongside Wes Edens (USA).",
-   "it": "Sawiris (Egitto) è il primo azionista insieme a Wes Edens (USA)."
+   "en": "Luxembourg holding (V Sports S.C.S.) jointly controlled by Nassef Sawiris (Egypt) and Wes Edens (USA); Atairos (USA) holds a minority stake since April 2024. Origin shown as Egypt; the US share is counted through Edens and Atairos.",
+   "it": "Holding lussemburghese (V Sports S.C.S.) a controllo congiunto di Nassef Sawiris (Egitto) e Wes Edens (USA); Atairos (USA) ha una quota di minoranza da aprile 2024. Origine indicata come Egitto; la quota USA è conteggiata tramite Edens e Atairos."
   },
   "us_franchise": true
  },
@@ -10563,6 +10563,43 @@
   "note": {
    "en": "",
    "it": ""
+  }
+ },
+ {
+  "id": "nassef-sawiris",
+  "name": "Nassef Sawiris",
+  "type": "entrepreneur",
+  "hq_country": "EGY",
+  "ubo_country": "EGY",
+  "state_link": null,
+  "note": {
+   "en": "Co-founder of V Sports with Wes Edens.",
+   "it": "Cofondatore di V Sports con Wes Edens."
+  }
+ },
+ {
+  "id": "wes-edens",
+  "name": "Wes Edens",
+  "type": "entrepreneur",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Co-founder of V Sports with Nassef Sawiris; co-owner of the NBA's Milwaukee Bucks.",
+   "it": "Cofondatore di V Sports con Nassef Sawiris; comproprietario dei Milwaukee Bucks (NBA)."
+  },
+  "us_franchise": true
+ },
+ {
+  "id": "atairos",
+  "name": "Atairos",
+  "type": "private_equity",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Comcast-backed investment firm led by Michael Angelakis (New York, Philadelphia).",
+   "it": "Società d'investimento sostenuta da Comcast e guidata da Michael Angelakis (New York, Filadelfia)."
   }
  }
 ]

@@ -17651,5 +17651,59 @@
   "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
+ },
+ {
+  "target_type": "owner",
+  "target": "vsports",
+  "end": null,
+  "vehicle": null,
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "id": "vsports-sawiris-2018",
+  "owner": "nassef-sawiris",
+  "pct": null,
+  "control": true,
+  "start": "2018-07",
+  "sources": [
+   "https://avfc.co.uk/news/2024/april/12/club-statement",
+   "https://www.avfc.co.uk/news/2023/december/15/v-sports-announces-investment-from-atairos"
+  ],
+  "confidence": "A"
+ },
+ {
+  "target_type": "owner",
+  "target": "vsports",
+  "end": null,
+  "vehicle": null,
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "id": "vsports-edens-2018",
+  "owner": "wes-edens",
+  "pct": null,
+  "control": true,
+  "start": "2018-07",
+  "sources": [
+   "https://avfc.co.uk/news/2024/april/12/club-statement",
+   "https://www.avfc.co.uk/news/2023/december/15/v-sports-announces-investment-from-atairos"
+  ],
+  "confidence": "A"
+ },
+ {
+  "target_type": "owner",
+  "target": "vsports",
+  "end": null,
+  "vehicle": null,
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "id": "vsports-atairos-2024",
+  "owner": "atairos",
+  "pct": null,
+  "control": false,
+  "start": "2024-04",
+  "sources": [
+   "https://avfc.co.uk/news/2024/april/12/club-statement",
+   "https://www.expressandstar.com/sport/football/aston-villa/billionaire-businessman-joins-aston-villa-board-5815509"
+  ],
+  "confidence": "A"
  }
 ]

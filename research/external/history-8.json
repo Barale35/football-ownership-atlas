@@ -1,0 +1,337 @@
+{
+  "scope": "Ownership history since 2000",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "randers-fc",
+      "name": "Randers FC",
+      "history": [
+        { "owner_name": "Randers FC Holding and local shareholders (Randers Freja FC Professionel Fodboldklub A/S, becoming Randers FC in 2003)", "owner_type": "other", "ubo_country": "DNK", "start": "pre-2000", "end": "2026-08-28", "pct": null, "sources": ["[https://randersfc.dk/klubben/historien](https://randersfc.dk/klubben/historien)", "[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)"], "confidence": "C", "note": "Randers FC Holding was the 'hidtidige hovedaktionær' (previous main shareholder) before the Suzuyo deal. Its percentage and the control chain 2000-2026 were not established." },
+        { "owner_name": "Suzuyo (Japanese family group, owner of Shimizu S-Pulse)", "owner_type": "corporate", "ubo_country": "JPN", "start": "2026-08-28", "end": null, "pct": 80, "sources": ["[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)", "[https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/skraekhistorier-gjorde-ejerskifte-i-randers-til-en-langstrakt-affaere/11271483](https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/skraekhistorier-gjorde-ejerskifte-i-randers-til-en-langstrakt-affaere/11271483)"], "confidence": "B", "note": "Took 80% of the shares; Randers FC Holding keeps 20%. One aggregator gives 19 Dec 2024 as the date; the club's own report says late August 2026." }
+      ],
+      "deals": [
+        { "date": "2026-08-28", "buyer": "Suzuyo", "seller": "Randers FC Holding", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "silkeborg-if",
+      "name": "Silkeborg IF",
+      "history": [
+        { "owner_name": "Silkeborg IF Invest A/S (listed, dispersed local shareholders)", "owner_type": "corporate", "ubo_country": "DNK", "start": "pre-2000", "end": "2024-12-11", "pct": null, "sources": ["[https://ugebrev.dk/flashnews/kultur/medier-sport/silkeborg-if-invest-saelger-fodbolden-for-162-mio-kr/](https://ugebrev.dk/flashnews/kultur/medier-sport/silkeborg-if-invest-saelger-fodbolden-for-162-mio-kr/)", "[https://www.silkeborgif.com/investor-relations/](https://www.silkeborgif.com/investor-relations/)"], "confidence": "C", "note": "Largest holders included Kent Madsen (19.02%) and Dahl-Nielsen Holding (11.89%). The football company Silkeborg IF A/S was founded 21 Dec 2001; control before that was not established." },
+        { "owner_name": "Trivela Group (USA)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024-12-11", "end": null, "pct": 80, "sources": ["[https://www.dr.dk/sporten/fodbold/superliga/mco-er-det-nye-smarte-begreb-i-dansk-topfodbold-men-hvorfor-egentlig](https://www.dr.dk/sporten/fodbold/superliga/mco-er-det-nye-smarte-begreb-i-dansk-topfodbold-men-hvorfor-egentlig)", "[https://jyllands-posten.dk/sport/fodbold/ECE17726553/silkeborg-if-kommer-officielt-paa-amerikanske-haender](https://jyllands-posten.dk/sport/fodbold/ECE17726553/silkeborg-if-kommer-officielt-paa-amerikanske-haender)"], "confidence": "B", "note": "Agreement announced 19 Nov 2024; officially completed December 2024. Silkeborg IF Invest keeps 20%." }
+      ],
+      "deals": [
+        { "date": "2024-12-11", "buyer": "Trivela Group", "seller": "Silkeborg IF Invest A/S", "stake_pct": 80, "price_eur": null, "price_original": { "amount": 120000000, "currency": "DKK" }, "includes_debt": null, "sources": ["[https://www.dr.dk/sporten/fodbold/superliga/mco-er-det-nye-smarte-begreb-i-dansk-topfodbold-men-hvorfor-egentlig](https://www.dr.dk/sporten/fodbold/superliga/mco-er-det-nye-smarte-begreb-i-dansk-topfodbold-men-hvorfor-egentlig)"], "confidence": "B", "note": "DR reports DKK 120m initially for 80%. A trade-press headline gives DKK 162m for the football business, so I left the EUR figure null." }
+      ]
+    },
+    {
+      "id": "sonderjyske",
+      "name": "SønderjyskE Fodbold",
+      "history": [
+        { "owner_name": "Local owners and shareholders (Haderslev FK / HFK Sønderjylland, later SønderjyskE)", "owner_type": "other", "ubo_country": "DNK", "start": "pre-2000", "end": "2020-09", "pct": null, "sources": ["[https://fodboldidanmark.dk/soenderjyske/](https://fodboldidanmark.dk/soenderjyske/)"], "confidence": "C", "note": "Ownership before 2020 was not established (see open questions)." },
+        { "owner_name": "Robert Michael Platek (USA)", "owner_type": "individual", "ubo_country": "USA", "start": "2020-09", "end": "2022-08", "pct": null, "sources": ["[https://fodboldidanmark.dk/soenderjyske/](https://fodboldidanmark.dk/soenderjyske/)", "[https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske](https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske)"], "confidence": "B", "note": "American ownership of almost two years; Platek later invested in Spezia and Casa Pia." },
+        { "owner_name": "Davidsen family (Davidsens Tømmerhandel) and MKH Fodbold A/S (Euro-Steel, Morten Kristoffer Larsen / Markus Kristoffer Hansen)", "owner_type": "family", "ubo_country": "DNK", "start": "2022-08", "end": null, "pct": null, "sources": ["[https://da.wikipedia.org/wiki/S%C3%B8nderjyske_Fodbold](https://da.wikipedia.org/wiki/S%C3%B8nderjyske_Fodbold)", "[https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske](https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske)"], "confidence": "B", "note": "Club returned to local hands." }
+      ],
+      "deals": [
+        { "date": "2022-08", "buyer": "Davidsen family and MKH Fodbold A/S", "seller": "Robert Platek", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske](https://bygtek.dk/artikel/trae/davidsen-bliver-medejere-af-snderjyske)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "viborg-ff",
+      "name": "Viborg FF",
+      "history": [],
+      "deals": []
+    },
+    {
+      "id": "ado-den-haag",
+      "name": "ADO Den Haag",
+      "history": [
+        { "owner_name": "Club / local shareholders (pre-United Vansen)", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": "2014-06-24", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/ADO_Den_Haag](https://nl.wikipedia.org/wiki/ADO_Den_Haag)"], "confidence": "C", "note": "Ownership 2000-2014 was not established." },
+        { "owner_name": "United Vansen International Sports Co. (Wang Hui, China)", "owner_type": "corporate", "ubo_country": "CHN", "start": "2014-06-24", "end": "2022-02-25", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/ADO_Den_Haag](https://nl.wikipedia.org/wiki/ADO_Den_Haag)", "[https://www.ftm.nl/artikelen/ado-den-haag-chinese-eigenaar](https://www.ftm.nl/artikelen/ado-den-haag-chinese-eigenaar)"], "confidence": "B", "note": "Announced June 2014; some sources say the takeover was official in 2015." },
+        { "owner_name": "Bolt ADO Den Haag Holding LLC (David Blitzer / Bolt Football Holdings)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022-02-25", "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/ADO_Den_Haag](https://nl.wikipedia.org/wiki/ADO_Den_Haag)", "[https://mena.nl/mededinging/deal-ado-den-haag-dichtbij-na-groen-licht-rechtbank](https://mena.nl/mededinging/deal-ado-den-haag-dichtbij-na-groen-licht-rechtbank)"], "confidence": "B", "note": "Shares passed to Blitzer's Bolt in February 2022 after court approval." }
+      ],
+      "deals": [
+        { "date": "2014-06-24", "buyer": "United Vansen", "seller": "Previous shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": 8900000, "currency": "USD" }, "includes_debt": null, "sources": ["[https://it.wikipedia.org/wiki/Haaglandse_Football_Club_Alles_Door_Oefening_Den_Haag](https://it.wikipedia.org/wiki/Haaglandse_Football_Club_Alles_Door_Oefening_Den_Haag)"], "confidence": "C", "note": "Reported $8.9m (single source)." },
+        { "date": "2022-02-25", "buyer": "Bolt ADO Den Haag Holding LLC", "seller": "United Vansen", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://mena.nl/mededinging/deal-ado-den-haag-dichtbij-na-groen-licht-rechtbank](https://mena.nl/mededinging/deal-ado-den-haag-dichtbij-na-groen-licht-rechtbank)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "ajax",
+      "name": "AFC Ajax",
+      "history": [
+        { "owner_name": "Vereniging AFC Ajax (members' association; 73% of AFC Ajax NV)", "owner_type": "members", "ubo_country": "NLD", "start": "1998-05-01", "end": null, "pct": 73, "sources": ["[https://www.ajax.nl/media/asllael3/ajax-jaarverslag-2023-2024.pdf](https://www.ajax.nl/media/asllael3/ajax-jaarverslag-2023-2024.pdf)", "[https://www.ajax.nl/artikelen/mister-ajax-viert-jubileum-maar-wie-zijn-oudste-en-trouwste-ajacieden](https://www.ajax.nl/artikelen/mister-ajax-viert-jubileum-maar-wie-zijn-oudste-en-trouwste-ajacieden)"], "confidence": "A", "note": "NV founded 1 May 1998 and listed; the association holds the majority and a special share with veto rights. Other holders include the Strating family (~8.9%) and Goldman Sachs AM (5.29%)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "az",
+      "name": "AZ Alkmaar",
+      "history": [
+        { "owner_name": "Dirk Scheringa (Frisia / DSB)", "owner_type": "individual", "ubo_country": "NLD", "start": "pre-2000", "end": "2010-03", "pct": null, "sources": ["[https://www.az.nl/club/over-ons/historie](https://www.az.nl/club/over-ons/historie)", "[https://www.az.nl/nl/nieuws/year/2010](https://www.az.nl/nl/nieuws/year/2010)"], "confidence": "B", "note": "Scheringa rescued the club in the early 1990s. He stepped down as chairman in October 2009 after DSB Bank collapsed and said farewell as owner in March 2010." },
+        { "owner_name": "Stichting AZ Alkmaar (after DSB Beheer's curators sold all shares)", "owner_type": "other", "ubo_country": "NLD", "start": "2010-03", "end": null, "pct": null, "sources": ["[https://www.az.nl/nl/nieuws/year/2010](https://www.az.nl/nl/nieuws/year/2010)"], "confidence": "C", "note": "The curators of DSB Beheer agreed the sale of all shares with Stichting AZ Alkmaar in 2010. Current shareholder structure and any later changes were not verified." }
+      ],
+      "deals": [
+        { "date": "2010", "buyer": "Stichting AZ Alkmaar", "seller": "DSB Beheer (curators)", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.az.nl/nl/nieuws/year/2010](https://www.az.nl/nl/nieuws/year/2010)"], "confidence": "C", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "excelsior-rotterdam",
+      "name": "Excelsior Rotterdam",
+      "history": [
+        { "owner_name": "Stichting Betaald Voetbal Excelsior (Feyenoord satellite club 1996/97 to 2015)", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": "2013", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Excelsior_Rotterdam](https://nl.wikipedia.org/wiki/Excelsior_Rotterdam)", "[https://excelsiorrotterdam.nl/club/historie/](https://excelsiorrotterdam.nl/club/historie/)"], "confidence": "C", "note": "The cooperation with Feyenoord ended in summer 2015; sources differ on whether it was a formal ownership link." },
+        { "owner_name": "Wouter Gudde & Ferry de Haan", "owner_type": "individual", "ubo_country": "NLD", "start": "2013", "end": null, "pct": null, "sources": ["[https://mystiquejerseys.com/pages/excelsior-rotterdam-fanfile](https://mystiquejerseys.com/pages/excelsior-rotterdam-fanfile)"], "confidence": "C", "note": "They took over in 2013-14 and ended the dependence on Feyenoord. Single weak source; current owner not verified." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-groningen",
+      "name": "FC Groningen",
+      "history": [
+        { "owner_name": "FC Groningen Beheer B.V. (sole shareholder: the club's foundation / holding board)", "owner_type": "members", "ubo_country": "NLD", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://www.sikkom.nl/actueel/Machtsstrijd-in-de-Euroborg-van-wie-is-FC-Groningen-eigenlijk-28738689.html](https://www.sikkom.nl/actueel/Machtsstrijd-in-de-Euroborg-van-wie-is-FC-Groningen-eigenlijk-28738689.html)", "[https://www.svfcgroningen.nl/2023/11/10/uitleg-van-de-501/](https://www.svfcgroningen.nl/2023/11/10/uitleg-van-de-501/)"], "confidence": "B", "note": "A holding company manages all shares of FC Groningen Beheer BV. No private controlling owner was found. The start year of the BV structure was not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-twente",
+      "name": "FC Twente",
+      "history": [
+        { "owner_name": "Stichting FC Twente '65 (100% shareholder of FC Twente '65 B.V.; later with Noabers FC Twente B.V. and Ambassadeurs FC Twente B.V.)", "owner_type": "other", "ubo_country": "NLD", "start": "2000-07-01", "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Overleg:FC_Twente](https://nl.wikipedia.org/wiki/Overleg:FC_Twente)", "[https://fctwente.nl/club/organisatie/bestuur-organisatie](https://fctwente.nl/club/organisatie/bestuur-organisatie)"], "confidence": "B", "note": "The club became a BV on 1 July 2000 with the foundation as the only shareholder. In 2014 the investment vehicle FCI (Future Capital Investments, linked to board members) also became a shareholder; control share not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-utrecht",
+      "name": "FC Utrecht",
+      "history": [
+        { "owner_name": "Club / foundation (pre-2008, restructured after near-bankruptcy)", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": "2008-04-02", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/FC_Utrecht](https://nl.wikipedia.org/wiki/FC_Utrecht)"], "confidence": "C", "note": "A restructuring and sale of assets including the stadium averted bankruptcy; the controlling owner structure was not established." },
+        { "owner_name": "Frans van Seumeren (Frans van Seumeren Holding B.V.)", "owner_type": "individual", "ubo_country": "NLD", "start": "2008-04-02", "end": null, "pct": 50.1, "sources": ["[https://nl.wikipedia.org/wiki/FC_Utrecht](https://nl.wikipedia.org/wiki/FC_Utrecht)", "[https://nl.wikipedia.org/wiki/Frans_van_Seumeren](https://nl.wikipedia.org/wiki/Frans_van_Seumeren)", "[https://www.voetbalnieuws.nl/nieuws/1694015/dit-is-frans-van-seumeren-vermogen-investeringen-en-rol-bij-fc-utrecht.html](https://www.voetbalnieuws.nl/nieuws/1694015/dit-is-frans-van-seumeren-vermogen-investeringen-en-rol-bij-fc-utrecht.html)"], "confidence": "B", "note": "Bought a majority for €16m on 2 April 2008. Sources differ on the stake (51% vs 63%). Now holds 50.1%." }
+      ],
+      "deals": [
+        { "date": "2008-04-02", "buyer": "Frans van Seumeren", "seller": "FC Utrecht shareholders", "stake_pct": null, "price_eur": 16000000, "price_original": { "amount": 16000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://nl.wikipedia.org/wiki/Frans_van_Seumeren](https://nl.wikipedia.org/wiki/Frans_van_Seumeren)", "[https://www.voetbalnieuws.nl/nieuws/1694015/dit-is-frans-van-seumeren-vermogen-investeringen-en-rol-bij-fc-utrecht.html](https://www.voetbalnieuws.nl/nieuws/1694015/dit-is-frans-van-seumeren-vermogen-investeringen-en-rol-bij-fc-utrecht.html)"], "confidence": "B", "note": "Stake reported as 51% in two sources and 63% in another." }
+      ]
+    },
+    {
+      "id": "feyenoord",
+      "name": "Feyenoord Rotterdam",
+      "history": [
+        { "owner_name": "Stichting Feyenoord / Sportclub Feyenoord (members' structure)", "owner_type": "members", "ubo_country": "NLD", "start": "pre-2000", "end": "2004", "pct": null, "sources": ["[https://www.frfc1908.nl/wp-content/uploads/advies-commissie-kerkum.doc](https://www.frfc1908.nl/wp-content/uploads/advies-commissie-kerkum.doc)"], "confidence": "C", "note": "Before 2004 the professional business was held within the foundation structure." },
+        { "owner_name": "Feyenoord Rotterdam N.V., held by Stichting Continuïteit Feyenoord (50.1%), Vrienden van Feyenoord (48.7%) and Stichting Supporters Steunen Feyenoord (1.2%)", "owner_type": "members", "ubo_country": "NLD", "start": "2004", "end": null, "pct": 50.1, "sources": ["[https://nl.wikipedia.org/wiki/Feyenoord](https://nl.wikipedia.org/wiki/Feyenoord)", "[https://www.frfc1908.nl/wp-content/uploads/advies-commissie-kerkum.doc](https://www.frfc1908.nl/wp-content/uploads/advies-commissie-kerkum.doc)"], "confidence": "B", "note": "Foundation split in 2004 to allow investors or a listing. Vrienden van Feyenoord invested about €30m in 2010 per one report." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fortuna-sittard",
+      "name": "Fortuna Sittard",
+      "history": [
+        { "owner_name": "Club / local shareholders (pre-2016)", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": "2016", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Fortuna_Sittard](https://nl.wikipedia.org/wiki/Fortuna_Sittard)"], "confidence": "C", "note": "The club carried heavy debt and a half-finished stadium in 2000-2005; the stadium was sold in 2005. Control structure not established." },
+        { "owner_name": "Işıtan Gün (with Principion Holding 20% since 2021)", "owner_type": "individual", "ubo_country": "TUR", "start": "2016", "end": null, "pct": 65, "sources": ["[https://fortunasittard.nl/club/historie/historie](https://fortunasittard.nl/club/historie/historie)", "[https://www.edgepedia.org/fortuna-sittard](https://www.edgepedia.org/fortuna-sittard)"], "confidence": "B", "note": "Turkish investor became majority shareholder in 2016; holds 65%, Principion 20%, club 10%, STAK 5%." }
+      ],
+      "deals": [
+        { "date": "2016", "buyer": "Işıtan Gün", "seller": "Previous shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.fortunasc.nl/fortuna_sittard/historie/](https://www.fortunasc.nl/fortuna_sittard/historie/)"], "confidence": "C", "note": "A fan site says he paid 'a good million euros'; exact figure not given, so left null." }
+      ]
+    },
+    {
+      "id": "go-ahead-eagles",
+      "name": "Go Ahead Eagles",
+      "history": [
+        { "owner_name": "Hans de Vroome (chairman and main shareholder)", "owner_type": "individual", "ubo_country": "NLD", "start": "pre-2000", "end": "2019-05", "pct": null, "sources": ["[https://www.wikiwand.com/nl/articles/Go_Ahead_Eagles](https://www.wikiwand.com/nl/articles/Go_Ahead_Eagles)"], "confidence": "C", "note": "De Vroome was the major shareholder until Kroes took over in 2019; start of his control not established." },
+        { "owner_name": "Alex Kroes", "owner_type": "individual", "ubo_country": "NLD", "start": "2019-05", "end": "2022-04-22", "pct": 80, "sources": ["[https://en.wikipedia.org/wiki/Go_Ahead_Eagles](https://en.wikipedia.org/wiki/Go_Ahead_Eagles)", "[https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten](https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten)"], "confidence": "B", "note": "" },
+        { "owner_name": "Kees Vierhouten", "owner_type": "individual", "ubo_country": "NLD", "start": "2022-04-22", "end": "2024-12-24", "pct": 90, "sources": ["[https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten](https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten)"], "confidence": "B", "note": "Agreed the 60% purchase on 22 April 2022 (effective 1 July 2022); died June 2024; family kept 30%." },
+        { "owner_name": "John Lageman", "owner_type": "individual", "ubo_country": "NLD", "start": "2024-12-24", "end": null, "pct": 70, "sources": ["[https://www.rtl.nl/nieuws/sport/artikel/5486682/softwareondernemer-lageman-nieuwe-eigenaar-go-ahead-eagles](https://www.rtl.nl/nieuws/sport/artikel/5486682/softwareondernemer-lageman-nieuwe-eigenaar-go-ahead-eagles)", "[https://note.com/studio_wadi/n/n95d38709bdbe?hl=en](https://note.com/studio_wadi/n/n95d38709bdbe?hl=en)"], "confidence": "B", "note": "Bought 60% from the Vierhouten family and 10% from De Vroome; Vierhouten family keeps 30%." }
+      ],
+      "deals": [
+        { "date": "2019-05", "buyer": "Alex Kroes", "seller": "Hans de Vroome and shareholders", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Go_Ahead_Eagles](https://en.wikipedia.org/wiki/Go_Ahead_Eagles)"], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2022-04-22", "buyer": "Kees Vierhouten", "seller": "Alex Kroes", "stake_pct": 60, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten](https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten)"], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2024-12-24", "buyer": "John Lageman", "seller": "Vierhouten family and Hans de Vroome", "stake_pct": 70, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.rtl.nl/nieuws/sport/artikel/5486682/softwareondernemer-lageman-nieuwe-eigenaar-go-ahead-eagles](https://www.rtl.nl/nieuws/sport/artikel/5486682/softwareondernemer-lageman-nieuwe-eigenaar-go-ahead-eagles)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "nec",
+      "name": "NEC Nijmegen",
+      "history": [
+        { "owner_name": "Stichting Administratiekantoor NEC (owner of Nijmegen Eendracht Combinatie B.V.); renamed Stichting Continuïteit N.E.C. in the October 2021 restructuring", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://ec.europa.eu/competition/state_aid/cases/258192/258192_1778756_64_2.pdf](https://ec.europa.eu/competition/state_aid/cases/258192/258192_1778756_64_2.pdf)", "[https://www.nec-nijmegen.nl/nieuws/nieuws/herstructurering-n.e.c.-afgerond.htm](https://www.nec-nijmegen.nl/nieuws/nieuws/herstructurering-n.e.c.-afgerond.htm)"], "confidence": "B", "note": "NEC became an independent foundation in 1962. The post-2021 shareholder split was not verified." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "pec-zwolle",
+      "name": "PEC Zwolle",
+      "history": [
+        { "owner_name": "Adriaan Visser (owner after clearing debts and restructuring)", "owner_type": "individual", "ubo_country": "NLD", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/PEC_Zwolle](https://nl.wikipedia.org/wiki/PEC_Zwolle)"], "confidence": "C", "note": "Single weak source; dates, percentage and current structure not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sc-cambuur",
+      "name": "SC Cambuur",
+      "history": [
+        { "owner_name": "Stichting Beheer SC Cambuur Leeuwarden (sole shareholder; supporters can buy non-voting certificates)", "owner_type": "members", "ubo_country": "NLD", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x77363](https://cambuur.nl/friksbeheer/wp-content/uploads/2025/11/Jaarverslag-SC-Cambuur-2024-2025.pdf?x77363)", "[https://nl.wikipedia.org/wiki/SC_Cambuur](https://nl.wikipedia.org/wiki/SC_Cambuur)"], "confidence": "A", "note": "2023/24 and 2024/25 annual reports confirm the foundation as sole shareholder. The year the structure began was not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sc-heerenveen",
+      "name": "SC Heerenveen",
+      "history": [
+        { "owner_name": "Stichting Sportclub Heerenveen", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Sc_Heerenveen](https://nl.wikipedia.org/wiki/Sc_Heerenveen)"], "confidence": "C", "note": "Foundation listed as owner on one weak source; start year and shareholder details not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sparta-rotterdam",
+      "name": "Sparta Rotterdam",
+      "history": [
+        { "owner_name": "Club-linked owners (Ali Elkhattabi rescue 2000/01; Hans van Heelsbergen-led board after 2003 rescue)", "owner_type": "other", "ubo_country": "NLD", "start": "pre-2000", "end": "2015", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Sparta_Rotterdam](https://nl.wikipedia.org/wiki/Sparta_Rotterdam)", "[https://www.sparta-rotterdam.nl/team-historie/](https://www.sparta-rotterdam.nl/team-historie/)"], "confidence": "C", "note": "Sparta was rescued in 2003 when the municipality of Rotterdam bought the stadium shares. Control structure 2000-2015 not established." },
+        { "owner_name": "Sparta Beheer B.V., held by Stichting Sparta 1888 (86.12%) and Stichting Administratiekantoor RoodWit (13.88%)", "owner_type": "members", "ubo_country": "NLD", "start": "2015", "end": null, "pct": 86.12, "sources": ["[https://www.sparta-rotterdam.nl/governance/](https://www.sparta-rotterdam.nl/governance/)", "[https://www.sparta-rotterdam.nl/wp-content/uploads/2026/09/Jaarrekening-Sparta-Beheer-BV-2022-2023-Supporters-website.pdf](https://www.sparta-rotterdam.nl/wp-content/uploads/2026/09/Jaarrekening-Sparta-Beheer-BV-2022-2023-Supporters-website.pdf)"], "confidence": "A", "note": "R.V. & A.V. Sparta holds the special share. Start year taken from the 2015 one-tier board reference; exact formation date not verified." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "telstar",
+      "name": "SC Telstar",
+      "history": [
+        { "owner_name": "Stichting Pro Telstar (sponsor-led foundation) with Telstar 1963 NV", "owner_type": "other", "ubo_country": "NLD", "start": "2008-05", "end": null, "pct": null, "sources": ["[https://sctelstar.nl/de-club/over-ons/organisatie](https://sctelstar.nl/de-club/over-ons/organisatie)", "[https://www.noordhollandsdagblad.nl/sport/telstar/de-naam-telstar-werd-geboren-bij-het-familiebedrijf-zwart-in-de-ijmuidense-haven-het-was-een-mooie-tijd.-toeschouwers-zaten-zelfs-in-de-bomen/151088779.html](https://www.noordhollandsdagblad.nl/sport/telstar/de-naam-telstar-werd-geboren-bij-het-familiebedrijf-zwart-in-de-ijmuidense-haven-het-was-een-mooie-tijd.-toeschouwers-zaten-zelfs-in-de-bomen/151088779.html)"], "confidence": "C", "note": "A supervisory board for Telstar 1963 NV was installed 1 Nov 2007; Stichting Pro Telstar laid the basis for the revival in May 2008. Control 2000-2008 and the current shareholder split were not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "willem-ii",
+      "name": "Willem II",
+      "history": [
+        { "owner_name": "Stichting Beheer Betaald Voetbalorganisatie Willem II Tilburg (sole shareholder of Willem II Tilburg BV)", "owner_type": "other", "ubo_country": "NLD", "start": "2000", "end": null, "pct": 100, "sources": ["[https://www.willem-ii.nl/organisatie](https://www.willem-ii.nl/organisatie)", "[https://publications.europa.eu/resource/cellar/8030a88a-dedd-11e6-ad7c-01aa75ed71a1.0006.03/DOC_1](https://publications.europa.eu/resource/cellar/8030a88a-dedd-11e6-ad7c-01aa75ed71a1.0006.03/DOC_1)", "[https://www.willem2.net/historie/](https://www.willem2.net/historie/)"], "confidence": "B", "note": "Professional football legally separated from the members' association from late 2000." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "lommel",
+      "name": "Lommel SK",
+      "history": [
+        { "owner_name": "Udi Shochatovitch (previous owner)", "owner_type": "individual", "ubo_country": "ISR", "start": "pre-2020", "end": "2020-05-11", "pct": null, "sources": ["[https://www.gestelsedijk.be/historiek/lommel-sk/](https://www.gestelsedijk.be/historiek/lommel-sk/)"], "confidence": "C", "note": "Start of his ownership and earlier owners not established." },
+        { "owner_name": "City Football Group (Abu Dhabi United Group)", "owner_type": "state_linked", "ubo_country": "ARE", "start": "2020-05-11", "end": null, "pct": 99, "sources": ["[https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk](https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk)", "[https://en.wikipedia.org/wiki/Lommel_SK](https://en.wikipedia.org/wiki/Lommel_SK)", "[https://www.nieuwsblad.be/cnt/dmf20200511_04953977](https://www.nieuwsblad.be/cnt/dmf20200511_04953977)"], "confidence": "A", "note": "Ninth club in the CFG family; CFG took the majority and cleared the club's debts." }
+      ],
+      "deals": [
+        { "date": "2020-05-11", "buyer": "City Football Group", "seller": "Previous owners", "stake_pct": 99, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": true, "sources": ["[https://nl.wikipedia.org/wiki/City_Football_Group](https://nl.wikipedia.org/wiki/City_Football_Group)", "[https://sporza.be/nl/2020/05/11/stef-wijnants-overname-lommel-door-city-group-kwam-er-door-acade/](https://sporza.be/nl/2020/05/11/stef-wijnants-overname-lommel-door-city-group-kwam-er-door-acade/)"], "confidence": "C", "note": "Price not disclosed; Sporza reported the club was listed for under €2m." }
+      ]
+    },
+    {
+      "id": "anderlecht",
+      "name": "RSC Anderlecht",
+      "history": [
+        { "owner_name": "Vanden Stock family (Roger Vanden Stock)", "owner_type": "family", "ubo_country": "BEL", "start": "pre-2000", "end": "2018-03-28", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/RSC_Anderlecht](https://nl.wikipedia.org/wiki/RSC_Anderlecht)", "[https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/](https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/)"], "confidence": "B", "note": "Stake size and the start of the family's control were not established." },
+        { "owner_name": "Marc Coucke", "owner_type": "individual", "ubo_country": "BEL", "start": "2018-03-28", "end": null, "pct": 74, "sources": ["[https://nl.wikipedia.org/wiki/RSC_Anderlecht](https://nl.wikipedia.org/wiki/RSC_Anderlecht)", "[https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/](https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/)"], "confidence": "B", "note": "Announced 20 Dec 2017; competition authority approval and chairmanship from 28 March 2018. Co-investor Wouter Vandenhaute sold his shares at the end of 2025." }
+      ],
+      "deals": [
+        { "date": "2018-03-28", "buyer": "Marc Coucke", "seller": "Vanden Stock family and shareholders", "stake_pct": 74, "price_eur": 60000000, "price_original": { "amount": 60000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/](https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/)"], "confidence": "B", "note": "Knack gives €60m for 74%. Another outlet estimated €70-100m, so I used the Knack figure." }
+      ]
+    },
+    {
+      "id": "royal-antwerp-fc",
+      "name": "Royal Antwerp FC",
+      "history": [
+        { "owner_name": "Previous owners (e.g. Patrick Decuyper; club described as near-dead in 2015)", "owner_type": "individual", "ubo_country": "BEL", "start": "pre-2000", "end": "2015", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Royal_Antwerp_FC](https://nl.wikipedia.org/wiki/Royal_Antwerp_FC)", "[https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/](https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/)"], "confidence": "C", "note": "Ownership 2000-2015 not established." },
+        { "owner_name": "Paul Gheysens (Ghelamco)", "owner_type": "individual", "ubo_country": "BEL", "start": "2015", "end": "2026-08-09", "pct": null, "sources": ["[https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/](https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/)", "[https://nl.wikipedia.org/wiki/Royal_Antwerp_FC](https://nl.wikipedia.org/wiki/Royal_Antwerp_FC)"], "confidence": "B", "note": "Took over in 2015; bought out chairman Decuyper at the end of the 2017-18 season." },
+        { "owner_name": "Consortium of Wouter Vandenhaute, Toby Alderweireld and Antwerp entrepreneurs (chairman Jacques Vandermeiren)", "owner_type": "individual", "ubo_country": "BEL", "start": "2026-08-09", "end": null, "pct": null, "sources": ["[https://debestuurder.be/jacques-vandermeiren-nieuwe-voorzitter-royal-antwerp-fc](https://debestuurder.be/jacques-vandermeiren-nieuwe-voorzitter-royal-antwerp-fc)", "[https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/](https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/)"], "confidence": "B", "note": "Agreement announced July 2026; the transaction took effect 9 August 2026." }
+      ],
+      "deals": [
+        { "date": "2026-08-09", "buyer": "Vandenhaute / Alderweireld / Vandermeiren consortium", "seller": "Paul Gheysens", "stake_pct": 100, "price_eur": 45000000, "price_original": { "amount": 45000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://derijkstebelgen.be/nieuws/voetbalgeld-wouter-vandenhaute-verovert-met-6-miljoen-euro-controle-over-royal-antwerp](https://derijkstebelgen.be/nieuws/voetbalgeld-wouter-vandenhaute-verovert-met-6-miljoen-euro-controle-over-royal-antwerp)"], "confidence": "C", "note": "A single trade-press source says Gheysens could sell for €45m." }
+      ]
+    },
+    {
+      "id": "sk-beveren",
+      "name": "SK Beveren",
+      "history": [
+        { "owner_name": "Local owners (KSK Beveren to 2010, then KVRS Waasland-Beveren; Dirk Huyck and Olivier Swolfs shareholders)", "owner_type": "individual", "ubo_country": "BEL", "start": "pre-2000", "end": "2020-09-13", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Sportkring_Beveren_](https://nl.wikipedia.org/wiki/Sportkring_Beveren_)(4068)"], "confidence": "C", "note": "Club moved to Sint-Niklaas in 2002 and returned to Beveren in 2010; Huyck/Swolfs were the last minority holders in 2021." },
+        { "owner_name": "Bolt Football Holdings (David Blitzer, Jahm Najafi, Jeff Moorad)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2020-09-13", "end": null, "pct": 97.48, "sources": ["[https://www.hbvl.be/cnt/dmf20200913_93854469](https://www.hbvl.be/cnt/dmf20200913_93854469)", "[https://nl.wikipedia.org/wiki/Sportkring_Beveren_](https://nl.wikipedia.org/wiki/Sportkring_Beveren_)(4068)"], "confidence": "B", "note": "Bought about 97% in September 2020 and the remaining shares in October 2021." }
+      ],
+      "deals": [
+        { "date": "2020-09-13", "buyer": "Bolt Football Holdings", "seller": "Waasland-Beveren shareholders", "stake_pct": 97.48, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.ad.nl/buitenlands-voetbal/belgische-laagvlieger-waasland-beveren-in-amerikaanse-handen~af562f8a](https://www.ad.nl/buitenlands-voetbal/belgische-laagvlieger-waasland-beveren-in-amerikaanse-handen~af562f8a)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "cercle-brugge",
+      "name": "Cercle Brugge",
+      "history": [
+        { "owner_name": "Previous local owners", "owner_type": "other", "ubo_country": "BEL", "start": "pre-2000", "end": "2017-02-15", "pct": null, "sources": ["[https://www.wikiwand.com/en/articles/Cercle_Brugge](https://www.wikiwand.com/en/articles/Cercle_Brugge)"], "confidence": "C", "note": "Ownership 2000-2017 not established." },
+        { "owner_name": "AS Monaco (Dmitry Rybolovlev)", "owner_type": "mco_holding", "ubo_country": "RUS", "start": "2017-02-15", "end": null, "pct": 60, "sources": ["[https://db.marising.com/clubs/be-cercle-brugge](https://db.marising.com/clubs/be-cercle-brugge)", "[https://www.wikiwand.com/en/articles/Cercle_Brugge](https://www.wikiwand.com/en/articles/Cercle_Brugge)"], "confidence": "C", "note": "Agreed 15 Feb 2017; one aggregator dates control to May 2017." }
+      ],
+      "deals": [
+        { "date": "2017-02-15", "buyer": "AS Monaco (Rybolovlev)", "seller": "Previous shareholders", "stake_pct": 60, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://db.marising.com/clubs/be-cercle-brugge](https://db.marising.com/clubs/be-cercle-brugge)"], "confidence": "C", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sporting-charleroi",
+      "name": "Sporting Charleroi",
+      "history": [
+        { "owner_name": "Abbas Bayat (Chaudfontaine group)", "owner_type": "individual", "ubo_country": "USA", "start": "2000-07-12", "end": "2012-09-05", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club](https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club)", "[https://sporting-charleroi.net/histoire-et-palmares](https://sporting-charleroi.net/histoire-et-palmares)", "[https://www.rtbf.be/article/abbas-bayat-depart-d-un-president-controverse-7834151](https://www.rtbf.be/article/abbas-bayat-depart-d-un-president-controverse-7834151)"], "confidence": "B", "note": "Iranian-American businessman rescued the indebted club; ceded it on 5 Sept 2012." },
+        { "owner_name": "Fabien Debecq (QNT founder) with Mehdi Bayat; David Helmer joined December 2023", "owner_type": "individual", "ubo_country": "BEL", "start": "2012-09-05", "end": null, "pct": 95, "sources": ["[https://www.rtbf.be/article/fabien-debecq-nouveau-president-de-charleroi-7833571](https://www.rtbf.be/article/fabien-debecq-nouveau-president-de-charleroi-7833571)", "[https://www.lesoir.be/34993/article/2016-04-11/panama-papers-les-trois-offshore-du-president-du-sporting-charleroi](https://www.lesoir.be/34993/article/2016-04-11/panama-papers-les-trois-offshore-du-president-du-sporting-charleroi)", "[https://www.lavenir.net/fil-info/sports/2026/04/04/finances-stade-resultats-fabien-debecq-sort-de-lombre-a-charleroi-de-grandes-chances-que-nous-revenions-dans-le-vert-CJBEYQ3DP5G4ZFCZHI22IEAJUA/](https://www.lavenir.net/fil-info/sports/2026/04/04/finances-stade-resultats-fabien-debecq-sort-de-lombre-a-charleroi-de-grandes-chances-que-nous-revenions-dans-le-vert-CJBEYQ3DP5G4ZFCZHI22IEAJUA/)"], "confidence": "B", "note": "Debecq held about 95% in 2012-2016 (Mehdi Bayat 5%). Current split after Helmer's arrival not disclosed." }
+      ],
+      "deals": [
+        { "date": "2000-07-12", "buyer": "Abbas Bayat (Chaudfontaine group)", "seller": "Previous owners", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": true, "sources": ["[https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club](https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club)"], "confidence": "B", "note": "Club was bought out of debt; price not disclosed." },
+        { "date": "2012-09-05", "buyer": "Fabien Debecq", "seller": "Abbas Bayat", "stake_pct": 95, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.lesoir.be/34993/article/2016-04-11/panama-papers-les-trois-offshore-du-president-du-sporting-charleroi](https://www.lesoir.be/34993/article/2016-04-11/panama-papers-les-trois-offshore-du-president-du-sporting-charleroi)"], "confidence": "B", "note": "Press says 'a few million' only; no figure." }
+      ]
+    },
+    {
+      "id": "club-brugge",
+      "name": "Club Brugge",
+      "history": [
+        { "owner_name": "Club Brugge K.V. vzw (members' non-profit; chairmen incl. Pol Jonckheere)", "owner_type": "members", "ubo_country": "BEL", "start": "pre-2000", "end": "2012-10", "pct": null, "sources": ["[https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/](https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/)", "[https://libstore.ugent.be/fulltxt/RUG01/003/208/414/RUG01-003208414_2024_0001_AC.pdf](https://libstore.ugent.be/fulltxt/RUG01/003/208/414/RUG01-003208414_2024_0001_AC.pdf)"], "confidence": "B", "note": "Verhaeghe elected chairman in 2011." },
+        { "owner_name": "Bart Verhaeghe (via NV Grizzly Sports with Jan Boone, Peter Vanhecke; Vincent Mannaert until 2024)", "owner_type": "individual", "ubo_country": "BEL", "start": "2012-10", "end": null, "pct": 71.89, "sources": ["[https://nl.wikipedia.org/wiki/Bart_Verhaeghe](https://nl.wikipedia.org/wiki/Bart_Verhaeghe)", "[https://www.knack.be/sport/voetbal/club-brugge-staat-te-koop/](https://www.knack.be/sport/voetbal/club-brugge-staat-te-koop/)", "[https://www.voetbalnieuws.be/news/929778/kopers-loeren-op-club-brugge-nieuwe-eigenaar-in-aantocht](https://www.voetbalnieuws.be/news/929778/kopers-loeren-op-club-brugge-nieuwe-eigenaar-in-aantocht)"], "confidence": "B", "note": "The vzw's goodwill moved into an NV with €15m invested by Verhaeghe in October 2012. Orkila Capital (US) holds 23.26% since 2021; Verhaeghe bought Mannaert's shares in 2024. Sale rumours reported October 2026, nothing completed." }
+      ],
+      "deals": [
+        { "date": "2012-10", "buyer": "Bart Verhaeghe", "seller": "Club Brugge vzw", "stake_pct": null, "price_eur": 15000000, "price_original": { "amount": 15000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/](https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/)"], "confidence": "B", "note": "€15m contributed to the NV in exchange for ownership." },
+        { "date": "2021-07", "buyer": "Orkila Capital", "seller": "Existing shareholders", "stake_pct": 23.26, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.voetbalnieuws.be/news/929778/kopers-loeren-op-club-brugge-nieuwe-eigenaar-in-aantocht](https://www.voetbalnieuws.be/news/929778/kopers-loeren-op-club-brugge-nieuwe-eigenaar-in-aantocht)", "[https://libstore.ugent.be/fulltxt/RUG01/003/208/414/RUG01-003208414_2024_0001_AC.pdf](https://libstore.ugent.be/fulltxt/RUG01/003/208/414/RUG01-003208414_2024_0001_AC.pdf)"], "confidence": "C", "note": "Minority deal, not a control change. Sources conflict: €50m vs €30m, so left null." }
+      ]
+    },
+    {
+      "id": "kaa-gent",
+      "name": "KAA Gent",
+      "history": [
+        { "owner_name": "KAA Gent vzw with Ivan De Witte as chairman (shared with City of Ghent after 2000 rescue)", "owner_type": "members", "ubo_country": "BEL", "start": "pre-2000", "end": "2017", "pct": null, "sources": ["[https://www.kaagent.be/nl/onze-club/geschiedenis](https://www.kaagent.be/nl/onze-club/geschiedenis)", "[https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg](https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg)"], "confidence": "B", "note": "A rescue deal with the city was agreed in June 2000 and ratified in November 2000. In an extended 2015-2017 financial year the vzw became a cooperative company." },
+        { "owner_name": "Ivan De Witte (25%), Michel Louwagie (15%) and other board shareholders (cooperative company)", "owner_type": "individual", "ubo_country": "BEL", "start": "2017", "end": "2023-07-20", "pct": 25, "sources": ["[https://www.voetbalbelgie.be/artikel/officieel-aa-gent-staat-te-koop](https://www.voetbalbelgie.be/artikel/officieel-aa-gent-staat-te-koop)", "[https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg](https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg)"], "confidence": "B", "note": "No single majority holder; De Witte and Louwagie together controlled ~40%." },
+        { "owner_name": "Sam Baro (Planet Group)", "owner_type": "individual", "ubo_country": "BEL", "start": "2023-07-20", "end": null, "pct": 95, "sources": ["[https://www.kaagent.be/nl/nieuws/20-07-2023/sam-baro-is-de-nieuwe-eigenaar-van-kaa-gent](https://www.kaagent.be/nl/nieuws/20-07-2023/sam-baro-is-de-nieuwe-eigenaar-van-kaa-gent)", "[https://sporza.be/nl/2023/07/06/kaa-gent-heeft-principeakkoord-met-oost-vlaamse-ondernemer-sam-baro-voor-overname-van-de-club~1688658361506/](https://sporza.be/nl/2023/07/06/kaa-gent-heeft-principeakkoord-met-oost-vlaamse-ondernemer-sam-baro-voor-overname-van-de-club~1688658361506/)"], "confidence": "A", "note": "Club statement of 20 July 2023: Baro receives more than 95% of the shares through his investment. He took over the chair in 2024." }
+      ],
+      "deals": [
+        { "date": "2023-07-20", "buyer": "Sam Baro", "seller": "Ivan De Witte, Michel Louwagie and other shareholders", "stake_pct": 95, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.kaagent.be/nl/nieuws/20-07-2023/sam-baro-is-de-nieuwe-eigenaar-van-kaa-gent](https://www.kaagent.be/nl/nieuws/20-07-2023/sam-baro-is-de-nieuwe-eigenaar-van-kaa-gent)"], "confidence": "A", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "kv-kortrijk",
+      "name": "KV Kortrijk",
+      "history": [
+        { "owner_name": "Pre-2001 shareholders (club declared bankrupt in 2001)", "owner_type": "other", "ubo_country": "BEL", "start": "pre-2000", "end": "2001", "pct": null, "sources": ["[https://dossiers.lalibre.be/division1/courtrai.php](https://dossiers.lalibre.be/division1/courtrai.php)"], "confidence": "C", "note": "Club went bankrupt in 2001." },
+        { "owner_name": "Jean-Marc De Grijse (son of former chairman Arsène De Grijse)", "owner_type": "individual", "ubo_country": "BEL", "start": "2001", "end": "2015-05-12", "pct": null, "sources": ["[https://dossiers.lalibre.be/division1/courtrai.php](https://dossiers.lalibre.be/division1/courtrai.php)"], "confidence": "C", "note": "Bought the shares from the receiver and became majority shareholder. Single source; exact end of his control is inferred from the 2015 sale." },
+        { "owner_name": "Vincent Tan (Malaysia; also owner of Cardiff City and FK Sarajevo)", "owner_type": "individual", "ubo_country": "MYS", "start": "2015-05-12", "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/KV_Kortrijk](https://nl.wikipedia.org/wiki/KV_Kortrijk)", "[https://dossiers.lalibre.be/division1/courtrai.php](https://dossiers.lalibre.be/division1/courtrai.php)"], "confidence": "B", "note": "In April 2023 the CEO and chairman left after frustration over Tan's handling of a failed sale process." }
+      ],
+      "deals": [
+        { "date": "2015-05-12", "buyer": "Vincent Tan", "seller": "Jean-Marc De Grijse and shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://nl.wikipedia.org/wiki/KV_Kortrijk](https://nl.wikipedia.org/wiki/KV_Kortrijk)"], "confidence": "C", "note": "Price not disclosed." }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Viborg FF: no ownership information was found, so history and deals are empty.",
+    "Randers FC: Randers FC Holding's stake and its control chain 2000-2026 not established; one aggregator dates the Suzuyo deal to 19 Dec 2024 while the club and press say August 2026.",
+    "Silkeborg IF: control before the 2001 company and the 2016-2024 shareholder movements not established; the sale was reported as DKK 120m for 80% by DR but DKK 162m for the football business by a trade-press headline.",
+    "SønderjyskE: ownership before September 2020 not established.",
+    "ADO Den Haag: ownership 2000-2014 not established; the 2014 price of $8.9m rests on one source; some sources date United Vansen's takeover to 2015.",
+    "AZ Alkmaar: structure after the 2010 sale to Stichting AZ Alkmaar, and the exact start of Scheringa's control, not established.",
+    "Excelsior: whether the 1996-2015 Feyenoord partnership involved a shareholding, and who controls the club now, not established.",
+    "FC Groningen, Heerenveen, NEC, PEC Zwolle, Telstar, Sparta: structure start dates (and for Telstar, PEC Zwolle and Heerenveen the current shareholders) not verified; Heerenveen and PEC Zwolle rest on weak sources.",
+    "FC Twente: control split between Stichting FC Twente '65, Noabers, Ambassadeurs and the investment vehicle FCI since 2014 not established.",
+    "FC Utrecht: Van Seumeren's initial stake reported as 51% and 63%.",
+    "Fortuna Sittard: ownership 2000-2016 and Gün's exact price (reported around €1m) not established.",
+    "Royal Antwerp: ownership 2000-2015 not established; the €45m 2026 price is from a single trade-press source.",
+    "Cercle Brugge: ownership 2000-2017 not established; start date of Monaco's control differs between sources (Feb vs May 2017).",
+    "Anderlecht: Vanden Stock family's start date and stake size not established; Coucke price reported as €60m (Knack) and €70-100m (other press).",
+    "Club Brugge: Orkila's 2021 price reported as €50m and €30m; 2026 sale rumours unconfirmed.",
+    "KV Kortrijk: De Grijse period dates rest on a single source.",
+    "Lommel SK, Beveren: owners before 2020 not established; Lommel price not disclosed.",
+    "Sources for this batch were taken from search results, not full page reads, so quotes and figures should be re-checked against the original pages before publishing."
+  ]
+}
+
+Clubs fully covered since 2000: none completely; most complete are ajax, sc-cambuur, willem-ii, sporting-charleroi, kaa-gent.
+Clubs with gaps: nearly all (2000-era owners missing for ~20 clubs); viborg-ff has no data.
+Changes of control found: about 33.
+Prices found: 6 (Utrecht €16m, Anderlecht €60m, Club Brugge €15m, Antwerp €45m, ADO $8.9m, Silkeborg DKK 120m).

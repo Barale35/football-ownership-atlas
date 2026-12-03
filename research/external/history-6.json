@@ -1,0 +1,867 @@
+{
+"scope": "Ownership history since 2000",
+"researched_on": "2026-12-03",
+"researched_by": "Gemini",
+"browsing": true,
+"clubs": [
+{
+"id": "real-sporting",
+"name": "Real Sporting de Gijón",
+"history": [
+{
+"owner_name": "Orlegi Sports",
+"owner_type": "mco_holding",
+"ubo_country": "MEX",
+"start": "2022-06-28",
+"end": null,
+"pct": 73,
+"sources": [
+"[https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon](https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon)",
+"[https://offthepitch.com/a/why-orlegi-sports-bought-real-sporting-de-gijon-it-has-all-elements-be-great-club](https://offthepitch.com/a/why-orlegi-sports-bought-real-sporting-de-gijon-it-has-all-elements-be-great-club)"
+],
+"confidence": "B",
+"note": "Acquired 73% controlling stake from the Fernández family."
+}
+],
+"deals": [
+{
+"date": "2022-06-28",
+"buyer": "Orlegi Sports",
+"seller": "Fernández family",
+"stake_pct": 73,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon](https://www.leadersleague.com/en/news/mexico-s-orlegi-sports-acquires-control-of-spain-s-real-sporting-de-gijon)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "real-valladolid",
+"name": "Real Valladolid Club de Fútbol",
+"history": [
+{
+"owner_name": "Carlos Suárez",
+"owner_type": "individual",
+"ubo_country": "ESP",
+"start": "2001",
+"end": "2018-09-03",
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"owner_name": "Ronaldo Nazário",
+"owner_type": "individual",
+"ubo_country": "BRA",
+"start": "2018-09-03",
+"end": "2025",
+"pct": 51,
+"sources": [
+"[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)",
+"[https://www.footballbusinessinside.com/david-espinar-from-real-valladolid-about-ownership-growth-and-the-spanish-league/](https://www.footballbusinessinside.com/david-espinar-from-real-valladolid-about-ownership-growth-and-the-spanish-league/)"
+],
+"confidence": "B",
+"note": "Initially purchased 51% controlling stake in September 2018 and later increased shareholding before selling in 2025."
+},
+{
+"owner_name": "Grupo Ignite",
+"owner_type": "corporate",
+"ubo_country": "USA",
+"start": "2025",
+"end": null,
+"pct": 54,
+"sources": [
+"[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)"
+],
+"confidence": "B",
+"note": "Acquired controlling stake from Ronaldo Nazário; Ben Oldman Partners holds 33%."
+}
+],
+"deals": [
+{
+"date": "2018-09-03",
+"buyer": "Ronaldo Nazário",
+"seller": "Carlos Suárez",
+"stake_pct": 51,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"date": "2025",
+"buyer": "Grupo Ignite",
+"seller": "Ronaldo Nazário",
+"stake_pct": 54,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "sd-eibar",
+"name": "Sociedad Deportiva Eibar",
+"history": [
+{
+"owner_name": "Dispersed small shareholders (SD Eibar S.A.D.)",
+"owner_type": "members",
+"ubo_country": "ESP",
+"start": "pre-2000",
+"end": null,
+"pct": null,
+"sources": [
+"[https://thesefootballtimes.co/2016/02/23/the-brave-rise-of-small-town-fan-owned-sd-eibar/](https://thesefootballtimes.co/2016/02/23/the-brave-rise-of-small-town-fan-owned-sd-eibar/)"
+],
+"confidence": "B",
+"note": "Fan/community-owned S.A.D. with no single majority shareholder; underwent mandatory capital increase in 2014."
+}
+],
+"deals": []
+},
+{
+"id": "ud-almeria",
+"name": "Unión Deportiva Almería",
+"history": [
+{
+"owner_name": "Guillermo Blanes",
+"owner_type": "individual",
+"ubo_country": "ESP",
+"start": "2001",
+"end": "2003-07",
+"pct": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)"
+],
+"confidence": "A",
+"note": "Club formed in 2001 from merger of Polideportivo Almería and Almería CF."
+},
+{
+"owner_name": "Alfonso García Gabarrón",
+"owner_type": "individual",
+"ubo_country": "ESP",
+"start": "2003-07",
+"end": "2019-08-02",
+"pct": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)"
+],
+"confidence": "A",
+"note": ""
+},
+{
+"owner_name": "Turki Al-Sheikh",
+"owner_type": "individual",
+"ubo_country": "SAU",
+"start": "2019-08-02",
+"end": "2025-05-16",
+"pct": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)",
+"[https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group](https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group)"
+],
+"confidence": "A",
+"note": ""
+},
+{
+"owner_name": "SMC Group (Mohamed Al-Khereiji)",
+"owner_type": "corporate",
+"ubo_country": "SAU",
+"start": "2025-05-16",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group](https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group)",
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)"
+],
+"confidence": "A",
+"note": "Saudi investment group led by Mohamed Al-Khereiji acquired full ownership."
+}
+],
+"deals": [
+{
+"date": "2003-07",
+"buyer": "Alfonso García Gabarrón",
+"seller": "Guillermo Blanes",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)"
+],
+"confidence": "A",
+"note": ""
+},
+{
+"date": "2019-08-02",
+"buyer": "Turki Al-Sheikh",
+"seller": "Alfonso García Gabarrón",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/history](https://www.udalmeriasad.com/en/history)"
+],
+"confidence": "A",
+"note": ""
+},
+{
+"date": "2025-05-16",
+"buyer": "SMC Group (Mohamed Al-Khereiji)",
+"seller": "Turki Al-Sheikh",
+"stake_pct": 100,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group](https://www.udalmeriasad.com/en/news/la-propiedad-total-del-club-es-transferida-a-un-grupo-de-inversion-saudi-liderado-por-smc-group)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "ud-las-palmas",
+"name": "Unión Deportiva Las Palmas",
+"history": [
+{
+"owner_name": "Administration (Concurso de Acreedores - Judge Juan José Cobo Plana)",
+"owner_type": "other",
+"ubo_country": "ESP",
+"start": "2004",
+"end": "2005",
+"pct": null,
+"sources": [
+"[https://www.udlaspalmas.es/en/history](https://www.udlaspalmas.es/en/history)"
+],
+"confidence": "A",
+"note": "Insolvency administration overseen by commercial court judge Juan José Cobo Plana."
+},
+{
+"owner_name": "Miguel Ángel Ramírez",
+"owner_type": "individual",
+"ubo_country": "ESP",
+"start": "2005",
+"end": null,
+"pct": null,
+"sources": [
+"[https://www.udlaspalmas.es/en/history](https://www.udlaspalmas.es/en/history)",
+"[https://en.as.com/en/2018/04/30/soccer/1525122137_938694.html](https://en.as.com/en/2018/04/30/soccer/1525122137_938694.html)"
+],
+"confidence": "A",
+"note": "Became president and majority shareholder (70-80% estimated) during the club's insolvency restructuring."
+}
+],
+"deals": []
+},
+{
+"id": "monaco",
+"name": "Association Sportive de Monaco Football Club",
+"history": [
+{
+"owner_name": "Association AS Monaco FC / Principality of Monaco",
+"owner_type": "members",
+"ubo_country": "MCO",
+"start": "pre-2000",
+"end": "2011-12-23",
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/AS_Monaco_FC](https://en.wikipedia.org/wiki/AS_Monaco_FC)",
+"[https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club](https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club)"
+],
+"confidence": "B",
+"note": "Controlled by the amateur association and local Monegasque figures (presidents Jean-Louis Campora, Pierre Svara, Michel Pastor, Jérôme de Bontin, Étienne Franzi) prior to external takeover."
+},
+{
+"owner_name": "Dmitry Rybolovlev (Monaco Sport Invest Ltd)",
+"owner_type": "individual",
+"ubo_country": "RUS",
+"start": "2011-12-23",
+"end": null,
+"pct": 66.67,
+"sources": [
+"[https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club](https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club)",
+"[https://en.wikipedia.org/wiki/AS_Monaco_FC](https://en.wikipedia.org/wiki/AS_Monaco_FC)"
+],
+"confidence": "B",
+"note": "Acquired 66.67% majority stake via Monaco Sport Invest; the Association (linked to the House of Grimaldi) retains 33.33%."
+}
+],
+"deals": [
+{
+"date": "2011-12-23",
+"buyer": "Monaco Sport Invest Ltd (Dmitry Rybolovlev)",
+"seller": "Association AS Monaco FC",
+"stake_pct": 66.67,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club](https://it.wikipedia.org/wiki/Association_Sportive_de_Monaco_Football_Club)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "lyon",
+"name": "Olympique Lyonnais",
+"history": [
+{
+"owner_name": "Jean-Michel Aulas (Holnest)",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "1987-06",
+"end": "2022-12-19",
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Olympique_Lyonnais](https://en.wikipedia.org/wiki/Olympique_Lyonnais)",
+"[https://en.wikipedia.org/wiki/OL_Groupe](https://en.wikipedia.org/wiki/OL_Groupe)"
+],
+"confidence": "B",
+"note": "Controlled OL Groupe through Holnest prior to sale to Eagle Football Holdings."
+},
+{
+"owner_name": "John Textor (Eagle Football Holdings)",
+"owner_type": "mco_holding",
+"ubo_country": "USA",
+"start": "2022-12-19",
+"end": "2026",
+"pct": 87.78,
+"sources": [
+"[https://en.wikipedia.org/wiki/Olympique_Lyonnais](https://en.wikipedia.org/wiki/Olympique_Lyonnais)",
+"[https://brand.com/brandpedia/olympique-lyonnais](https://brand.com/brandpedia/olympique-lyonnais)"
+],
+"confidence": "B",
+"note": "Resigned as president in June 2025; Michele Kang's vehicle Olympe Bidco acquired Eagle Football Holdings Bidco's ~87.78% stake in 2026."
+},
+{
+"owner_name": "Michele Kang (Olympe Bidco SAS)",
+"owner_type": "individual",
+"ubo_country": "USA",
+"start": "2026",
+"end": null,
+"pct": 87.78,
+"sources": [
+"[https://brand.com/brandpedia/olympique-lyonnais](https://brand.com/brandpedia/olympique-lyonnais)",
+"[https://en.wikipedia.org/wiki/Olympique_Lyonnais](https://en.wikipedia.org/wiki/Olympique_Lyonnais)"
+],
+"confidence": "B",
+"note": "Became club president in June 2025 and acquired controlling stake (~87.78%) of Eagle Football Group in 2026 via Olympe Bidco SAS."
+}
+],
+"deals": [
+{
+"date": "2022-12-19",
+"buyer": "Eagle Football Holdings (John Textor)",
+"seller": "Holnest (Jean-Michel Aulas) / Pathé / IDG Capital",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Olympique_Lyonnais](https://en.wikipedia.org/wiki/Olympique_Lyonnais)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"date": "2026",
+"buyer": "Olympe Bidco SAS (Michele Kang)",
+"seller": "Eagle Football Holdings Bidco (John Textor)",
+"stake_pct": 87.78,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://brand.com/brandpedia/olympique-lyonnais](https://brand.com/brandpedia/olympique-lyonnais)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "lille",
+"name": "Lille Olympique Sporting Club (LOSC)",
+"history": [
+{
+"owner_name": "Michel Seydoux",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2004",
+"end": "2017-01",
+"pct": null,
+"sources": [
+"[https://www.afrofootball.com/team/lille-osc.html?p=13](https://www.afrofootball.com/team/lille-osc.html?p=13)"
+],
+"confidence": "B",
+"note": "Purchased initial shares in January 2002 and gained majority control in 2004."
+},
+{
+"owner_name": "Gérard Lopez",
+"owner_type": "individual",
+"ubo_country": "LUX",
+"start": "2017-01",
+"end": "2020-12-18",
+"pct": null,
+"sources": [
+"[https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund](https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund)",
+"[https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/](https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/)"
+],
+"confidence": "B",
+"note": "Sold club in December 2020 to Callisto Sporting (Merlyn Partners) following debt restructuring."
+},
+{
+"owner_name": "Merlyn Partners SCSp (Callisto Sporting)",
+"owner_type": "private_equity",
+"ubo_country": "LUX",
+"start": "2020-12-18",
+"end": null,
+"pct": null,
+"sources": [
+"[https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund](https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund)",
+"[https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/](https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/)"
+],
+"confidence": "B",
+"note": "Luxembourg-based investment fund acquired control via subsidiary Callisto Sporting; installed Olivier Létang as president/CEO."
+}
+],
+"deals": [
+{
+"date": "2020-12-18",
+"buyer": "Callisto Sporting (Merlyn Partners SCSp)",
+"seller": "Gérard Lopez",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund](https://www.beinsports.com/en-nz/football/ligue-1/articles/ligue-1-leader-lille-sold-to-investment-fund)",
+"[https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/](https://www.sportspro.com/news/finance-investment/ligue-1-lille-callisto-sporting-merly-partners-takeover/)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "lens",
+"name": "Racing Club de Lens",
+"history": [
+{
+"owner_name": "Gervais Martel",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "1988",
+"end": "2012-07",
+"pct": null,
+"sources": [
+"[https://www.clearwatercf.com/en-ie/experience/transactions/clearwater-advises-credit-agricole-nord-de-france-on-the-sale-of-lens-football-club/](https://www.clearwatercf.com/en-ie/experience/transactions/clearwater-advises-credit-agricole-nord-de-france-on-the-sale-of-lens-football-club/)"
+],
+"confidence": "B",
+"note": "Crédit Agricole Nord de France took temporary control in restructuring before selling in July 2012."
+},
+{
+"owner_name": "Hafiz Mammadov (Baghlan Group)",
+"owner_type": "individual",
+"ubo_country": "AZE",
+"start": "2013",
+"end": "2016",
+"pct": null,
+"sources": [
+"[https://www.skysports.com/football/news/9364008/ligue-1-lens-promotion-suspended-for-financial-reasons-says-president](https://www.skysports.com/football/news/9364008/ligue-1-lens-promotion-suspended-for-financial-reasons-says-president)",
+"[https://www.clearwatercf.com/en-ie/experience/transactions/clearwater-advises-credit-agricole-nord-de-france-on-the-sale-of-lens-football-club/](https://www.clearwatercf.com/en-ie/experience/transactions/clearwater-advises-credit-agricole-nord-de-france-on-the-sale-of-lens-football-club/)"
+],
+"confidence": "B",
+"note": "Acquired majority control alongside Gervais Martel before defaulting on funding obligations."
+},
+{
+"owner_name": "Joseph Oughourlian (Solferino / Amber Capital)",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2016",
+"end": null,
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/RC_Lens](https://en.wikipedia.org/wiki/RC_Lens)"
+],
+"confidence": "B",
+"note": "Took control in 2016 (initially alongside Atlético Madrid via Solferino) and later bought out minority partners."
+}
+],
+"deals": []
+},
+{
+"id": "nice",
+"name": "Olympique Gymnaste Club de Nice",
+"history": [
+{
+"owner_name": "Jean-Pierre Rivère",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2011",
+"end": "2016-06",
+"pct": null,
+"sources": [
+"[https://www.ogcnice.com/en/the-club/history/a-new-era.html](https://www.ogcnice.com/en/the-club/history/a-new-era.html)",
+"[https://www.calcioefinanza.it/2019/08/27/ineos-nizza/](https://www.calcioefinanza.it/2019/08/27/ineos-nizza/)"
+],
+"confidence": "B",
+"note": "Retained 20% minority stake after selling 80% in 2016."
+},
+{
+"owner_name": "Chien Lee / Alex Zheng / Paul Conway / Elliot Hayes (NewCity Capital)",
+"owner_type": "private_equity",
+"ubo_country": "CHN",
+"start": "2016-06",
+"end": "2019-08-26",
+"pct": 80,
+"sources": [
+"[https://www.ogcnice.com/en/the-club/history/a-new-era.html](https://www.ogcnice.com/en/the-club/history/a-new-era.html)",
+"[https://www.calcioefinanza.it/2019/08/27/ineos-nizza/](https://www.calcioefinanza.it/2019/08/27/ineos-nizza/)"
+],
+"confidence": "B",
+"note": "Sino-American consortium held 80% before selling 100% of the club (along with Rivère's 20%) to INEOS in August 2019."
+},
+{
+"owner_name": "INEOS (Sir Jim Ratcliffe)",
+"owner_type": "corporate",
+"ubo_country": "GBR",
+"start": "2019-08-26",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.calcioefinanza.it/2019/08/27/ineos-nizza/](https://www.calcioefinanza.it/2019/08/27/ineos-nizza/)",
+"[https://en.wikipedia.org/wiki/OGC_Nice](https://en.wikipedia.org/wiki/OGC_Nice)"
+],
+"confidence": "B",
+"note": "Acquired 100% of the club in August 2019."
+}
+],
+"deals": [
+{
+"date": "2019-08-26",
+"buyer": "INEOS",
+"seller": "Chien Lee consortium (80%) & Jean-Pierre Rivère (20%)",
+"stake_pct": 100,
+"price_eur": 100000000,
+"price_original": {
+"amount": 100000000,
+"currency": "EUR"
+},
+"includes_debt": null,
+"sources": [
+"[https://www.calcioefinanza.it/2019/08/27/ineos-nizza/](https://www.calcioefinanza.it/2019/08/27/ineos-nizza/)"
+],
+"confidence": "B",
+"note": "Reported at €100M."
+}
+]
+},
+{
+"id": "strasbourg",
+"name": "Racing Club de Strasbourg Alsace",
+"history": [
+{
+"owner_name": "BlueCo",
+"owner_type": "mco_holding",
+"ubo_country": "USA",
+"start": "2023-06",
+"end": null,
+"pct": null,
+"sources": [
+"[https://en.namu.wiki/w/RC%20%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%8A%A4%EB%B6%80%EB%A5%B4%20%EC%95%8C%EC%9E%90%EC%8A%A4](https://en.namu.wiki/w/RC%20%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%8A%A4%EB%B6%80%EB%A5%B4%20%EC%95%8C%EC%9E%90%EC%8A%A4)"
+],
+"confidence": "C",
+"note": "Consortium led by Todd Boehly and Clearlake Capital acquired control from Marc Keller and local shareholders."
+}
+],
+"deals": []
+},
+{
+"id": "toulouse",
+"name": "Toulouse Football Club",
+"history": [
+{
+"owner_name": "Olivier Sadran",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2001",
+"end": "2020-07-20",
+"pct": null,
+"sources": [
+"[https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/](https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/)"
+],
+"confidence": "B",
+"note": "Took over following financial difficulties in 2001; retained 15% after 2020 sale."
+},
+{
+"owner_name": "RedBird Capital Partners",
+"owner_type": "private_equity",
+"ubo_country": "USA",
+"start": "2020-07-20",
+"end": null,
+"pct": 85,
+"sources": [
+"[https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/](https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/)",
+"[https://en.wikipedia.org/wiki/Toulouse_FC](https://en.wikipedia.org/wiki/Toulouse_FC)"
+],
+"confidence": "B",
+"note": "Acquired 85% majority stake on July 20, 2020."
+}
+],
+"deals": [
+{
+"date": "2020-07-20",
+"buyer": "RedBird Capital Partners",
+"seller": "Olivier Sadran",
+"stake_pct": 85,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/](https://www.sportspro.com/news/toulouse-fc-takeover-redbird-capital-olivier-sadran/)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "brest",
+"name": "Stade Brestois 29",
+"history": [],
+"deals": []
+},
+{
+"id": "lorient",
+"name": "FC Lorient",
+"history": [],
+"deals": []
+},
+{
+"id": "le-mans",
+"name": "Le Mans FC",
+"history": [],
+"deals": []
+},
+{
+"id": "le-havre",
+"name": "Le Havre Athletic Club",
+"history": [],
+"deals": []
+},
+{
+"id": "paris-fc",
+"name": "Paris Football Club",
+"history": [
+{
+"owner_name": "Pierre Ferracci (Alter Paris)",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2012",
+"end": "2024-11-29",
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Paris_FC](https://en.wikipedia.org/wiki/Paris_FC)",
+"[https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp](https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp)"
+],
+"confidence": "B",
+"note": "Kingdom of Bahrain held a 20% minority stake from July 2020; Ferracci retained 29.8% after November 2024 sale."
+},
+{
+"owner_name": "Arnault family (Agache Sport)",
+"owner_type": "family",
+"ubo_country": "FRA",
+"start": "2024-11-29",
+"end": null,
+"pct": 52.4,
+"sources": [
+"[https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp](https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp)",
+"[https://en.wikipedia.org/wiki/Paris_FC](https://en.wikipedia.org/wiki/Paris_FC)"
+],
+"confidence": "B",
+"note": "Completed majority takeover on November 29, 2024; Alter Paris holds 29.8%, Red Bull GmbH holds 10.6%, and BRI holds 7.2%."
+}
+],
+"deals": [
+{
+"date": "2024-11-29",
+"buyer": "Agache Sport (Arnault family) & Red Bull GmbH",
+"seller": "Alter Paris (Pierre Ferracci) & minority shareholders",
+"stake_pct": 52.4,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp](https://www.ligue1schedule.com/blog/paris-fc-owners-arnault-red-bull-klopp)",
+"[https://en.wikipedia.org/wiki/Paris_FC](https://en.wikipedia.org/wiki/Paris_FC)"
+],
+"confidence": "B",
+"note": "Agache Sport acquired 52.4% majority stake and Red Bull acquired 10.6%."
+}
+]
+},
+{
+"id": "angers",
+"name": "Angers SCO",
+"history": [],
+"deals": []
+},
+{
+"id": "troyes",
+"name": "ES Troyes AC",
+"history": [],
+"deals": []
+},
+{
+"id": "as-saint-etienne",
+"name": "AS Saint-Étienne",
+"history": [],
+"deals": []
+},
+{
+"id": "as-nancy-lorraine",
+"name": "AS Nancy-Lorraine",
+"history": [],
+"deals": []
+},
+{
+"id": "stade-reims",
+"name": "Stade de Reims",
+"history": [],
+"deals": []
+},
+{
+"id": "fc-metz",
+"name": "FC Metz",
+"history": [],
+"deals": []
+},
+{
+"id": "pau-fc",
+"name": "Pau FC",
+"history": [],
+"deals": []
+},
+{
+"id": "red-star-fc",
+"name": "Red Star FC",
+"history": [],
+"deals": []
+},
+{
+"id": "fc-annecy",
+"name": "FC Annecy",
+"history": [],
+"deals": []
+},
+{
+"id": "dijon-fco",
+"name": "Dijon FCO",
+"history": [],
+"deals": []
+},
+{
+"id": "usl-dunkerque",
+"name": "USL Dunkerque",
+"history": [],
+"deals": []
+},
+{
+"id": "rodez-af",
+"name": "Rodez AF",
+"history": [],
+"deals": []
+},
+{
+"id": "fc-nantes",
+"name": "FC Nantes",
+"history": [
+{
+"owner_name": "Waldemar Kita",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2007",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://it.wikipedia.org/wiki/Waldemar_Kita](https://it.wikipedia.org/wiki/Waldemar_Kita)",
+"[https://onefootball.com/en/news/waldemar-kita-has-three-takeover-offers-for-fc-nantes-43477094](https://onefootball.com/en/news/waldemar-kita-has-three-takeover-offers-for-fc-nantes-43477094)",
+"[https://www.football-ecology.org/en/football-news/ligue-2/fc-nantes-sale-collapses-kita-ends-phenix-sports-invest-talks](https://www.football-ecology.org/en/football-news/ligue-2/fc-nantes-sale-collapses-kita-ends-phenix-sports-invest-talks)"
+],
+"confidence": "B",
+"note": "Remains owner after ending sale talks with Phenix Sports Invest in October 2026."
+}
+],
+"deals": []
+}
+],
+"open_questions": [
+"Search budget limit (5 tool call batches) prevented retrieving verified ownership sequences for 16 French clubs (brest, lorient, le-mans, le-havre, angers, troyes, as-saint-etienne, as-nancy-lorraine, stade-reims, fc-metz, pau-fc, red-star-fc, fc-annecy, dijon-fco, usl-dunkerque, rodez-af) as well as early-2000s periods for real-sporting (2000-2022), lille (2000-2004), nice (2000-2011), strasbourg (2000-2023), paris-fc (2000-2012), and fc-nantes (2000-2007).",
+"Exact date in 2026 when Michele Kang's Olympe Bidco SAS completed the acquisition of Eagle Football Holdings Bidco's 87.78% stake in Olympique Lyonnais.",
+"Exact date in 2025 when Grupo Ignite completed its acquisition of a 54% controlling stake in Real Valladolid from Ronaldo Nazário."
+]
+}
+Clubs fully covered since 2000: real-valladolid, sd-eibar, ud-almeria, ud-las-palmas, monaco, lyon, lens, toulouse.
+Clubs with gaps: real-sporting, lille, nice, strasbourg, brest, lorient, le-mans, le-havre, paris-fc, angers, troyes, as-saint-etienne, as-nancy-lorraine, stade-reims, fc-metz, pau-fc, red-star-fc, fc-annecy, dijon-fco, usl-dunkerque, rodez-af, fc-nantes.
+Changes of control found: 13 verified changes of control across 10 clubs.
+Prices found: 1 disclosed deal price (€100,000,000 for OGC Nice in 2019).

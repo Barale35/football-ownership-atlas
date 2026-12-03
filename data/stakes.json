@@ -563,7 +563,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "osasuna-members-socios-of-ca-osasuna-None",
@@ -580,7 +581,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "atletico-madrid-miguel-angel-gil-marin-and-enrique-cerezo-None",
@@ -589,7 +591,7 @@
   "target": "atletico-madrid",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2001",
   "end": "2026-03",
   "vehicle": "Atletico HoldCo (partly)",
   "sources": [
@@ -2043,7 +2045,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "lyon-michele-kang-olympe-bidco-sas-via-ymk-holdings-l-2026-06",
@@ -2109,7 +2112,7 @@
   "target": "lyon",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "1987-06",
   "end": "2022-12",
   "vehicle": null,
   "sources": [
@@ -2163,7 +2166,7 @@
   "target": "lille",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2004",
   "end": "2017-01",
   "vehicle": null,
   "sources": [
@@ -6360,7 +6363,7 @@
   "target": "catanzaro",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2011",
   "end": "2017-07-06",
   "vehicle": null,
   "sources": [
@@ -6446,7 +6449,7 @@
   "target": "hellas-verona",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2012",
   "end": "2025-01-16",
   "vehicle": null,
   "sources": [
@@ -6622,7 +6625,7 @@
   "target": "modena",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2018",
   "end": "2021-05-27",
   "vehicle": null,
   "sources": [
@@ -6727,7 +6730,7 @@
   "target": "pisa",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2016-12",
   "end": "2021-01-21",
   "vehicle": null,
   "sources": [
@@ -7638,7 +7641,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "benfica-sport-lisboa-e-benfica-founding-club-None",
@@ -7656,7 +7660,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "benfica-sport-lisboa-e-benfica-sgps-sa-None",
@@ -7725,7 +7730,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "braga-qatar-sports-investments-qsi-None",
@@ -7833,7 +7839,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "estoril-praia-pitville-three-limited-None",
@@ -8077,7 +8084,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "maritimo-cs-maritimo-founding-club-None",
@@ -8094,7 +8102,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "moreirense-foley-2025-06",
@@ -8269,7 +8278,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "porto-fc-porto-founding-club-None",
@@ -8286,7 +8296,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "rio-ave-rah-sports-investments-limited-2024-06",
@@ -8407,7 +8418,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "sporting-cp-sporting-sgps-sa-None",
@@ -8450,7 +8462,7 @@
   "target": "vitoria-sc",
   "pct": 67.84,
   "control": true,
-  "start": null,
+  "start": "2021-10-01",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -9531,7 +9543,7 @@
   "target": "club-brugge",
   "pct": 71.89,
   "control": true,
-  "start": null,
+  "start": "2012-10",
   "end": null,
   "vehicle": "Grizzly Sports",
   "sources": [
@@ -9786,7 +9798,7 @@
   "target": "standard-liege",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2015",
   "end": "2022-04-19",
   "vehicle": null,
   "sources": [
@@ -9969,7 +9981,7 @@
   "target": "ajax",
   "pct": 73,
   "control": true,
-  "start": "",
+  "start": "1998-05-01",
   "end": null,
   "vehicle": "AFC Ajax N.V.",
   "sources": [
@@ -10064,7 +10076,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "fc-twente-stichting-fc-twente-65-",
@@ -10073,7 +10086,7 @@
   "target": "fc-twente",
   "pct": 75.73,
   "control": true,
-  "start": "",
+  "start": "2000-07-01",
   "end": null,
   "vehicle": "FC Twente '65 B.V.",
   "sources": [
@@ -10377,7 +10390,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "pec-zwolle-stichting-aandelenbezit-pec-zwolle-",
@@ -10428,7 +10442,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "sc-heerenveen-s-c-heerenveen-holding-b-v-",
@@ -10445,7 +10460,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "s-c-heerenveen-holding-b-v-stichting-sportclub-heerenveen",
@@ -10471,7 +10487,7 @@
   "target": "sparta-rotterdam",
   "pct": 85.31,
   "control": true,
-  "start": "",
+  "start": "2015",
   "end": null,
   "vehicle": "Sparta Beheer B.V.",
   "sources": [
@@ -10505,7 +10521,7 @@
   "target": "telstar",
   "pct": null,
   "control": true,
-  "start": "",
+  "start": "2008-05",
   "end": null,
   "vehicle": "Telstar 1963 N.V.",
   "sources": [
@@ -10662,7 +10678,7 @@
   "target": "fc-basel",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2017",
   "end": "2021-05-11",
   "vehicle": null,
   "sources": [
@@ -10792,7 +10808,7 @@
   "target": "fc-lugano",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2012",
   "end": "2021-08-18",
   "vehicle": null,
   "sources": [
@@ -10975,7 +10991,7 @@
   "target": "bsc-young-boys",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2022-03-04",
   "end": null,
   "vehicle": "BSC Young Boys AG",
   "sources": [
@@ -11583,7 +11599,7 @@
   "target": "grenoble-foot-38",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2004-11-23",
   "end": "2011-07",
   "vehicle": null,
   "sources": [
@@ -11617,7 +11633,7 @@
   "target": "ad-ceuta",
   "pct": null,
   "control": true,
-  "start": "",
+  "start": "2016",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -11779,7 +11795,7 @@
   "target": "celta-fortuna",
   "pct": 67.92,
   "control": true,
-  "start": "",
+  "start": "2006-05",
   "end": null,
   "vehicle": "Grupo Corporativo GES S.L.",
   "sources": [
@@ -11920,7 +11936,7 @@
   "target": "granada-cf",
   "pct": 98.13,
   "control": true,
-  "start": "",
+  "start": "2016-06-14",
   "end": null,
   "vehicle": "Daxian 2009 S.L.",
   "sources": [
@@ -12039,7 +12055,7 @@
   "target": "real-oviedo",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2012-11",
   "end": "2022-07-12",
   "vehicle": null,
   "sources": [
@@ -12287,7 +12303,7 @@
   "target": "cd-tenerife",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2025-12-22",
   "end": null,
   "vehicle": "RGConsultant & Sport Solutions; Cabrera Real State",
   "sources": [
@@ -12305,7 +12321,7 @@
   "target": "cd-tenerife",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2022-12-15",
   "end": "2025",
   "vehicle": null,
   "sources": [
@@ -14174,6 +14190,2205 @@
    "https://www.wba.co.uk/news/2016/august/full-statement-on-albion-takeover"
   ],
   "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-calisto-tanzi-parmalat-1991",
+  "owner": "calisto-tanzi-parmalat",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "1991",
+  "end": "2004",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Parma_Calcio_1913",
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-administration-sport-6-2004",
+  "owner": "administration-sport-6",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2007-01",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Parma_Calcio_1913",
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-tommaso-ghirardi-2007-01",
+  "owner": "tommaso-ghirardi",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "2007-01",
+  "end": "2014-12",
+  "vehicle": null,
+  "sources": [
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-rezart-taci-giampietro-manenti-2014-12",
+  "owner": "rezart-taci-giampietro-manenti",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "2014-12",
+  "end": "2015-03",
+  "vehicle": null,
+  "sources": [
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-nuovo-inizio-s-r-l-2015-07",
+  "owner": "nuovo-inizio-s-r-l",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "2015-07",
+  "end": "2017-11",
+  "vehicle": null,
+  "sources": [
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-jiang-lizhang-2017-11",
+  "owner": "jiang-lizhang",
+  "target_type": "club",
+  "target": "parma",
+  "pct": 60,
+  "control": true,
+  "start": "2017-11",
+  "end": "2018-10",
+  "vehicle": null,
+  "sources": [
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "parma-nuovo-inizio-s-r-l-2018-10",
+  "owner": "nuovo-inizio-s-r-l",
+  "target_type": "club",
+  "target": "parma",
+  "pct": null,
+  "control": true,
+  "start": "2018-10",
+  "end": "2020-09-18",
+  "vehicle": null,
+  "sources": [
+   "https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "torino-francesco-cimminelli-2000",
+  "owner": "francesco-cimminelli",
+  "target_type": "club",
+  "target": "torino",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Urbano_Cairo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "venezia-maurizio-zamparini-1987",
+  "owner": "maurizio-zamparini",
+  "target_type": "club",
+  "target": "venezia",
+  "pct": null,
+  "control": true,
+  "start": "1987",
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Venezia_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "venezia-franco-dal-cin-2002",
+  "owner": "franco-dal-cin",
+  "target_type": "club",
+  "target": "venezia",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Venezia_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palermo-franco-sensi-2000",
+  "owner": "franco-sensi",
+  "target_type": "club",
+  "target": "palermo",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Venezia_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palermo-maurizio-zamparini-2002",
+  "owner": "maurizio-zamparini",
+  "target_type": "club",
+  "target": "palermo",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2018",
+  "vehicle": null,
+  "sources": [
+   "https://en.as.com/soccer/the-city-football-group-empire-continues-to-grow-with-the-acquisition-of-palermo-n/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palermo-dario-mirri-2019",
+  "owner": "dario-mirri",
+  "target_type": "club",
+  "target": "palermo",
+  "pct": null,
+  "control": true,
+  "start": "2019",
+  "end": "2022-07-03",
+  "vehicle": null,
+  "sources": [
+   "https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "atletico-madrid-jesus-gil-enrique-cerezo-pre2000",
+  "owner": "jesus-gil-enrique-cerezo",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": 95,
+  "control": true,
+  "start": null,
+  "end": "1999-12",
+  "vehicle": null,
+  "sources": [
+   "https://www.vavel.com/es/futbol/2025/11/12/atletico-de-madrid/1241024-apollo-gil-marin-cerezo-y-un-atletico-convertido-de-sapo-a-principe.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "atletico-madrid-administracion-judicial-1999-12",
+  "owner": "administracion-judicial",
+  "target_type": "club",
+  "target": "atletico-madrid",
+  "pct": null,
+  "control": true,
+  "start": "1999-12",
+  "end": "2001",
+  "vehicle": null,
+  "sources": [
+   "https://www.merchanendirecto.es/betis-atletico-de-madrid-racing-de-santander-las-otras-administraciones-judiciales-del-futbol/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "valencia-widely-held-shareholders-pre2000",
+  "owner": "widely-held-shareholders",
+  "target_type": "club",
+  "target": "valencia",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-10",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Historia_del_Valencia_Club_de_F%C3%BAtbol_(Siglo_XXI)"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "espanyol-daniel-sanchez-llibre-ramon-condal-pre2000",
+  "owner": "daniel-sanchez-llibre-ramon-condal",
+  "target_type": "club",
+  "target": "espanyol",
+  "pct": 45.1,
+  "control": true,
+  "start": null,
+  "end": "2016-01-19",
+  "vehicle": null,
+  "sources": [
+   "https://cronicaglobal.elespanol.com/culemania/palco/20241103/la-espanyol-chen-el-modelo-transformacion-barca/898160201_0.html",
+   "https://www.rtve.es/deportes/20160120/chen-yansheng-ya-nuevo-maximo-accionista-del-espanyol/1287240.shtml"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "alaves-dmitry-piterman-2004",
+  "owner": "dmitry-piterman",
+  "target_type": "club",
+  "target": "alaves",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2008",
+  "vehicle": null,
+  "sources": [
+   "https://www.eldiario.es/euskadi/baloncesto-futbol-conglomerado-empresas-querejeta-detras-baskonia-alaves_1_12867839.amp.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celta-horacio-gomez-araujo-pre2000",
+  "owner": "horacio-gomez-araujo",
+  "target_type": "club",
+  "target": "celta",
+  "pct": 39.84,
+  "control": true,
+  "start": null,
+  "end": "2006-05",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Carlos_Mouri%C3%B1o"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "levante-fundacion-levante-ud-2009-12",
+  "owner": "fundacion-levante-ud",
+  "target_type": "club",
+  "target": "levante",
+  "pct": 69,
+  "control": true,
+  "start": "2009-12",
+  "end": "2024-06-26",
+  "vehicle": null,
+  "sources": [
+   "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues",
+   "https://www.elconfidencial.com/deportes/futbol/2021-02-03/expansion-levante-rechazo-robert-sarver_2932507/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "deportivo-widely-held-shareholders-2-pre2000",
+  "owner": "widely-held-shareholders-2",
+  "target_type": "club",
+  "target": "deportivo",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-07-29",
+  "vehicle": null,
+  "sources": [
+   "https://as.com/futbol/mas_futbol/el-deportivo-del-capitalismo-popular-a-un-propietario-unico-tres-fechas-claves-n/",
+   "https://www.lavozdegalicia.es/noticia/deportes/2020/07/29/depor-abraza-rescate-abanca/0003_202007G29P34997.htm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "racing-santander-widely-held-shareholders-2-2-pre2000",
+  "owner": "widely-held-shareholders-2-2",
+  "target_type": "club",
+  "target": "racing-santander",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2011-01-22",
+  "vehicle": null,
+  "sources": [
+   "https://www.elfaradio.com/2014/03/28/rodolfo-rodriguez-campos-cuestiona-la-viabilidad-del-racing/",
+   "https://as.com/50aniversario/2017/05/31/especiales/1496186408_265249.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "racing-santander-ahsan-ali-syed-2011-01-22",
+  "owner": "ahsan-ali-syed",
+  "target_type": "club",
+  "target": "racing-santander",
+  "pct": null,
+  "control": true,
+  "start": "2011-01-22",
+  "end": "2014",
+  "vehicle": null,
+  "sources": [
+   "https://www.vavel.com/colombia/data/racing-de-santander/bio/",
+   "https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "malaga-lorenzo-sanz-fernando-sanz-family-2006",
+  "owner": "lorenzo-sanz-fernando-sanz-family",
+  "target_type": "club",
+  "target": "malaga",
+  "pct": null,
+  "control": true,
+  "start": "2006",
+  "end": "2010-06-11",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Abdullah_bin_Nasser_Al_Thani_(businessman)",
+   "https://as.com/futbol/2020/06/25/segunda/1593088344_649153.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "albacete-balompie-jose-miguel-garrido-pre2000",
+  "owner": "jose-miguel-garrido",
+  "target_type": "club",
+  "target": "albacete-balompie",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017-07",
+  "vehicle": null,
+  "sources": [
+   "https://palco23.mundodeportivo.com/temas/albacete-balompie"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "burgos-cf-antonio-caselli-2019-05",
+  "owner": "antonio-caselli",
+  "target_type": "club",
+  "target": "burgos-cf",
+  "pct": 90,
+  "control": true,
+  "start": "2019-05",
+  "end": "2019-12",
+  "vehicle": null,
+  "sources": [
+   "http://lafutbolteca.com/tag/escudo-futbol-burgos-cf/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burgos-cf-grupo-miguel-angel-benavente-2019-12",
+  "owner": "grupo-miguel-angel-benavente",
+  "target_type": "club",
+  "target": "burgos-cf",
+  "pct": 85,
+  "control": true,
+  "start": "2019-12",
+  "end": "2021",
+  "vehicle": null,
+  "sources": [
+   "http://lafutbolteca.com/tag/escudo-futbol-burgos-cf/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burgos-cf-yucon-business-2021",
+  "owner": "yucon-business",
+  "target_type": "club",
+  "target": "burgos-cf",
+  "pct": null,
+  "control": true,
+  "start": "2021",
+  "end": "2024-01",
+  "vehicle": null,
+  "sources": [
+   "https://dxtcampeon.elidealgallego.com/articulo/depor/burgos-cf-vive-epoca-maxima-gloria-desde-refundacion-1994-5001854"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cadiz-cf-antonio-munoz-pre2000",
+  "owner": "antonio-munoz",
+  "target_type": "club",
+  "target": "cadiz-cf",
+  "pct": 51,
+  "control": true,
+  "start": null,
+  "end": "2007",
+  "vehicle": null,
+  "sources": [
+   "https://www.cadizcf.com/historia",
+   "https://www.lavozdigital.es/canal-amarillo/noticias-cadiz-cf/lvdi-cadiz-saca-brillo-figura-antonio-munoz-202201161950_noticia.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "cadiz-cf-sinergy-2007",
+  "owner": "sinergy",
+  "target_type": "club",
+  "target": "cadiz-cf",
+  "pct": 51,
+  "control": true,
+  "start": "2007",
+  "end": "2010",
+  "vehicle": null,
+  "sources": [
+   "https://www.cadizcf.com/historia",
+   "https://www.diariodecadiz.es/cadizcf/nombre-triste-recuerdo-une-cadiz_0_2002406612.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cadiz-cf-antonio-munoz-2010",
+  "owner": "antonio-munoz",
+  "target_type": "club",
+  "target": "cadiz-cf",
+  "pct": 49.5,
+  "control": true,
+  "start": "2010",
+  "end": "2013-12-03",
+  "vehicle": null,
+  "sources": [
+   "https://www.diariodecadiz.es/cadizcf/cadiz-cf-venta-locos-balon-abre-nueva-guerra-vizcaino-pina_0_2007074020.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cadiz-cf-locos-por-el-balon-sl-2013-12-03",
+  "owner": "locos-por-el-balon-sl",
+  "target_type": "club",
+  "target": "cadiz-cf",
+  "pct": 49.5,
+  "control": true,
+  "start": "2013-12-03",
+  "end": "2026-07-03",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/C%C3%A1diz_Club_de_F%C3%BAtbol",
+   "https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-castellon-antonio-bonet-pre2000",
+  "owner": "antonio-bonet",
+  "target_type": "club",
+  "target": "cd-castellon",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009",
+  "vehicle": null,
+  "sources": [
+   "https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "cd-castellon-castellnou-2009",
+  "owner": "castellnou",
+  "target_type": "club",
+  "target": "cd-castellon",
+  "pct": null,
+  "control": true,
+  "start": "2009",
+  "end": "2011",
+  "vehicle": null,
+  "sources": [
+   "https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-castellon-vicente-montesinos-2011",
+  "owner": "vicente-montesinos",
+  "target_type": "club",
+  "target": "cd-castellon",
+  "pct": null,
+  "control": true,
+  "start": "2011",
+  "end": "2019-11-16",
+  "vehicle": null,
+  "sources": [
+   "https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-eldense-th-soluciones-group-2025-10-07",
+  "owner": "th-soluciones-group",
+  "target_type": "club",
+  "target": "cd-eldense",
+  "pct": 100,
+  "control": true,
+  "start": "2025-10-07",
+  "end": "2026-10-01",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CD_Eldense",
+   "https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-tenerife-atomised-shareholding-pre2000",
+  "owner": "atomised-shareholding",
+  "target_type": "club",
+  "target": "cd-tenerife",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2022-12-15",
+  "vehicle": null,
+  "sources": [
+   "https://elpais.com/diario/2004/12/15/agenda/1103065206_850215.html",
+   "https://es.wikipedia.org/wiki/Miguel_Concepci%C3%B3n"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ce-sabadell-sakamoto-pre2000",
+  "owner": "sakamoto",
+  "target_type": "club",
+  "target": "ce-sabadell",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ce-sabadell-viacron-2015",
+  "owner": "viacron",
+  "target_type": "club",
+  "target": "ce-sabadell",
+  "pct": null,
+  "control": true,
+  "start": "2015",
+  "end": "2017",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ce-sabadell-esteve-calzada-2017",
+  "owner": "esteve-calzada",
+  "target_type": "club",
+  "target": "ce-sabadell",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": "2019-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ce-sabadell-international-investor-group-led-by-pau-morilla--2019-08",
+  "owner": "international-investor-group-led-by-pau-morilla-",
+  "target_type": "club",
+  "target": "ce-sabadell",
+  "pct": 98,
+  "control": true,
+  "start": "2019-08",
+  "end": "2024-05",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC",
+   "https://www.palco23.com/clubes/ce-sabadell-aprueba-una-ampliacion-de-capital-de-31-millones-para-atraer-a-nuevos-inversores"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cordoba-cf-prasa-pre2000",
+  "owner": "prasa",
+  "target_type": "club",
+  "target": "cordoba-cf",
+  "pct": 98.72,
+  "control": true,
+  "start": null,
+  "end": "2011",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "cordoba-cf-azaveco-2011",
+  "owner": "azaveco",
+  "target_type": "club",
+  "target": "cordoba-cf",
+  "pct": null,
+  "control": true,
+  "start": "2011",
+  "end": "2018",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "granada-cf-socios-club-pre2000",
+  "owner": "socios-club",
+  "target_type": "club",
+  "target": "granada-cf",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-07-23",
+  "vehicle": null,
+  "sources": [
+   "https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "granada-cf-pozzo-2009-07-23",
+  "owner": "pozzo",
+  "target_type": "club",
+  "target": "granada-cf",
+  "pct": null,
+  "control": true,
+  "start": "2009-07-23",
+  "end": "2016-06-14",
+  "vehicle": null,
+  "sources": [
+   "https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf",
+   "https://en.wikipedia.org/wiki/Granada_CF"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rcd-mallorca-sequence-of-local-german-owners-pre2000",
+  "owner": "sequence-of-local-german-owners",
+  "target_type": "club",
+  "target": "rcd-mallorca",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015-01-05",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca",
+   "https://www.elmundo.es/baleares/2016/01/04/568ad34246163fb0068b463b.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "rcd-mallorca-utz-claassen-2015-01-05",
+  "owner": "utz-claassen",
+  "target_type": "club",
+  "target": "rcd-mallorca",
+  "pct": 98,
+  "control": true,
+  "start": "2015-01-05",
+  "end": "2016-01-04",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca",
+   "https://www.marca.com/futbol/mallorca/2016/01/04/568adfae268e3e46258b4657.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-oviedo-socios-small-shareholders-pre2000",
+  "owner": "socios-small-shareholders",
+  "target_type": "club",
+  "target": "real-oviedo",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2012-11",
+  "vehicle": null,
+  "sources": [
+   "https://www.sdpnoticias.com/deportes/donde-juega-el-real-oviedo-historia-y-palmares-del-equipo-de-grupo-pachuca-que-regresaria-a-laliga-de-espana/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "real-valladolid-carlos-suarez-2001",
+  "owner": "carlos-suarez",
+  "target_type": "club",
+  "target": "real-valladolid",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2018-09-03",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Valladolid"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-almeria-guillermo-blanes-2001",
+  "owner": "guillermo-blanes",
+  "target_type": "club",
+  "target": "ud-almeria",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2003-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-almeria-alfonso-garcia-gabarron-2003-07",
+  "owner": "alfonso-garcia-gabarron",
+  "target_type": "club",
+  "target": "ud-almeria",
+  "pct": null,
+  "control": true,
+  "start": "2003-07",
+  "end": "2019-08-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ud-las-palmas-administration-sport-6-2004",
+  "owner": "administration-sport-6",
+  "target_type": "club",
+  "target": "ud-las-palmas",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://www.udlaspalmas.es/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lens-gervais-martel-1988",
+  "owner": "gervais-martel",
+  "target_type": "club",
+  "target": "lens",
+  "pct": null,
+  "control": true,
+  "start": "1988",
+  "end": "2012-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.clearwatercf.com/en-ie/experience/transactions/clearwater-advises-credit-agricole-nord-de-france-on-the-sale-of-lens-football-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "nice-jean-pierre-rivere-2011",
+  "owner": "jean-pierre-rivere",
+  "target_type": "club",
+  "target": "nice",
+  "pct": null,
+  "control": true,
+  "start": "2011",
+  "end": "2016-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.ogcnice.com/en/the-club/history/a-new-era.html",
+   "https://www.calcioefinanza.it/2019/08/27/ineos-nizza/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "stade-lavallois-ville-de-laval-departement-de-la-mayenne-pre2000",
+  "owner": "ville-de-laval-departement-de-la-mayenne",
+  "target_type": "club",
+  "target": "stade-lavallois",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004",
+  "vehicle": null,
+  "sources": [
+   "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220",
+   "https://www.ouest-france.fr/sport/football/stade-lavallois/une-equipe-emblematique-entre-les-mains-dun-collectif-dentrepreneurs-888b2b38-34f7-11f1-ae75-c5ed14121965"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "clermont-foot-63-claude-michy-2005",
+  "owner": "claude-michy",
+  "target_type": "club",
+  "target": "clermont-foot-63",
+  "pct": 85,
+  "control": true,
+  "start": "2005",
+  "end": "2019-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "grenoble-foot-38-ville-de-grenoble-semsl-pre2000",
+  "owner": "ville-de-grenoble-semsl",
+  "target_type": "club",
+  "target": "grenoble-foot-38",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004-11-23",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Grenoble_Foot_38",
+   "https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "academico-de-viseu-academico-de-viseu-futebol-clube-pre2000",
+  "owner": "academico-de-viseu-futebol-clube",
+  "target_type": "club",
+  "target": "academico-de-viseu",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": "2021-08-13",
+  "vehicle": null,
+  "sources": [
+   "https://www.dn.pt/desporto/estreia-ou-regresso-acadmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "alverca-ricardo-vicintin-pre2000",
+  "owner": "ricardo-vicintin",
+  "target_type": "club",
+  "target": "alverca",
+  "pct": 77,
+  "control": true,
+  "start": null,
+  "end": "2025-02-17",
+  "vehicle": null,
+  "sources": [
+   "https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca",
+   "https://www.abola.pt/noticias/liga-2-alverca-anuncia-saida-do-accionista-maioritario-segue-se-vinicius-junior-2025021711595167488"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "braga-sc-braga-pre2000",
+  "owner": "sc-braga",
+  "target_type": "club",
+  "target": "braga",
+  "pct": 36.99,
+  "control": true,
+  "start": null,
+  "end": "2022",
+  "vehicle": null,
+  "sources": [
+   "https://scbraga.pt/wp-content/uploads/2019/01/RC-2016_17.pdf",
+   "https://pt.wikipedia.org/wiki/Sporting_Clube_de_Braga"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "estoril-praia-local-shareholders-club-pre2000",
+  "owner": "local-shareholders-club",
+  "target_type": "club",
+  "target": "estoril-praia",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-05",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "estrela-da-amadora-cf-estrela-da-amadora-pre2000",
+  "owner": "cf-estrela-da-amadora",
+  "target_type": "club",
+  "target": "estrela-da-amadora",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-07-11",
+  "vehicle": null,
+  "sources": [
+   "https://pt.wikipedia.org/wiki/Clube_de_Futebol_Estrela_da_Amadora",
+   "https://pt.wikipedia.org/wiki/Club_Football_Estrela_da_Amadora"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "estrela-da-amadora-pakuan-football-enterprise-2022-05-10",
+  "owner": "pakuan-football-enterprise",
+  "target_type": "club",
+  "target": "estrela-da-amadora",
+  "pct": null,
+  "control": true,
+  "start": "2022-05-10",
+  "end": "2026-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "famalicao-fc-famalicao-founding-club-pre2000",
+  "owner": "fc-famalicao-founding-club",
+  "target_type": "club",
+  "target": "famalicao",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": "2018-06-29",
+  "vehicle": null,
+  "sources": [
+   "https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "moreirense-moreirense-fc-founding-club-pre2000",
+  "owner": "moreirense-fc-founding-club",
+  "target_type": "club",
+  "target": "moreirense",
+  "pct": 75,
+  "control": true,
+  "start": null,
+  "end": "2024",
+  "vehicle": null,
+  "sources": [
+   "https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "rio-ave-rio-ave-fc-founding-club-pre2000",
+  "owner": "rio-ave-fc-founding-club",
+  "target_type": "club",
+  "target": "rio-ave",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": "2023",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "santa-clara-glen-lau-pre2000",
+  "owner": "glen-lau",
+  "target_type": "club",
+  "target": "santa-clara",
+  "pct": 48.6,
+  "control": true,
+  "start": null,
+  "end": "2022-07-14",
+  "vehicle": null,
+  "sources": [
+   "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "vitoria-sc-vitoria-sport-clube-founding-club-pre2000",
+  "owner": "vitoria-sport-clube-founding-club",
+  "target_type": "club",
+  "target": "vitoria-sc",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": "2013-04-10",
+  "vehicle": null,
+  "sources": [
+   "https://www.noticiasaominuto.com/desporto/3064900/vitoria-de-guimaraes-convoca-ag-para-votar-venda-de-acoes-da-sad-a-v-sports"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "vitoria-sc-mario-ferreira-2013-04-10",
+  "owner": "mario-ferreira",
+  "target_type": "club",
+  "target": "vitoria-sc",
+  "pct": 56.4,
+  "control": true,
+  "start": "2013-04-10",
+  "end": "2021-10-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes",
+   "https://observador.pt/2020/10/02/vitoria-de-guimaraes-vai-ter-maioria-da-sad-apos-acordo-com-mario-ferreira/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "vitoria-sc-vitoria-sc-2021-10-01",
+  "owner": "vitoria-sc",
+  "target_type": "club",
+  "target": "vitoria-sc",
+  "pct": 96.4,
+  "control": true,
+  "start": "2021-10-01",
+  "end": "2023-03-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "agf-kurt-andersen-2001",
+  "owner": "kurt-andersen",
+  "target_type": "club",
+  "target": "agf",
+  "pct": 51,
+  "control": true,
+  "start": "2001",
+  "end": "2007",
+  "vehicle": null,
+  "sources": [
+   "https://lex.dk/AGF",
+   "https://www.idan.dk/nyheder/overblik-over-aktie-og-kapitaltilfoerslerne-i-danske-ligaklubber/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "brondby-if-dispersed-shareholders-statutory-cap-of-2-per-sh-pre2000",
+  "owner": "dispersed-shareholders-statutory-cap-of-2-per-sh",
+  "target_type": "club",
+  "target": "brondby-if",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014",
+  "vehicle": null,
+  "sources": [
+   "https://www.vilfortpark.dk/brondby-if/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "brondby-if-jan-bech-andersen-2014",
+  "owner": "jan-bech-andersen",
+  "target_type": "club",
+  "target": "brondby-if",
+  "pct": null,
+  "control": true,
+  "start": "2014",
+  "end": "2022-10-28",
+  "vehicle": null,
+  "sources": [
+   "https://www.vilfortpark.dk/brondby-if/",
+   "https://www.skivefolkeblad.dk/artikel/3977fb66-b079-3d3f-a66f-16e9ef936c13"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-midtjylland-founding-local-owners-pre2000",
+  "owner": "founding-local-owners",
+  "target_type": "club",
+  "target": "fc-midtjylland",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.tvmidtvest.dk/ikast-brande/kvindefodbold-og-ny-ejer-til-fcm-danmarks-rigeste-mand-koeber-fc-midtjylland"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-nordsjaelland-allan-k-pedersen-2003",
+  "owner": "allan-k-pedersen",
+  "target_type": "club",
+  "target": "fc-nordsjaelland",
+  "pct": 97.41,
+  "control": true,
+  "start": "2003",
+  "end": "2016-01-01",
+  "vehicle": null,
+  "sources": [
+   "https://web.archive.org/web/20181104173239/http:/fcn.dk/english/history/",
+   "https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lyngby-boldklub-dispersed-shareholders-statutory-cap-of-2-per-sh-pre2000",
+  "owner": "dispersed-shareholders-statutory-cap-of-2-per-sh",
+  "target_type": "club",
+  "target": "lyngby-boldklub",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2018-02",
+  "vehicle": null,
+  "sources": [
+   "https://lyngby-boldklub.dk/historie/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "silkeborg-if-silkeborg-if-invest-a-s-pre2000",
+  "owner": "silkeborg-if-invest-a-s",
+  "target_type": "club",
+  "target": "silkeborg-if",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2024-12-11",
+  "vehicle": null,
+  "sources": [
+   "https://ugebrev.dk/flashnews/kultur/medier-sport/silkeborg-if-invest-saelger-fodbolden-for-162-mio-kr/",
+   "https://www.silkeborgif.com/investor-relations/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sonderjyske-local-owners-and-shareholders-pre2000",
+  "owner": "local-owners-and-shareholders",
+  "target_type": "club",
+  "target": "sonderjyske",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-09",
+  "vehicle": null,
+  "sources": [
+   "https://fodboldidanmark.dk/soenderjyske/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ado-den-haag-club-local-shareholders-pre2000",
+  "owner": "club-local-shareholders",
+  "target_type": "club",
+  "target": "ado-den-haag",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014-06-24",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/ADO_Den_Haag"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ado-den-haag-united-vansen-international-sports-co-2014-06-24",
+  "owner": "united-vansen-international-sports-co",
+  "target_type": "club",
+  "target": "ado-den-haag",
+  "pct": null,
+  "control": true,
+  "start": "2014-06-24",
+  "end": "2022-02-25",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/ADO_Den_Haag",
+   "https://www.ftm.nl/artikelen/ado-den-haag-chinese-eigenaar"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "az-dirk-scheringa-pre2000",
+  "owner": "dirk-scheringa",
+  "target_type": "club",
+  "target": "az",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2010-03",
+  "vehicle": null,
+  "sources": [
+   "https://www.az.nl/club/over-ons/historie",
+   "https://www.az.nl/nl/nieuws/year/2010"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "excelsior-rotterdam-stichting-betaald-voetbal-excelsior-pre2000",
+  "owner": "stichting-betaald-voetbal-excelsior",
+  "target_type": "club",
+  "target": "excelsior-rotterdam",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2013",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Excelsior_Rotterdam",
+   "https://excelsiorrotterdam.nl/club/historie/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-utrecht-club-foundation-pre2000",
+  "owner": "club-foundation",
+  "target_type": "club",
+  "target": "fc-utrecht",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2008-04-02",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/FC_Utrecht"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "feyenoord-stichting-feyenoord-sportclub-feyenoord-pre2000",
+  "owner": "stichting-feyenoord-sportclub-feyenoord",
+  "target_type": "club",
+  "target": "feyenoord",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004",
+  "vehicle": null,
+  "sources": [
+   "https://www.frfc1908.nl/wp-content/uploads/advies-commissie-kerkum.doc"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fortuna-sittard-club-local-shareholders-2-pre2000",
+  "owner": "club-local-shareholders-2",
+  "target_type": "club",
+  "target": "fortuna-sittard",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2016",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Fortuna_Sittard"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "go-ahead-eagles-hans-de-vroome-pre2000",
+  "owner": "hans-de-vroome",
+  "target_type": "club",
+  "target": "go-ahead-eagles",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.wikiwand.com/nl/articles/Go_Ahead_Eagles"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "go-ahead-eagles-alex-kroes-2019-05",
+  "owner": "alex-kroes",
+  "target_type": "club",
+  "target": "go-ahead-eagles",
+  "pct": 80,
+  "control": true,
+  "start": "2019-05",
+  "end": "2022-04-22",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Go_Ahead_Eagles",
+   "https://www.oost.nl/nieuws/2387689/fans-zingen-hem-enthousiast-toe-anderhalve-week-later-overlijdt-go-ahead-eagles-eigenaar-kees-vierhouten"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sparta-rotterdam-club-linked-owners-pre2000",
+  "owner": "club-linked-owners",
+  "target_type": "club",
+  "target": "sparta-rotterdam",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Sparta_Rotterdam",
+   "https://www.sparta-rotterdam.nl/team-historie/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "anderlecht-vanden-stock-family-pre2000",
+  "owner": "vanden-stock-family",
+  "target_type": "club",
+  "target": "anderlecht",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2018-03-28",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/RSC_Anderlecht",
+   "https://www.knack.be/nieuws/reconstructie-hoe-marc-coucke-anderlecht-in-handen-kreeg/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "royal-antwerp-fc-previous-owners-pre2000",
+  "owner": "previous-owners",
+  "target_type": "club",
+  "target": "royal-antwerp-fc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Royal_Antwerp_FC",
+   "https://www.vrt.be/vrtnws/nl/2026/07/14/overname-antwerp-voetbal-gheysens-vandenhaute-alderweireld/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sk-beveren-local-owners-pre2000",
+  "owner": "local-owners",
+  "target_type": "club",
+  "target": "sk-beveren",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-09-13",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Sportkring_Beveren_(4068)"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "cercle-brugge-previous-local-owners-pre2000",
+  "owner": "previous-local-owners",
+  "target_type": "club",
+  "target": "cercle-brugge",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017-02-15",
+  "vehicle": null,
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Cercle_Brugge"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sporting-charleroi-abbas-bayat-2000-07-12",
+  "owner": "abbas-bayat",
+  "target_type": "club",
+  "target": "sporting-charleroi",
+  "pct": null,
+  "control": true,
+  "start": "2000-07-12",
+  "end": "2012-09-05",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club",
+   "https://sporting-charleroi.net/histoire-et-palmares",
+   "https://www.rtbf.be/article/abbas-bayat-depart-d-un-president-controverse-7834151"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "club-brugge-club-brugge-k-v-vzw-pre2000",
+  "owner": "club-brugge-k-v-vzw",
+  "target_type": "club",
+  "target": "club-brugge",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2012-10",
+  "vehicle": null,
+  "sources": [
+   "https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/",
+   "https://libstore.ugent.be/fulltxt/RUG01/003/208/414/RUG01-003208414_2024_0001_AC.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "kaa-gent-kaa-gent-vzw-with-ivan-de-witte-as-chairman-pre2000",
+  "owner": "kaa-gent-vzw-with-ivan-de-witte-as-chairman",
+  "target_type": "club",
+  "target": "kaa-gent",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017",
+  "vehicle": null,
+  "sources": [
+   "https://www.kaagent.be/nl/onze-club/geschiedenis",
+   "https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "kaa-gent-ivan-de-witte-2017",
+  "owner": "ivan-de-witte",
+  "target_type": "club",
+  "target": "kaa-gent",
+  "pct": 25,
+  "control": true,
+  "start": "2017",
+  "end": "2023-07-20",
+  "vehicle": null,
+  "sources": [
+   "https://www.voetbalbelgie.be/artikel/officieel-aa-gent-staat-te-koop",
+   "https://derijkstebelgen.be/nieuws/kaa-gent-rolmodel-belgische-topploeg"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kv-kortrijk-pre-2001-shareholders-pre2000",
+  "owner": "pre-2001-shareholders",
+  "target_type": "club",
+  "target": "kv-kortrijk",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2001",
+  "vehicle": null,
+  "sources": [
+   "https://dossiers.lalibre.be/division1/courtrai.php"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "kv-kortrijk-jean-marc-de-grijse-2001",
+  "owner": "jean-marc-de-grijse",
+  "target_type": "club",
+  "target": "kv-kortrijk",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2015-05-12",
+  "vehicle": null,
+  "sources": [
+   "https://dossiers.lalibre.be/division1/courtrai.php"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kv-mechelen-john-cordier-pre2000",
+  "owner": "john-cordier",
+  "target_type": "club",
+  "target": "kv-mechelen",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2000",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/KV_Mechelen"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "oh-leuven-previous-local-shareholders-pre2000",
+  "owner": "previous-local-shareholders",
+  "target_type": "club",
+  "target": "oh-leuven",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017-06-12",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sint-truidense-vv-previous-board-and-shareholders-pre2000",
+  "owner": "previous-board-and-shareholders",
+  "target_type": "club",
+  "target": "sint-truidense-vv",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004",
+  "vehicle": null,
+  "sources": [
+   "https://stvv.com/nl/geschiedenis/periode-2000"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sint-truidense-vv-roland-duchatelet-2004",
+  "owner": "roland-duchatelet",
+  "target_type": "club",
+  "target": "sint-truidense-vv",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2017-11-15",
+  "vehicle": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Sint-Truidense_VV",
+   "https://www.edgepedia.org/sint-truidense-v-v"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-robert-louis-dreyfus-1998",
+  "owner": "robert-louis-dreyfus",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": null,
+  "control": true,
+  "start": "1998",
+  "end": "2011-06-23",
+  "vehicle": null,
+  "sources": [
+   "https://www.dhnet.be/sports/football/division-1a/standard/2011/06/27/les-dix-chiffres-secrets-du-standard-EQ2BWJKTLRAINACGWNJY7R5S4Y/",
+   "https://fr.wikipedia.org/wiki/Reto_Stiffler"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "standard-liege-roland-duchatelet-2011-06-23",
+  "owner": "roland-duchatelet",
+  "target_type": "club",
+  "target": "standard-liege",
+  "pct": 100,
+  "control": true,
+  "start": "2011-06-23",
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://www.dhnet.be/sports/football/division-1a/standard/2011/06/23/le-standard-rachete-par-roland-duchatelet-pierre-francois-maintenu-a-son-poste-LDLBIYJKXBDTVB7QMMHBHOYSWU/",
+   "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "union-saint-gilloise-local-directors-pre2000",
+  "owner": "local-directors",
+  "target_type": "club",
+  "target": "union-saint-gilloise",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014",
+  "vehicle": null,
+  "sources": [
+   "https://www.thepitch.report/rapports/union-saint-gilloise"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "union-saint-gilloise-jurgen-baatzsch-2014",
+  "owner": "jurgen-baatzsch",
+  "target_type": "club",
+  "target": "union-saint-gilloise",
+  "pct": null,
+  "control": true,
+  "start": "2014",
+  "end": "2018-05-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.ouest-france.fr/sport/football/ligue-europa/portrait-patron-a-succes-de-brighton-qui-est-tony-bloom-milliardaire-et-parieur-fou-des-maths-ded72b1e-885f-11ee-a92a-0b4bc05f91ae",
+   "https://voor.sport/en/mag/the-story-of-royale-union-saint-gilloise"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kvc-westerlo-herman-wijnants-pre2000",
+  "owner": "herman-wijnants",
+  "target_type": "club",
+  "target": "kvc-westerlo",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-06-18",
+  "vehicle": null,
+  "sources": [
+   "https://dossiers.lalibre.be/division1/KVC-Westerlo.php",
+   "https://www.belgiumsoccer.be/nieuws/lees/2019-05-14/westerlo-neemt-afscheid-van-herman-wijnants"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-basel-club-based-structure-pre2000",
+  "owner": "club-based-structure",
+  "target_type": "club",
+  "target": "fc-basel",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/FC_Basel"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "grasshopper-club-zurich-investor-group-of-swiss-business-figures-pre2000",
+  "owner": "investor-group-of-swiss-business-figures",
+  "target_type": "club",
+  "target": "grasshopper-club-zurich",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-04",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-lausanne-sport-club-run-structure-pre2000",
+  "owner": "club-run-structure",
+  "target_type": "club",
+  "target": "fc-lausanne-sport",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2017",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Football_Club_Lausanne-Sport"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-luzern-walter-stierli-2007-07",
+  "owner": "walter-stierli",
+  "target_type": "club",
+  "target": "fc-luzern",
+  "pct": 25,
+  "control": true,
+  "start": "2007-07",
+  "end": "2015-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.luzernerzeitung.ch/sport/fcluzern/fc-luzern-so-finanzieren-die-aktionaere-den-fcl-ld.2360553",
+   "https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "servette-fc-marc-roger-2003",
+  "owner": "marc-roger",
+  "target_type": "club",
+  "target": "servette-fc",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Servette_Football_Club_Gen%C3%A8ve_1890"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "servette-fc-majid-pishyar-2005",
+  "owner": "majid-pishyar",
+  "target_type": "club",
+  "target": "servette-fc",
+  "pct": null,
+  "control": true,
+  "start": "2005",
+  "end": "2012-03-08",
+  "vehicle": null,
+  "sources": [
+   "https://servettefc.ch/club/histoire/",
+   "https://fr.wikipedia.org/wiki/Servette_Football_Club_1890"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "servette-fc-hugh-quennec-2012-03-08",
+  "owner": "hugh-quennec",
+  "target_type": "club",
+  "target": "servette-fc",
+  "pct": null,
+  "control": true,
+  "start": "2012-03-08",
+  "end": "2015-06",
+  "vehicle": null,
+  "sources": [
+   "https://servettefc.ch/club/histoire/",
+   "https://en.wikipedia.org/wiki/Servette_FC"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sion-gilbert-kadji-1999",
+  "owner": "gilbert-kadji",
+  "target_type": "club",
+  "target": "fc-sion",
+  "pct": null,
+  "control": true,
+  "start": "1999",
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/FC_Sion",
+   "https://it.wikipedia.org/wiki/Football_Club_de_Sion"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-sion-jean-daniel-bianchi-2002",
+  "owner": "jean-daniel-bianchi",
+  "target_type": "club",
+  "target": "fc-sion",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2003",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Football_Club_de_Sion"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-st-gallen-dolf-fruh-pre2000",
+  "owner": "dolf-fruh",
+  "target_type": "club",
+  "target": "fc-st-gallen",
+  "pct": 48.86,
+  "control": true,
+  "start": null,
+  "end": "2017-11-13",
+  "vehicle": null,
+  "sources": [
+   "https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick",
+   "https://de.wikipedia.org/wiki/FC_St._Gallen"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "bsc-young-boys-u-f-m-beteiligungs-ag-pre2000",
+  "owner": "u-f-m-beteiligungs-ag",
+  "target_type": "club",
+  "target": "bsc-young-boys",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2008",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/BSC_Young_Boys",
+   "https://www.nzz.ch/sport/fussball/rihs-vs-rihs-wie-yb-beinahe-am-streit-einer-milliardaersfamilie-zerbrochen-waere-ld.1919380"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "bsc-young-boys-andy-rihs-hans-ueli-2008",
+  "owner": "andy-rihs-hans-ueli",
+  "target_type": "club",
+  "target": "bsc-young-boys",
+  "pct": null,
+  "control": true,
+  "start": "2008",
+  "end": "2022-03-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.bscyb.ch/news?nid=12942",
+   "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-yb-bleibt-im-besitz-der-familie-rihs"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-zurich-previous-club-controlled-structure-pre2000",
+  "owner": "previous-club-controlled-structure",
+  "target_type": "club",
+  "target": "fc-zurich",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/FC_Z%C3%BCrich"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "benevento-oreste-vigorito-2006-03-17",
+  "owner": "oreste-vigorito",
+  "target_type": "club",
+  "target": "benevento",
+  "pct": null,
+  "control": true,
+  "start": "2006-03-17",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Benevento_Calcio"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "empoli-fabrizio-corsi-1991",
+  "owner": "fabrizio-corsi",
+  "target_type": "club",
+  "target": "empoli",
+  "pct": null,
+  "control": true,
+  "start": "1991",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Fabrizio_Corsi"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-zurich-ancillo-canepa-2005",
+  "owner": "ancillo-canepa",
+  "target_type": "club",
+  "target": "fc-zurich",
+  "pct": null,
+  "control": true,
+  "start": "2005",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/FC_Z%C3%BCrich"
+  ],
+  "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  }

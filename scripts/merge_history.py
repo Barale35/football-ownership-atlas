@@ -28,6 +28,12 @@ def yr(d, pre=False):
     m = re.match(r"\d{4}", str(d))
     return int(m.group()) if m else None
 
+GENERIC = {"group", "grupo", "groupe", "holding", "holdings", "family", "familia", "famille", "sports", "sport", "football", "futbol",
+           "club", "clube", "capital", "investments", "invest", "partners", "limited", "stichting", "founding", "shareholders", "local",
+           "international", "entertainment", "company", "consortium", "owners", "members", "socios", "dispersed"}
+def tokens(n):
+    return {w for w in slug(n).split("-") if len(w) >= 5 and w not in GENERIC}
+
 def clean(t):
     t = t[:t.rindex("}") + 1]
     return re.sub(r'\[(https?://[^\]]+)\]\((https?://[^)]+)\)([^",\]]*)', lambda m: m.group(2) + m.group(3), t)
@@ -65,7 +71,7 @@ def main(path, apply):
                 cur = [s for s in ctl() if not s["end"]]
                 if not cur: log.append(f"{cid}: no current controller, research says {h['owner_name']}  -> review"); continue
                 s = cur[0]
-                same_owner = slug(re.split(r"[(,/]", h["owner_name"])[0])[:8] in slug(ob[s["owner"]]["name"])
+                same_owner = slug(re.split(r"[(,/]", h["owner_name"])[0])[:8] in slug(ob[s["owner"]]["name"]) or bool(tokens(h["owner_name"]) & tokens(ob[s["owner"]]["name"]))
                 if same_owner and not s["start"] and not s.get("pre2000"):
                     if pre: s["pre2000"] = True
                     elif start: s["start"] = start

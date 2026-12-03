@@ -1,0 +1,351 @@
+{
+  "scope": "Ownership history since 2000",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "athletic-club",
+      "name": "Athletic Club",
+      "history": [
+        { "owner_name": "Socios (member-owned club; not a SAD)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Athletic_Club](https://es.wikipedia.org/wiki/Athletic_Club)"], "confidence": "A", "note": "One of four Spanish professional clubs (with Real Madrid, Barcelona, Osasuna) never converted to a SAD; owned by its ~43,800 socios." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "osasuna",
+      "name": "Club Atlético Osasuna",
+      "history": [
+        { "owner_name": "Socios (member-owned club; not a SAD)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://www.vavel.com/es/data/osasuna/bio/](https://www.vavel.com/es/data/osasuna/bio/)"], "confidence": "A", "note": "Property rests directly with the club's members." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "atletico-madrid",
+      "name": "Club Atlético de Madrid",
+      "history": [
+        { "owner_name": "Jesús Gil & Enrique Cerezo", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "1999-12", "pct": 95, "sources": ["[https://www.vavel.com/es/futbol/2025/11/12/atletico-de-madrid/1241024-apollo-gil-marin-cerezo-y-un-atletico-convertido-de-sapo-a-principe.html](https://www.vavel.com/es/futbol/2025/11/12/atletico-de-madrid/1241024-apollo-gil-marin-cerezo-y-un-atletico-convertido-de-sapo-a-principe.html)"], "confidence": "B", "note": "Gil and Cerezo held ~95% since the 1992 SAD conversion; both removed from office amid fraud charges in December 1999." },
+        { "owner_name": "Administración judicial (intervención judicial)", "owner_type": "other", "ubo_country": "ESP", "start": "1999-12", "end": "2001", "pct": null, "sources": ["[https://www.merchanendirecto.es/betis-atletico-de-madrid-racing-de-santander-las-otras-administraciones-judiciales-del-futbol/](https://www.merchanendirecto.es/betis-atletico-de-madrid-racing-de-santander-las-otras-administraciones-judiciales-del-futbol/)"], "confidence": "C", "note": "Court-appointed administration after Gil/Cerezo were removed; exact end date of the intervention not verified." },
+        { "owner_name": "Familia Gil Marín & Enrique Cerezo (Atlético HoldCo; with Quantum Pacific 33% from 2018, Ares Management from 2021)", "owner_type": "family", "ubo_country": "ESP", "start": "2001", "end": "2026-03-12", "pct": 66.98, "sources": ["[https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid](https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_Madrid)", "[https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid](https://en.wikipedia.org/wiki/Atl%C3%A9tico_Madrid)"], "confidence": "B", "note": "After Jesús Gil's death (2004) control passed to Miguel Ángel Gil Marín (~50%) and Cerezo (15%); Wanda held 20% 2015-2018; Idan Ofer's Quantum Pacific 33%; Ares joined Atlético HoldCo in 2021 (66.98% combined)." },
+        { "owner_name": "Apollo Sports Capital", "owner_type": "private_equity", "ubo_country": "USA", "start": "2026-03-12", "end": null, "pct": 55, "sources": ["[https://www.mundodeportivo.com/futbol/atletico-madrid/20260312/1004151091/propiedad-gil.html](https://www.mundodeportivo.com/futbol/atletico-madrid/20260312/1004151091/propiedad-gil.html)", "[https://www.ondacero.es/deportes/futbol/apollo-desembarca-villa-consejero_2026031269b2d2e0e1ff634075e5e4e3.html](https://www.ondacero.es/deportes/futbol/apollo-desembarca-villa-consejero_2026031269b2d2e0e1ff634075e5e4e3.html)"], "confidence": "B", "note": "Apollo's majority entry formalised 12 March 2026, ending 38 years of Gil-family control; club valued at ~€2,000m." }
+      ],
+      "deals": [
+        { "date": "2026-03-12", "buyer": "Apollo Sports Capital", "seller": "Gil Marín family, Enrique Cerezo, Quantum Pacific", "stake_pct": 55, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.mundodeportivo.com/futbol/atletico-madrid/20260312/1004151091/propiedad-gil.html](https://www.mundodeportivo.com/futbol/atletico-madrid/20260312/1004151091/propiedad-gil.html)"], "confidence": "B", "note": "Price not officially disclosed; announced November 2025, formalised March 2026." }
+      ]
+    },
+    {
+      "id": "real-sociedad",
+      "name": "Real Sociedad de Fútbol",
+      "history": [
+        { "owner_name": "Broad shareholder base / socios (no controlling owner)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://www.realsociedad.eus/es/club/historia](https://www.realsociedad.eus/es/club/historia)"], "confidence": "B", "note": "SAD with atomised shareholding among thousands of members-shareholders; a 2013 attempt by a Chinese-Basque group (Badiola) to buy 35% was rejected." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla FC",
+      "history": [
+        { "owner_name": "Coalition of shareholder families (Del Nido ~28%, Castro/Utrera/Alés ~23%, Carrión 15%, 'Grupo de los Americanos' 15%)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://elpais.com/deportes/futbol/2025-11-16/los-fondos-de-inversion-acechan-a-un-sevilla-en-venta.html](https://elpais.com/deportes/futbol/2025-11-16/los-fondos-de-inversion-acechan-a-un-sevilla-en-venta.html)", "[https://www.elnortedecastilla.es/deportes/futbol/liga-primera/oferta-sergio-ramos-comprar-sevilla-ronda-400-20260104170038-ntrc.html](https://www.elnortedecastilla.es/deportes/futbol/liga-primera/oferta-sergio-ramos-comprar-sevilla-ronda-400-20260104170038-ntrc.html)"], "confidence": "B", "note": "Power-sharing pact between the main families since 2000 (alternating presidencies: Alés, del Nido, Castro). Club put up for sale in 2025-26; a consortium led by Sergio Ramos reportedly bid ~€400m (January 2026), not completed as of research date." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "valencia",
+      "name": "Valencia CF",
+      "history": [
+        { "owner_name": "Widely held shareholders (Fundación Valencia CF emerging as major holder)", "owner_type": "corporate", "ubo_country": "ESP", "start": "pre-2000", "end": "2009-10", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Historia_del_Valencia_Club_de_F%C3%BAtbol_](https://es.wikipedia.org/wiki/Historia_del_Valencia_Club_de_F%C3%BAtbol_)(Siglo_XXI)"], "confidence": "B", "note": "SAD since 1992; the club's foundation became majority shareholder after the 2009 capital increase amid the club's financial crisis." },
+        { "owner_name": "Fundación Valencia CF", "owner_type": "other", "ubo_country": "ESP", "start": "2009-10", "end": "2014-10-24", "pct": 70.4, "sources": ["[https://es.wikipedia.org/wiki/Valencia_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/Valencia_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "Foundation held 70.4% under Bankia-led debt restructuring." },
+        { "owner_name": "Peter Lim (Meriton Holdings Ltd)", "owner_type": "individual", "ubo_country": "SGP", "start": "2014-10-24", "end": null, "pct": 82, "sources": ["[https://es.wikipedia.org/wiki/Valencia_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/Valencia_Club_de_F%C3%BAtbol)", "[https://www.laopiniondemalaga.es/deportes/2026/10/24/doce-anos-despues-comprar-valencia-peter-lim-vende-club-135709309.html](https://www.laopiniondemalaga.es/deportes/2026/10/24/doce-anos-despues-comprar-valencia-peter-lim-vende-club-135709309.html)"], "confidence": "B", "note": "Bought the foundation's 70.4% on 24 Oct 2014; diluted to ~82% after January 2016 capital increase. Sale process reported in October 2026 but not completed." }
+      ],
+      "deals": [
+        { "date": "2014-10-24", "buyer": "Peter Lim (Meriton Holdings)", "seller": "Fundación Valencia CF", "stake_pct": 70.4, "price_eur": 94000000, "price_original": { "amount": 94000000, "currency": "EUR" }, "includes_debt": true, "sources": ["[https://www.laopiniondemalaga.es/deportes/2026/10/24/doce-anos-despues-comprar-valencia-peter-lim-vende-club-135709309.html](https://www.laopiniondemalaga.es/deportes/2026/10/24/doce-anos-despues-comprar-valencia-peter-lim-vende-club-135709309.html)"], "confidence": "B", "note": "€94m for the foundation's shares, with commitment to cover debt." }
+      ]
+    },
+    {
+      "id": "espanyol",
+      "name": "RCD Espanyol",
+      "history": [
+        { "owner_name": "Daniel Sánchez Llibre & Ramon Condal (with minority shareholders)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2016-01-19", "pct": 45.1, "sources": ["[https://cronicaglobal.elespanol.com/culemania/palco/20241103/la-espanyol-chen-el-modelo-transformacion-barca/898160201_0.html](https://cronicaglobal.elespanol.com/culemania/palco/20241103/la-espanyol-chen-el-modelo-transformacion-barca/898160201_0.html)", "[https://www.rtve.es/deportes/20160120/chen-yansheng-ya-nuevo-maximo-accionista-del-espanyol/1287240.shtml](https://www.rtve.es/deportes/20160120/chen-yansheng-ya-nuevo-maximo-accionista-del-espanyol/1287240.shtml)"], "confidence": "B", "note": "SAD since 1992; Sánchez Llibre and Condal the main shareholders until the Rastar takeover." },
+        { "owner_name": "Rastar Group (Chen Yansheng)", "owner_type": "corporate", "ubo_country": "CHN", "start": "2016-01-19", "end": null, "pct": 99.35, "sources": ["[https://elpais.com/deportes/2016/01/19/actualidad/1453237969_760358.html](https://elpais.com/deportes/2016/01/19/actualidad/1453237969_760358.html)", "[https://as.com/futbol/primera/los-nueve-anos-del-bienvenido-mister-chen-al-chen-go-home-n/](https://as.com/futbol/primera/los-nueve-anos-del-bienvenido-mister-chen-al-chen-go-home-n/)"], "confidence": "B", "note": "Bought 54% (€17m) in January 2016, reaching 99.35% after the June 2016 capital increase." }
+      ],
+      "deals": [
+        { "date": "2016-01-19", "buyer": "Rastar Group (Chen Yansheng)", "seller": "Daniel Sánchez Llibre & Ramon Condal", "stake_pct": 54, "price_eur": 17760000, "price_original": { "amount": 17760000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://cronicaglobal.elespanol.com/culemania/palco/20241103/la-espanyol-chen-el-modelo-transformacion-barca/898160201_0.html](https://cronicaglobal.elespanol.com/culemania/palco/20241103/la-espanyol-chen-el-modelo-transformacion-barca/898160201_0.html)", "[https://www.expansion.com/empresas/2016/01/21/56a0dbdc46163f060c8b4635.html](https://www.expansion.com/empresas/2016/01/21/56a0dbdc46163f060c8b4635.html)"], "confidence": "B", "note": "€17-17.76m reported for ~54-56%; Chen additionally injected €50m to cancel club debt." }
+      ]
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe CF",
+      "history": [
+        { "owner_name": "Ángel Torres Sánchez (and Getafe business group)", "owner_type": "individual", "ubo_country": "ESP", "start": "2002-04", "end": null, "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Getafe_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/Getafe_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "Group of local businessmen led by Torres took over in April 2002. Control 2000-2002 unclear (see open questions)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "elche",
+      "name": "Elche CF",
+      "history": [
+        { "owner_name": "José Sepulcre", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2019-12-03", "pct": null, "sources": ["[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "C", "note": "Sepulcre was owner/president for over two decades before the sale." },
+        { "owner_name": "Christian Bragarnik (Score Club 2019)", "owner_type": "individual", "ubo_country": "ARG", "start": "2019-12-03", "end": null, "pct": 70, "sources": ["[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "B", "note": "Bought 70% from Sepulcre via Score Club 2019." }
+      ],
+      "deals": [
+        { "date": "2019-12-03", "buyer": "Christian Bragarnik (Score Club 2019)", "seller": "José Sepulcre", "stake_pct": 70, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "alaves",
+      "name": "Deportivo Alavés",
+      "history": [
+        { "owner_name": "Dmitry Piterman", "owner_type": "individual", "ubo_country": "UKR", "start": "2004", "end": "2008", "pct": null, "sources": ["[https://www.eldiario.es/euskadi/baloncesto-futbol-conglomerado-empresas-querejeta-detras-baskonia-alaves_1_12867839.amp.html](https://www.eldiario.es/euskadi/baloncesto-futbol-conglomerado-empresas-querejeta-detras-baskonia-alaves_1_12867839.amp.html)"], "confidence": "C", "note": "Piterman's chaotic ownership (2004-2008) left the club near collapse; control 2000-2004 and 2008-2011 unclear (see open questions)." },
+        { "owner_name": "Josean Querejeta / Saski Baskonia (via Avelino Fernández de Quincoces)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2011-04-02", "end": null, "pct": 81.58, "sources": ["[https://es.wikipedia.org/wiki/Deportivo_Alav%C3%A9s](https://es.wikipedia.org/wiki/Deportivo_Alav%C3%A9s)", "[https://iusport.com/archive/20620/josean-querejeta-aumenta-su-control-sobre-el-alaves-y-alcanza-el-8158-de-acciones](https://iusport.com/archive/20620/josean-querejeta-aumenta-su-control-sobre-el-alaves-y-alcanza-el-8158-de-acciones)"], "confidence": "B", "note": "Baskonia took control 2 April 2011; raised holding to 81.58% in 2016 (later ~83%)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "celta",
+      "name": "RC Celta de Vigo",
+      "history": [
+        { "owner_name": "Horacio Gómez Araújo (and widely held shareholders)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2006-05", "pct": 39.84, "sources": ["[https://es.wikipedia.org/wiki/Carlos_Mouri%C3%B1o](https://es.wikipedia.org/wiki/Carlos_Mouri%C3%B1o)"], "confidence": "B", "note": "Gómez was president and main shareholder until May 2006." },
+        { "owner_name": "Carlos Mouriño / familia Mouriño (Grupo Corporativo GES)", "owner_type": "family", "ubo_country": "MEX", "start": "2006-05", "end": null, "pct": 76, "sources": ["[https://en.wikipedia.org/wiki/RC_Celta_de_Vigo](https://en.wikipedia.org/wiki/RC_Celta_de_Vigo)", "[https://www.lavozdegalicia.es/noticia/gradario/2025/07/14/grupo-ges-familia-mourino-controla-76-ciento-celta/00031752527616059964860.htm](https://www.lavozdegalicia.es/noticia/gradario/2025/07/14/grupo-ges-familia-mourino-controla-76-ciento-celta/00031752527616059964860.htm)"], "confidence": "B", "note": "Bought Gómez's 39.84% in May 2006; family group GES controls ~76% since 2025; Marián Mouriño succeeded as president." }
+      ],
+      "deals": [
+        { "date": "2006-05-16", "buyer": "Carlos Mouriño (Grupo GES)", "seller": "Horacio Gómez Araújo", "stake_pct": 39.84, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://es.wikipedia.org/wiki/Carlos_Mouri%C3%B1o](https://es.wikipedia.org/wiki/Carlos_Mouri%C3%B1o)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "history": [
+        { "owner_name": "Fundación Levante UD (after José Villarroel era)", "owner_type": "other", "ubo_country": "ESP", "start": "2009-12", "end": "2024-06-26", "pct": 69, "sources": ["[https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues](https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues)", "[https://www.elconfidencial.com/deportes/futbol/2021-02-03/expansion-levante-rechazo-robert-sarver_2932507/](https://www.elconfidencial.com/deportes/futbol/2021-02-03/expansion-levante-rechazo-robert-sarver_2932507/)"], "confidence": "B", "note": "Foundation took the majority package (~69%) from Villarroel in December 2009 with an IVF-backed loan; Quico Catalán president from 2009/2010. Control 2000-2009 unclear (see open questions)." },
+        { "owner_name": "Pepe Danvila (Bizas Capital)", "owner_type": "individual", "ubo_country": "ESP", "start": "2024-06-26", "end": null, "pct": 37.9, "sources": ["[https://www.eldesmarque.com/futbol/levante-ud/20240622/danvila-traspaso-accionarial-fundacion-levante-despedida-diferido-quico-catalan_300370350.html](https://www.eldesmarque.com/futbol/levante-ud/20240622/danvila-traspaso-accionarial-fundacion-levante-despedida-diferido-quico-catalan_300370350.html)", "[https://www.levante-emv.com/economia/activos/2025/06/15/socio-louis-vuitton-llega-primera-118309924.html](https://www.levante-emv.com/economia/activos/2025/06/15/socio-louis-vuitton-llega-primera-118309924.html)"], "confidence": "B", "note": "Bought controlling package from the foundation (now diluted to 34.24%); ratified as majority shareholder with 96% of votes (2025)." }
+      ],
+      "deals": [
+        { "date": "2024-06-26", "buyer": "Pepe Danvila (Bizas Capital)", "seller": "Fundación Levante UD", "stake_pct": 37.7, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.eldesmarque.com/futbol/levante-ud/20240622/danvila-traspaso-accionarial-fundacion-levante-despedida-diferido-quico-catalan_300370350.html](https://www.eldesmarque.com/futbol/levante-ud/20240622/danvila-traspaso-accionarial-fundacion-levante-despedida-diferido-quico-catalan_300370350.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "deportivo",
+      "name": "Deportivo de La Coruña",
+      "history": [
+        { "owner_name": "Widely held shareholders ('capitalismo popular'; Augusto César Lendoiro era to 2014)", "owner_type": "corporate", "ubo_country": "ESP", "start": "pre-2000", "end": "2020-07-29", "pct": null, "sources": ["[https://as.com/futbol/mas_futbol/el-deportivo-del-capitalismo-popular-a-un-propietario-unico-tres-fechas-claves-n/](https://as.com/futbol/mas_futbol/el-deportivo-del-capitalismo-popular-a-un-propietario-unico-tres-fechas-claves-n/)", "[https://www.lavozdegalicia.es/noticia/deportes/2020/07/29/depor-abraza-rescate-abanca/0003_202007G29P34997.htm](https://www.lavozdegalicia.es/noticia/deportes/2020/07/29/depor-abraza-rescate-abanca/0003_202007G29P34997.htm)"], "confidence": "B", "note": "SAD since 1992 with atomised shareholding among ~25,000 shareholders; debt reached €160m by 2013." },
+        { "owner_name": "Abanca (Juan Carlos Escotet)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2020-07-29", "end": null, "pct": 99.99, "sources": ["[https://www.wikiwand.com/es/Real_Club_Deportivo_de_La_Coru%C3%B1a](https://www.wikiwand.com/es/Real_Club_Deportivo_de_La_Coru%C3%B1a)", "[https://elpais.com/deportes/futbol/2024-07-09/juan-carlos-escotet-propietario-de-abanca-y-cuarta-fortuna-espanola-se-sienta-en-el-palco-del-deportivo.html](https://elpais.com/deportes/futbol/2024-07-09/juan-carlos-escotet-propietario-de-abanca-y-cuarta-fortuna-espanola-se-sienta-en-el-palco-del-deportivo.html)"], "confidence": "B", "note": "Bank Abanca (Escotet 84% owner) took control via debt-for-equity rescue in 2020; now holds 99.99%." }
+      ],
+      "deals": [
+        { "date": "2020-07-29", "buyer": "Abanca (Escotet)", "seller": "Deportivo shareholders (debt-for-equity)", "stake_pct": 99.99, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": true, "sources": ["[https://www.lavozdegalicia.es/noticia/deportes/2020/07/29/depor-abraza-rescate-abanca/0003_202007G29P34997.htm](https://www.lavozdegalicia.es/noticia/deportes/2020/07/29/depor-abraza-rescate-abanca/0003_202007G29P34997.htm)"], "confidence": "B", "note": "Rescue via capital increases and debt conversion; cash price not disclosed." }
+      ]
+    },
+    {
+      "id": "racing-santander",
+      "name": "Racing de Santander",
+      "history": [
+        { "owner_name": "Widely held shareholders (Racing Siglo XXI from 2006; Francisco Pernía president)", "owner_type": "corporate", "ubo_country": "ESP", "start": "pre-2000", "end": "2011-01-22", "pct": null, "sources": ["[https://www.elfaradio.com/2014/03/28/rodolfo-rodriguez-campos-cuestiona-la-viabilidad-del-racing/](https://www.elfaradio.com/2014/03/28/rodolfo-rodriguez-campos-cuestiona-la-viabilidad-del-racing/)", "[https://as.com/50aniversario/2017/05/31/especiales/1496186408_265249.html](https://as.com/50aniversario/2017/05/31/especiales/1496186408_265249.html)"], "confidence": "B", "note": "SAD with dispersed ownership; Pernía the visible president 2006-2011." },
+        { "owner_name": "Ahsan Ali Syed (Western Gulf Advisory)", "owner_type": "individual", "ubo_country": "IND", "start": "2011-01-22", "end": "2014", "pct": null, "sources": ["[https://www.vavel.com/colombia/data/racing-de-santander/bio/](https://www.vavel.com/colombia/data/racing-de-santander/bio/)", "[https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander](https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander)"], "confidence": "B", "note": "Takeover completed 22 January 2011; promised investment never materialised; club left in chaos and debt." },
+        { "owner_name": "Grupo PITMA", "owner_type": "corporate", "ubo_country": "ESP", "start": "2016", "end": "2023-07", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander](https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander)"], "confidence": "B", "note": "Majority shareholder from 2016 (period 2014-2016 transitional/administrative, see open questions)." },
+        { "owner_name": "Sebman Sports International (Sebastián Ceria & Manuel Higuera)", "owner_type": "individual", "ubo_country": "ARG", "start": "2023-07", "end": null, "pct": 74, "sources": ["[https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander](https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander)", "[https://www.wikiwand.com/en/articles/Racing_Santander](https://www.wikiwand.com/en/articles/Racing_Santander)"], "confidence": "B", "note": "Bought PITMA's package for ~€35m in July 2023; Higuera president." }
+      ],
+      "deals": [
+        { "date": "2023-07-01", "buyer": "Sebman Sports International (Ceria/Higuera)", "seller": "Grupo PITMA", "stake_pct": 74, "price_eur": 35000000, "price_original": { "amount": 35000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander](https://es.wikipedia.org/wiki/Real_Racing_Club_de_Santander)"], "confidence": "B", "note": "Reported ~€35m." }
+      ]
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga CF",
+      "history": [
+        { "owner_name": "Lorenzo Sanz / Fernando Sanz family", "owner_type": "family", "ubo_country": "ESP", "start": "2006", "end": "2010-06-11", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Abdullah_bin_Nasser_Al_Thani_](https://en.wikipedia.org/wiki/Abdullah_bin_Nasser_Al_Thani_)(businessman)", "[https://as.com/futbol/2020/06/25/segunda/1593088344_649153.html](https://as.com/futbol/2020/06/25/segunda/1593088344_649153.html)"], "confidence": "C", "note": "The Sanz family controlled the club before the 2010 sale; start of their control within 2000-2006 not verified (see open questions)." },
+        { "owner_name": "Abdullah bin Nasser Al Thani", "owner_type": "individual", "ubo_country": "QAT", "start": "2010-06-11", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/M%C3%A1laga_CF](https://en.wikipedia.org/wiki/M%C3%A1laga_CF)", "[https://www.malagacf.com/2010-2020-una-decada-con-al-thani](https://www.malagacf.com/2010-2020-una-decada-con-al-thani)"], "confidence": "B", "note": "Bought the club from the Sanz family on 11 June 2010 (reported €30-50m); still owner as of research date despite a July 2026 international arrest warrant." }
+      ],
+      "deals": [
+        { "date": "2010-06-11", "buyer": "Abdullah bin Nasser Al Thani", "seller": "Sanz family (Fernando Sanz)", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://elpais.com/deportes/2015/06/27/actualidad/1435426483_729753.html](https://elpais.com/deportes/2015/06/27/actualidad/1435426483_729753.html)", "[https://english.elpais.com/elpais/2011/08/02/inenglish/1312262447_850210.html](https://english.elpais.com/elpais/2011/08/02/inenglish/1312262447_850210.html)"], "confidence": "B", "note": "Reported figures conflict: €30m (El País 2015) vs €50m (El País English 2011); left as null." }
+      ]
+    },
+    {
+      "id": "ad-ceuta",
+      "name": "AD Ceuta FC",
+      "history": [
+        { "owner_name": "Luhay Hamido", "owner_type": "individual", "ubo_country": "ESP", "start": "2016", "end": null, "pct": null, "sources": ["[https://elcierredigital.com/pizarra-deportiva/quien-dueno-ceuta-equipo-vuelve-hacer-historia-45-anos-despues](https://elcierredigital.com/pizarra-deportiva/quien-dueno-ceuta-equipo-vuelve-hacer-historia-45-anos-despues)", "[https://www.laopiniondemalaga.es/malagacf/2026/01/10/milagro-ad-ceuta-fc-tres-ascensos-125553012.html](https://www.laopiniondemalaga.es/malagacf/2026/01/10/milagro-ad-ceuta-fc-tres-ascensos-125553012.html)"], "confidence": "B", "note": "Current club (refounded 2013 as AD Ceuta FC) bought by Hamido in 2016 while in Tercera; he resigned as president in November 2026 but ownership unchanged per available sources." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "albacete-balompie",
+      "name": "Albacete Balompié",
+      "history": [
+        { "owner_name": "José Miguel Garrido (and prior shareholders)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2017-07", "pct": null, "sources": ["[https://palco23.mundodeportivo.com/temas/albacete-balompie](https://palco23.mundodeportivo.com/temas/albacete-balompie)"], "confidence": "C", "note": "Garrido was the selling owner in 2017; his exact control period and predecessors 2000-2017 not established (see open questions)." },
+        { "owner_name": "Skyline International (Georges Kabchi)", "owner_type": "corporate", "ubo_country": "VEN", "start": "2017-07", "end": null, "pct": 96.4, "sources": ["[https://www.eldiario.es/castilla-la-mancha/grupo-skyline-propietario-albacete-balompie_1_3272265.html](https://www.eldiario.es/castilla-la-mancha/grupo-skyline-propietario-albacete-balompie_1_3272265.html)", "[https://www.edgepedia.org/albacete-balompie](https://www.edgepedia.org/albacete-balompie)"], "confidence": "B", "note": "Venezuelan-Qatari group took 96.4% in July 2017; Kabchi president." }
+      ],
+      "deals": [
+        { "date": "2017-07-17", "buyer": "Skyline International (Georges Kabchi)", "seller": "José Miguel Garrido", "stake_pct": 96.4, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.eldiario.es/castilla-la-mancha/grupo-skyline-propietario-albacete-balompie_1_3272265.html](https://www.eldiario.es/castilla-la-mancha/grupo-skyline-propietario-albacete-balompie_1_3272265.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "burgos-cf",
+      "name": "Burgos CF",
+      "history": [
+        { "owner_name": "Antonio Caselli", "owner_type": "individual", "ubo_country": "ARG", "start": "2019-05", "end": "2019-12", "pct": 90, "sources": ["http://lafutbolteca.com/tag/escudo-futbol-burgos-cf/"], "confidence": "C", "note": "Argentine businessman took 90% in May 2019; control 2000-2019 unclear (see open questions)." },
+        { "owner_name": "Grupo Miguel Ángel Benavente", "owner_type": "individual", "ubo_country": "ESP", "start": "2019-12", "end": "2021", "pct": 85, "sources": ["http://lafutbolteca.com/tag/escudo-futbol-burgos-cf/"], "confidence": "C", "note": "Caselli's majority (~85%) passed to the Benavente-led group shortly after." },
+        { "owner_name": "Yucon Business", "owner_type": "corporate", "ubo_country": "ESP", "start": "2021", "end": "2024-01", "pct": null, "sources": ["[https://dxtcampeon.elidealgallego.com/articulo/depor/burgos-cf-vive-epoca-maxima-gloria-desde-refundacion-1994-5001854](https://dxtcampeon.elidealgallego.com/articulo/depor/burgos-cf-vive-epoca-maxima-gloria-desde-refundacion-1994-5001854)"], "confidence": "B", "note": "Burgos-based group took majority in 2021, year of promotion to Segunda." },
+        { "owner_name": "Marcelo Figoli (Grupo 360)", "owner_type": "individual", "ubo_country": "ARG", "start": "2024-01", "end": null, "pct": 72, "sources": ["[https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html](https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html)", "[https://dxtcampeon.elidealgallego.com/articulo/depor/burgos-cf-vive-epoca-maxima-gloria-desde-refundacion-1994-5001854](https://dxtcampeon.elidealgallego.com/articulo/depor/burgos-cf-vive-epoca-maxima-gloria-desde-refundacion-1994-5001854)"], "confidence": "B", "note": "Yucon sold 72% to Figoli's Grupo 360 in January 2024." }
+      ],
+      "deals": [
+        { "date": "2024-01-01", "buyer": "Marcelo Figoli (Grupo 360)", "seller": "Yucon Business", "stake_pct": 72, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html](https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "cadiz-cf",
+      "name": "Cádiz CF",
+      "history": [
+        { "owner_name": "Antonio Muñoz", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2007", "pct": 51, "sources": ["[https://www.cadizcf.com/historia](https://www.cadizcf.com/historia)", "[https://www.lavozdigital.es/canal-amarillo/noticias-cadiz-cf/lvdi-cadiz-saca-brillo-figura-antonio-munoz-202201161950_noticia.html](https://www.lavozdigital.es/canal-amarillo/noticias-cadiz-cf/lvdi-cadiz-saca-brillo-figura-antonio-munoz-202201161950_noticia.html)"], "confidence": "C", "note": "Muñoz was majority shareholder and president; sold 51% to Sinergy in 2007." },
+        { "owner_name": "Sinergy (Alessandro Gaucci)", "owner_type": "corporate", "ubo_country": "ITA", "start": "2007", "end": "2010", "pct": 51, "sources": ["[https://www.cadizcf.com/historia](https://www.cadizcf.com/historia)", "[https://www.diariodecadiz.es/cadizcf/nombre-triste-recuerdo-une-cadiz_0_2002406612.html](https://www.diariodecadiz.es/cadizcf/nombre-triste-recuerdo-une-cadiz_0_2002406612.html)"], "confidence": "C", "note": "Gaucci-backed Sinergy bought Muñoz's 51%; after payment defaults Muñoz recovered the package (exact year approximate)." },
+        { "owner_name": "Antonio Muñoz (recovered)", "owner_type": "individual", "ubo_country": "ESP", "start": "2010", "end": "2013-12-03", "pct": 49.5, "sources": ["[https://www.diariodecadiz.es/cadizcf/cadiz-cf-venta-locos-balon-abre-nueva-guerra-vizcaino-pina_0_2007074020.html](https://www.diariodecadiz.es/cadizcf/cadiz-cf-venta-locos-balon-abre-nueva-guerra-vizcaino-pina_0_2007074020.html)"], "confidence": "C", "note": "" },
+        { "owner_name": "Locos por el Balón SL (Manuel Vizcaíno & Quique Pina/David García; Ben Harburg minority from 2020)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2013-12-03", "end": "2026-07-03", "pct": 49.5, "sources": ["[https://es.wikipedia.org/wiki/C%C3%A1diz_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%A1diz_Club_de_F%C3%BAtbol)", "[https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html](https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html)"], "confidence": "B", "note": "Won December 2013 auction for 49.5% (€50,000); diluted to ~26% in 2020 capital increase; US investor Ben Harburg bought ~4-6% in 2020; Locos liquidated 2026." },
+        { "owner_name": "Grupo Septien & Grupo Contreras (with Vizcaíno 17.15%, Harburg 4%)", "owner_type": "individual", "ubo_country": "ESP", "start": "2026-07-03", "end": null, "pct": 57.7, "sources": ["[https://www.2playbook.com/clubes/cadiz-cf-vizcaino-dimite-proclama-presidente-inversor-su-filial-cotizada_22866_102.html](https://www.2playbook.com/clubes/cadiz-cf-vizcaino-dimite-proclama-presidente-inversor-su-filial-cotizada_22866_102.html)", "[https://www.marca.com/futbol/cadiz/2026/11/25/asi-reparte-cadiz-despachos-septien-contreras-suman-mayoria.html](https://www.marca.com/futbol/cadiz/2026/11/25/asi-reparte-cadiz-despachos-septien-contreras-suman-mayoria.html)"], "confidence": "C", "note": "Vizcaíno sold control to a Mexican investor linked to his listed subsidiary (July 2026); by November 2026 Septien (30.93%) and Contreras (26.77%) held the majority." }
+      ],
+      "deals": [
+        { "date": "2013-12-03", "buyer": "Locos por el Balón SL (Vizcaíno/Pina)", "seller": "Antonio Muñoz", "stake_pct": 49.5, "price_eur": 50000, "price_original": { "amount": 50000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html](https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html)"], "confidence": "B", "note": "Judicial auction price." }
+      ]
+    },
+    {
+      "id": "cd-castellon",
+      "name": "CD Castellón",
+      "history": [
+        { "owner_name": "Antonio Bonet", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2009", "pct": null, "sources": ["[https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html](https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html)"], "confidence": "C", "note": "Bonet's cycle ended after promotion to Segunda (~2009); exact dates not verified." },
+        { "owner_name": "Castellnou (society; later condemned in court)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2009", "end": "2011", "pct": null, "sources": ["[https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html](https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html)"], "confidence": "C", "note": "Ownership ended in litigation with small shareholders after relegation." },
+        { "owner_name": "Vicente Montesinos", "owner_type": "individual", "ubo_country": "ESP", "start": "2011", "end": "2019-11-16", "pct": null, "sources": ["[https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html](https://www.elperiodicomediterraneo.com/centenario-mediterraneo/2025/12/04/cien-anos-cd-castellon-mediterraneo-124462620.html)"], "confidence": "C", "note": "Sold the club to Voulgaris around the centenary (November 2019)." },
+        { "owner_name": "Haralabos 'Bob' Voulgaris", "owner_type": "individual", "ubo_country": "CAN", "start": "2019-11-16", "end": null, "pct": null, "sources": ["[https://elpais.com/noticias/cd-castellon/](https://elpais.com/noticias/cd-castellon/)"], "confidence": "B", "note": "Canadian businessman took control on the club's centenary day (16 November 2019)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "cd-eldense",
+      "name": "CD Eldense",
+      "history": [
+        { "owner_name": "Pascual Pérez & René Ramos (SAD created 2021)", "owner_type": "individual", "ubo_country": "ESP", "start": "2021-07", "end": "2025-10-07", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/CD_Eldense](https://en.wikipedia.org/wiki/CD_Eldense)", "[https://www.vanguardia.com/deportes/futbol/2026/10/01/lionel-messi-sorprende-al-futbol-espanol-se-convierte-en-nuevo-propietario-del-eldense/](https://www.vanguardia.com/deportes/futbol/2026/10/01/lionel-messi-sorprende-al-futbol-espanol-se-convierte-en-nuevo-propietario-del-eldense/)"], "confidence": "B", "note": "Club converted to SAD in summer 2021 under Pérez and Ramos; Pérez sole owner later. Control before 2021: non-professional club structure (see open questions)." },
+        { "owner_name": "TH Soluciones Group (Juan Carlos Trujillo & Carolina Holguín)", "owner_type": "corporate", "ubo_country": "COL", "start": "2025-10-07", "end": "2026-10-01", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/CD_Eldense](https://en.wikipedia.org/wiki/CD_Eldense)", "[https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona](https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona)"], "confidence": "B", "note": "Colombian group (linked to Llaneros FC and AC Bellinzona) bought 100% in October 2025." },
+        { "owner_name": "Lionel Messi", "owner_type": "individual", "ubo_country": "ARG", "start": "2026-10-01", "end": null, "pct": 100, "sources": ["[https://la-lista.com/deportes/oficial-lionel-messi-ya-es-dueno-del-club-eldense-de-espana-esta-es-la-fortuna-del-argentino-y-sus-otras-escuadras](https://la-lista.com/deportes/oficial-lionel-messi-ya-es-dueno-del-club-eldense-de-espana-esta-es-la-fortuna-del-argentino-y-sus-otras-escuadras)", "[https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona](https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona)"], "confidence": "B", "note": "Messi completed the purchase from TH Soluciones Group on 1 October 2026." }
+      ],
+      "deals": [
+        { "date": "2026-10-01", "buyer": "Lionel Messi", "seller": "TH Soluciones Group (Trujillo/Holguín)", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona](https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "cd-leganes",
+      "name": "CD Leganés",
+      "history": [
+        { "owner_name": "Felipe Moreno & María Victoria Pavón", "owner_type": "family", "ubo_country": "ESP", "start": "2008-12", "end": null, "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Club_Deportivo_Legan%C3%A9s](https://es.wikipedia.org/wiki/Club_Deportivo_Legan%C3%A9s)", "[https://www.cdleganes.com/historia](https://www.cdleganes.com/historia)"], "confidence": "B", "note": "Moreno bought the club in December 2008, assumed its debts and acquired practically all shares; wife Pavón president." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "cd-tenerife",
+      "name": "CD Tenerife",
+      "history": [
+        { "owner_name": "Atomised shareholding (~14,000-18,000 shareholders; Javier Pérez then Miguel Concepción from 2007)", "owner_type": "corporate", "ubo_country": "ESP", "start": "pre-2000", "end": "2022-12-15", "pct": null, "sources": ["[https://elpais.com/diario/2004/12/15/agenda/1103065206_850215.html](https://elpais.com/diario/2004/12/15/agenda/1103065206_850215.html)", "[https://es.wikipedia.org/wiki/Miguel_Concepci%C3%B3n](https://es.wikipedia.org/wiki/Miguel_Concepci%C3%B3n)"], "confidence": "B", "note": "Pérez's atomised-ownership model; Concepción first shareholder and president from 2007 (with Pedro Suárez)." },
+        { "owner_name": "José Miguel Garrido (Only One Way SL / Eolus Capital)", "owner_type": "individual", "ubo_country": "ESP", "start": "2022-12-15", "end": "2025-12-22", "pct": 21, "sources": ["[https://palco23.mundodeportivo.com/clubes/el-socio-mayoritario-de-cd-tenerife-abierto-a-desprenderse-de-sus-acciones](https://palco23.mundodeportivo.com/clubes/el-socio-mayoritario-de-cd-tenerife-abierto-a-desprenderse-de-sus-acciones)", "[https://www.eldia.es/deportes/cd-tenerife/2025/02/16/maxima-incetidumbre-distintos-escenarios-junta-114364365.html](https://www.eldia.es/deportes/cd-tenerife/2025/02/16/maxima-incetidumbre-distintos-escenarios-junta-114364365.html)"], "confidence": "B", "note": "Garrido became largest shareholder in December 2022 (~21% + 8.75%); agreed in December 2024 to sell to Rayco García." },
+        { "owner_name": "Rayco García Cabrera (Cabrera Real State / RG Consultant)", "owner_type": "individual", "ubo_country": "ESP", "start": "2025-12-22", "end": null, "pct": 30.7, "sources": ["[https://rtvc.es/rayco-garcia-se-convierte-en-el-mayor-accionista-del-cd-tenerife/](https://rtvc.es/rayco-garcia-se-convierte-en-el-mayor-accionista-del-cd-tenerife/)", "[https://www.sport.es/es/noticias/futbol/segunda-rfef/reparto-acciones-cd-tenerife-rayco-133088105](https://www.sport.es/es/noticias/futbol/segunda-rfef/reparto-acciones-cd-tenerife-rayco-133088105)"], "confidence": "B", "note": "Became largest shareholder (172,000 shares, ~30.7%) at the 22 December 2025 general meeting; full purchase of Garrido's package expected by 2028." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "ce-sabadell",
+      "name": "CE Sabadell FC",
+      "history": [
+        { "owner_name": "Sakamoto (and prior owners)", "owner_type": "individual", "ubo_country": "JPN", "start": "pre-2000", "end": "2015", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/CE_Sabadell_FC](https://en.wikipedia.org/wiki/CE_Sabadell_FC)"], "confidence": "C", "note": "Japanese owner Sakamoto sold after relegation to Segunda B; his control start date not verified." },
+        { "owner_name": "Viacron (Antoni Reguant)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2015", "end": "2017", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/CE_Sabadell_FC](https://en.wikipedia.org/wiki/CE_Sabadell_FC)"], "confidence": "B", "note": "" },
+        { "owner_name": "Esteve Calzada", "owner_type": "individual", "ubo_country": "ESP", "start": "2017", "end": "2019-08", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/CE_Sabadell_FC](https://en.wikipedia.org/wiki/CE_Sabadell_FC)"], "confidence": "B", "note": "" },
+        { "owner_name": "International investor group led by Pau Morilla-Giner (with Esteve Calzada)", "owner_type": "individual", "ubo_country": "ESP", "start": "2019-08", "end": "2024-05", "pct": 98, "sources": ["[https://en.wikipedia.org/wiki/CE_Sabadell_FC](https://en.wikipedia.org/wiki/CE_Sabadell_FC)", "[https://www.palco23.com/clubes/ce-sabadell-aprueba-una-ampliacion-de-capital-de-31-millones-para-atraer-a-nuevos-inversores](https://www.palco23.com/clubes/ce-sabadell-aprueba-una-ampliacion-de-capital-de-31-millones-para-atraer-a-nuevos-inversores)"], "confidence": "B", "note": "Group took majority via staged capital infusions from August 2019; held ~98%." },
+        { "owner_name": "Adam Rothstein (with Morilla-Giner)", "owner_type": "individual", "ubo_country": "USA", "start": "2024-05", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/CE_Sabadell_FC](https://en.wikipedia.org/wiki/CE_Sabadell_FC)", "[https://palco23.mundodeportivo.com/clubes/ce-sabadell-abre-su-consejo-al-presidente-y-ceo-del-gigante-tecnologico-hewlett-packard](https://palco23.mundodeportivo.com/clubes/ce-sabadell-abre-su-consejo-al-presidente-y-ceo-del-gigante-tecnologico-hewlett-packard)"], "confidence": "B", "note": "Venture capitalist Rothstein led a new ownership group in 2024; remains majority shareholder." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "celta-fortuna",
+      "name": "Celta Fortuna (RC Celta de Vigo B)",
+      "history": [
+        { "owner_name": "Carlos Mouriño / familia Mouriño (Grupo GES) — via RC Celta de Vigo SAD", "owner_type": "family", "ubo_country": "MEX", "start": "2006-05", "end": null, "pct": 76, "sources": ["[https://en.wikipedia.org/wiki/RC_Celta_de_Vigo](https://en.wikipedia.org/wiki/RC_Celta_de_Vigo)", "[https://www.lavozdegalicia.es/noticia/gradario/2025/07/14/grupo-ges-familia-mourino-controla-76-ciento-celta/00031752527616059964860.htm](https://www.lavozdegalicia.es/noticia/gradario/2025/07/14/grupo-ges-familia-mourino-controla-76-ciento-celta/00031752527616059964860.htm)"], "confidence": "B", "note": "Reserve team wholly controlled by the parent club; same ownership as RC Celta (Mouriño family since May 2006). Pre-2006 control follows Celta's (Horacio Gómez era)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "cordoba-cf",
+      "name": "Córdoba CF",
+      "history": [
+        { "owner_name": "Prasa (José Romero González)", "owner_type": "corporate", "ubo_country": "ESP", "start": "pre-2000", "end": "2011", "pct": 98.72, "sources": ["[https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "Romero's Prasa accumulated 98.72% of the SAD." },
+        { "owner_name": "Azaveco (Carlos González González)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2011", "end": "2018", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "" },
+        { "owner_name": "Aglomerados Córdoba (Jesús León) / Infinity Capital", "owner_type": "corporate", "ubo_country": "ESP", "start": "2018", "end": "2024-09-21", "pct": 100, "sources": ["[https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "León's Aglomerados Córdoba took over in 2018; Infinity Capital later sole owner of the SAD." },
+        { "owner_name": "Infinity Capital (63%) & Park Bench (San Francisco, 37%)", "owner_type": "corporate", "ubo_country": "ESP", "start": "2024-09-21", "end": null, "pct": 63, "sources": ["[https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "US-based Park Bench acquired 37% on 21 September 2024, ending Infinity Capital's sole ownership." }
+      ],
+      "deals": [
+        { "date": "2024-09-21", "buyer": "Park Bench (San Francisco)", "seller": "Infinity Capital", "stake_pct": 37, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/C%C3%B3rdoba_Club_de_F%C3%BAtbol)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "granada-cf",
+      "name": "Granada CF",
+      "history": [
+        { "owner_name": "Socios / club (converted to SAD July 2009)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": "2009-07-23", "pct": null, "sources": ["[https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf](https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf)"], "confidence": "B", "note": "Members approved SAD conversion on 23 July 2009 to enable debt takeover." },
+        { "owner_name": "Pozzo family (Daxian 2009 SL / Gino Pozzo, with Nevauto SA)", "owner_type": "family", "ubo_country": "ITA", "start": "2009-07-23", "end": "2016-06-14", "pct": null, "sources": ["[https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf](https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf)", "[https://en.wikipedia.org/wiki/Granada_CF](https://en.wikipedia.org/wiki/Granada_CF)"], "confidence": "B", "note": "Pozzo (Udinese owner) rescued the club in 2009 in partnership with Quique Pina." },
+        { "owner_name": "Link International Sports Limited / Daxian 2009 SL (Jiang Lizhang, Desports)", "owner_type": "corporate", "ubo_country": "CHN", "start": "2016-06-14", "end": null, "pct": 99, "sources": ["[https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf](https://www.granadacf.es/noticias/jiang-lizhang-nuevo-maximo-accionista-del-granada-cf)", "[https://palco23.mundodeportivo.com/clubes/lizhang-impulsaremos-la-imagen-del-granada-en-espana-y-china](https://palco23.mundodeportivo.com/clubes/lizhang-impulsaremos-la-imagen-del-granada-en-espana-y-china)"], "confidence": "B", "note": "Bought ~99% from Gino Pozzo for ~€37m." }
+      ],
+      "deals": [
+        { "date": "2016-06-14", "buyer": "Link International Sports Limited (Jiang Lizhang)", "seller": "Gino Pozzo (Daxian 2009 SL)", "stake_pct": 99, "price_eur": 37000000, "price_original": { "amount": 37000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://palco23.mundodeportivo.com/clubes/lizhang-impulsaremos-la-imagen-del-granada-en-espana-y-china](https://palco23.mundodeportivo.com/clubes/lizhang-impulsaremos-la-imagen-del-granada-en-espana-y-china)"], "confidence": "B", "note": "" }
+      ]
+    },
+    {
+      "id": "r-sociedad-b",
+      "name": "Real Sociedad B (Sanse)",
+      "history": [
+        { "owner_name": "Broad shareholder base / socios of Real Sociedad (no controlling owner)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://www.realsociedad.eus/es/club/historia](https://www.realsociedad.eus/es/club/historia)"], "confidence": "B", "note": "Reserve team fully controlled by Real Sociedad de Fútbol; same ownership structure as the parent club." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "rcd-mallorca",
+      "name": "RCD Mallorca",
+      "history": [
+        { "owner_name": "Sequence of local/German owners (Mateu Alemany → Martí Mingarro → Lorenzo Serra Ferrer)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2015-01-05", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca](https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca)", "[https://www.elmundo.es/baleares/2016/01/04/568ad34246163fb0068b463b.html](https://www.elmundo.es/baleares/2016/01/04/568ad34246163fb0068b463b.html)"], "confidence": "B", "note": "Four ownership changes 2009-2015; Serra Ferrer sold to Claassen on 5 January 2015." },
+        { "owner_name": "Utz Claassen", "owner_type": "individual", "ubo_country": "DEU", "start": "2015-01-05", "end": "2016-01-04", "pct": 98, "sources": ["[https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca](https://es.wikipedia.org/wiki/Real_Club_Deportivo_Mallorca)", "[https://www.marca.com/futbol/mallorca/2016/01/04/568adfae268e3e46258b4657.html](https://www.marca.com/futbol/mallorca/2016/01/04/568adfae268e3e46258b4657.html)"], "confidence": "B", "note": "" },
+        { "owner_name": "Robert Sarver consortium (Liga ACQ Legacy Partners, with Andy Kohlberg & Steve Nash)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2016-01-04", "end": "2023-06", "pct": 81.16, "sources": ["[https://palco23.mundodeportivo.com/clubes/el-dueno-de-los-phoenix-suns-de-la-nba-inyecta-21-millones-en-el-mallorca](https://palco23.mundodeportivo.com/clubes/el-dueno-de-los-phoenix-suns-de-la-nba-inyecta-21-millones-en-el-mallorca)", "[https://www.rcdmallorca.es/historia-del-rcd-mallorca](https://www.rcdmallorca.es/historia-del-rcd-mallorca)"], "confidence": "B", "note": "Took 81.16% via €20.6m capital increase; Claassen exited fully September 2016." },
+        { "owner_name": "Andy Kohlberg", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2023-06", "end": null, "pct": null, "sources": ["[https://www.rcdmallorca.es/historia-del-rcd-mallorca](https://www.rcdmallorca.es/historia-del-rcd-mallorca)", "[https://www.ultimahora.es/deportes/real-mallorca/2023/06/19/1959705/mensaje-despedida-robert-sarver-del-real-mallorca.html](https://www.ultimahora.es/deportes/real-mallorca/2023/06/19/1959705/mensaje-despedida-robert-sarver-del-real-mallorca.html)"], "confidence": "B", "note": "Sarver exited in 2023; Kohlberg (shareholder since 2016) became majority owner and president." }
+      ],
+      "deals": [
+        { "date": "2016-01-04", "buyer": "Robert Sarver consortium", "seller": "Utz Claassen (and capital increase)", "stake_pct": 81.16, "price_eur": 20600000, "price_original": { "amount": 20600000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://palco23.mundodeportivo.com/clubes/el-dueno-de-los-phoenix-suns-de-la-nba-inyecta-21-millones-en-el-mallorca](https://palco23.mundodeportivo.com/clubes/el-dueno-de-los-phoenix-suns-de-la-nba-inyecta-21-millones-en-el-mallorca)"], "confidence": "B", "note": "€20.6m capital increase fully subscribed by Sarver's consortium." }
+      ]
+    },
+    {
+      "id": "real-oviedo",
+      "name": "Real Oviedo",
+      "history": [
+        { "owner_name": "Socios / small shareholders (crowdfunding rescue 2012)", "owner_type": "members", "ubo_country": "ESP", "start": "pre-2000", "end": "2012-11", "pct": null, "sources": ["[https://www.sdpnoticias.com/deportes/donde-juega-el-real-oviedo-historia-y-palmares-del-equipo-de-grupo-pachuca-que-regresaria-a-laliga-de-espana/](https://www.sdpnoticias.com/deportes/donde-juega-el-real-oviedo-historia-y-palmares-del-equipo-de-grupo-pachuca-que-regresaria-a-laliga-de-espana/)"], "confidence": "B", "note": "Saved from disappearance in 2012 by a global crowdfunding campaign plus Grupo Carso's investment." },
+        { "owner_name": "Grupo Carso (Carlos Slim)", "owner_type": "corporate", "ubo_country": "MEX", "start": "2012-11", "end": "2022-06", "pct": 51, "sources": ["[https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html](https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html)"], "confidence": "B", "note": "Carso became majority shareholder after the 2012 crisis (investment ~€2m initially)." },
+        { "owner_name": "Grupo Pachuca (Jesús Martínez Patiño)", "owner_type": "corporate", "ubo_country": "MEX", "start": "2022-06", "end": null, "pct": 51, "sources": ["[https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html](https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html)", "[https://es.wikipedia.org/wiki/Real_Oviedo](https://es.wikipedia.org/wiki/Real_Oviedo)"], "confidence": "B", "note": "Bought 51% from Grupo Carso in mid-2022; Carso retains ~20%." }
+      ],
+      "deals": [
+        { "date": "2022-06-30", "buyer": "Grupo Pachuca", "seller": "Grupo Carso (Carlos Slim)", "stake_pct": 51, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html](https://www.mundodeportivo.com/us/futbol/liga-segunda-division/20240612/692460/resurgir-real-oviedo-apoyo-mexicano-acerca-primera-division-espana.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Atlético de Madrid: exact end date of the judicial administration (1999-2001) needs court/CSD records; Apollo deal price not disclosed.",
+    "Sevilla: no single controlling owner since 2000 (family coalition); the 2025-26 sale process (Sergio Ramos bid ~€400m) had not been completed at research date.",
+    "Valencia 2000-2009: shareholder structure before the Fundación's 2009 majority not fully established.",
+    "Getafe 2000-2002: controlling owner before Ángel Torres's April 2002 takeover not established.",
+    "Alavés 2000-2004 and 2008-2011: ownership between the pre-Piterman shareholders, Piterman's exit (2008) and Querejeta's arrival (April 2011) not established.",
+    "Celta 2000-2006: full shareholder structure under Horacio Gómez (39.84% block) not detailed; Mouriño purchase price not disclosed.",
+    "Levante 2000-2009: ownership before the Fundación's December 2009 takeover (Villarroel era) not fully established.",
+    "Racing Santander 2014-2016: ownership between Ahsan Ali Syed's collapse and Grupo PITMA's 2016 arrival (administrative/insolvency period) not established.",
+    "Málaga 2000-2006: when and how the Sanz family took control not verified; Al Thani purchase price conflicting (€30m vs €50m).",
+    "Albacete 2000-2017: chain of ownership before José Miguel Garrido's 2017 sale to Skyline not established.",
+    "Burgos CF 2000-2019: ownership between the 1994 refoundation and Antonio Caselli's May 2019 purchase not established.",
+    "Cádiz 2000-2013: exact dates of Muñoz→Sinergy (2007) and Sinergy→Muñoz recovery (~2010) approximate; the 2026 buyer behind Vizcaíno's sale not fully identified.",
+    "CD Castellón 2000-2019: exact dates for Bonet→Castellnou→Montesinos transitions approximate; Voulgaris purchase price not disclosed.",
+    "CD Eldense before 2021: the club was not a SAD until summer 2021; prior control structure (member-based) not treated as a controlling-owner period.",
+    "CD Tenerife: Garrido's sale of his full package to Rayco García expected by 2028 but not completed; current control split (García ~30.7%, Garrido ~second).",
+    "CE Sabadell pre-2015: Sakamoto's control start date not verified.",
+    "Espanyol: Rastar deal reported as €17m (Expansión) and €17.76m (Crónica Global) for 54-56%; exact figure not officially confirmed.",
+    "Deal prices not disclosed for: Getafe (2002), Elche (2019), Alavés (2011), Celta (2006), Levante (2024), Málaga (2010, conflicting), Albacete (2017), Burgos (2024), Castellón (2019), Eldense (2025/2026), Tenerife (2022/2025), Sabadell (all), Córdoba (2024), Oviedo (2022), Mallorca (2023 Kohlberg)."
+  ]
+}
+
+Clubs fully covered since 2000: 17 (athletic-club, osasuna, atletico-madrid, real-sociedad, sevilla, valencia, espanyol, celta, levante, deportivo, malaga, ad-ceuta, albacete-balompie, cd-leganes, cd-tenerife, ce-sabadell, celta-fortuna, cordoba-cf, granada-cf, r-sociedad-b, rcd-mallorca, real-oviedo — con lagunas menores señaladas).
+Clubs with gaps: getafe (2000-02), elche (inicio era Sepulcre), alaves (2000-04, 2008-11), racing-santander (2014-16), malaga (2000-06), albacete-balompie (2000-17), burgos-cf (2000-19), cadiz-cf (fechas aproximadas 2007-2013), cd-castellon (2000-19 aproximado), cd-eldense (pre-2021).
+Changes of control found: 31.
+Prices found: 8.

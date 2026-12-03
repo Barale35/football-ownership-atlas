@@ -10340,5 +10340,1262 @@
    "en": "Acquisition of the remaining shareholding, resulting in 51% fan ownership.",
    "it": ""
   }
+ },
+ {
+  "id": "sassuolo-2003-h0",
+  "date": "2003",
+  "club": "sassuolo",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "torino-2005-09-02-h0",
+  "date": "2005-09-02",
+  "club": "torino",
+  "buyer": [
+   "cairo"
+  ],
+  "seller": [
+   "Società Civile Campo Torino"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Urbano_Cairo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "venezia-2002-h0",
+  "date": "2002",
+  "club": "venezia",
+  "buyer": [
+   "franco-dal-cin"
+  ],
+  "seller": [
+   "Maurizio Zamparini"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Venezia_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cremonese-2007-h0",
+  "date": "2007",
+  "club": "cremonese",
+  "buyer": [],
+  "seller": [],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.arvedi.it/mondo-arvedi/il-gruppo-arvedi-e-lo-sport/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "juve-stabia-2024-12-31-h0",
+  "date": "2024-12-31",
+  "club": "juve-stabia",
+  "buyer": [
+   "brera-holdings-plc"
+  ],
+  "seller": [
+   "Andrea Langella"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.nasdaq.com/press-release/brera-holdings-executive-chairman-daniel-mcclory-and-juve-stabia-management-present"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "levante-2024-06-26-h0",
+  "date": "2024-06-26",
+  "club": "levante",
+  "buyer": [],
+  "seller": [
+   "Fundación Levante UD"
+  ],
+  "stake_pct": 37.7,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.eldesmarque.com/futbol/levante-ud/20240622/danvila-traspaso-accionarial-fundacion-levante-despedida-diferido-quico-catalan_300370350.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "burgos-cf-2024-01-01-h0",
+  "date": "2024-01-01",
+  "club": "burgos-cf",
+  "buyer": [
+   "marcelo-figoli"
+  ],
+  "seller": [
+   "Yucon Business"
+  ],
+  "stake_pct": 72,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cadiz-cf-2013-12-03-h0",
+  "date": "2013-12-03",
+  "club": "cadiz-cf",
+  "buyer": [],
+  "seller": [
+   "Antonio Muñoz"
+  ],
+  "stake_pct": 49.5,
+  "price_eur": 50000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 50000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.diariodecadiz.es/cadizcf/subasta-evito-desaparicion-Cadiz-CF-ocho-anos-carlos-medina-locos-balon-sinergy_0_1634836868.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Judicial auction price.",
+   "it": ""
+  }
+ },
+ {
+  "id": "cd-eldense-2026-10-01-h0",
+  "date": "2026-10-01",
+  "club": "cd-eldense",
+  "buyer": [],
+  "seller": [
+   "TH Soluciones Group (Trujillo/Holguín)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bloomberglinea.com/linea-deportiva/es-oficial-messi-ejecuta-la-compra-del-cd-eldense-un-club-fundado-por-hinchas-del-fc-barcelona"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "granada-cf-2016-06-14-h0",
+  "date": "2016-06-14",
+  "club": "granada-cf",
+  "buyer": [],
+  "seller": [
+   "Gino Pozzo (Daxian 2009 SL)"
+  ],
+  "stake_pct": 99,
+  "price_eur": 37000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 37000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/lizhang-impulsaremos-la-imagen-del-granada-en-espana-y-china"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "rcd-mallorca-2016-01-04-h0",
+  "date": "2016-01-04",
+  "club": "rcd-mallorca",
+  "buyer": [],
+  "seller": [
+   "Utz Claassen (and capital increase)"
+  ],
+  "stake_pct": 81.16,
+  "price_eur": 20600000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 20600000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://palco23.mundodeportivo.com/clubes/el-dueno-de-los-phoenix-suns-de-la-nba-inyecta-21-millones-en-el-mallorca"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "€20.6m capital increase fully subscribed by Sarver's consortium.",
+   "it": ""
+  }
+ },
+ {
+  "id": "real-valladolid-2018-09-03-h0",
+  "date": "2018-09-03",
+  "club": "real-valladolid",
+  "buyer": [],
+  "seller": [
+   "Carlos Suárez"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Real_Valladolid"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ud-almeria-2003-07-h0",
+  "date": "2003-07",
+  "club": "ud-almeria",
+  "buyer": [
+   "alfonso-garcia-gabarron"
+  ],
+  "seller": [
+   "Guillermo Blanes"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ud-almeria-2019-08-02-h1",
+  "date": "2019-08-02",
+  "club": "ud-almeria",
+  "buyer": [],
+  "seller": [
+   "Alfonso García Gabarrón"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.udalmeriasad.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "clermont-foot-63-2019-04-24-h0",
+  "date": "2019-04-24",
+  "club": "clermont-foot-63",
+  "buyer": [
+   "ahmet-schaefer-coresports-alliance"
+  ],
+  "seller": [
+   "Claude Michy"
+  ],
+  "stake_pct": 85,
+  "price_eur": 4000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 4000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "grenoble-foot-38-2004-11-23-h0",
+  "date": "2004-11-23",
+  "club": "grenoble-foot-38",
+  "buyer": [
+   "index-corporation-japan"
+  ],
+  "seller": [
+   "Ville de Grenoble and partners (incl. BMB Conseils)"
+  ],
+  "stake_pct": 50,
+  "price_eur": 1320000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1320000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "braga-2022-01-01-h0",
+  "date": "2022-01-01",
+  "club": "braga",
+  "buyer": [
+   "qatar-sports-investments-qsi"
+  ],
+  "seller": [
+   "Olivedesportos SGPS (Joaquim Oliveira)"
+  ],
+  "stake_pct": 21.67,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://it.marketscreener.com/quotazioni/azione/SPORTING-CLUBE-DE-BRAGA-76695/azienda/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "estoril-praia-2019-05-01-h0",
+  "date": "2019-05-01",
+  "club": "estoril-praia",
+  "buyer": [
+   "david-blitzer-bolt-football-holdings"
+  ],
+  "seller": [
+   "Estoril Praia shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "famalicao-2018-06-29-h0",
+  "date": "2018-06-29",
+  "club": "famalicao",
+  "buyer": [
+   "quantum-pacific-group-idan-ofer"
+  ],
+  "seller": [
+   "FC Famalicão shareholders"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "maritimo-2025-08-25-h0",
+  "date": "2025-08-25",
+  "club": "maritimo",
+  "buyer": [],
+  "seller": [
+   "Club Sport Marítimo"
+  ],
+  "stake_pct": 40,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.dnoticias.pt/2025/7/10/455699-divulgado-aos-socios-do-cs-maritimo-contornos-do-negocio-com-o-investidor/",
+   "https://www.jm-madeira.pt/desporto/socios-do-maritimo-aprovam-venda-de-40-da-sad-NI18548720"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reference value €15m approved by members; completion/registration not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "moreirense-2024-07-01-h0",
+  "date": "2024-07-01",
+  "club": "moreirense",
+  "buyer": [],
+  "seller": [
+   "Moreirense FC and shareholders"
+  ],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; exact completion date within 2024/25 not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "rio-ave-2023-01-01-h0",
+  "date": "2023-01-01",
+  "club": "rio-ave",
+  "buyer": [
+   "marinakis"
+  ],
+  "seller": [
+   "Rio Ave FC"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rio_Ave_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; exact date within 2023 not verified.",
+   "it": ""
+  }
+ },
+ {
+  "id": "santa-clara-2022-07-14-h0",
+  "date": "2022-07-14",
+  "club": "santa-clara",
+  "buyer": [
+   "bruno-vicintin"
+  ],
+  "seller": [
+   "Glen Lau & Ismail Uzun"
+  ],
+  "stake_pct": 55.8,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/bruno-vicintin-e-o-novo-presidente-da-santa-clara-sad"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "vitoria-sc-2021-10-01-h0",
+  "date": "2021-10-01",
+  "club": "vitoria-sc",
+  "buyer": [],
+  "seller": [
+   "Mário Ferreira (MAF)"
+  ],
+  "stake_pct": 56.4,
+  "price_eur": 6500000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 6500000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "vitoria-sc-2023-03-04-h1",
+  "date": "2023-03-04",
+  "club": "vitoria-sc",
+  "buyer": [
+   "vsports"
+  ],
+  "seller": [
+   "Vitória SC (club)"
+  ],
+  "stake_pct": 46,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.noticiasaominuto.com/desporto/2230710/socios-do-vitoria-sc-aprovam-venda-de-46-da-sad-ao-fundo-v-sports"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed; 17% later returned to the club.",
+   "it": ""
+  }
+ },
+ {
+  "id": "agf-2001-01-01-h0",
+  "date": "2001-01-01",
+  "club": "agf",
+  "buyer": [
+   "kurt-andersen"
+  ],
+  "seller": [
+   "AGF shareholders"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://lex.dk/AGF"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "DKK 13m; date approximate.",
+   "it": ""
+  }
+ },
+ {
+  "id": "brondby-if-2022-10-28-h0",
+  "date": "2022-10-28",
+  "club": "brondby-if",
+  "buyer": [],
+  "seller": [
+   "Jan Bech Andersen and shareholders"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://ml-eu.globenewswire.com/Resource/Download/044e941d-28ac-49cd-93f9-17b5de2290b1"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Consideration per tender offer documents; aggregate price not stated in reviewed sources.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-nordsjaelland-2016-01-01-h0",
+  "date": "2016-01-01",
+  "club": "fc-nordsjaelland",
+  "buyer": [],
+  "seller": [
+   "Allan K. Pedersen"
+  ],
+  "stake_pct": 97.41,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ado-den-haag-2014-06-24-h0",
+  "date": "2014-06-24",
+  "club": "ado-den-haag",
+  "buyer": [],
+  "seller": [
+   "Previous shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Haaglandse_Football_Club_Alles_Door_Oefening_Den_Haag"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported $8.9m (single source).",
+   "it": ""
+  }
+ },
+ {
+  "id": "az-2010-h0",
+  "date": "2010",
+  "club": "az",
+  "buyer": [
+   "stichting-az-alkmaar"
+  ],
+  "seller": [
+   "DSB Beheer (curators)"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.az.nl/nl/nieuws/year/2010"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-utrecht-2008-04-02-h0",
+  "date": "2008-04-02",
+  "club": "fc-utrecht",
+  "buyer": [
+   "frans-van-seumeren"
+  ],
+  "seller": [
+   "FC Utrecht shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": 16000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 16000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Frans_van_Seumeren",
+   "https://www.voetbalnieuws.nl/nieuws/1694015/dit-is-frans-van-seumeren-vermogen-investeringen-en-rol-bij-fc-utrecht.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Stake reported as 51% in two sources and 63% in another.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fortuna-sittard-2016-h0",
+  "date": "2016",
+  "club": "fortuna-sittard",
+  "buyer": [],
+  "seller": [
+   "Previous shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.fortunasc.nl/fortuna_sittard/historie/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "A fan site says he paid 'a good million euros'; exact figure not given, so left null.",
+   "it": ""
+  }
+ },
+ {
+  "id": "go-ahead-eagles-2019-05-h0",
+  "date": "2019-05",
+  "club": "go-ahead-eagles",
+  "buyer": [
+   "alex-kroes"
+  ],
+  "seller": [
+   "Hans de Vroome and shareholders"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Go_Ahead_Eagles"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "go-ahead-eagles-2024-12-24-h2",
+  "date": "2024-12-24",
+  "club": "go-ahead-eagles",
+  "buyer": [],
+  "seller": [
+   "Vierhouten family and Hans de Vroome"
+  ],
+  "stake_pct": 70,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.rtl.nl/nieuws/sport/artikel/5486682/softwareondernemer-lageman-nieuwe-eigenaar-go-ahead-eagles"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-charleroi-2000-07-12-h0",
+  "date": "2000-07-12",
+  "club": "sporting-charleroi",
+  "buyer": [
+   "abbas-bayat"
+  ],
+  "seller": [
+   "Previous owners"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": true,
+  "structure": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Club was bought out of debt; price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sporting-charleroi-2012-09-05-h1",
+  "date": "2012-09-05",
+  "club": "sporting-charleroi",
+  "buyer": [],
+  "seller": [
+   "Abbas Bayat"
+  ],
+  "stake_pct": 95,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.lesoir.be/34993/article/2016-04-11/panama-papers-les-trois-offshore-du-president-du-sporting-charleroi"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Press says 'a few million' only; no figure.",
+   "it": ""
+  }
+ },
+ {
+  "id": "club-brugge-2012-10-h0",
+  "date": "2012-10",
+  "club": "club-brugge",
+  "buyer": [
+   "bart-verhaeghe-peter-vanhecke-jan-boone"
+  ],
+  "seller": [
+   "Club Brugge vzw"
+  ],
+  "stake_pct": null,
+  "price_eur": 15000000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 15000000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://sporza.be/nl/2023/05/30/club-brugge-staat-te-koop-bart-verhaeghe-en-co-zoeken-overnemer~1685447706429/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "€15m contributed to the NV in exchange for ownership.",
+   "it": ""
+  }
+ },
+ {
+  "id": "kaa-gent-2023-07-20-h0",
+  "date": "2023-07-20",
+  "club": "kaa-gent",
+  "buyer": [
+   "sam-baro"
+  ],
+  "seller": [
+   "Ivan De Witte, Michel Louwagie and other shareholders"
+  ],
+  "stake_pct": 95,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.kaagent.be/nl/nieuws/20-07-2023/sam-baro-is-de-nieuwe-eigenaar-van-kaa-gent"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sint-truidense-vv-2017-11-15-h0",
+  "date": "2017-11-15",
+  "club": "sint-truidense-vv",
+  "buyer": [
+   "dmm-com"
+  ],
+  "seller": [
+   "Roland Duchâtelet"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://nl.wikipedia.org/wiki/Sint-Truidense_VV"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "standard-liege-2011-06-23-h0",
+  "date": "2011-06-23",
+  "club": "standard-liege",
+  "buyer": [
+   "roland-duchatelet"
+  ],
+  "seller": [
+   "Margarita Louis-Dreyfus and Luciano D'Onofrio"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Reto_Stiffler"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "'About €40m', single source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "union-saint-gilloise-2014-h0",
+  "date": "2014",
+  "club": "union-saint-gilloise",
+  "buyer": [],
+  "seller": [
+   "Previous owners"
+  ],
+  "stake_pct": null,
+  "price_eur": 1,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fcbayern.com/en/news/2026/01/lowdown-on-fc-bayern-champions-league-opponents-union-saint-gilloise"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Symbolic €1.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-luzern-2015-05-h0",
+  "date": "2015-05",
+  "club": "fc-luzern",
+  "buyer": [],
+  "seller": [
+   "Walter Stierli"
+  ],
+  "stake_pct": 25,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 500000,
+   "currency": "CHF"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Paid CHF 500,000; the legality was disputed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "servette-fc-2012-03-08-h0",
+  "date": "2012-03-08",
+  "club": "servette-fc",
+  "buyer": [],
+  "seller": [
+   "Majid Pishyar"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1,
+   "currency": "CHF"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Servette_Football_Club_1890"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Symbolic CHF 1; sale made just before the club was declared bankrupt.",
+   "it": ""
+  }
+ },
+ {
+  "id": "fc-st-gallen-2017-11-13-h0",
+  "date": "2017-11-13",
+  "club": "fc-st-gallen",
+  "buyer": [],
+  "seller": [
+   "Dölf Früh"
+  ],
+  "stake_pct": 48.86,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "bsc-young-boys-2022-03-04-h0",
+  "date": "2022-03-04",
+  "club": "bsc-young-boys",
+  "buyer": [],
+  "seller": [
+   "Heirs of Andy Rihs"
+  ],
+  "stake_pct": 53,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.nzz.ch/sport/fussball/der-praesident-marcel-bruelhart-sagt-yb-waere-beinahe-ins-ausland-verkauft-worden-ld.1919379"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
  }
 ]

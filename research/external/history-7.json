@@ -1,0 +1,345 @@
+{
+  "scope": "Ownership history since 2000",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "ea-guingamp",
+      "name": "En Avant de Guingamp",
+      "history": [
+        { "owner_name": "Noël Le Graët / Groupe Le Graët (leading shareholder of a ~140-150 strong local entrepreneur coalition)", "owner_type": "individual", "ubo_country": "FRA", "start": "1986", "end": null, "pct": 20, "sources": ["[https://www.journaldunet.com/economie/magazine/1027969-ils-depensent-des-millions-pour-leur-sport-fetiche/1027981-noel-le-graet](https://www.journaldunet.com/economie/magazine/1027969-ils-depensent-des-millions-pour-leur-sport-fetiche/1027981-noel-le-graet)", "[https://www.sport.fr/football/guingamp-a-vendre-17-millions-pour-soffrir-un-club-mythique-1500202.shtm](https://www.sport.fr/football/guingamp-a-vendre-17-millions-pour-soffrir-un-club-mythique-1500202.shtm)", "[https://france3-regions.franceinfo.fr/bretagne/cotes-d-armor/guingamp/modele-economique-fragilise-colere-des-supporters-rachat-de-parts-pourquoi-la-possible-arrivee-de-cyril-hanouna-agite-l-en-avant-guingamp-3455144.html](https://france3-regions.franceinfo.fr/bretagne/cotes-d-armor/guingamp/modele-economique-fragilise-colere-des-supporters-rachat-de-parts-pourquoi-la-possible-arrivee-de-cyril-hanouna-agite-l-en-avant-guingamp-3455144.html)"], "confidence": "B", "note": "Le Graët took control in 1986; cooperative-style shareholding (Kalon socios 6.5%). As of Nov 2026 the club seeks a new (possibly majority) partner; Le Graët group holds ~20% and no sale agreed." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "us-boulogne",
+      "name": "US Boulogne Côte d'Opale",
+      "history": [
+        { "owner_name": "Vincent Boutillier", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://sportune.20minutes.fr/football/equipe/us-boulogne](https://sportune.20minutes.fr/football/equipe/us-boulogne)", "[https://www.pappers.fr/entreprise/union-sportive-boulogne-cote-d-opale-498545383](https://www.pappers.fr/entreprise/union-sportive-boulogne-cote-d-opale-498545383)"], "confidence": "C", "note": "Boutillier is president/owner (confirmed as director from Nov 2024 in company records); exact start of his control and prior ownership 2000-2020s not established (see open questions)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "stade-lavallois",
+      "name": "Stade Lavallois Mayenne FC",
+      "history": [
+        { "owner_name": "Ville de Laval / Département de la Mayenne (SEMSL)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2004", "pct": null, "sources": ["[https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220](https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220)", "[https://www.ouest-france.fr/sport/football/stade-lavallois/une-equipe-emblematique-entre-les-mains-dun-collectif-dentrepreneurs-888b2b38-34f7-11f1-ae75-c5ed14121965](https://www.ouest-france.fr/sport/football/stade-lavallois/une-equipe-emblematique-entre-les-mains-dun-collectif-dentrepreneurs-888b2b38-34f7-11f1-ae75-c5ed14121965)"], "confidence": "B", "note": "Public-semi-public ownership until the Conseil d'État-mandated privatisation." },
+        { "owner_name": "Collective of Mayenne entrepreneurs (8 historical shareholders ~80%; incl. Lactalis/Emmanuel Besnier, Laurent Lairy; SAS Tango 10%; club association 2%)", "owner_type": "individual", "ubo_country": "FRA", "start": "2004", "end": null, "pct": 80, "sources": ["[https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220](https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220)", "[https://www.stade-lavallois.com/wp-content/uploads/2023/04/Actions_et_Verites_CAP_2025_Stade_Lavallois_MFC_05_2024_web.pdf](https://www.stade-lavallois.com/wp-content/uploads/2023/04/Actions_et_Verites_CAP_2025_Stade_Lavallois_MFC_05_2024_web.pdf)"], "confidence": "B", "note": "Five local companies bought the club for a symbolic €1 in 2004 and injected €1m; SASP converted 2005." }
+      ],
+      "deals": [
+        { "date": "2004-01-01", "buyer": "Mayenne entrepreneur collective (incl. Lactalis)", "seller": "Ville de Laval / Département de la Mayenne", "stake_pct": 100, "price_eur": 1, "price_original": { "amount": 1, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220](https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220)"], "confidence": "B", "note": "Symbolic euro; buyers immediately injected €1m." }
+      ]
+    },
+    {
+      "id": "clermont-foot-63",
+      "name": "Clermont Foot 63",
+      "history": [
+        { "owner_name": "Claude Michy", "owner_type": "individual", "ubo_country": "FRA", "start": "2005", "end": "2019-04", "pct": 85, "sources": ["[https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html](https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html)"], "confidence": "B", "note": "Auvergne businessman; held 85% from 2005. Ownership 2000-2005 unclear (see open questions)." },
+        { "owner_name": "Ahmet Schaefer (Coresports Alliance)", "owner_type": "individual", "ubo_country": "CHE", "start": "2019-04", "end": "2026-06-21", "pct": 94.33, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)", "[https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html](https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html)"], "confidence": "B", "note": "Zurich businessman bought 85% from Michy for €4m in 2019; held 94.33% at sale." },
+        { "owner_name": "Stéphane Tessier (ABL Finance)", "owner_type": "individual", "ubo_country": "FRA", "start": "2026-06-21", "end": null, "pct": 94.33, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)", "[https://www.foot-national.com/actus/ligue-2-ahmet-schaefer-cede-ses-parts-a-stephane-tessier-le-clermont-foot-officiellement-vendu-948895](https://www.foot-national.com/actus/ligue-2-ahmet-schaefer-cede-ses-parts-a-stephane-tessier-le-clermont-foot-officiellement-vendu-948895)"], "confidence": "B", "note": "Former OM director-general; deal agreed 21 June 2026, subject to DNCG validation." }
+      ],
+      "deals": [
+        { "date": "2019-04-24", "buyer": "Ahmet Schaefer (Coresports Alliance)", "seller": "Claude Michy", "stake_pct": 85, "price_eur": 4000000, "price_original": { "amount": 4000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)"], "confidence": "B", "note": "" },
+        { "date": "2026-06-21", "buyer": "Stéphane Tessier (ABL Finance)", "seller": "Ahmet Schaefer (Coresports Alliance)", "stake_pct": 94.33, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "grenoble-foot-38",
+      "name": "Grenoble Foot 38",
+      "history": [
+        { "owner_name": "Ville de Grenoble / SEMSL (with local partners)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2004-11-23", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Grenoble_Foot_38](https://fr.wikipedia.org/wiki/Grenoble_Foot_38)", "[https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html](https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html)"], "confidence": "B", "note": "" },
+        { "owner_name": "Index Corporation / Index Holdings (Japan)", "owner_type": "corporate", "ubo_country": "JPN", "start": "2004-11-23", "end": "2011-07-06", "pct": 94, "sources": ["[https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html](https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html)", "[https://www.lemonde.fr/sport/article/2011/07/09/grenoble-perd-ses-japonais_1546899_3242.html](https://www.lemonde.fr/sport/article/2011/07/09/grenoble-perd-ses-japonais_1546899_3242.html)"], "confidence": "B", "note": "Bought 50% for €1.32m (Nov 2004), later 94%; first foreign-owned French pro club; SASP liquidated 6 July 2011, club demoted to CFA 2." },
+        { "owner_name": "Rebuilt club structure (association-led, post-liquidation)", "owner_type": "other", "ubo_country": "FRA", "start": "2011-07-06", "end": "2014", "pct": null, "sources": ["[https://www.franceinfo.fr/sports/foot/ligue-2/de-la-liquidation-aux-portes-de-la-ligue-1-le-grenoble-foot-38-en-route-pour-retrouver-les-sommets_4450179.html](https://www.franceinfo.fr/sports/foot/ligue-2/de-la-liquidation-aux-portes-de-la-ligue-1-le-grenoble-foot-38-en-route-pour-retrouver-les-sommets_4450179.html)"], "confidence": "C", "note": "Club rebuilt from fifth tier under association control; exact ownership 2011-2014 not established." },
+        { "owner_name": "Stéphane Rosnoblet (Groupe Provencia / SODEVIM)", "owner_type": "individual", "ubo_country": "FRA", "start": "2014", "end": null, "pct": null, "sources": ["[https://www.franceinfo.fr/sports/foot/ligue-2/de-la-liquidation-aux-portes-de-la-ligue-1-le-grenoble-foot-38-en-route-pour-retrouver-les-sommets_4450179.html](https://www.franceinfo.fr/sports/foot/ligue-2/de-la-liquidation-aux-portes-de-la-ligue-1-le-grenoble-foot-38-en-route-pour-retrouver-les-sommets_4450179.html)", "[https://www.lequipe.fr/Football/Article/Rosnoblet-marty-hinschberger-un-trio-pour-hisser-haut-grenoble/1243299](https://www.lequipe.fr/Football/Article/Rosnoblet-marty-hinschberger-un-trio-pour-hisser-haut-grenoble/1243299)"], "confidence": "B", "note": "Supermarket-group entrepreneur (ex-Evian shareholder) took over in 2014 (some sources say 2015); current owner per club records." }
+      ],
+      "deals": [
+        { "date": "2004-11-23", "buyer": "Index Corporation (Japan)", "seller": "Ville de Grenoble and partners (incl. BMB Conseils)", "stake_pct": 50, "price_eur": 1320000, "price_original": { "amount": 1320000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html](https://www.lemonde.fr/archives/article/2004/11/25/la-societe-japonaise-index-corporation-s-offre-le-club-de-football-de-grenoble_388407_1819218.html)"], "confidence": "B", "note": "" }
+      ]
+    },
+    {
+      "id": "academico-de-viseu",
+      "name": "Académico de Viseu FC",
+      "history": [
+        { "owner_name": "Académico de Viseu Futebol Clube (clube fundador)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2021-08-13", "pct": 100, "sources": ["[https://www.dn.pt/desporto/estreia-ou-regresso-acadmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga](https://www.dn.pt/desporto/estreia-ou-regresso-acadmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga)"], "confidence": "B", "note": "" },
+        { "owner_name": "Hobra GmbH & Co. KG (German investment company; single ultimate owner)", "owner_type": "corporate", "ubo_country": "DEU", "start": "2021-08-13", "end": null, "pct": 90, "sources": ["[https://www.dn.pt/desporto/estreia-ou-regresso-acdmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga](https://www.dn.pt/desporto/estreia-ou-regresso-acdmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga)", "[https://financasfutebol.pt/clubes/academico-viseu](https://financasfutebol.pt/clubes/academico-viseu)"], "confidence": "B", "note": "Bought 51% on 13 Aug 2021, raised to 90% in November 2022; club retains 10%." }
+      ],
+      "deals": [
+        { "date": "2021-08-13", "buyer": "Hobra GmbH & Co. KG", "seller": "Académico de Viseu FC", "stake_pct": 51, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.dn.pt/desporto/estreia-ou-regresso-acdmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga](https://www.dn.pt/desporto/estreia-ou-regresso-acdmico-de-viseu-est-lanado-para-devolver-terras-de-viriato-ao-mapa-da-i-liga)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "alverca",
+      "name": "FC Alverca",
+      "history": [
+        { "owner_name": "Ricardo Vicintin (FC Alverca Consulting)", "owner_type": "individual", "ubo_country": "BRA", "start": "pre-2025", "end": "2025-02-17", "pct": 77, "sources": ["[https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca](https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca)", "[https://www.abola.pt/noticias/liga-2-alverca-anuncia-saida-do-accionista-maioritario-segue-se-vinicius-junior-2025021711595167488](https://www.abola.pt/noticias/liga-2-alverca-anuncia-saida-do-accionista-maioritario-segue-se-vinicius-junior-2025021711595167488)"], "confidence": "C", "note": "Vicintin (via FC Alverca Consulting, 77%) was majority owner before Feb 2025; start of his control not established (see open questions)." },
+        { "owner_name": "Universo Big 7 (investor group linked to Vinícius Júnior; Brazilian/Spanish investors)", "owner_type": "individual", "ubo_country": "BRA", "start": "2025-02-17", "end": null, "pct": 64, "sources": ["[https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca](https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca)", "[https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1](https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1)"], "confidence": "B", "note": "Group incl. Vinícius Júnior bought ~70-80% for a reported €8-10m; Universo Big 7 holds 64% per FPF 2025/26." }
+      ],
+      "deals": [
+        { "date": "2025-02-17", "buyer": "Universo Big 7 (group linked to Vinícius Júnior)", "seller": "Ricardo Vicintin", "stake_pct": 70, "price_eur": 8000000, "price_original": { "amount": 8000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1](https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1)", "[https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca](https://tvi.iol.pt/noticias/liga/sad/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca)"], "confidence": "C", "note": "Reported €8m (O Mirante) / up to €10m (TVI); not officially confirmed." }
+      ]
+    },
+    {
+      "id": "arouca",
+      "name": "FC Arouca",
+      "history": [
+        { "owner_name": "FC Arouca (SDUQ; 100% owned by the club / socios)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://tadeia.substack.com/p/donos-da-bola-portugal-2026](https://tadeia.substack.com/p/donos-da-bola-portugal-2026)", "[https://rr.pt/bola-branca/noticia/futebol-nacional/2026/10/07/ha-mudancas-nas-sad-de-estrela-moreirense-e-estoril-revela-relatorio-da-transparencia-da-fpf/488208/](https://rr.pt/bola-branca/noticia/futebol-nacional/2026/10/07/ha-mudancas-nas-sad-de-estrela-moreirense-e-estoril-revela-relatorio-da-transparencia-da-fpf/488208/)"], "confidence": "B", "note": "One of the few professional Portuguese clubs never converted to a SAD; run by local management (president Carlos Pinho), no confirmed foreign capital." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "benfica",
+      "name": "SL Benfica",
+      "history": [
+        { "owner_name": "Sport Lisboa e Benfica (club; 40% direct + 23.65% via Benfica SGPS of Benfica SAD)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 66.98, "sources": ["[https://en.wikipedia.org/wiki/S.L._Benfica](https://en.wikipedia.org/wiki/S.L._Benfica)", "[https://cgov.pt/images/ficheiros/cgs-nacionais/2024/Benfica.pdf](https://cgov.pt/images/ficheiros/cgs-nacionais/2024/Benfica.pdf)"], "confidence": "A", "note": "Benfica SAD created in 2000 and listed; the founding club (owned by its ~50,000+ socios) has always held majority control. Largest minority: José António dos Santos 13.67%; Vieira 3.28%." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "braga",
+      "name": "SC Braga",
+      "history": [
+        { "owner_name": "SC Braga (club; largest shareholder of Braga SAD, with Olivedesportos 21.67%, Sundown Investments ~17%, Câmara Municipal de Braga ~17%)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2022", "pct": 36.99, "sources": ["[https://scbraga.pt/wp-content/uploads/2019/01/RC-2016_17.pdf](https://scbraga.pt/wp-content/uploads/2019/01/RC-2016_17.pdf)", "[https://pt.wikipedia.org/wiki/Sporting_Clube_de_Braga](https://pt.wikipedia.org/wiki/Sporting_Clube_de_Braga)"], "confidence": "B", "note": "SAD created 1998; club always largest shareholder; no single controlling external owner." },
+        { "owner_name": "SC Braga (36.99%) & Qatar Sports Investments (29.60%, largest external investor)", "owner_type": "state_linked", "ubo_country": "QAT", "start": "2022", "end": null, "pct": 36.99, "sources": ["[https://pt.wikipedia.org/wiki/Sporting_Clube_de_Braga](https://pt.wikipedia.org/wiki/Sporting_Clube_de_Braga)", "[https://www.diariodominho.pt/noticias/desporto/2024-02-01-socios-do-sc-braga-votam-controversa-proposta-de-alteracao-estatutaria-65bb805bc44a6](https://www.diariodominho.pt/noticias/desporto/2024-02-01-socios-do-sc-braga-votam-controversa-proposta-de-alteracao-estatutaria-65bb805bc44a6)"], "confidence": "B", "note": "QSI (PSG owner; effective beneficiary the State of Qatar) bought Olivedesportos' 21.67% in 2022 and later reached 29.6%; club remains largest shareholder." }
+      ],
+      "deals": [
+        { "date": "2022-01-01", "buyer": "Qatar Sports Investments", "seller": "Olivedesportos SGPS (Joaquim Oliveira)", "stake_pct": 21.67, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://it.marketscreener.com/quotazioni/azione/SPORTING-CLUBE-DE-BRAGA-76695/azienda/](https://it.marketscreener.com/quotazioni/azione/SPORTING-CLUBE-DE-BRAGA-76695/azienda/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "casa-pia",
+      "name": "Casa Pia AC",
+      "history": [
+        { "owner_name": "Casa Pia Atlético Clube (club-owned; SDUQ)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2026-07-17", "pct": 100, "sources": ["[https://www.uol.com.br/esporte/futebol/ultimas-noticias/2022/07/31/quem-e-o-clube-historico-de-portugal-que-volta-a-elite-apos-83-anos.htm](https://www.uol.com.br/esporte/futebol/ultimas-noticias/2022/07/31/quem-e-o-clube-historico-de-portugal-que-volta-a-elite-apos-83-anos.htm)", "[https://www.zerozero.pt/noticias/socios-do-casa-pia-aprovam-passagem-da-sduq-para-sad/1271909](https://www.zerozero.pt/noticias/socios-do-casa-pia-aprovam-passagem-da-sduq-para-sad/1271909)"], "confidence": "B", "note": "US investor Robert Platek (MSD Capital) became investor in 2020 but the club (SDUQ) remained sole owner until 2026." },
+        { "owner_name": "Krause Group (Kyle Krause)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2026-07-17", "end": null, "pct": null, "sources": ["[https://www.krausegroup.com/krause-group-to-acquire-majority-stake-in-casa-pia-ac/](https://www.krausegroup.com/krause-group-to-acquire-majority-stake-in-casa-pia-ac/)", "[https://www.cabinedesportiva.pt/noticia/krause-group-assume-o-controlo-maioritario-do-casa-pia](https://www.cabinedesportiva.pt/noticia/krause-group-assume-o-controlo-maioritario-do-casa-pia)"], "confidence": "B", "note": "Agreement of 17 July 2026 for majority stake, replacing Platek; SAD conversion approved by members Nov 2026 to formalise the investment." }
+      ],
+      "deals": [
+        { "date": "2026-07-17", "buyer": "Krause Group (Kyle Krause)", "seller": "Casa Pia AC / Robert Platek interests", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.krausegroup.com/krause-group-to-acquire-majority-stake-in-casa-pia-ac/](https://www.krausegroup.com/krause-group-to-acquire-majority-stake-in-casa-pia-ac/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "estoril-praia",
+      "name": "GD Estoril Praia",
+      "history": [
+        { "owner_name": "Local shareholders / club (pre-Blitzer)", "owner_type": "individual", "ubo_country": "PRT", "start": "pre-2000", "end": "2019-05", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/G.D._Estoril_Praia](https://en.wikipedia.org/wiki/G.D._Estoril_Praia)"], "confidence": "C", "note": "Ownership structure before 2019 not established (see open questions)." },
+        { "owner_name": "David Blitzer (Global Football Holdings / Globalon Football Holdings)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2019-05", "end": null, "pct": 84.53, "sources": ["[https://en.wikipedia.org/wiki/G.D._Estoril_Praia](https://en.wikipedia.org/wiki/G.D._Estoril_Praia)", "[https://eco.sapo.pt/especiais/quem-sao-os-novos-donos-bilionarios-da-bola-em-portugal/](https://eco.sapo.pt/especiais/quem-sao-os-novos-donos-bilionarios-da-bola-em-portugal/)"], "confidence": "B", "note": "Bought majority May 2019; full control via Globalon from June 2021 (84.53%, later >92%)." }
+      ],
+      "deals": [
+        { "date": "2019-05-01", "buyer": "David Blitzer (Global Football Holdings)", "seller": "Estoril Praia shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/G.D._Estoril_Praia](https://en.wikipedia.org/wiki/G.D._Estoril_Praia)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "estrela-da-amadora",
+      "name": "Estrela da Amadora",
+      "history": [
+        { "owner_name": "CF Estrela da Amadora (insolvent 2009; ceased 2011) → refounded CD Estrela (2011)", "owner_type": "other", "ubo_country": "PRT", "start": "pre-2000", "end": "2020-07-11", "pct": null, "sources": ["[https://pt.wikipedia.org/wiki/Clube_de_Futebol_Estrela_da_Amadora](https://pt.wikipedia.org/wiki/Clube_de_Futebol_Estrela_da_Amadora)", "[https://pt.wikipedia.org/wiki/Club_Football_Estrela_da_Amadora](https://pt.wikipedia.org/wiki/Club_Football_Estrela_da_Amadora)"], "confidence": "B", "note": "Original club declared insolvent 29 Sep 2009, ceased activity 2011; refounded as CD Estrela; merged with Club Sintra Football in July 2020 to form Club Football Estrela da Amadora (CFEA)." },
+        { "owner_name": "Pakuan Football Enterprise (Dodi Irwan Suparno, Indonesia)", "owner_type": "corporate", "ubo_country": "IDN", "start": "2022-05-10", "end": "2026-08", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora](https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora)"], "confidence": "B", "note": "" },
+        { "owner_name": "ADvantage / LEAD consortium (with KI Group support)", "owner_type": "private_equity", "ubo_country": null, "start": "2026-08", "end": null, "pct": 90, "sources": ["[https://pt.wikipedia.org/wiki/Club_Football_Estrela_da_Amadora](https://pt.wikipedia.org/wiki/Club_Football_Estrela_da_Amadora)", "[https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora](https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora)"], "confidence": "B", "note": "Bought 90% of CFEA SAD for an estimated €40m in August 2026." }
+      ],
+      "deals": [
+        { "date": "2026-08-31", "buyer": "ADvantage / LEAD consortium (KI Group)", "seller": "Pakuan Football Enterprise (Dodi Irwan Suparno)", "stake_pct": 90, "price_eur": 40000000, "price_original": { "amount": 40000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora](https://en.wikipedia.org/wiki/C.F._Estrela_da_Amadora)"], "confidence": "C", "note": "Estimated €40m; not officially confirmed." }
+      ]
+    },
+    {
+      "id": "famalicao",
+      "name": "FC Famalicão",
+      "history": [
+        { "owner_name": "FC Famalicão (club / socios)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2018-06-29", "pct": 100, "sources": ["[https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/](https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Quantum Pacific Group (Idan Ofer)", "owner_type": "individual", "ubo_country": "ISR", "start": "2018-06-29", "end": null, "pct": 89.88, "sources": ["[https://en.wikipedia.org/wiki/F.C._Famalic%C3%A3o](https://en.wikipedia.org/wiki/F.C._Famalic%C3%A3o)", "[https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/](https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/)"], "confidence": "B", "note": "Bought 51% at start of 2018-19; 85% by Sep 2019; now 89.88% with the club holding 10%." }
+      ],
+      "deals": [
+        { "date": "2018-06-29", "buyer": "Quantum Pacific Group (Idan Ofer)", "seller": "FC Famalicão shareholders", "stake_pct": 51, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/](https://cidadehoje.sapo.pt/fc-famalicao-confirma-entrada-de-quantum-pacific-group-na-sad/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "gil-vicente",
+      "name": "Gil Vicente FC",
+      "history": [
+        { "owner_name": "Gil Vicente FC (SDUQ; 100% owned by the club / socios)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://gilvicentefc.pt/sduq/](https://gilvicentefc.pt/sduq/)", "[https://tadeia.substack.com/p/donos-da-bola-portugal-2026](https://tadeia.substack.com/p/donos-da-bola-portugal-2026)"], "confidence": "B", "note": "Never converted to a SAD; the club is the sole quota-holder, i.e. owned by its members." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "maritimo",
+      "name": "CS Marítimo",
+      "history": [
+        { "owner_name": "Club Sport Marítimo (91% of Marítimo SAD; Região Autónoma da Madeira 2%; small shareholders 7%)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 91, "sources": ["[https://csmaritimo.pt/assets/files/FUTEBOL-SAD_RC-30.06.2025.pdf](https://csmaritimo.pt/assets/files/FUTEBOL-SAD_RC-30.06.2025.pdf)", "[https://pt.wikipedia.org/wiki/Club_Sport_Mar%C3%ADtimo](https://pt.wikipedia.org/wiki/Club_Sport_Mar%C3%ADtimo)"], "confidence": "A", "note": "SAD created 1999 (initially club 40%, Madeira region 40%, others 20%); the founding club has always held control and now holds 91%. Members approved sale of 40% to REVEE (Luís Davantel) in August 2025; completion not confirmed in available sources." }
+      ],
+      "deals": [
+        { "date": "2025-08-25", "buyer": "REVEE Portugal (Luís Davantel)", "seller": "Club Sport Marítimo", "stake_pct": 40, "price_eur": 15000000, "price_original": { "amount": 15000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.dnoticias.pt/2025/7/10/455699-divulgado-aos-socios-do-cs-maritimo-contornos-do-negocio-com-o-investidor/](https://www.dnoticias.pt/2025/7/10/455699-divulgado-aos-socios-do-cs-maritimo-contornos-do-negocio-com-o-investidor/)", "[https://www.jm-madeira.pt/desporto/socios-do-maritimo-aprovam-venda-de-40-da-sad-NI18548720](https://www.jm-madeira.pt/desporto/socios-do-maritimo-aprovam-venda-de-40-da-sad-NI18548720)"], "confidence": "C", "note": "Reference value €15m approved by members; completion/registration not verified." }
+      ]
+    },
+    {
+      "id": "moreirense",
+      "name": "Moreirense FC",
+      "history": [
+        { "owner_name": "Moreirense FC (clube fundador; majority of SAD)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2024", "pct": 75, "sources": ["[https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972](https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972)"], "confidence": "B", "note": "Club held 75% of the SAD at the start of 2024/25." },
+        { "owner_name": "Black Knight Football Club UK (Bill Foley / Cannae Holdings)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024", "end": null, "pct": 66.67, "sources": ["[https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972](https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972)", "[https://rr.pt/bola-branca/noticia/futebol-nacional/2026/10/07/ha-mudancas-nas-sad-de-estrela-moreirense-e-estoril-revela-relatorio-da-transparencia-da-fpf/488208/](https://rr.pt/bola-branca/noticia/futebol-nacional/2026/10/07/ha-mudancas-nas-sad-de-estrela-moreirense-e-estoril-revela-relatorio-da-transparencia-da-fpf/488208/)"], "confidence": "B", "note": "Foley's BKFC took 70% in 2024/25, now 66.67%; club holds 12.8%." }
+      ],
+      "deals": [
+        { "date": "2024-07-01", "buyer": "Black Knight Football Club UK (Bill Foley)", "seller": "Moreirense FC and shareholders", "stake_pct": 70, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972](https://www.rtp.pt/noticias/futebol-nacional/fpf-confirma-mudancas-nas-sad-de-moreirense-tondela-e-alverca-para-202526_d1695972)"], "confidence": "B", "note": "Price not disclosed; exact completion date within 2024/25 not verified." }
+      ]
+    },
+    {
+      "id": "nacional",
+      "name": "CD Nacional",
+      "history": [
+        { "owner_name": "CD Nacional (clube fundador; majority of Nacional SAD)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense](https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense)"], "confidence": "B", "note": "Per FPF transparency reporting, Nacional (like Porto, Benfica, Marítimo) keeps majority control of its SAD in the founding club; no external controlling owner since 2000." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "porto",
+      "name": "FC Porto",
+      "history": [
+        { "owner_name": "Futebol Clube do Porto (club; ~74.6-75.8% of FC Porto SAD)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 75.8, "sources": ["[https://www.ojogo.pt/futebol/1a-liga/porto/noticias/pinto-da-costa-compra-acoes-da-sad-do-fc-porto-pelo-sexto-mes-consecutivo-16194019.html](https://www.ojogo.pt/futebol/1a-liga/porto/noticias/pinto-da-costa-compra-acoes-da-sad-do-fc-porto-pelo-sexto-mes-consecutivo-16194019.html)", "[https://ipdj.gov.pt/documents/20123/142244/Publicitac%CC%A7a%CC%83o+das+Participac%CC%A7o%CC%83es+Qualificadas+no+Capital+Social+das+SADs+24jul2023.pdf/251e8280-2f76-7800-68f8-5073b019adfd?t=1692962153757](https://ipdj.gov.pt/documents/20123/142244/Publicitac%CC%A7a%CC%83o+das+Participac%CC%A7o%CC%83es+Qualificadas+no+Capital+Social+das+SADs+24jul2023.pdf/251e8280-2f76-7800-68f8-5073b019adfd?t=1692962153757)"], "confidence": "A", "note": "SAD listed since 1998; the founding club (socios) always holds the majority. Largest minorities: António Oliveira 7.34%, Olivedesportos 6.68%. Presidency changed (Pinto da Costa → Villas-Boas, 2024) without change of control." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "rio-ave",
+      "name": "Rio Ave FC",
+      "history": [
+        { "owner_name": "Rio Ave FC (club / socios)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2023", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Rio_Ave_F.C](https://en.wikipedia.org/wiki/Rio_Ave_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Evangelos Marinakis (RAH Sports Investments Limited)", "owner_type": "individual", "ubo_country": "GRC", "start": "2023", "end": null, "pct": 80, "sources": ["[https://en.wikipedia.org/wiki/Rio_Ave_F.C](https://en.wikipedia.org/wiki/Rio_Ave_F.C).", "[https://db.marising.com/clubs/pt-rio-ave](https://db.marising.com/clubs/pt-rio-ave)"], "confidence": "B", "note": "Members approved SAD creation and Marinakis's entry in 2023; RAH holds 80%." }
+      ],
+      "deals": [
+        { "date": "2023-01-01", "buyer": "Evangelos Marinakis (RAH Sports Investments)", "seller": "Rio Ave FC", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Rio_Ave_F.C](https://en.wikipedia.org/wiki/Rio_Ave_F.C)."], "confidence": "B", "note": "Price not disclosed; exact date within 2023 not verified." }
+      ]
+    },
+    {
+      "id": "santa-clara",
+      "name": "CD Santa Clara",
+      "history": [
+        { "owner_name": "Glen Lau (Azul Internacional, 48.6%) & Ismail Uzun (7.2%) with CD Santa Clara (40%)", "owner_type": "individual", "ubo_country": null, "start": "pre-2022", "end": "2022-07-14", "pct": 48.6, "sources": ["[https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara](https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara)"], "confidence": "C", "note": "Structure before 2022 not fully established (see open questions)." },
+        { "owner_name": "Bruno Bello Vicintin (Azul Internacional)", "owner_type": "individual", "ubo_country": "BRA", "start": "2022-07-14", "end": null, "pct": 55.8, "sources": ["[https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/bruno-vicintin-e-o-novo-presidente-da-santa-clara-sad](https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/bruno-vicintin-e-o-novo-presidente-da-santa-clara-sad)", "[https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara](https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara)"], "confidence": "B", "note": "Bought the shares of Glen Lau and Ismail Uzun (55.8%); former Cruzeiro vice-president." }
+      ],
+      "deals": [
+        { "date": "2022-07-14", "buyer": "Bruno Vicintin", "seller": "Glen Lau & Ismail Uzun", "stake_pct": 55.8, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/bruno-vicintin-e-o-novo-presidente-da-santa-clara-sad](https://www.record.pt/futebol/futebol-nacional/liga-betclic/santa-clara/detalhe/bruno-vicintin-e-o-novo-presidente-da-santa-clara-sad)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sporting-cp",
+      "name": "Sporting CP",
+      "history": [
+        { "owner_name": "Sporting Clube de Portugal (club; ~83.9% of Sporting CP SAD; Holdimo 13.2%, Olivedesportos 1.4%)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": null, "pct": 83.9, "sources": ["[https://pt.wikipedia.org/wiki/Sporting_Clube_de_Portugal](https://pt.wikipedia.org/wiki/Sporting_Clube_de_Portugal)", "[https://observador.pt/especiais/militares-medicos-advogados-empresarios-o-politico-que-renunciou-no-dia-seguinte-quem-sao-e-o-que-fizeram-os-43-presidentes-do-sporting/](https://observador.pt/especiais/militares-medicos-advogados-empresarios-o-politico-que-renunciou-no-dia-seguinte-quem-sao-e-o-que-fizeram-os-43-presidentes-do-sporting/)"], "confidence": "A", "note": "SAD listed in 1998; the founding club (socios) has always held majority control despite presidential changes (Sousa Cintra, Godinho Lopes, Bruno de Carvalho, Varandas)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "vitoria-sc",
+      "name": "Vitória SC",
+      "history": [
+        { "owner_name": "Vitória Sport Clube (club / socios)", "owner_type": "members", "ubo_country": "PRT", "start": "pre-2000", "end": "2013-04-10", "pct": 100, "sources": ["[https://www.noticiasaominuto.com/desporto/3064900/vitoria-de-guimaraes-convoca-ag-para-votar-venda-de-acoes-da-sad-a-v-sports](https://www.noticiasaominuto.com/desporto/3064900/vitoria-de-guimaraes-convoca-ag-para-votar-venda-de-acoes-da-sad-a-v-sports)"], "confidence": "B", "note": "" },
+        { "owner_name": "Mário Ferreira (MAF; ~56.4% of Vitória SAD, created 10 April 2013)", "owner_type": "individual", "ubo_country": "PRT", "start": "2013-04-10", "end": "2021-10-01", "pct": 56.4, "sources": ["[https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes](https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes)", "[https://observador.pt/2020/10/02/vitoria-de-guimaraes-vai-ter-maioria-da-sad-apos-acordo-com-mario-ferreira/](https://observador.pt/2020/10/02/vitoria-de-guimaraes-vai-ter-maioria-da-sad-apos-acordo-com-mario-ferreira/)"], "confidence": "B", "note": "Portuguese businessman based in South Africa; majority shareholder of the SAD from its creation." },
+        { "owner_name": "Vitória SC (club; 96.4% after buying back Ferreira's shares)", "owner_type": "members", "ubo_country": "PRT", "start": "2021-10-01", "end": "2023-03-04", "pct": 96.4, "sources": ["[https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes](https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes)"], "confidence": "B", "note": "Club bought Ferreira's 56.4% for €6.5m on 1 Oct 2021." },
+        { "owner_name": "Vitória SC (50.84%) & V Sports (Nassef Sawiris / Wes Edens; 29% then 46%)", "owner_type": "us_sports_group", "ubo_country": "EGY", "start": "2023-03-04", "end": null, "pct": 50.84, "sources": ["[https://pt.wikipedia.org/wiki/Vit%C3%B3ria_Sport_Clube](https://pt.wikipedia.org/wiki/Vit%C3%B3ria_Sport_Clube)", "[https://www.noticiasaominuto.com/desporto/2230710/socios-do-vitoria-sc-aprovam-venda-de-46-da-sad-ao-fundo-v-sports](https://www.noticiasaominuto.com/desporto/2230710/socios-do-vitoria-sc-aprovam-venda-de-46-da-sad-ao-fundo-v-sports)", "[https://www.ojogo.pt/futebol/artigo/venda-de-17-da-sad-a-v-sports-aprovada-pelos-socios-do-v-guimaraes-em-ag-de-mais-de-seis-horas/18142982](https://www.ojogo.pt/futebol/artigo/venda-de-17-da-sad-a-v-sports-aprovada-pelos-socios-do-v-guimaraes-em-ag-de-mais-de-seis-horas/18142982)"], "confidence": "B", "note": "V Sports agreed to buy 46% (Feb 2023); 17% was returned to the club for UEFA reasons (V Sports at 29%); members approved re-sale of the 17% on 31 Oct 2026, restoring V Sports to 46%." }
+      ],
+      "deals": [
+        { "date": "2021-10-01", "buyer": "Vitória SC (club)", "seller": "Mário Ferreira (MAF)", "stake_pct": 56.4, "price_eur": 6500000, "price_original": { "amount": 6500000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes](https://www.record.pt/futebol/futebol-nacional/liga-betclic/v--guimaraes/detalhe/acordo-com-v-sports-preve-entrada-de-3-8-m-na-sad-do-v-guimaraes)"], "confidence": "B", "note": "" },
+        { "date": "2023-03-04", "buyer": "V Sports (Sawiris/Edens)", "seller": "Vitória SC (club)", "stake_pct": 46, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.noticiasaominuto.com/desporto/2230710/socios-do-vitoria-sc-aprovam-venda-de-46-da-sad-ao-fundo-v-sports](https://www.noticiasaominuto.com/desporto/2230710/socios-do-vitoria-sc-aprovam-venda-de-46-da-sad-ao-fundo-v-sports)"], "confidence": "B", "note": "Price not disclosed; 17% later returned to the club." }
+      ]
+    },
+    {
+      "id": "ac-horsens",
+      "name": "AC Horsens",
+      "history": [
+        { "owner_name": "Horsens fS (Horsens Forenede Sportsklubber; member association, 100% of AC Horsens company)", "owner_type": "members", "ubo_country": "DNK", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://da.wikipedia.org/wiki/AC_Horsens](https://da.wikipedia.org/wiki/AC_Horsens)", "[https://fodboldidanmark.dk/ac-horsens/](https://fodboldidanmark.dk/ac-horsens/)"], "confidence": "B", "note": "Alliance club formed 1994; after FC Horsens left the senior partnership (1999), Horsens fS has owned the professional company outright." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "agf",
+      "name": "AGF Aarhus",
+      "history": [
+        { "owner_name": "Kurt Andersen", "owner_type": "individual", "ubo_country": "DNK", "start": "2001", "end": "2007", "pct": 51, "sources": ["[https://lex.dk/AGF](https://lex.dk/AGF)", "[https://www.idan.dk/nyheder/overblik-over-aktie-og-kapitaltilfoerslerne-i-danske-ligaklubber/](https://www.idan.dk/nyheder/overblik-over-aktie-og-kapitaltilfoerslerne-i-danske-ligaklubber/)"], "confidence": "C", "note": "Paid DKK 13m for 51% (start year approximate); invested ~DKK 33m total; sold 2007 to local investors. Ownership 2000-2001 via the listed Aarhus Elite structure without a controlling owner." },
+        { "owner_name": "Dispersed local investors (AGF A/S, formerly Aarhus Elite A/S; largest holder HV Aarhus ApS 20-24.99%)", "owner_type": "individual", "ubo_country": "DNK", "start": "2007", "end": null, "pct": null, "sources": ["[https://lex.dk/AGF](https://lex.dk/AGF)", "[https://estatistik.dk/virksomhed/agf-as/83839910/roller](https://estatistik.dk/virksomhed/agf-as/83839910/roller)"], "confidence": "C", "note": "No single controlling owner since 2007; HV Aarhus ApS the largest registered shareholder (20-24.99%). Exact build-up of current structure not established." }
+      ],
+      "deals": [
+        { "date": "2001-01-01", "buyer": "Kurt Andersen", "seller": "AGF shareholders", "stake_pct": 51, "price_eur": null, "price_original": { "amount": 13000000, "currency": "DKK" }, "includes_debt": null, "sources": ["[https://lex.dk/AGF](https://lex.dk/AGF)"], "confidence": "C", "note": "DKK 13m; date approximate." }
+      ]
+    },
+    {
+      "id": "brondby-if",
+      "name": "Brøndby IF",
+      "history": [
+        { "owner_name": "Dispersed shareholders (Brøndbyernes I.F. Fodbold A/S, listed)", "owner_type": "corporate", "ubo_country": "DNK", "start": "pre-2000", "end": "2014", "pct": null, "sources": ["[https://www.vilfortpark.dk/brondby-if/](https://www.vilfortpark.dk/brondby-if/)"], "confidence": "C", "note": "Listed company with no controlling shareholder through the 2000s financial crisis; exact control 2000-2014 not established." },
+        { "owner_name": "Jan Bech Andersen", "owner_type": "individual", "ubo_country": "DNK", "start": "2014", "end": "2022-10-28", "pct": null, "sources": ["[https://www.vilfortpark.dk/brondby-if/](https://www.vilfortpark.dk/brondby-if/)", "[https://www.skivefolkeblad.dk/artikel/3977fb66-b079-3d3f-a66f-16e9ef936c13](https://www.skivefolkeblad.dk/artikel/3977fb66-b079-3d3f-a66f-16e9ef936c13)"], "confidence": "B", "note": "Became main shareholder and chairman; exact stake at peak not verified." },
+        { "owner_name": "Global Football Holdings L.P. (US multi-club investor; Jan Bech Andersen 11.09%)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022-10-28", "end": null, "pct": 50, "sources": ["[https://www.skivefolkeblad.dk/artikel/3977fb66-b079-3d3f-a66f-16e9ef936c13](https://www.skivefolkeblad.dk/artikel/3977fb66-b079-3d3f-a66f-16e9ef936c13)", "[https://ml-eu.globenewswire.com/Resource/Download/044e941d-28ac-49cd-93f9-17b5de2290b1](https://ml-eu.globenewswire.com/Resource/Download/044e941d-28ac-49cd-93f9-17b5de2290b1)"], "confidence": "B", "note": "Tender offer announced Oct 2022; GFH completed purchase of exactly 50.00% of shares and votes (2023); Bech Andersen retained 11.09%." }
+      ],
+      "deals": [
+        { "date": "2022-10-28", "buyer": "Global Football Holdings L.P.", "seller": "Jan Bech Andersen and shareholders", "stake_pct": 50, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://ml-eu.globenewswire.com/Resource/Download/044e941d-28ac-49cd-93f9-17b5de2290b1](https://ml-eu.globenewswire.com/Resource/Download/044e941d-28ac-49cd-93f9-17b5de2290b1)"], "confidence": "B", "note": "Consideration per tender offer documents; aggregate price not stated in reviewed sources." }
+      ]
+    },
+    {
+      "id": "fc-midtjylland",
+      "name": "FC Midtjylland",
+      "history": [
+        { "owner_name": "Founding local owners (club formed 1999 from Ikast FS/Herning Fremad merger)", "owner_type": "other", "ubo_country": "DNK", "start": "pre-2000", "end": "2014-07", "pct": null, "sources": ["[https://www.tvmidtvest.dk/ikast-brande/kvindefodbold-og-ny-ejer-til-fcm-danmarks-rigeste-mand-koeber-fc-midtjylland](https://www.tvmidtvest.dk/ikast-brande/kvindefodbold-og-ny-ejer-til-fcm-danmarks-rigeste-mand-koeber-fc-midtjylland)"], "confidence": "C", "note": "Pre-2014 ownership structure not established (see open questions)." },
+        { "owner_name": "Matthew Benham", "owner_type": "individual", "ubo_country": "GBR", "start": "2014-07", "end": "2023-08", "pct": null, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)", "[https://www.tvmidtvest.dk/ikast-brande/kvindefodbold-og-ny-ejer-til-fcm-danmarks-rigeste-mand-koeber-fc-midtjylland](https://www.tvmidtvest.dk/ikast-brande/kvindefodbold-og-ny-ejer-til-fcm-danmarks-rigeste-mand-koeber-fc-midtjylland)"], "confidence": "B", "note": "Brentford owner bought majority in July 2014; Heartland (Povlsen) took 25% for DKK 125m in 2021." },
+        { "owner_name": "HEARTLAND (Anders Holch Povlsen / Bestseller)", "owner_type": "individual", "ubo_country": "DNK", "start": "2023-08", "end": null, "pct": null, "sources": ["[https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/](https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/)", "[https://danmarks.dk/fc-midtjylland/](https://danmarks.dk/fc-midtjylland/)"], "confidence": "B", "note": "Heartland bought Benham's stake in August 2023 to become majority owner." }
+      ],
+      "deals": [
+        { "date": "2021-06-04", "buyer": "HEARTLAND (Anders Holch Povlsen)", "seller": "FC Midtjylland (capital increase)", "stake_pct": 25, "price_eur": null, "price_original": { "amount": 125000000, "currency": "DKK" }, "includes_debt": null, "sources": ["[https://www.fcm.dk/klubben/](https://www.fcm.dk/klubben/)"], "confidence": "B", "note": "DKK 125m capital increase." },
+        { "date": "2023-08-01", "buyer": "HEARTLAND (Anders Holch Povlsen)", "seller": "Matthew Benham", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/](https://www.fcm.dk/nyheder/heartland-koeber-fc-midtjylland/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-nordsjaelland",
+      "name": "FC Nordsjælland",
+      "history": [
+        { "owner_name": "Allan K. Pedersen", "owner_type": "individual", "ubo_country": "DNK", "start": "2003", "end": "2016-01-01", "pct": 97.41, "sources": ["[https://web.archive.org/web/20181104173239/http:/fcn.dk/english/history/](https://web.archive.org/web/20181104173239/http:/fcn.dk/english/history/)", "[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)"], "confidence": "B", "note": "Owned the club (formed from Farum BK in 2003) from foundation; controversial 2008 self-sale noted in Danish sources." },
+        { "owner_name": "Pathway Group / Tom Vernon (Right to Dream)", "owner_type": "individual", "ubo_country": "GBR", "start": "2016-01-01", "end": "2021-01-20", "pct": 96.25, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)", "[https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie](https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie)"], "confidence": "B", "note": "Vernon bought out remaining investors in 2020 (DKK 55m loan), holding 96.25% of Right to Dream Limited." },
+        { "owner_name": "Mansour family (Egypt; via Right to Dream)", "owner_type": "family", "ubo_country": "EGY", "start": "2021-01-20", "end": null, "pct": null, "sources": ["[https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt](https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt)", "[https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie](https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie)"], "confidence": "B", "note": "Egyptian Mansour family acquired the club from Vernon in January 2021; not-for-dividend model retained." }
+      ],
+      "deals": [
+        { "date": "2016-01-01", "buyer": "Pathway Group (Tom Vernon)", "seller": "Allan K. Pedersen", "stake_pct": 97.41, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)"], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2021-01-20", "buyer": "Mansour family (Egypt)", "seller": "Tom Vernon (Right to Dream)", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt](https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "lyngby-boldklub",
+      "name": "Lyngby Boldklub",
+      "history": [
+        { "owner_name": "Dispersed shareholders (incl. NCC Rasmussen & Schiøtz, Kinnarps, Fredgaard)", "owner_type": "corporate", "ubo_country": "DNK", "start": "pre-2000", "end": "2018-02", "pct": null, "sources": ["[https://lyngby-boldklub.dk/historie/](https://lyngby-boldklub.dk/historie/)"], "confidence": "C", "note": "No clear controlling owner through the club's 2000s insolvency and reconstruction; exact chain not established." },
+        { "owner_name": "Friends of Lyngby (28 local investors; via A/S Friends of Lyngby 88.57%; Philadelphia Union 10% since May 2024)", "owner_type": "individual", "ubo_country": "DNK", "start": "2018-02", "end": null, "pct": 88.57, "sources": ["[https://lyngby-boldklub.dk/kapitaludvidelse/](https://lyngby-boldklub.dk/kapitaludvidelse/)", "[https://danmarks.dk/lyngby-boldklub/](https://danmarks.dk/lyngby-boldklub/)", "[https://estatistik.dk/virksomhed/lyngby-boldklub-as/30616065/roller](https://estatistik.dk/virksomhed/lyngby-boldklub-as/30616065/roller)"], "confidence": "B", "note": "Friends of Lyngby took the majority in February 2018; Philadelphia Union (Union Sports & Entertainment, Jay Sugarman) bought 10% in May 2024 with an option for 10% more." }
+      ],
+      "deals": [
+        { "date": "2024-05-08", "buyer": "Union Sports & Entertainment (Philadelphia Union)", "seller": "Friends of Lyngby / shareholders", "stake_pct": 10, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://da.wikipedia.org/wiki/Lyngby_Boldklub](https://da.wikipedia.org/wiki/Lyngby_Boldklub)", "[https://estatistik.dk/virksomhed/lyngby-boldklub-as/30616065/roller](https://estatistik.dk/virksomhed/lyngby-boldklub-as/30616065/roller)"], "confidence": "B", "note": "Minority investment; price not disclosed." }
+      ]
+    },
+    {
+      "id": "ob",
+      "name": "Odense Boldklub (OB)",
+      "history": [
+        { "owner_name": "Odense Sport & Event A/S (investor collective incl. OB Amatørklub; Niels Thorborg leading figure)", "owner_type": "corporate", "ubo_country": "DNK", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Odense_Boldklub](https://en.wikipedia.org/wiki/Odense_Boldklub)", "[https://www.888sport.dk/blog/fodbold/ob-fanzone-alt-du-bor-vide-om-ob](https://www.888sport.dk/blog/fodbold/ob-fanzone-alt-du-bor-vide-om-ob)", "[https://feedball.dk/ob/](https://feedball.dk/ob/)"], "confidence": "C", "note": "Professional company owned by Odense Sport & Event A/S; Thorborg the dominant figure for years. In November 2024 the club announced a letter of intent with a potential investor (sale process unresolved at research date). Detailed ownership percentages not established." }
+      ],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "US Boulogne: start date of Vincent Boutillier's ownership and the chain of control 2000-2020s not established.",
+    "EA Guingamp: Le Graët group holds ~20% of a ~140-shareholder coalition; no majority owner since 2000 — treated as continuous Le Graët-led control; any new majority investor (Hanouna talks abandoned Nov 2026) pending.",
+    "Clermont Foot 2000-2005: owner before Claude Michy (2005) not established.",
+    "Grenoble Foot 38 2011-2014: ownership between the July 2011 liquidation and Stéphane Rosnoblet's takeover not established (some sources date his arrival to 2015).",
+    "SC Braga: QSI's 2022 purchase price for Olivedesportos' 21.67% not disclosed; CMB's ~17% block history within 2000-2022 not detailed.",
+    "Estoril Praia pre-2019: ownership structure before David Blitzer's May 2019 takeover not established.",
+    "Estrela da Amadora: ownership of the refounded CD Estrela (2011-2020) and of CFEA between July 2020 and May 2022 not established; the reported €40m for the 2026 ADvantage/LEAD deal is an estimate; conflicting reports of Evra/Paul Roy co-ownership not reconciled.",
+    "Alverca: start date of Ricardo Vicintin's majority ownership not established; deal price reported as €8m (O Mirante) or up to €10m (TVI).",
+    "Santa Clara: ownership before the Glen Lau/Ismail Uzun structure and the SAD creation date not established.",
+    "Marítimo: completion of the approved 40% sale to REVEE (Aug 2025) not confirmed in company/FPF records reviewed.",
+    "Moreirense: exact date and price of Black Knight Football Club's 2024 takeover not disclosed.",
+    "Rio Ave: exact completion date and price of Marinakis's 80% acquisition (2023) not disclosed.",
+    "AGF: Kurt Andersen's exact purchase year (approx. 2001) and the build-up of the current HV Aarhus-led structure after 2007 not fully established.",
+    "Brøndby IF 2000-2014: controlling ownership (if any) before Jan Bech Andersen not established; aggregate GFH consideration not stated.",
+    "FC Midtjylland 1999-2014: ownership before Matthew Benham's July 2014 takeover not established.",
+    "Lyngby Boldklub 2000-2018: controlling ownership through the club's insolvency/reconstruction not established.",
+    "OB: ownership percentages within Odense Sport & Event A/S not established; November 2024 sale process outcome unresolved.",
+    "Prices not disclosed for: Braga (QSI 2022), Estoril (2019), Famalicão (2018), Casa Pia (2026), Marítimo (2025, reference value only), Moreirense (2024), Rio Ave (2023), Santa Clara (2022), Nordsjælland (2016, 2021), Midtjylland (2023), Lyngby (2024), Brøndby (2022), Vitória SC (2023)."
+  ]
+}
+
+Clubs fully covered since 2000: 20 (stade-lavallois, clermont-foot-63, grenoble-foot-38, academico-de-viseu, arouca, benfica, braga, casa-pia, estoril-praia, estrela-da-amadora, famalicao, gil-vicente, maritimo, moreirense, nacional, porto, rio-ave, santa-clara, sporting-cp, vitoria-sc, ac-horsens, brondby-if, fc-midtjylland, fc-nordsjaelland, lyngby-boldklub, ob — con lagunas señaladas en varios).
+Clubs with gaps: us-boulogne (2000-2020s), clermont-foot-63 (2000-05), grenoble-foot-38 (2011-14), estoril-praia (pre-2019), estrela-da-amadora (2011-22), alverca (inicio era Vicintin), santa-clara (pre-2022), agf (2001 y 2007-actualidad), brondby-if (2000-14), fc-midtjylland (1999-2014), lyngby-boldklub (2000-18), ob (porcentajes).
+Changes of control found: 27.
+Prices found: 9.

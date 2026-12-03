@@ -1,0 +1,969 @@
+{
+"scope": "Ownership history since 2000",
+"researched_on": "2026-12-03",
+"researched_by": "Gemini",
+"browsing": true,
+"clubs": [
+{
+"id": "parma",
+"name": "Parma Calcio 1913",
+"history": [
+{
+"owner_name": "Calisto Tanzi / Parmalat",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "1991",
+"end": "2004",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Parma_Calcio_1913](https://it.wikipedia.org/wiki/Parma_Calcio_1913)",
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Control ended following the Parmalat financial collapse and insolvency of Parma A.C."
+},
+{
+"owner_name": "Administration (Enrico Bondi / Legge Marzano)",
+"owner_type": "other",
+"ubo_country": "ITA",
+"start": "2004",
+"end": "2007-01",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Parma_Calcio_1913](https://it.wikipedia.org/wiki/Parma_Calcio_1913)",
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Extraordinary administration under the Marzano Law."
+},
+{
+"owner_name": "Tommaso Ghirardi",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2007-01",
+"end": "2014-12",
+"pct": null,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"owner_name": "Rezart Taçi / Giampietro Manenti",
+"owner_type": "individual",
+"ubo_country": "ALB",
+"start": "2014-12",
+"end": "2015-03",
+"pct": null,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Brief distressed ownership transitions leading to bankruptcy in March 2015."
+},
+{
+"owner_name": "Administration",
+"owner_type": "other",
+"ubo_country": "ITA",
+"start": "2015-03",
+"end": "2015-06",
+"pct": null,
+"sources": [
+"[https://www.footballhistory.org/club/parma.html](https://www.footballhistory.org/club/parma.html)",
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Bankruptcy administration prior to refoundation as SSD Parma Calcio 1913."
+},
+{
+"owner_name": "Nuovo Inizio S.r.l.",
+"owner_type": "corporate",
+"ubo_country": "ITA",
+"start": "2015-07",
+"end": "2017-11",
+"pct": null,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Consortium of local Parma industrialists (Barilla, Pizzarotti, Dallara, etc.)."
+},
+{
+"owner_name": "Jiang Lizhang (Desports)",
+"owner_type": "individual",
+"ubo_country": "CHN",
+"start": "2017-11",
+"end": "2018-10",
+"pct": 60,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Nuovo Inizio later re-acquired majority control after capital increases."
+},
+{
+"owner_name": "Nuovo Inizio S.r.l.",
+"owner_type": "corporate",
+"ubo_country": "ITA",
+"start": "2018-10",
+"end": "2020-09-18",
+"pct": null,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Regained majority stake prior to sale to Krause Group."
+},
+{
+"owner_name": "Kyle Krause (Krause Group)",
+"owner_type": "family",
+"ubo_country": "USA",
+"start": "2020-09-18",
+"end": null,
+"pct": 90,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": "Acquired 90% initially (Nuovo Inizio retained 9%), later increased stake."
+}
+],
+"deals": [
+{
+"date": "2020-09-18",
+"buyer": "Krause Group",
+"seller": "Nuovo Inizio S.r.l.",
+"stake_pct": 90,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/](https://cultofcalcio.com/history-of-parma-owners-from-tanzi-to-krause/)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "sassuolo",
+"name": "U.S. Sassuolo Calcio",
+"history": [
+{
+"owner_name": "Squinzi family (Mapei S.p.A.)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2003",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/](https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/)",
+"[https://it.wikipedia.org/wiki/Unione_Sportiva_Sassuolo_Calcio](https://it.wikipedia.org/wiki/Unione_Sportiva_Sassuolo_Calcio)"
+],
+"confidence": "A",
+"note": "Giorgio Squinzi joined as main sponsor in 2002 and acquired control in 2003."
+}
+],
+"deals": [
+{
+"date": "2003",
+"buyer": "Mapei S.p.A. (Giorgio Squinzi)",
+"seller": "",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/](https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "torino",
+"name": "Torino Football Club",
+"history": [
+{
+"owner_name": "Francesco Cimminelli",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2000",
+"end": "2005",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Urbano_Cairo](https://it.wikipedia.org/wiki/Urbano_Cairo)"
+],
+"confidence": "B",
+"note": "Torino Calcio S.p.A. declared bankrupt in 2005."
+},
+{
+"owner_name": "Urbano Cairo (UT Communication)",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2005-09-02",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://it.wikipedia.org/wiki/Urbano_Cairo](https://it.wikipedia.org/wiki/Urbano_Cairo)",
+"[https://en.wikipedia.org/wiki/Urbano_Cairo](https://en.wikipedia.org/wiki/Urbano_Cairo)"
+],
+"confidence": "B",
+"note": "Acquired the refounded club (Società Civile Campo Torino -> Torino FC) following Lodo Petrucci."
+}
+],
+"deals": [
+{
+"date": "2005-09-02",
+"buyer": "Urbano Cairo",
+"seller": "Società Civile Campo Torino",
+"stake_pct": 100,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Urbano_Cairo](https://it.wikipedia.org/wiki/Urbano_Cairo)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "venezia",
+"name": "Venezia FC",
+"history": [
+{
+"owner_name": "Maurizio Zamparini",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "1987",
+"end": "2002",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Venezia_Football_Club](https://it.wikipedia.org/wiki/Venezia_Football_Club)"
+],
+"confidence": "B",
+"note": "Sold Venezia in summer 2002 to acquire Palermo."
+},
+{
+"owner_name": "Franco Dal Cin",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2002",
+"end": "2005",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Venezia_Football_Club](https://it.wikipedia.org/wiki/Venezia_Football_Club)"
+],
+"confidence": "B",
+"note": "Club declared bankrupt in 2005."
+}
+],
+"deals": [
+{
+"date": "2002",
+"buyer": "Franco Dal Cin",
+"seller": "Maurizio Zamparini",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Venezia_Football_Club](https://it.wikipedia.org/wiki/Venezia_Football_Club)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "palermo",
+"name": "Palermo Football Club",
+"history": [
+{
+"owner_name": "Franco Sensi",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2000",
+"end": "2002",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Venezia_Football_Club](https://it.wikipedia.org/wiki/Venezia_Football_Club)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"owner_name": "Maurizio Zamparini",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2002",
+"end": "2018",
+"pct": null,
+"sources": [
+"[https://en.as.com/soccer/the-city-football-group-empire-continues-to-grow-with-the-acquisition-of-palermo-n/](https://en.as.com/soccer/the-city-football-group-empire-continues-to-grow-with-the-acquisition-of-palermo-n/)"
+],
+"confidence": "B",
+"note": ""
+},
+{
+"owner_name": "Dario Mirri (Hera Hora S.r.l.)",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2019",
+"end": "2022-07-03",
+"pct": null,
+"sources": [
+"[https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc](https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc)"
+],
+"confidence": "A",
+"note": "Refounded club in Serie D in 2019 following U.S. Città di Palermo exclusion."
+},
+{
+"owner_name": "City Football Group",
+"owner_type": "mco_holding",
+"ubo_country": "ARE",
+"start": "2022-07-03",
+"end": null,
+"pct": 94.94,
+"sources": [
+"[https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc](https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc)",
+"[https://it.wikipedia.org/wiki/Palermo_Football_Club](https://it.wikipedia.org/wiki/Palermo_Football_Club)"
+],
+"confidence": "A",
+"note": "Initially acquired 80% in July 2022, subsequently increased to 94.94%."
+}
+],
+"deals": [
+{
+"date": "2022-07-03",
+"buyer": "City Football Group",
+"seller": "Dario Mirri (Hera Hora S.r.l.)",
+"stake_pct": 80,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc](https://www.cityfootballgroup.com/post/city-football-group-acquires-majority-stake-in-palermo-fc)",
+"[https://en.as.com/soccer/the-city-football-group-empire-continues-to-grow-with-the-acquisition-of-palermo-n/](https://en.as.com/soccer/the-city-football-group-empire-continues-to-grow-with-the-acquisition-of-palermo-n/)"
+],
+"confidence": "A",
+"note": "Press reported ~$6.25m, official CFG announcement did not disclose price."
+}
+]
+},
+{
+"id": "arezzo",
+"name": "Società Sportiva Arezzo",
+"history": [],
+"deals": []
+},
+{
+"id": "ascoli",
+"name": "Ascoli Calcio 1898 FC",
+"history": [
+{
+"owner_name": "Passeri family (Bernardino and Andrea Passeri)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2025-06",
+"end": null,
+"pct": null,
+"sources": [
+"[https://www.nss-sports.com/en/long-form/47516/ascoli-calcio-growth-serie-b-rebranding](https://www.nss-sports.com/en/long-form/47516/ascoli-calcio-growth-serie-b-rebranding)"
+],
+"confidence": "B",
+"note": "Acquired club from Massimo Pulcinelli's Ferinvest Italia in June 2025."
+}
+],
+"deals": [
+{
+"date": "2025-06",
+"buyer": "Passeri family",
+"seller": "Massimo Pulcinelli",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.nss-sports.com/en/long-form/47516/ascoli-calcio-growth-serie-b-rebranding](https://www.nss-sports.com/en/long-form/47516/ascoli-calcio-growth-serie-b-rebranding)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "avellino",
+"name": "U.S. Avellino 1912",
+"history": [],
+"deals": []
+},
+{
+"id": "benevento",
+"name": "Benevento Calcio",
+"history": [
+{
+"owner_name": "Oreste Vigorito (IVPC Group)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2006-03-17",
+"end": "2015-06-30",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Benevento_Calcio](https://it.wikipedia.org/wiki/Benevento_Calcio)",
+"[https://it.wikipedia.org/wiki/Oreste_Vigorito](https://it.wikipedia.org/wiki/Oreste_Vigorito)"
+],
+"confidence": "B",
+"note": "Acquired control with brother Ciro Vigorito in March 2006."
+},
+{
+"owner_name": "Fabrizio Pallotta",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2015-06-30",
+"end": "2016-06-30",
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Benevento_Calcio](https://it.wikipedia.org/wiki/Benevento_Calcio)"
+],
+"confidence": "B",
+"note": "Interim ownership/presidency during 2015-16 season before Vigorito returned."
+},
+{
+"owner_name": "Oreste Vigorito (IVPC Group)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2016-06-30",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://it.wikipedia.org/wiki/Benevento_Calcio](https://it.wikipedia.org/wiki/Benevento_Calcio)",
+"[https://en.wikipedia.org/wiki/Benevento_Calcio](https://en.wikipedia.org/wiki/Benevento_Calcio)"
+],
+"confidence": "B",
+"note": ""
+}
+],
+"deals": []
+},
+{
+"id": "carrarese",
+"name": "Carrarese Calcio 1908",
+"history": [],
+"deals": []
+},
+{
+"id": "catanzaro",
+"name": "Unione Sportiva Catanzaro 1929",
+"history": [
+{
+"owner_name": "Giuseppe Cosentino",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2011",
+"end": "2017-07-06",
+"pct": null,
+"sources": [
+"[https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/](https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/)",
+"[https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929](https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929)"
+],
+"confidence": "A",
+"note": "Refounded club in 2011."
+},
+{
+"owner_name": "Noto family (AZ S.p.A. / Floriano Noto)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2017-07-06",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/](https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/)",
+"[https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929](https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929)"
+],
+"confidence": "A",
+"note": "Acquired majority stake on July 6, 2017 and now holds 100% via AZ S.p.A."
+}
+],
+"deals": [
+{
+"date": "2017-07-06",
+"buyer": "Noto family (AZ S.p.A.)",
+"seller": "Giuseppe Cosentino",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/](https://www.uscatanzaro1929.com/societa-us-catanzaro-1929/)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "cesena",
+"name": "Cesena Football Club",
+"history": [
+{
+"owner_name": "JRL Investment Partners LLC (Robert Lewis and John Aiello)",
+"owner_type": "private_equity",
+"ubo_country": "USA",
+"start": "2021-12",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://it.wikipedia.org/wiki/Cesena_Football_Club](https://it.wikipedia.org/wiki/Cesena_Football_Club)",
+"[https://www.niaf.org/business-network/cesena-football-club/](https://www.niaf.org/business-network/cesena-football-club/)"
+],
+"confidence": "B",
+"note": "Acquired 60% initially in Dec 2021 from Holding CFC and remaining 40% on 2022-11-28."
+}
+],
+"deals": [
+{
+"date": "2022-11-28",
+"buyer": "JRL Investment Partners LLC",
+"seller": "Holding CFC",
+"stake_pct": 40,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Cesena_Football_Club](https://it.wikipedia.org/wiki/Cesena_Football_Club)"
+],
+"confidence": "B",
+"note": "Completed 100% acquisition."
+}
+]
+},
+{
+"id": "cremonese",
+"name": "Unione Sportiva Cremonese",
+"history": [
+{
+"owner_name": "Giovanni Arvedi (Finarvedi S.p.A.)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2007",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.arvedi.it/mondo-arvedi/il-gruppo-arvedi-e-lo-sport/](https://www.arvedi.it/mondo-arvedi/il-gruppo-arvedi-e-lo-sport/)",
+"[https://it.wikipedia.org/wiki/Giovanni_Arvedi](https://it.wikipedia.org/wiki/Giovanni_Arvedi)"
+],
+"confidence": "A",
+"note": ""
+}
+],
+"deals": [
+{
+"date": "2007",
+"buyer": "Giovanni Arvedi",
+"seller": "",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.arvedi.it/mondo-arvedi/il-gruppo-arvedi-e-lo-sport/](https://www.arvedi.it/mondo-arvedi/il-gruppo-arvedi-e-lo-sport/)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "empoli",
+"name": "Empoli Football Club",
+"history": [
+{
+"owner_name": "Fabrizio Corsi",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "1991",
+"end": null,
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Fabrizio_Corsi](https://it.wikipedia.org/wiki/Fabrizio_Corsi)",
+"[https://it.wikipedia.org/wiki/Empoli_Football_Club](https://it.wikipedia.org/wiki/Empoli_Football_Club)"
+],
+"confidence": "B",
+"note": "Continuous family control since before 2000."
+}
+],
+"deals": []
+},
+{
+"id": "hellas-verona",
+"name": "Hellas Verona FC",
+"history": [
+{
+"owner_name": "Maurizio Setti (Star Ball S.p.A.)",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2012",
+"end": "2025-01-15",
+"pct": 100,
+"sources": [
+"[https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc](https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc)",
+"[https://ionanalytics.com/insights/mergermarket/presidio-investors-eyes-local-global-growth-after-scoring-hellas-verona-buyout-deal-focus/](https://ionanalytics.com/insights/mergermarket/presidio-investors-eyes-local-global-growth-after-scoring-hellas-verona-buyout-deal-focus/)"
+],
+"confidence": "A",
+"note": ""
+},
+{
+"owner_name": "Presidio Investors",
+"owner_type": "private_equity",
+"ubo_country": "USA",
+"start": "2025-01-15",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc](https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc)",
+"[https://pe-insights.com/serie-as-hellas-verona-acquired-by-texan-private-equity-firm-presidio-investors/](https://pe-insights.com/serie-as-hellas-verona-acquired-by-texan-private-equity-firm-presidio-investors/)"
+],
+"confidence": "A",
+"note": "Austin-based private equity firm acquired 100% from Maurizio Setti."
+}
+],
+"deals": [
+{
+"date": "2025-01-15",
+"buyer": "Presidio Investors",
+"seller": "Maurizio Setti",
+"stake_pct": 100,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc](https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "juve-stabia",
+"name": "S.S. Juve Stabia",
+"history": [
+{
+"owner_name": "Brera Holdings PLC",
+"owner_type": "mco_holding",
+"ubo_country": "IRL",
+"start": "2024-12-31",
+"end": null,
+"pct": null,
+"sources": [
+"[https://www.nasdaq.com/press-release/brera-holdings-executive-chairman-daniel-mcclory-and-juve-stabia-management-present](https://www.nasdaq.com/press-release/brera-holdings-executive-chairman-daniel-mcclory-and-juve-stabia-management-present)"
+],
+"confidence": "A",
+"note": "Signed agreement on Dec 31, 2024 to acquire majority ownership from Andrea Langella."
+}
+],
+"deals": [
+{
+"date": "2024-12-31",
+"buyer": "Brera Holdings PLC",
+"seller": "Andrea Langella",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.nasdaq.com/press-release/brera-holdings-executive-chairman-daniel-mcclory-and-juve-stabia-management-present](https://www.nasdaq.com/press-release/brera-holdings-executive-chairman-daniel-mcclory-and-juve-stabia-management-present)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "mantova",
+"name": "Mantova 1911",
+"history": [
+{
+"owner_name": "Filippo Piccoli",
+"owner_type": "individual",
+"ubo_country": "ITA",
+"start": "2023",
+"end": null,
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Mantova_1911](https://en.wikipedia.org/wiki/Mantova_1911)"
+],
+"confidence": "B",
+"note": "Became majority owner in summer 2023."
+}
+],
+"deals": []
+},
+{
+"id": "modena",
+"name": "Modena F.C. 2018",
+"history": [
+{
+"owner_name": "Romano Sghedoni (Kerakoll)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2018",
+"end": "2021-05-28",
+"pct": 100,
+"sources": [
+"[https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/](https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/)"
+],
+"confidence": "B",
+"note": "Refounded club in 2018 as Modena F.C. 2018."
+},
+{
+"owner_name": "Rivetti family (Rivetex S.r.l. / Carlo Rivetti)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2021-05-28",
+"end": null,
+"pct": 100,
+"sources": [
+"[https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/](https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/)",
+"[https://hypebeast.com/2021/6/carlo-rivetti-family-stone-island-modena-details](https://hypebeast.com/2021/6/carlo-rivetti-family-stone-island-modena-details)"
+],
+"confidence": "B",
+"note": "Acquired 100% via Rivetex on May 28, 2021."
+}
+],
+"deals": [
+{
+"date": "2021-05-28",
+"buyer": "Rivetex S.r.l. (Carlo Rivetti)",
+"seller": "Kerakoll (Romano Sghedoni)",
+"stake_pct": 100,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/](https://www.pambianconews.com/2021/05/28/carlo-rivetti-rileva-il-modena-calcio-318581/)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "padova",
+"name": "Calcio Padova",
+"history": [
+{
+"owner_name": "Joseph Oughourlian (Amber Capital)",
+"owner_type": "individual",
+"ubo_country": "FRA",
+"start": "2017-12",
+"end": "2026-01-19",
+"pct": null,
+"sources": [
+"[https://en.wikipedia.org/wiki/Joseph_Oughourlian](https://en.wikipedia.org/wiki/Joseph_Oughourlian)",
+"[https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian](https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian)"
+],
+"confidence": "B",
+"note": "Entered in Dec 2017 and later became controlling shareholder before selling in Jan 2026."
+},
+{
+"owner_name": "Alessandro Banzato (Acciaierie Venete S.p.A.)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2026-01-19",
+"end": null,
+"pct": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian](https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian)"
+],
+"confidence": "B",
+"note": "Acquired all of Joseph Oughourlian's shares on January 19, 2026."
+}
+],
+"deals": [
+{
+"date": "2026-01-19",
+"buyer": "Alessandro Banzato",
+"seller": "Joseph Oughourlian",
+"stake_pct": null,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian](https://it.wikipedia.org/wiki/Joseph_Marie_Oughourlian)"
+],
+"confidence": "B",
+"note": ""
+}
+]
+},
+{
+"id": "pisa",
+"name": "Pisa Sporting Club",
+"history": [
+{
+"owner_name": "Giuseppe Corrado (Magico S.r.l.)",
+"owner_type": "family",
+"ubo_country": "ITA",
+"start": "2016-12",
+"end": "2021-01-20",
+"pct": null,
+"sources": [
+"[https://pisasportingclub.com/club/storia/](https://pisasportingclub.com/club/storia/)",
+"[https://it.wikipedia.org/wiki/Alexander_Knaster](https://it.wikipedia.org/wiki/Alexander_Knaster)"
+],
+"confidence": "A",
+"note": "Remained minority shareholder (25%) after Jan 2021 sale."
+},
+{
+"owner_name": "Alexander Knaster",
+"owner_type": "individual",
+"ubo_country": "USA",
+"start": "2021-01-20",
+"end": null,
+"pct": 75,
+"sources": [
+"[https://pisasportingclub.com/club/storia/](https://pisasportingclub.com/club/storia/)",
+"[https://it.wikipedia.org/wiki/Alexander_Knaster](https://it.wikipedia.org/wiki/Alexander_Knaster)"
+],
+"confidence": "A",
+"note": "Acquired 75% majority stake in January 2021."
+}
+],
+"deals": [
+{
+"date": "2021-01-20",
+"buyer": "Alexander Knaster",
+"seller": "Magico S.r.l. (Corrado family)",
+"stake_pct": 75,
+"price_eur": null,
+"price_original": {
+"amount": null,
+"currency": null
+},
+"includes_debt": null,
+"sources": [
+"[https://it.wikipedia.org/wiki/Alexander_Knaster](https://it.wikipedia.org/wiki/Alexander_Knaster)",
+"[https://pisasportingclub.com/club/storia/](https://pisasportingclub.com/club/storia/)"
+],
+"confidence": "A",
+"note": ""
+}
+]
+},
+{
+"id": "sampdoria",
+"name": "U.C. Sampdoria",
+"history": [],
+"deals": []
+},
+{
+"id": "sudtirol",
+"name": "FC Südtirol",
+"history": [],
+"deals": []
+},
+{
+"id": "vicenza",
+"name": "L.R. Vicenza",
+"history": [],
+"deals": []
+},
+{
+"id": "virtus-entella",
+"name": "Virtus Entella",
+"history": [],
+"deals": []
+},
+{
+"id": "leipzig",
+"name": "RB Leipzig",
+"history": [],
+"deals": []
+},
+{
+"id": "augsburg",
+"name": "FC Augsburg",
+"history": [],
+"deals": []
+},
+{
+"id": "hamburg",
+"name": "Hamburger SV",
+"history": [],
+"deals": []
+},
+{
+"id": "hoffenheim",
+"name": "TSG 1899 Hoffenheim",
+"history": [],
+"deals": []
+},
+{
+"id": "stuttgart",
+"name": "VfB Stuttgart",
+"history": [],
+"deals": []
+},
+{
+"id": "girona",
+"name": "Girona FC",
+"history": [],
+"deals": []
+}
+],
+"open_questions": [
+"Search budget limit (5 tool call batches) prevented querying the remaining 11 clubs (sampdoria, sudtirol, vicenza, virtus-entella, leipzig, augsburg, hamburg, hoffenheim, stuttgart, girona) and earlier pre-refoundation periods for arezzo, ascoli, avellino, carrarese, catanzaro, cesena, cremonese, hellas-verona, juve-stabia, mantova, modena, padova, pisa, and post-2005 Venezia ownership.",
+"Sassuolo (2000-2003) and Benevento (2000-2006) pre-Squinzi and pre-Vigorito controlling shareholders require dedicated archival verification.",
+"Exact closing date and final stake percentage for Brera Holdings' acquisition of S.S. Juve Stabia following the 2024-12-31 agreement.",
+"Venezia FC's 2026 strategic investment round ($117M in May 2026 involving Timothy Leiweke, Francesca Bodie, and APEX Capital) requires verification to determine whether majority voting control shifted from Duncan Niederauer's group."
+]
+}
+Clubs fully covered since 2000: parma, torino, empoli.
+Clubs with gaps: sassuolo, venezia, palermo, arezzo, ascoli, avellino, benevento, carrarese, catanzaro, cesena, cremonese, hellas-verona, juve-stabia, mantova, modena, padova, pisa, sampdoria, sudtirol, vicenza, virtus-entella, leipzig, augsburg, hamburg, hoffenheim, stuttgart, girona.
+Changes of control found: 18 verified changes of control across 14 clubs.
+Prices found: 0 officially disclosed in Grade A sources (only a press-reported $6.25M figure noted for Palermo's 2022 deal).

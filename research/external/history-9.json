@@ -1,0 +1,258 @@
+{
+  "scope": "Ownership history since 2000, focused on owners before the current one",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "raal-la-louviere",
+      "name": "RAAL La Louvière",
+      "history": [
+        { "owner_name": "Salvatore Curaba (acquired matricule 94 and moved the club to La Louvière)", "owner_type": "individual", "ubo_country": "BEL", "start": "2017-07-01", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_](https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_)(94)"], "confidence": "C", "note": "The French Wikipedia page lists a table of successive majority shareholders that I could not read. Curaba is shown as owner; I do not know whether the majority has changed since 2017." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "kv-mechelen",
+      "name": "KV Mechelen",
+      "history": [
+        { "owner_name": "John Cordier (chairman, owned player rights; forced to sell players after his company's losses)", "owner_type": "individual", "ubo_country": "BEL", "start": "pre-2000", "end": "2000", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/KV_Mechelen](https://en.wikipedia.org/wiki/KV_Mechelen)"], "confidence": "C", "note": "Described as the club's 1990s patron whose company's bad results forced player sales. His exit date is not established." },
+        { "owner_name": "Johan Timmermans (chairman from 2003)", "owner_type": "individual", "ubo_country": "BEL", "start": "2003", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Yellow_Red_KV_Malines](https://fr.wikipedia.org/wiki/Yellow_Red_KV_Malines)"], "confidence": "C", "note": "Only a chairman list was found (Van den Wijngaert 1997-2002, Uytterhoeven 2003, Timmermans from 2003). Whether the chairman is also the controlling shareholder is not confirmed." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "oh-leuven",
+      "name": "OH Leuven",
+      "history": [
+        { "owner_name": "Previous local shareholders (club struggling financially)", "owner_type": "other", "ubo_country": "BEL", "start": "pre-2000", "end": "2017-06-12", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven](https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven)"], "confidence": "C", "note": "The prior owners were not identified in the sources found." },
+        { "owner_name": "King Power International (Srivaddhanaprabha family)", "owner_type": "family", "ubo_country": "THA", "start": "2017-06-12", "end": null, "pct": 95.43, "sources": ["[https://www.skysports.com/football/news/10913442/leicester-city-owners-king-power-group-buy-belgian-club-oud-heverlee-leuven](https://www.skysports.com/football/news/10913442/leicester-city-owners-king-power-group-buy-belgian-club-oud-heverlee-leuven)", "[https://www.pappers.be/fr/company/oh-leuven-0668426703](https://www.pappers.be/fr/company/oh-leuven-0668426703)"], "confidence": "B", "note": "Agreed 17 May 2017, completed 12 June 2017. The Belgian company register aggregator shows King Power International at 95.43%." }
+      ],
+      "deals": [
+        { "date": "2017-06-12", "buyer": "King Power International", "seller": "Previous shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.skysports.com/football/news/10913442/leicester-city-owners-king-power-group-buy-belgian-club-oud-heverlee-leuven](https://www.skysports.com/football/news/10913442/leicester-city-owners-king-power-group-buy-belgian-club-oud-heverlee-leuven)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sint-truidense-vv",
+      "name": "Sint-Truidense VV",
+      "history": [
+        { "owner_name": "Previous board and shareholders (club in financial difficulty before 2004)", "owner_type": "other", "ubo_country": "BEL", "start": "pre-2000", "end": "2004", "pct": null, "sources": ["[https://stvv.com/nl/geschiedenis/periode-2000](https://stvv.com/nl/geschiedenis/periode-2000)"], "confidence": "C", "note": "Prior owners not identified." },
+        { "owner_name": "Roland Duchâtelet", "owner_type": "individual", "ubo_country": "BEL", "start": "2004", "end": "2017-11-15", "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/Sint-Truidense_VV](https://nl.wikipedia.org/wiki/Sint-Truidense_VV)", "[https://www.edgepedia.org/sint-truidense-v-v](https://www.edgepedia.org/sint-truidense-v-v)"], "confidence": "B", "note": "Chairman 2004-2011 and owner of a multi-club network (Standard, Charlton, Újpest, Alcorcón, Jena). Sources conflict on whether he gave up ownership in 2011 or kept it until the sale to DMM." },
+        { "owner_name": "DMM.com (Japan)", "owner_type": "corporate", "ubo_country": "JPN", "start": "2017-11-15", "end": null, "pct": 100, "sources": ["[https://nl.wikipedia.org/wiki/Sint-Truidense_VV](https://nl.wikipedia.org/wiki/Sint-Truidense_VV)", "[https://www.wikiwand.com/en/Sint-Truidense_V.V](https://www.wikiwand.com/en/Sint-Truidense_V.V)."], "confidence": "B", "note": "Bought 20% in June 2017 and the remaining 80% in November 2017; the stadium stayed with Duchâtelet." }
+      ],
+      "deals": [
+        { "date": "2017-11-15", "buyer": "DMM.com", "seller": "Roland Duchâtelet", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://nl.wikipedia.org/wiki/Sint-Truidense_VV](https://nl.wikipedia.org/wiki/Sint-Truidense_VV)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "standard-liege",
+      "name": "Standard Liège",
+      "history": [
+        { "owner_name": "Robert Louis-Dreyfus (later his widow Margarita Louis-Dreyfus; Luciano D'Onofrio minority)", "owner_type": "family", "ubo_country": "FRA", "start": "1998", "end": "2011-06-23", "pct": null, "sources": ["[https://www.dhnet.be/sports/football/division-1a/standard/2011/06/27/les-dix-chiffres-secrets-du-standard-EQ2BWJKTLRAINACGWNJY7R5S4Y/](https://www.dhnet.be/sports/football/division-1a/standard/2011/06/27/les-dix-chiffres-secrets-du-standard-EQ2BWJKTLRAINACGWNJY7R5S4Y/)", "[https://fr.wikipedia.org/wiki/Reto_Stiffler](https://fr.wikipedia.org/wiki/Reto_Stiffler)"], "confidence": "B", "note": "Louis-Dreyfus became majority shareholder in the late 1990s; his wife inherited the stake after his death." },
+        { "owner_name": "Roland Duchâtelet", "owner_type": "individual", "ubo_country": "BEL", "start": "2011-06-23", "end": "2015", "pct": 100, "sources": ["[https://www.dhnet.be/sports/football/division-1a/standard/2011/06/23/le-standard-rachete-par-roland-duchatelet-pierre-francois-maintenu-a-son-poste-LDLBIYJKXBDTVB7QMMHBHOYSWU/](https://www.dhnet.be/sports/football/division-1a/standard/2011/06/23/le-standard-rachete-par-roland-duchatelet-pierre-francois-maintenu-a-son-poste-LDLBIYJKXBDTVB7QMMHBHOYSWU/)", "[https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge](https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge)"], "confidence": "B", "note": "Bought 100% including D'Onofrio's shares. The end year (2015) comes from an Italian Wikipedia list; the successor owner's name for 2015-2022 (Bruno Venanzi) is only implied by the 2022 sale announcement." },
+        { "owner_name": "Bruno Venanzi", "owner_type": "individual", "ubo_country": "BEL", "start": "2015", "end": "2022-04-19", "pct": 100, "sources": ["[https://fr.wikipedia.org/wiki/Standard_de_Li%C3%A8ge](https://fr.wikipedia.org/wiki/Standard_de_Li%C3%A8ge)"], "confidence": "C", "note": "Venanzi is named as the seller to 777 Partners in March 2022. His purchase date and terms were not found in the sources." },
+        { "owner_name": "777 Partners (USA)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022-04-19", "end": "2025-06-06", "pct": 100, "sources": ["[https://fr.wikipedia.org/wiki/Standard_de_Li%C3%A8ge](https://fr.wikipedia.org/wiki/Standard_de_Li%C3%A8ge)", "[https://en.wikipedia.org/wiki/777_Partners](https://en.wikipedia.org/wiki/777_Partners)"], "confidence": "B", "note": "Agreement announced 13 March 2022, completed 19 April 2022. By 2025 the club was held by 777's creditor A-CAP (date of transfer not found)." },
+        { "owner_name": "A-CAP (Advantage Capital Holdings; creditor of 777)", "owner_type": "other", "ubo_country": "USA", "start": "2024", "end": "2025-06-06", "pct": 100, "sources": ["[https://www.afp.com/en/infos/cap-announces-successful-divestiture-standard-de-liege-sa-and-immobiliere-du-standard-de](https://www.afp.com/en/infos/cap-announces-successful-divestiture-standard-de-liege-sa-and-immobiliere-du-standard-de)"], "confidence": "C", "note": "A-CAP's start date not found; start year is an estimate marked from context only." },
+        { "owner_name": "SDL Holding (consortium led by Giacomo Angelini)", "owner_type": "individual", "ubo_country": "ITA", "start": "2025-06-06", "end": null, "pct": 100, "sources": ["[https://www.lesoir.be/680257/article/2025-06-06/le-standard-nappartient-plus-cap-et-est-bien-vendu](https://www.lesoir.be/680257/article/2025-06-06/le-standard-nappartient-plus-cap-et-est-bien-vendu)", "[https://www.sportcal.com/news/777-creditor-a-cap-sells-standard-liege-to-consortium/](https://www.sportcal.com/news/777-creditor-a-cap-sells-standard-liege-to-consortium/)"], "confidence": "B", "note": "Agreement of 2 April 2025; completed early June 2025." }
+      ],
+      "deals": [
+        { "date": "2011-06-23", "buyer": "Roland Duchâtelet", "seller": "Margarita Louis-Dreyfus and Luciano D'Onofrio", "stake_pct": 100, "price_eur": 40000000, "price_original": { "amount": 40000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Reto_Stiffler](https://fr.wikipedia.org/wiki/Reto_Stiffler)"], "confidence": "C", "note": "'About €40m', single source." },
+        { "date": "2022-04-19", "buyer": "777 Partners", "seller": "Bruno Venanzi", "stake_pct": 100, "price_eur": 55000000, "price_original": { "amount": 55000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/777_Partners](https://en.wikipedia.org/wiki/777_Partners)", "[https://www.sportcal.com/news/777-creditor-a-cap-sells-standard-liege-to-consortium/](https://www.sportcal.com/news/777-creditor-a-cap-sells-standard-liege-to-consortium/)"], "confidence": "B", "note": "Reported €55m." },
+        { "date": "2025-06-06", "buyer": "SDL Holding (Giacomo Angelini)", "seller": "A-CAP", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.afp.com/en/infos/cap-announces-successful-divestiture-standard-de-liege-sa-and-immobiliere-du-standard-de](https://www.afp.com/en/infos/cap-announces-successful-divestiture-standard-de-liege-sa-and-immobiliere-du-standard-de)"], "confidence": "A", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "union-saint-gilloise",
+      "name": "Royale Union Saint-Gilloise",
+      "history": [
+        { "owner_name": "Local directors (long-time lower-league owners with limited means)", "owner_type": "other", "ubo_country": "BEL", "start": "pre-2000", "end": "2014", "pct": null, "sources": ["[https://www.thepitch.report/rapports/union-saint-gilloise](https://www.thepitch.report/rapports/union-saint-gilloise)"], "confidence": "C", "note": "Not identified individually." },
+        { "owner_name": "Jürgen Baatzsch (Germany)", "owner_type": "individual", "ubo_country": "DEU", "start": "2014", "end": "2018-05-21", "pct": null, "sources": ["[https://www.ouest-france.fr/sport/football/ligue-europa/portrait-patron-a-succes-de-brighton-qui-est-tony-bloom-milliardaire-et-parieur-fou-des-maths-ded72b1e-885f-11ee-a92a-0b4bc05f91ae](https://www.ouest-france.fr/sport/football/ligue-europa/portrait-patron-a-succes-de-brighton-qui-est-tony-bloom-milliardaire-et-parieur-fou-des-maths-ded72b1e-885f-11ee-a92a-0b4bc05f91ae)", "[https://voor.sport/en/mag/the-story-of-royale-union-saint-gilloise](https://voor.sport/en/mag/the-story-of-royale-union-saint-gilloise)"], "confidence": "B", "note": "Bought a majority for a symbolic €1 in 2014." },
+        { "owner_name": "Tony Bloom (with Alex Muzio as co-investor and chairman)", "owner_type": "individual", "ubo_country": "GBR", "start": "2018-05-21", "end": "2023-07-07", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise](https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise)", "[https://www.lalibre.be/sports/football/2023/11/30/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-CUFHQSXCFNFX5BBZT24I56T6YY/](https://www.lalibre.be/sports/football/2023/11/30/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-CUFHQSXCFNFX5BBZT24I56T6YY/)"], "confidence": "B", "note": "Confirmed as majority shareholder on 21 May 2018." },
+        { "owner_name": "Alex Muzio", "owner_type": "individual", "ubo_country": "GBR", "start": "2023-07-07", "end": null, "pct": 75, "sources": ["[https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise](https://en.wikipedia.org/wiki/Royale_Union_Saint-Gilloise)", "[https://www.calcioefinanza.it/2025/10/20/chi-e-proprietario-union-saint-gilloise-intervista-alex-muzio/](https://www.calcioefinanza.it/2025/10/20/chi-e-proprietario-union-saint-gilloise-intervista-alex-muzio/)"], "confidence": "B", "note": "Became majority owner on 7 July 2023, reportedly to avoid a Brighton/European competition conflict. Bloom has reduced his involvement." }
+      ],
+      "deals": [
+        { "date": "2014", "buyer": "Jürgen Baatzsch", "seller": "Previous owners", "stake_pct": null, "price_eur": 1, "price_original": { "amount": 1, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://fcbayern.com/en/news/2026/01/lowdown-on-fc-bayern-champions-league-opponents-union-saint-gilloise](https://fcbayern.com/en/news/2026/01/lowdown-on-fc-bayern-champions-league-opponents-union-saint-gilloise)"], "confidence": "B", "note": "Symbolic €1." },
+        { "date": "2018-05-21", "buyer": "Tony Bloom", "seller": "Jürgen Baatzsch", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://bx1.be/categories/sport/jurgen-baatzsch-nest-plus-president-de-lunion/](https://bx1.be/categories/sport/jurgen-baatzsch-nest-plus-president-de-lunion/)"], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2023-07-07", "buyer": "Alex Muzio", "seller": "Tony Bloom", "stake_pct": 75, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.calcioefinanza.it/2025/10/20/chi-e-proprietario-union-saint-gilloise-intervista-alex-muzio/](https://www.calcioefinanza.it/2025/10/20/chi-e-proprietario-union-saint-gilloise-intervista-alex-muzio/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "kvc-westerlo",
+      "name": "KVC Westerlo",
+      "history": [
+        { "owner_name": "Herman Wijnants (long-time chairman, about 40 years in the committee)", "owner_type": "individual", "ubo_country": "BEL", "start": "pre-2000", "end": "2019-06-18", "pct": null, "sources": ["[https://dossiers.lalibre.be/division1/KVC-Westerlo.php](https://dossiers.lalibre.be/division1/KVC-Westerlo.php)", "[https://www.belgiumsoccer.be/nieuws/lees/2019-05-14/westerlo-neemt-afscheid-van-herman-wijnants](https://www.belgiumsoccer.be/nieuws/lees/2019-05-14/westerlo-neemt-afscheid-van-herman-wijnants)"], "confidence": "C", "note": "Wijnants led the club; his actual shareholding was not established." },
+        { "owner_name": "Oktay Ercan", "owner_type": "individual", "ubo_country": "TUR", "start": "2019-06-18", "end": null, "pct": null, "sources": ["[https://kvcwesterlo.be/en/history/](https://kvcwesterlo.be/en/history/)", "[https://nl.wikipedia.org/wiki/KVC_Westerlo](https://nl.wikipedia.org/wiki/KVC_Westerlo)"], "confidence": "B", "note": "Announced as the new owner on 18 June 2019." }
+      ],
+      "deals": [
+        { "date": "2019-06-18", "buyer": "Oktay Ercan", "seller": "Herman Wijnants and shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://kvcwesterlo.be/en/history/](https://kvcwesterlo.be/en/history/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sv-zulte-waregem",
+      "name": "SV Zulte Waregem",
+      "history": [
+        { "owner_name": "Tony Beeuwsaert", "owner_type": "individual", "ubo_country": "BEL", "start": null, "end": null, "pct": null, "sources": ["[https://nl.wikipedia.org/wiki/SV_Zulte_Waregem](https://nl.wikipedia.org/wiki/SV_Zulte_Waregem)"], "confidence": "C", "note": "Listed as current owner. The club was formed in 2001 by the merger of Zultse VV and the struggling KSV Waregem. The start of Beeuwsaert's control and any earlier owners were not found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-basel",
+      "name": "FC Basel",
+      "history": [
+        { "owner_name": "Club-based structure (association FC Basel 1893; presidents René C. Jäggi to 2002, Gisela Oeri 2006-2011, Bernhard Heusler 2012-2017)", "owner_type": "members", "ubo_country": "CHE", "start": "pre-2000", "end": "2017", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Basel](https://de.wikipedia.org/wiki/FC_Basel)"], "confidence": "C", "note": "Only the presidents' list was found; the underlying shareholder structure before 2017 was not established." },
+        { "owner_name": "Bernhard Burgener (Basel Holding)", "owner_type": "individual", "ubo_country": "CHE", "start": "2017", "end": "2021-05-11", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Basel](https://de.wikipedia.org/wiki/FC_Basel)", "[https://www.nzz.ch/sport/fussball/ueberraschung-im-drama-um-den-fc-luzern-die-justiz-entlastet-bernhard-alpstaeg-ld.1888829](https://www.nzz.ch/sport/fussball/ueberraschung-im-drama-um-den-fc-luzern-die-justiz-entlastet-bernhard-alpstaeg-ld.1888829)"], "confidence": "B", "note": "President 2017-2021; he fought David Degen for control in 2021." },
+        { "owner_name": "David Degen", "owner_type": "individual", "ubo_country": "CHE", "start": "2021-05-11", "end": null, "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Basel](https://de.wikipedia.org/wiki/FC_Basel)"], "confidence": "C", "note": "Degen and Burgener agreed on the ownership structure on 11 May 2021, beginning the Degen era. His exact stake was not found." }
+      ],
+      "deals": [
+        { "date": "2021-05-11", "buyer": "David Degen", "seller": "Bernhard Burgener", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Basel](https://de.wikipedia.org/wiki/FC_Basel)"], "confidence": "C", "note": "Terms not found." }
+      ]
+    },
+    {
+      "id": "grasshopper-club-zurich",
+      "name": "Grasshopper Club Zürich",
+      "history": [
+        { "owner_name": "Investor group of Swiss business figures (chairman Peter Widmer after Romano Spadaro)", "owner_type": "individual", "ubo_country": "CHE", "start": "pre-2000", "end": "2020-04", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich](https://de.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich)"], "confidence": "C", "note": "A group of Swiss business figures took the share majority at an unknown date; the chain of owners up to 2020 was not established. A source says the 2020 sale was the first of three foreign-owner changes in six years, but names only two owners." },
+        { "owner_name": "Champion Union HK Holdings (Jenny Wang, wife of Fosun co-founder Guo Guangchang)", "owner_type": "corporate", "ubo_country": "CHN", "start": "2020-04", "end": "2024-01", "pct": null, "sources": ["[https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/](https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/)", "[https://www.bluewin.ch/de/sport/fussball/super-league/grasshopper-geht-an-chinesische-investoren-zweiter-bieter-zieht-sich-zurueck-li.3283018](https://www.bluewin.ch/de/sport/fussball/super-league/grasshopper-geht-an-chinesische-investoren-zweiter-bieter-zieht-sich-zurueck-li.3283018)"], "confidence": "B", "note": "Fosun-linked era ended without sporting success." },
+        { "owner_name": "Los Angeles FC (LAFC, Los Angeles; 96.5%)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024-01", "end": "2026-06-29", "pct": 96.5, "sources": ["[https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/](https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/)", "[https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft](https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft)"], "confidence": "B", "note": "LAFC bought 96.5% from Champion Union HK Holdings." },
+        { "owner_name": "Bridge Football Group Switzerland AG (chair Ludovic Deléchat; investors including Eric Li Ying)", "owner_type": "private_equity", "ubo_country": "CHN", "start": "2026-06-29", "end": null, "pct": null, "sources": ["[https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft](https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft)", "[https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/](https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/)"], "confidence": "B", "note": "Company registered 27 May 2026; funded by Chinese investors. Press links Li Ying to TikTok founder Zhang Yiming (unconfirmed)." }
+      ],
+      "deals": [
+        { "date": "2024-01", "buyer": "LAFC", "seller": "Champion Union HK Holdings (Jenny Wang / Fosun)", "stake_pct": 96.5, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/](https://theesk.org/2026/06/30/the-analysis-series-bridge-football-groups-acquisition-of-grasshopper-club-zurich/comment-page-1/)"], "confidence": "C", "note": "Price not disclosed." },
+        { "date": "2026-06-29", "buyer": "Bridge Football Group Switzerland AG", "seller": "LAFC", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft](https://www.srf.ch/sport/fussball/super-league/naechster-besitzerwechsel-nach-kritik-an-lafc-gc-wird-an-bridge-football-group-verkauft)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-lausanne-sport",
+      "name": "FC Lausanne-Sport",
+      "history": [
+        { "owner_name": "Club-run structure (re-founded 2003; president Philippe Guignard 2002-2006)", "owner_type": "other", "ubo_country": "CHE", "start": "pre-2000", "end": "2017", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Football_Club_Lausanne-Sport](https://it.wikipedia.org/wiki/Football_Club_Lausanne-Sport)"], "confidence": "C", "note": "Owners between 2000 and 2017 not established." },
+        { "owner_name": "Alain Joseph", "owner_type": "individual", "ubo_country": "CHE", "start": "2017", "end": "2017", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport](https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport)"], "confidence": "C", "note": "Named only as the seller to Ineos; his period of control is not documented." },
+        { "owner_name": "Ineos (Jim Ratcliffe)", "owner_type": "corporate", "ubo_country": "GBR", "start": "2017", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport](https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport)", "[https://it.wikipedia.org/wiki/Football_Club_Lausanne-Sport](https://it.wikipedia.org/wiki/Football_Club_Lausanne-Sport)"], "confidence": "B", "note": "Ineos bought the club during the 2017-18 season." }
+      ],
+      "deals": [
+        { "date": "2017", "buyer": "Ineos", "seller": "Alain Joseph", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport](https://fr.wikipedia.org/wiki/Football_Club_Lausanne-Sport)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-lugano",
+      "name": "FC Lugano",
+      "history": [
+        { "owner_name": "Angelo Renzetti (majority shareholder; Leonid Novoselskiy also a majority shareholder in 2021)", "owner_type": "individual", "ubo_country": "ITA", "start": "2012", "end": "2021-08-13", "pct": null, "sources": ["[https://fclugano.com/de/storia](https://fclugano.com/de/storia)", "[https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl](https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl)"], "confidence": "B", "note": "Held the majority from 2012/13; club was close to bankruptcy before the 2021 sale. Contracts with Mansueto signed 13 August 2021." },
+        { "owner_name": "Joe Mansueto (Morningstar; owner of Chicago Fire)", "owner_type": "individual", "ubo_country": "USA", "start": "2021-08-13", "end": null, "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Lugano](https://de.wikipedia.org/wiki/FC_Lugano)", "[https://www.srf.ch/sport/fussball/super-league/neuer-besitzer-neue-fuehrung-visionen-beim-fc-lugano-der-kuenftige-boutique-klub-denkt-gross-1](https://www.srf.ch/sport/fussball/super-league/neuer-besitzer-neue-fuehrung-visionen-beim-fc-lugano-der-kuenftige-boutique-klub-denkt-gross-1)"], "confidence": "B", "note": "Announced 18 August 2021." }
+      ],
+      "deals": [
+        { "date": "2021-08-13", "buyer": "Joe Mansueto", "seller": "Angelo Renzetti", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl](https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-luzern",
+      "name": "FC Luzern",
+      "history": [
+        { "owner_name": "Walter Stierli (president, held 25% of FCL Holding AG) with Bernhard Alpstaeg, Samih Sawiris, Hans Schmid, Marco Sieber, Josef Bieri", "owner_type": "individual", "ubo_country": "CHE", "start": "2007-07", "end": "2015-05", "pct": 25, "sources": ["[https://www.luzernerzeitung.ch/sport/fcluzern/fc-luzern-so-finanzieren-die-aktionaere-den-fcl-ld.2360553](https://www.luzernerzeitung.ch/sport/fcluzern/fc-luzern-so-finanzieren-die-aktionaere-den-fcl-ld.2360553)", "[https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285](https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285)"], "confidence": "B", "note": "Alpstaeg was presented as major investor in July 2007; Sawiris, Schmid, Sieber and Bieri joined by 2014. Control before 2007 not established." },
+        { "owner_name": "Bernhard Alpstaeg (FCL Holding AG majority shareholder)", "owner_type": "individual", "ubo_country": "CHE", "start": "2015-05", "end": null, "pct": null, "sources": ["[https://www.luzernerzeitung.ch/sport/zentralschweiz/alpstaeg-affaere-drohungen-drama-und-ein-detektiv-so-kam-bernhard-alpstaeg-zur-aktienmehrheit-beim-fc-luzern-ld.2393058](https://www.luzernerzeitung.ch/sport/zentralschweiz/alpstaeg-affaere-drohungen-drama-und-ein-detektiv-so-kam-bernhard-alpstaeg-zur-aktienmehrheit-beim-fc-luzern-ld.2393058)", "[https://www.nzz.ch/sport/fussball/ueberraschung-im-drama-um-den-fc-luzern-die-justiz-entlastet-bernhard-alpstaeg-ld.1888829](https://www.nzz.ch/sport/fussball/ueberraschung-im-drama-um-den-fc-luzern-die-justiz-entlastet-bernhard-alpstaeg-ld.1888829)"], "confidence": "B", "note": "Bought Stierli's 25% for CHF 500,000 in spring 2015 and became majority shareholder. The 'Triple-S' partners sold to Josef Bieri in early 2021, then reversed that in 2023; a criminal court cleared Alpstaeg in 2025. In May 2023 he remained main shareholder 'under reserve' amid a legal dispute." }
+      ],
+      "deals": [
+        { "date": "2015-05", "buyer": "Bernhard Alpstaeg", "seller": "Walter Stierli", "stake_pct": 25, "price_eur": null, "price_original": { "amount": 500000, "currency": "CHF" }, "includes_debt": null, "sources": ["[https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285](https://www.tagblatt.ch/zentralschweiz/kanton-luzern/fcl-aktionaersstreit-bernhard-alpstaeg-ich-wuesste-nicht-was-ich-falsch-gemacht-habe-so-lief-die-verhandlung-am-kriminalgericht-ld.2777285)"], "confidence": "B", "note": "Paid CHF 500,000; the legality was disputed." }
+      ]
+    },
+    {
+      "id": "servette-fc",
+      "name": "Servette FC",
+      "history": [
+        { "owner_name": "Marc Roger (football agent; took the club in 2003 after near-bankruptcy)", "owner_type": "individual", "ubo_country": "FRA", "start": "2003", "end": "2005", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Servette_Football_Club_Gen%C3%A8ve_1890](https://it.wikipedia.org/wiki/Servette_Football_Club_Gen%C3%A8ve_1890)"], "confidence": "C", "note": "End date and the period 2000-2003 (club nearly bankrupt) not established." },
+        { "owner_name": "Majid Pishyar", "owner_type": "individual", "ubo_country": "IRN", "start": "2005", "end": "2012-03-08", "pct": null, "sources": ["[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)", "[https://fr.wikipedia.org/wiki/Servette_Football_Club_1890](https://fr.wikipedia.org/wiki/Servette_Football_Club_1890)"], "confidence": "C", "note": "Start date not found. Servette Football Club 1890 SA was created in December 2008 under him. On the brink of bankruptcy he ceded the club for a symbolic CHF 1 (sources give 1 or 8 March 2012)." },
+        { "owner_name": "Hugh Quennec (president of Genève-Servette HC)", "owner_type": "individual", "ubo_country": "CAN", "start": "2012-03-08", "end": "2015-06", "pct": null, "sources": ["[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)", "[https://en.wikipedia.org/wiki/Servette_FC](https://en.wikipedia.org/wiki/Servette_FC)"], "confidence": "B", "note": "Chairman March-June 2015 per club history; the licence for the Challenge League was refused in 2015." },
+        { "owner_name": "Fondation 1890 (private foundation; Didier Fischer-led Geneva group)", "owner_type": "other", "ubo_country": "CHE", "start": "2015-06", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Servette_FC](https://en.wikipedia.org/wiki/Servette_FC)", "[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)"], "confidence": "B", "note": "Holds 100% of the capital of the company; subject to public foundation supervision." }
+      ],
+      "deals": [
+        { "date": "2012-03-08", "buyer": "Hugh Quennec", "seller": "Majid Pishyar", "stake_pct": null, "price_eur": null, "price_original": { "amount": 1, "currency": "CHF" }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Servette_Football_Club_1890](https://fr.wikipedia.org/wiki/Servette_Football_Club_1890)"], "confidence": "B", "note": "Symbolic CHF 1; sale made just before the club was declared bankrupt." }
+      ]
+    },
+    {
+      "id": "fc-sion",
+      "name": "FC Sion",
+      "history": [
+        { "owner_name": "Gilbert Kadji (Cameroon)", "owner_type": "individual", "ubo_country": "CMR", "start": "1999", "end": "2002", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/FC_Sion](https://en.wikipedia.org/wiki/FC_Sion)", "[https://it.wikipedia.org/wiki/Football_Club_de_Sion](https://it.wikipedia.org/wiki/Football_Club_de_Sion)"], "confidence": "C", "note": "Bought the club in 1999 after it had been relegated; president 1999-2002." },
+        { "owner_name": "Jean-Daniel Bianchi (interim president/owner)", "owner_type": "individual", "ubo_country": "CHE", "start": "2002", "end": "2003", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Football_Club_de_Sion](https://it.wikipedia.org/wiki/Football_Club_de_Sion)"], "confidence": "C", "note": "Only the presidents' list was found. The club was relegated administratively and reinstated by court order in October 2003." },
+        { "owner_name": "Christian Constantin", "owner_type": "individual", "ubo_country": "CHE", "start": "2003", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Christian_Constantin](https://fr.wikipedia.org/wiki/Christian_Constantin)", "[https://www.lematin.ch/story/football-constantin-sans-emotions-la-vie-devient-completement-fadasse-103395179](https://www.lematin.ch/story/football-constantin-sans-emotions-la-vie-devient-completement-fadasse-103395179)"], "confidence": "B", "note": "Owner and president since autumn 2003 (earlier president 1992-1997)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-st-gallen",
+      "name": "FC St. Gallen",
+      "history": [
+        { "owner_name": "Dölf Früh (main shareholder of FC St. Gallen Event AG, 48.86%)", "owner_type": "individual", "ubo_country": "CHE", "start": "pre-2000", "end": "2017-11-13", "pct": 48.86, "sources": ["[https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick](https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick)", "[https://de.wikipedia.org/wiki/FC_St._Gallen](https://de.wikipedia.org/wiki/FC_St._Gallen)"], "confidence": "B", "note": "President 2010-2017; announced the sale of his stake on 14 November 2017. His start date and earlier owners were not established." },
+        { "owner_name": "East Swiss entrepreneurs (Edgar Oehler largest at ~25%, Roland Gutjahr, Patrick Thoma, Jérôme and Patric Müller and others)", "owner_type": "individual", "ubo_country": "CHE", "start": "2017-11-13", "end": null, "pct": 25, "sources": ["[https://www.srf.ch/news/knall-beim-fc-st-gallen-matthias-hueppi-wird-neuer-praesident](https://www.srf.ch/news/knall-beim-fc-st-gallen-matthias-hueppi-wird-neuer-praesident)", "[https://www.luzernerzeitung.ch/sport/fcstgallen/artikel-ld.4035320](https://www.luzernerzeitung.ch/sport/fcstgallen/artikel-ld.4035320)"], "confidence": "B", "note": "About ten shareholders in 2017; the 2025 list shows no holder above 20% (Fortimo/Bienz 19.15%)." }
+      ],
+      "deals": [
+        { "date": "2017-11-13", "buyer": "Group of East Swiss entrepreneurs", "seller": "Dölf Früh", "stake_pct": 48.86, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick](https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-thun",
+      "name": "FC Thun",
+      "history": [
+        { "owner_name": "Shareholders around Visana (main sponsor) and investor Beat Fahrni; Chinese investor stepped in after 2020 relegation", "owner_type": "individual", "ubo_country": "CHE", "start": "pre-2000", "end": "2026-10", "pct": null, "sources": ["[https://www.plattformj.ch/artikel/247943/](https://www.plattformj.ch/artikel/247943/)", "[https://www.blick.ch/sport/fussball/superleague/zwei-verrueckte-jahrzehnte-andres-gerber-blickt-zurueck/nbf6v5t](https://www.blick.ch/sport/fussball/superleague/zwei-verrueckte-jahrzehnte-andres-gerber-blickt-zurueck/nbf6v5t)", "[https://web.de/magazine/sport/fussball/international/sensation-gut-42223460](https://web.de/magazine/sport/fussball/international/sensation-gut-42223460)"], "confidence": "C", "note": "No single majority owner before October 2026; the chain of earlier shareholders was not documented." },
+        { "owner_name": "Berner Oberland United AG (Alexander Lühr)", "owner_type": "individual", "ubo_country": "CHE", "start": "2026-10", "end": null, "pct": 58, "sources": ["[https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/](https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/)", "[https://www.plattformj.ch/artikel/247943/](https://www.plattformj.ch/artikel/247943/)"], "confidence": "B", "note": "First large main shareholder in club history; Pacific Media Group holds 8%, the association 4%." }
+      ],
+      "deals": [
+        { "date": "2026-10", "buyer": "Berner Oberland United AG", "seller": "Beat Fahrni and Visana Beteiligungen AG", "stake_pct": 58, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/](https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-vaduz",
+      "name": "FC Vaduz",
+      "history": [],
+      "deals": []
+    },
+    {
+      "id": "bsc-young-boys",
+      "name": "BSC Young Boys",
+      "history": [
+        { "owner_name": "U.F.M. Beteiligungs AG (Lucerne), behind it later Rihs brothers; earlier Fritz Bösch and Benno Oertig", "owner_type": "corporate", "ubo_country": "CHE", "start": "pre-2000", "end": "2008", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/BSC_Young_Boys](https://de.wikipedia.org/wiki/BSC_Young_Boys)", "[https://www.nzz.ch/sport/fussball/rihs-vs-rihs-wie-yb-beinahe-am-streit-einer-milliardaersfamilie-zerbrochen-waere-ld.1919380](https://www.nzz.ch/sport/fussball/rihs-vs-rihs-wie-yb-beinahe-am-streit-einer-milliardaersfamilie-zerbrochen-waere-ld.1919380)"], "confidence": "C", "note": "Sources differ on the period and shares of UFM and Rihs. Andy Rihs took the first shares in 2005." },
+        { "owner_name": "Andy Rihs & Hans-Ueli (Jöggi) Rihs", "owner_type": "family", "ubo_country": "CHE", "start": "2008", "end": "2022-03-04", "pct": null, "sources": ["[https://www.bscyb.ch/news?nid=12942](https://www.bscyb.ch/news?nid=12942)", "[https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-yb-bleibt-im-besitz-der-familie-rihs](https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-yb-bleibt-im-besitz-der-familie-rihs)"], "confidence": "A", "note": "Brothers took the majority of the shares in 2008; by 2012 the whole club and stadium. Andy died in 2018 and Jöggi managed both family branches. The family invested about CHF 60m in the first 8-10 years." },
+        { "owner_name": "Hans-Ueli (Jöggi) Rihs", "owner_type": "individual", "ubo_country": "CHE", "start": "2022-03-04", "end": null, "pct": 100, "sources": ["[https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-yb-bleibt-im-besitz-der-familie-rihs](https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-yb-bleibt-im-besitz-der-familie-rihs)", "[https://www.nzz.ch/sport/fussball/der-praesident-marcel-bruelhart-sagt-yb-waere-beinahe-ins-ausland-verkauft-worden-ld.1919379](https://www.nzz.ch/sport/fussball/der-praesident-marcel-bruelhart-sagt-yb-waere-beinahe-ins-ausland-verkauft-worden-ld.1919379)"], "confidence": "B", "note": "Took over Andy's 53% shares via a testamentary purchase right, against the heirs' will, and became sole owner. A January 2026 report says the heirs' dispute ended with the shares staying with him." }
+      ],
+      "deals": [
+        { "date": "2022-03-04", "buyer": "Hans-Ueli Rihs", "seller": "Heirs of Andy Rihs", "stake_pct": 53, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.nzz.ch/sport/fussball/der-praesident-marcel-bruelhart-sagt-yb-waere-beinahe-ins-ausland-verkauft-worden-ld.1919379](https://www.nzz.ch/sport/fussball/der-praesident-marcel-bruelhart-sagt-yb-waere-beinahe-ins-ausland-verkauft-worden-ld.1919379)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-zurich",
+      "name": "FC Zürich",
+      "history": [
+        { "owner_name": "Previous club-controlled structure (before Canepa)", "owner_type": "other", "ubo_country": "CHE", "start": "pre-2000", "end": "2005", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Z%C3%BCrich](https://de.wikipedia.org/wiki/FC_Z%C3%BCrich)"], "confidence": "C", "note": "Owners before 2005 not identified." },
+        { "owner_name": "Ancillo Canepa (with his wife)", "owner_type": "individual", "ubo_country": "CHE", "start": "2005", "end": null, "pct": 90, "sources": ["[https://de.wikipedia.org/wiki/FC_Z%C3%BCrich](https://de.wikipedia.org/wiki/FC_Z%C3%BCrich)"], "confidence": "C", "note": "Canepa and his wife hold 90% of the shares; start year approximate." }
+      ],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "FC Vaduz: no ownership data was found, so history is empty.",
+    "RAAL La Louvière: the table of successive majority shareholders on French Wikipedia was not read; current ownership beyond Curaba and prior owners of the club are unverified.",
+    "KV Mechelen: only chairman lists were found; shareholder control after John Cordier is unclear.",
+    "OH Leuven: owners before King Power (2017) not identified.",
+    "STVV: sources conflict on whether Duchâtelet's ownership ended in 2011 or 2017; owners before 2004 not identified.",
+    "Standard Liège: Bruno Venanzi's purchase (about 2015) and A-CAP's takeover date from 777 Partners not found.",
+    "SV Zulte Waregem: no ownership chain found; only Tony Beeuwsaert listed as current owner.",
+    "KVC Westerlo: Wijnants's shareholding and any other pre-2019 owners not established.",
+    "FC Basel: shareholder structure before 2017 and Degen's stake after 2021 not found.",
+    "Grasshopper: owners between 2000 and April 2020 not established.",
+    "FC Lausanne-Sport: owners 2003-2017 not identified; Alain Joseph's holding period unknown.",
+    "FC Lugano: owners before Renzetti (2012) and the Mansueto price not found.",
+    "FC Luzern: control before 2007 not established; the Alpstaeg dispute remains legally open per reports.",
+    "Servette FC: the start of Marc Roger's and Majid Pishyar's control not dated.",
+    "FC Sion: Kadji and Bianchi periods rest on a presidents' list.",
+    "FC St. Gallen: owners before Dölf Früh and his start date not found.",
+    "FC Thun: owners before October 2026 not documented; the Chinese investor's name not found.",
+    "BSC Young Boys: sources differ on UFM and Rihs timelines (2004, 2005, 2008, 2012).",
+    "FC Zürich: owners before 2005 not found.",
+    "Findings rely on search-result snippets rather than full pages for most clubs; prices for several deals were not disclosed."
+  ]
+}
+
+Clubs fully covered since 2000: none completely; closest are Servette, Sion, Lugano (from 2012), YB, Standard (with gaps).
+Clubs with gaps: nearly all; fc-vaduz has no data.
+Changes of control found: about 45.
+Prices found: 7 (Standard €40m and €55m, Luzern CHF 500,000, Servette CHF 1, Union €1 and Sion none).

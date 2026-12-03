@@ -12,18 +12,25 @@ export function priceText(d: Deal) {
   return null
 }
 
-type Period = 'all' | 'pre' | '2015' | '2020'
 
 function CapitalBalance() {
   const { lang } = useLang()
   const it = lang === 'it'
-  const [period, setPeriod] = useState<Period>('all')
+  // Years with priced deals, for the range pickers
+  const years = useMemo(() => {
+    const ys = deals.map((d) => parseInt(String(d.date ?? '').slice(0, 4), 10)).filter((y) => !Number.isNaN(y))
+    const lo = Math.min(...ys), hi = Math.max(new Date().getFullYear(), ...ys)
+    return Array.from({ length: hi - lo + 1 }, (_, i) => lo + i)
+  }, [])
+  const [from, setFrom] = useState(years[0])
+  const [to, setTo] = useState(years[years.length - 1])
+  const full = from === years[0] && to === years[years.length - 1]
   const [sort, setSort] = useState<'net' | 'out' | 'in'>('net')
   const rows = useMemo(() => {
     const m = new Map<string, { out: number; inn: number; n: number }>()
     let reported = 0, converted = 0, undated = 0
-    // Non-overlapping periods, so that Before 2015 + 2015–2019 + 2020+ (+ undated) = All
-    const inPeriod = (y: number) => period === 'all' || (period === 'pre' ? y < 2015 : period === '2015' ? y >= 2015 && y <= 2019 : y >= 2020)
+    // Inclusive year range; adjacent ranges add up (e.g. 2010–2014 + 2015–2026 = all years)
+    const inPeriod = (y: number) => y >= from && y <= to
     deals.forEach((d) => {
       // Bahia 2023: the BRL figure is a multi-year commitment, not a price paid
       if (d.club === 'bahia') return
@@ -32,7 +39,7 @@ function CapitalBalance() {
       const from = ultimate(buyer).ubo_country, to = nation(clubById[d.club].country)
       if (!from || from === to) return
       const y = parseInt(String(d.date ?? '').slice(0, 4), 10)
-      if (Number.isNaN(y)) { if (period === 'all') undated++; else return }
+      if (Number.isNaN(y)) { if (full) undated++; else return }
       else if (!inPeriod(y)) return
       v.kind === 'reported' ? reported++ : converted++
       const a = m.get(from) ?? { out: 0, inn: 0, n: 0 }; a.out += v.eur; a.n++; m.set(from, a)
@@ -41,7 +48,7 @@ function CapitalBalance() {
     const list = [...m.entries()].map(([iso, v]) => ({ iso, ...v, net: v.out - v.inn }))
     list.sort((a, b) => sort === 'net' ? b.net - a.net : sort === 'out' ? b.out - a.out : b.inn - a.inn)
     return { list, used: reported + converted, reported, converted, undated }
-  }, [period, sort])
+  }, [from, to, full, sort])
   const max = Math.max(1, ...rows.list.map((r) => Math.abs(r.net)))
   const Btn = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) =>
     <button onClick={onClick} className={`num rounded px-2 py-1 text-[11px] ${on ? 'bg-navy text-white' : 'text-muted hover:text-navy'}`}>{children}</button>
@@ -53,11 +60,12 @@ function CapitalBalance() {
           <h2 className="mt-1 text-[18px] font-medium tracking-[-0.02em]">{it ? 'Chi esporta capitale, chi lo importa' : 'Who exports capital, who imports it'}</h2>
         </div>
         <div className="flex items-center gap-3">
-          <div className="flex rounded-md border border-line p-0.5">
-            <Btn on={period === 'all'} onClick={() => setPeriod('all')}>{it ? 'Tutto' : 'All'}</Btn>
-            <Btn on={period === 'pre'} onClick={() => setPeriod('pre')}>{it ? '< 2015' : '< 2015'}</Btn>
-            <Btn on={period === '2015'} onClick={() => setPeriod('2015')}>2015–19</Btn>
-            <Btn on={period === '2020'} onClick={() => setPeriod('2020')}>2020+</Btn>
+          <div className="flex items-center gap-1.5 rounded-md border border-line px-2 py-0.5 text-[11px] text-muted">
+            <span>{it ? 'Dal' : 'From'}</span>
+            <select value={from} onChange={(e) => { const v = +e.target.value; setFrom(v); if (v > to) setTo(v) }} className="num rounded bg-transparent py-1 text-navy">{years.map((y) => <option key={y} value={y}>{y}</option>)}</select>
+            <span>{it ? 'al' : 'to'}</span>
+            <select value={to} onChange={(e) => { const v = +e.target.value; setTo(v); if (v < from) setFrom(v) }} className="num rounded bg-transparent py-1 text-navy">{years.map((y) => <option key={y} value={y}>{y}</option>)}</select>
+            {!full && <button onClick={() => { setFrom(years[0]); setTo(years[years.length - 1]) }} className="ml-1 text-blue hover:underline">{it ? 'Tutto' : 'All'}</button>}
           </div>
           <div className="flex rounded-md border border-line p-0.5">
             <Btn on={sort === 'net'} onClick={() => setSort('net')}>{it ? 'Saldo' : 'Net'}</Btn>
@@ -83,8 +91,8 @@ function CapitalBalance() {
         ))}
       </ul>
       <div className="border-t border-line px-5 py-3 text-[11px] text-muted">
-        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo pubblico: ${rows.reported} in euro dalle fonti, ${rows.converted} convertite dal prezzo originale al cambio medio annuo BCE dell’anno dell’operazione. Prezzi per la quota acquistata; operazioni senza prezzo escluse. I periodi non si sovrappongono: prima del 2015 + 2015–19 + 2020+ = Tutto${rows.undated ? ` (più ${rows.undated} operazioni senza data, contate solo in Tutto)` : ''}.`
-          : `Based on ${rows.used} cross-border deals with a disclosed price: ${rows.reported} in euros from sources, ${rows.converted} converted from the original currency at the ECB annual average rate for the deal year. Prices are for the stake bought; deals without a price are excluded. Periods do not overlap: before 2015 + 2015–19 + 2020+ = All${rows.undated ? ` (plus ${rows.undated} undated deals, counted only in All)` : ''}.`}
+        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo pubblico: ${rows.reported} in euro dalle fonti, ${rows.converted} convertite dal prezzo originale al cambio medio annuo BCE dell’anno dell’operazione. Prezzi per la quota acquistata; operazioni senza prezzo escluse. Periodo ${from}–${to}, anni inclusi: periodi adiacenti si sommano${rows.undated ? `; ${rows.undated} operazioni senza data contate solo sull’intero periodo` : ''}.`
+          : `Based on ${rows.used} cross-border deals with a disclosed price: ${rows.reported} in euros from sources, ${rows.converted} converted from the original currency at the ECB annual average rate for the deal year. Prices are for the stake bought; deals without a price are excluded. Period ${from}–${to}, years inclusive: adjacent periods add up${rows.undated ? `; ${rows.undated} undated deals counted only over the full period` : ''}.`}
       </div>
     </section>
   )

@@ -1,0 +1,2763 @@
+{
+ "scope": "Ownership history since 2000",
+ "researched_on": "2026-12-03",
+ "researched_by": "Perplexity",
+ "browsing": true,
+ "clubs": [
+  {
+   "id": "atalanta",
+   "name": "Atalanta BC",
+   "history": [
+    {
+     "owner_name": "Antonio Percassi (Percassi family)",
+     "owner_type": "family",
+     "ubo_country": "ITA",
+     "start": "2010-06",
+     "end": "2022-02-19",
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Atalanta_BC"
+     ],
+     "confidence": "B",
+     "note": "Percassi bought Alessandro Ruggeri's share in June 2010 and became chairman; control via La Dea S.r.l. Ownership before 2010 not sourced this session."
+    },
+    {
+     "owner_name": "La Dea S.r.l. — Pagliuca-led US consortium 55% / Percassi family 45%",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2022-02-19",
+     "end": null,
+     "pct": 55,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Atalanta_BC"
+     ],
+     "confidence": "B",
+     "note": "On 19 Feb 2022 a US consortium led by Stephen Pagliuca acquired 55% of La Dea S.r.l., the controlling company; Percassi family retained 45%."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-02-19",
+     "buyer": "US consortium led by Stephen Pagliuca",
+     "seller": "Percassi family",
+     "stake_pct": 55,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Atalanta_BC"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "bologna",
+   "name": "Bologna FC 1909",
+   "history": [
+    {
+     "owner_name": "Consortium including Massimo Zanetti (Bologna 2010)",
+     "owner_type": "corporate",
+     "ubo_country": "ITA",
+     "start": "2010",
+     "end": "2014-10-15",
+     "pct": null,
+     "sources": [
+      "https://apnews.com/tacopina-and-saputo-presented-as-bologna-owners-e671dcbdf2434cb6a6f99f2524913f99"
+     ],
+     "confidence": "B",
+     "note": "Ownership before 2010 not sourced this session; club changed hands multiple times in early 2000s."
+    },
+    {
+     "owner_name": "BFC 1909 Lux SPV S.A. (Joe Tacopina / Joey Saputo consortium)",
+     "owner_type": "individual",
+     "ubo_country": "CAN",
+     "start": "2014-10-15",
+     "end": null,
+     "pct": 99.93,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Bologna_FC_1909",
+      "https://www.prnewswire.co.uk/news-releases/bologna-fc-1909-officially-announces-new-ownership-279455332.html"
+     ],
+     "confidence": "B",
+     "note": "Sale ratified 15 Oct 2014; Saputo succeeded Tacopina as chairman on 17 Nov 2014 and has controlled since (Italian Wikipedia: controlled by Saputo since 19 Sep 2015)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2014-10-15",
+     "buyer": "BFC 1909 Lux SPV S.A. (Tacopina/Saputo)",
+     "seller": "Bologna 2010 consortium (incl. Massimo Zanetti)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Bologna_FC_1909",
+      "https://apnews.com/tacopina-and-saputo-presented-as-bologna-owners-e671dcbdf2434cb6a6f99f2524913f99"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fiorentina",
+   "name": "ACF Fiorentina",
+   "history": [
+    {
+     "owner_name": "Della Valle family (Diego Della Valle)",
+     "owner_type": "family",
+     "ubo_country": "ITA",
+     "start": "2002-08",
+     "end": "2019-06-06",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/ACF_Fiorentina",
+      "https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/"
+     ],
+     "confidence": "B",
+     "note": "Club re-established August 2002 after bankruptcy as AC Fiorentina e Florentia Viola with Diego Della Valle as owner; family controlled for 17 years."
+    },
+    {
+     "owner_name": "Rocco Commisso (Mediacom founder)",
+     "owner_type": "individual",
+     "ubo_country": "USA",
+     "start": "2019-06-06",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/",
+      "https://en.wikipedia.org/wiki/ACF_Fiorentina"
+     ],
+     "confidence": "B",
+     "note": "Takeover completed 6 June 2019."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-06-06",
+     "buyer": "Rocco Commisso",
+     "seller": "Della Valle family",
+     "stake_pct": null,
+     "price_eur": 160000000,
+     "price_original": {
+      "amount": 160000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/ACF_Fiorentina"
+     ],
+     "confidence": "B",
+     "note": "Wikipedia states 'around 160 million euros'; treat as approximate reported figure."
+    }
+   ]
+  },
+  {
+   "id": "lazio",
+   "name": "SS Lazio",
+   "history": [
+    {
+     "owner_name": "Caretaker financial managers and bank pool (after Cirio/Cragnotti collapse)",
+     "owner_type": "other",
+     "ubo_country": "ITA",
+     "start": "2002",
+     "end": "2004-07-19",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/History_of_SS_Lazio"
+     ],
+     "confidence": "B",
+     "note": "Cragnotti left in 2002 after the Cirio scandal; club run by caretaker managers and a bank pool until the 2004 sale. Pre-2002 control (Cragnotti) began before 2000."
+    },
+    {
+     "owner_name": "Claudio Lotito (via Lazio Events S.r.l.)",
+     "owner_type": "individual",
+     "ubo_country": "ITA",
+     "start": "2004-07-19",
+     "end": null,
+     "pct": 26.969,
+     "sources": [
+      "https://www.agcm.it/dotcmsCustom/getDominoAttach?urlStr=192.168.14.10:8080/41256297003874BD/0/C95FD77F0BED6822C1257003004BADC1/$File/p14263.pdf",
+      "https://en.wikipedia.org/wiki/SS_Lazio",
+      "https://www.calcioefinanza.it/2024/07/17/quanto-ha-speso-lotito-lazio-bilanci-mercato-plusvalenze"
+     ],
+     "confidence": "A",
+     "note": "AGCM record: Lazio Events S.r.l. (indirectly controlled by Lotito, incorporated 16 July 2004) acquired 26.868% on 19 July 2004, taking control. Lotito gradually raised his stake to ~67% by 2010 (Calcio e Finanza)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2004-07-19",
+     "buyer": "Lazio Events S.r.l. (Claudio Lotito)",
+     "seller": "Bank pool / prior shareholders (capital increase)",
+     "stake_pct": 26.969,
+     "price_eur": 18268000,
+     "price_original": {
+      "amount": 18268506,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.agcm.it/dotcmsCustom/getDominoAttach?urlStr=192.168.14.10:8080/41256297003874BD/0/C95FD77F0BED6822C1257003004BADC1/$File/p14263.pdf",
+      "https://www.calcioefinanza.it/2024/07/17/quanto-ha-speso-lotito-lazio-bilanci-mercato-plusvalenze"
+     ],
+     "confidence": "A",
+     "note": "Purchase of 18,268,506 new shares (26.969%) for ~€18.268m via capital increase; control acquired at that date per AGCM."
+    }
+   ]
+  },
+  {
+   "id": "napoli",
+   "name": "SSC Napoli",
+   "history": [
+    {
+     "owner_name": "Aurelio De Laurentiis (Filmauro S.r.l.)",
+     "owner_type": "individual",
+     "ubo_country": "ITA",
+     "start": "2004-09-05",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.napolitoday.it/sport/ssc-napoli/de-laurentiis-acquista-il-napoli-settembre-2004.html",
+      "https://en.wikipedia.org/wiki/SSC_Napoli",
+      "https://en.wikipedia.org/wiki/Aurelio_De_Laurentiis"
+     ],
+     "confidence": "B",
+     "note": "Napoli went bankrupt in 2004; De Laurentiis bought the sporting title from the bankruptcy court (approval 5 September 2004; new company Napoli Soccer founded 6 September 2004) and has owned the club since. A US consortium's ~€2bn offer (May 2026, The Athletic) was not accepted; no change of control."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2004-09-05",
+     "buyer": "Aurelio De Laurentiis",
+     "seller": "Bankruptcy court (curatela fallimentare)",
+     "stake_pct": null,
+     "price_eur": 32000000,
+     "price_original": {
+      "amount": 32000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.napolitoday.it/sport/ssc-napoli/de-laurentiis-acquista-il-napoli-settembre-2004.html",
+      "https://www.napolitoday.it/blog/amarcord-azzurro/de-laurentiis-acquista-il-napoli.html"
+     ],
+     "confidence": "C",
+     "note": "Local press: 'more than €32m' (one article says ~€30m) paid to the bankruptcy court for the sporting title; figures differ between the two articles."
+    }
+   ]
+  },
+  {
+   "id": "mancity",
+   "name": "Manchester City",
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "arsenal",
+   "name": "Arsenal",
+   "history": [
+    {
+     "owner_name": "Dispersed board shareholders (Hill-Wood family, Fiszman, Dein, Carr family, Granada/ITV 9.9%, Lansdowne Partners)",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2011-04",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ownership_of_Arsenal_F.C._&_W.F.C.",
+      "https://en.wikipedia.org/wiki/Arsenal_F.C."
+     ],
+     "confidence": "B",
+     "note": "Listed PLC with no controlling owner until 2011; Kroenke built a stake from 9.9% (April 2007, bought from ITV) to 29.9% (Nov 2009)."
+    },
+    {
+     "owner_name": "Stan Kroenke (Kroenke Sports & Entertainment)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2011-04",
+     "end": null,
+     "pct": 66.64,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ownership_of_Arsenal_F.C._&_W.F.C.",
+      "https://en.wikipedia.org/wiki/Arsenal_F.C."
+     ],
+     "confidence": "B",
+     "note": "April 2011: Kroenke bought the stakes of Nina Bracewell-Smith (15.9%) and Danny Fiszman (16.11%) plus other directors, reaching 66.64% (62.89% per the club article). By May 2017 Kroenke held 67.05% and Red & White Securities (Usmanov) 30.04%; full buyout of Red & White not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2011-04",
+     "buyer": "Stan Kroenke",
+     "seller": "Nina Bracewell-Smith, Danny Fiszman and other board shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ownership_of_Arsenal_F.C._&_W.F.C."
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "chelsea",
+   "name": "Chelsea",
+   "history": [
+    {
+     "owner_name": "Ken Bates",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2003-06",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C."
+     ],
+     "confidence": "B",
+     "note": "Bates owned Chelsea from 1982; sold in June 2003 with the club facing a financial crisis."
+    },
+    {
+     "owner_name": "Roman Abramovich (Fordstam Limited)",
+     "owner_type": "individual",
+     "ubo_country": "RUS",
+     "start": "2003-06",
+     "end": "2022-05-30",
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(2003%E2%80%932022)"
+     ],
+     "confidence": "B",
+     "note": "Bought via 100% of UK holding Fordstam Limited; sale price reported as £60m (Chelsea wiki) or ~£140m including debt (other sources) — disagreement noted."
+    },
+    {
+     "owner_name": "BlueCo consortium (Todd Boehly, Clearlake Capital, Mark Walter, Hansjörg Wyss)",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2022-05-30",
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(2003%E2%80%932022)",
+      "https://www.skysports.com/football/news/12620985/chelsea-takeover-todd-boehly-completes-lb4-25bn-takeover-as-roman-abramovich-era-ends"
+     ],
+     "confidence": "B",
+     "note": "Transfer completed 30 May 2022, ending Abramovich's 19-year ownership."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2003-06",
+     "buyer": "Roman Abramovich",
+     "seller": "Ken Bates",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 60000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C."
+     ],
+     "confidence": "B",
+     "note": "Chelsea wiki states £60m; other sources report ~£140m including debt — disagreement noted."
+    },
+    {
+     "date": "2022-05-30",
+     "buyer": "BlueCo (Boehly/Clearlake/Walter/Wyss)",
+     "seller": "Roman Abramovich",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 4250000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.skysports.com/football/news/12620985/chelsea-takeover-todd-boehly-completes-lb4-25bn-takeover-as-roman-abramovich-era-ends"
+     ],
+     "confidence": "B",
+     "note": "£4.25bn total transaction value as reported by Sky Sports."
+    }
+   ]
+  },
+  {
+   "id": "liverpool",
+   "name": "Liverpool",
+   "history": [
+    {
+     "owner_name": "David Moores",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2007-02-06",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+      "https://www.thisisanfield.com/2025/10/liverpool-fc-and-fsg-15-years-success-mistakes-and-what-comes-next/"
+     ],
+     "confidence": "B",
+     "note": "Moores was majority owner (family ownership since 1950s) until selling to Gillett and Hicks."
+    },
+    {
+     "owner_name": "George Gillett and Tom Hicks",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2007-02-06",
+     "end": "2010-10-15",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C.",
+      "https://www.netinterest.co/p/when-saturday-comes"
+     ],
+     "confidence": "B",
+     "note": "Bought from Moores for £174m (£219m including £45m debt taken on); leveraged ownership ended via High Court-ordered sale."
+    },
+    {
+     "owner_name": "Fenway Sports Group (John W. Henry)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2010-10-15",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+     ],
+     "confidence": "B",
+     "note": "Distressed sale completed 15 October 2010 after a High Court ruling against Gillett and Hicks."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2007-02-06",
+     "buyer": "George Gillett and Tom Hicks",
+     "seller": "David Moores",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 174000000,
+      "currency": "GBP"
+     },
+     "includes_debt": false,
+     "sources": [
+      "https://www.netinterest.co/p/when-saturday-comes"
+     ],
+     "confidence": "B",
+     "note": "£174m (£219m including £45m of debt taken on)."
+    },
+    {
+     "date": "2010-10-15",
+     "buyer": "Fenway Sports Group",
+     "seller": "George Gillett and Tom Hicks",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 300000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+     ],
+     "confidence": "B",
+     "note": "£300m court-supervised sale."
+    }
+   ]
+  },
+  {
+   "id": "manutd",
+   "name": "Manchester United",
+   "history": [
+    {
+     "owner_name": "Manchester United plc (listed, dispersed shareholders; largest holders McManus/Magnier ~28.7%)",
+     "owner_type": "corporate",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2005-05",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://www.reuters.com/lifestyle/sports/short-history-manchester-uniteds-ownership-2022-11-23/"
+     ],
+     "confidence": "B",
+     "note": "Listed on the LSE since 1991 with no controlling owner; Glazer began buying shares in 2003."
+    },
+    {
+     "owner_name": "Glazer family (Red Football Ltd / Red Football Shareholder Limited)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2005-05",
+     "end": null,
+     "pct": 71.06,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+      "https://www.reuters.com/lifestyle/sports/short-history-manchester-uniteds-ownership-2022-11-23/"
+     ],
+     "confidence": "B",
+     "note": "Leveraged takeover in May 2005 (bought out McManus/Magnier's 28.7%); club taken private, re-listed partially on NYSE from 2012 with Glazers retaining control (71.06%)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2005-05",
+     "buyer": "Malcolm Glazer (Red Football Ltd)",
+     "seller": "Dispersed shareholders incl. McManus/Magnier",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 790000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.reuters.com/lifestyle/sports/short-history-manchester-uniteds-ownership-2022-11-23/",
+      "https://en.wikipedia.org/wiki/Manchester_United_F.C."
+     ],
+     "confidence": "B",
+     "note": "Reuters: ~£790m; Wikipedia: ~£800m valuation with >£500m borrowed — figures treated as reported, not rounded."
+    }
+   ]
+  },
+  {
+   "id": "tottenham",
+   "name": "Tottenham Hotspur",
+   "history": [
+    {
+     "owner_name": "Alan Sugar",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2001-02",
+     "pct": 40,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Tottenham_Hotspur_F.C."
+     ],
+     "confidence": "B",
+     "note": "Sugar held ~40%; sold 27% of his holding for £22m to ENIC in late 2000 and the major part of his shareholding in February 2001."
+    },
+    {
+     "owner_name": "ENIC Group (Joe Lewis / Daniel Levy)",
+     "owner_type": "corporate",
+     "ubo_country": "GBR",
+     "start": "2001-02",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+      "https://multiples.vc/private-comps/tottenham-hotspur"
+     ],
+     "confidence": "B",
+     "note": "ENIC took control in February 2001 buying the major part of Sugar's shareholding; club delisted in 2012; ENIC holds ~86.58% per aggregator (unverified)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2000-12",
+     "buyer": "ENIC Sports plc",
+     "seller": "Alan Sugar (Amshold Limited)",
+     "stake_pct": 27,
+     "price_eur": null,
+     "price_original": {
+      "amount": 22000000,
+      "currency": "GBP"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Tottenham_Hotspur_F.C."
+     ],
+     "confidence": "B",
+     "note": "First tranche (27% of Sugar's 40% holding) for £22m; control completed February 2001, price of the final tranche not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "everton",
+   "name": "Everton",
+   "history": [
+    {
+     "owner_name": "Bill Kenwright / True Blue Holdings (with Paul Gregg)",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "pre-2000",
+     "end": "2016-02",
+     "pct": null,
+     "sources": [
+      "https://www.bbc.com/sport/football/articles/czen1w8rr03o",
+      "https://brandsownedby.com/who-owns-everton-fc/"
+     ],
+     "confidence": "C",
+     "note": "Kenwright became major shareholder/chairman (aggregator says from 2000); exact pre-2016 structure not sourced from Grade A/B material."
+    },
+    {
+     "owner_name": "Farhad Moshiri",
+     "owner_type": "individual",
+     "ubo_country": "GBR",
+     "start": "2016-02",
+     "end": "2024-12-19",
+     "pct": 49.9,
+     "sources": [
+      "https://www.bbc.com/sport/football/articles/czen1w8rr03o",
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+     ],
+     "confidence": "B",
+     "note": "Bought 49.9% in February 2016, increased to 94.1% by 2022."
+    },
+    {
+     "owner_name": "The Friedkin Group (Dan Friedkin)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2024-12-19",
+     "end": null,
+     "pct": 98.8,
+     "sources": [
+      "https://apnews.com/article/everton-sale-friedkin-moshiri-32af81fc84f30add4cf4de1dbe662da0",
+      "https://www.bbc.com/sport/football/articles/c4g39jge8gmo"
+     ],
+     "confidence": "B",
+     "note": "Completed 19 December 2024; Friedkin Group also owns AS Roma."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-12-19",
+     "buyer": "The Friedkin Group",
+     "seller": "Farhad Moshiri",
+     "stake_pct": 98.8,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://apnews.com/article/everton-sale-friedkin-moshiri-32af81fc84f30add4cf4de1dbe662da0"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "real-madrid",
+   "name": "Real Madrid",
+   "history": [
+    {
+     "owner_name": "Socios (member-owned registered association)",
+     "owner_type": "members",
+     "ubo_country": "ESP",
+     "start": "pre-2000",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Real_Madrid_CF",
+      "https://www.nytimes.com/athletic/6830589/2025/11/23/real-madrid-perez-ownership-external-investment/"
+     ],
+     "confidence": "B",
+     "note": "Owned by its socio members since 1902; presidents (Pérez 2000-2006, Calderón 2006-2009, Boluda 2009, Pérez 2009-present) are elected, not owners. In Nov 2025 Pérez announced a plan to allow minority external investment — no change of control has occurred."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "barcelona",
+   "name": "FC Barcelona",
+   "history": [
+    {
+     "owner_name": "Socios (member-owned registered association)",
+     "owner_type": "members",
+     "ubo_country": "ESP",
+     "start": "pre-2000",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Barcelona"
+     ],
+     "confidence": "B",
+     "note": "Registered association owned by members; no shares can be purchased. No change of control since 2000."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "sevilla",
+   "name": "Sevilla",
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "psg",
+   "name": "Paris Saint-Germain",
+   "history": [
+    {
+     "owner_name": "Canal+",
+     "owner_type": "corporate",
+     "ubo_country": "FRA",
+     "start": "pre-2000",
+     "end": "2006-04",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_ownership_and_finances",
+      "https://en.wikipedia.org/wiki/History_of_Paris_Saint-Germain_FC"
+     ],
+     "confidence": "B",
+     "note": "Canal+ created the SASP structure in 1991 and was majority/sole owner until April 2006."
+    },
+    {
+     "owner_name": "Colony Capital / Butler Capital Partners / Morgan Stanley consortium (from 2008-09 Colony majority, 95% by June 2009)",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2006-04",
+     "end": "2011-06",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_ownership_and_finances",
+      "https://en.wikipedia.org/wiki/History_of_Paris_Saint-Germain_FC"
+     ],
+     "confidence": "B",
+     "note": "Bought from Canal+ for €41m in April 2006 with equal thirds; Colony bought out Morgan Stanley on 30 June 2009 reaching 95%."
+    },
+    {
+     "owner_name": "Qatar Sports Investments (QSI)",
+     "owner_type": "state_linked",
+     "ubo_country": "QAT",
+     "start": "2011-06",
+     "end": null,
+     "pct": 85.9,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_ownership_and_finances"
+     ],
+     "confidence": "B",
+     "note": "QSI (state-backed, linked to QIA) bought 70% in June 2011, became sole owner in 2012; current structure per Wikipedia: QSI 85.9%, Arctos Partners 12.5%, Boardroom 1.6%."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2006-04",
+     "buyer": "Colony Capital / Butler Capital Partners / Morgan Stanley",
+     "seller": "Canal+",
+     "stake_pct": 100,
+     "price_eur": 41000000,
+     "price_original": {
+      "amount": 41000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_ownership_and_finances"
+     ],
+     "confidence": "B",
+     "note": "€41m for the club."
+    },
+    {
+     "date": "2011-06",
+     "buyer": "Qatar Sports Investments (QSI)",
+     "seller": "Colony Capital (and Butler)",
+     "stake_pct": 70,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC_ownership_and_finances",
+      "https://en.wikipedia.org/wiki/History_of_Paris_Saint-Germain_FC"
+     ],
+     "confidence": "B",
+     "note": "QSI took on €15-20m of debt and prior-season losses per secondary sources; purchase price itself not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "bayern",
+   "name": "Bayern Munich",
+   "history": [
+    {
+     "owner_name": "FC Bayern München e.V. (members' club, majority of FC Bayern München AG)",
+     "owner_type": "members",
+     "ubo_country": "DEU",
+     "start": "pre-2000",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://fcbayern.com/en/news/2026/11/what-the-german-club-system-and-fc-bayern-annual-general-meeting-mean"
+     ],
+     "confidence": "A",
+     "note": "Club statement (Nov 2026): the members' association holds the majority of FC Bayern München AG shares (article states 70%); no change of control since 2000."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "leipzig",
+   "name": "RB Leipzig",
+   "history": [
+    {
+     "owner_name": "Red Bull GmbH",
+     "owner_type": "corporate",
+     "ubo_country": "AUT",
+     "start": "2009-05-19",
+     "end": null,
+     "pct": 99,
+     "sources": [
+      "https://en.wikipedia.org/wiki/RB_Leipzig",
+      "https://en.wikipedia.org/wiki/Red_Bull_GmbH",
+      "https://www.bundesliga.com/en/bundesliga/news/history-of-rb-leipzig-from-fifth-division-to-champions-league-nagelsmann-rangnick-12466"
+     ],
+     "confidence": "B",
+     "note": "Club founded 19 May 2009 on Red Bull's initiative after purchasing the playing rights of fifth-tier SSV Markranstädt; Red Bull holds 99%. No prior history as RB Leipzig."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2009-06",
+     "buyer": "Red Bull GmbH",
+     "seller": "SSV Markranstädt (playing rights)",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/RB_Leipzig"
+     ],
+     "confidence": "B",
+     "note": "Purchase of playing rights to found the new club; price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "anderlecht",
+   "name": "RSC Anderlecht",
+   "history": [
+    {
+     "owner_name": "Marc Coucke and co-shareholders (Joris Ide, Mauveavie, Michael Verschueren, Hans Beerlandt, Étienne Davignon)",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": "2018-03-01",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht",
+      "https://www.lavenir.net/actu/discover/2026/12/02/une-perte-de-plus-de-13-millions-deuros-pour-le-sporting-anderlecht-les-actionnaires-vont-mettre-la-main-a-la-poche-DXF5C5G2AFASJBSSCGRDG2ZDBU/"
+     ],
+     "confidence": "B",
+     "note": "Coucke took ~70% on 1 March 2018; exact current split not verified from Grade A source. Control before 2018 (Vandenhaute/Duyck era) not fully dated this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-03-01",
+     "buyer": "Marc Coucke",
+     "seller": "Prior shareholder group",
+     "stake_pct": 70,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Royal_Sporting_Club_Anderlecht"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "royal-antwerp-fc",
+   "name": "Royal Antwerp FC",
+   "history": [
+    {
+     "owner_name": "Paul Gheysens / Gheysens family",
+     "owner_type": "family",
+     "ubo_country": "BEL",
+     "start": "2017",
+     "end": "2026-07-24",
+     "pct": null,
+     "sources": [
+      "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+      "https://www.edgepedia.org/royal-antwerp-f-c"
+     ],
+     "confidence": "B",
+     "note": "Ownership before 2017 not sourced this session."
+    },
+    {
+     "owner_name": "Consortium led by Wouter Vandenhaute (incl. Toby Alderweireld, Jacques Vandermeiren)",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": "2026-07-24",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://footballbusiness.news/article/local-capital-takes-control-as-royal-antwerp-reset-ownership-model",
+      "https://www.lalibre.be/sports/football/2026/07/17/lantwerp-rachete-par-plusieurs-entrepreneurs-dont-une-ancienne-legende-des-diables-rouges-VR3DKXIM7RDKPLECQLFBK36U4U"
+     ],
+     "confidence": "B",
+     "note": "Takeover completed 24 July 2026; internal split not disclosed."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-07-24",
+     "buyer": "Vandenhaute-led Antwerp consortium",
+     "seller": "Gheysens family",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": 10000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.edgepedia.org/royal-antwerp-f-c",
+      "https://www.footballbusinessjournal.com/post/local-consortium-completes-royal-antwerp-fc-takeover-setting-out-long-term-ownership-strategy"
+     ],
+     "confidence": "C",
+     "note": "€10m reported as the consortium's investment (aggregator source); purchase price not confirmed by Grade A/B source."
+    }
+   ]
+  },
+  {
+   "id": "sk-beveren",
+   "name": "SK Beveren",
+   "history": [
+    {
+     "owner_name": "Global Football Holdings (David Blitzer, Jahm Najafi, Jeff Moorad)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2020-09",
+     "end": null,
+     "pct": 97,
+     "sources": [
+      "https://en.wikipedia.org/wiki/SK_Beveren",
+      "https://www.skbeveren.be/2026/07/club-ownership-statement"
+     ],
+     "confidence": "B",
+     "note": "GFH bought 97% in September 2020 (of Waasland-Beveren, renamed SK Beveren 2022); July 2026 sale talks ended without a transaction. Ownership before 2020 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-09",
+     "buyer": "Global Football Holdings",
+     "seller": "Prior owners of Waasland-Beveren",
+     "stake_pct": 97,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/SK_Beveren"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "cercle-brugge",
+   "name": "Cercle Brugge KSV",
+   "history": [
+    {
+     "owner_name": "AS Monaco FC (Dmitry Rybolovlev)",
+     "owner_type": "mco_holding",
+     "ubo_country": "RUS",
+     "start": "2017-05",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV",
+      "https://db.marising.com/clubs/be-cercle-brugge"
+     ],
+     "confidence": "C",
+     "note": "Majority owner since May 2017; stake size conflicting across sources (60% vs ~97%). Ownership before 2017 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-05",
+     "buyer": "AS Monaco (Dmitry Rybolovlev)",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Cercle_Brugge_KSV"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sporting-charleroi",
+   "name": "Royal Charleroi Sporting Club",
+   "history": [
+    {
+     "owner_name": "Fabien Debecq, Mehdi Bayat and David Helmer (shareholder trio)",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": "2023-12",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/",
+      "https://www.dhnet.be/sports/football/division-1a/charleroi/2026/04/04/finances-stade-resultats-fabien-debecq-sort-de-lombre-a-charleroi-de-grandes-chances-que-nous-revenions-dans-le-vert-6VB4LOKFINBVPL7NJMHKXG4BBQ"
+     ],
+     "confidence": "B",
+     "note": "US entrepreneur David Helmer took a minority stake in December 2023; individual percentages not disclosed. Pre-2023 controlling owners not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-12",
+     "buyer": "David Helmer",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
+     ],
+     "confidence": "B",
+     "note": "Minority deal; price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "club-brugge",
+   "name": "Club Brugge KV",
+   "history": [
+    {
+     "owner_name": "Grizzly Sports (Bart Verhaeghe, Peter Vanhecke, Jan Boone) 71.89%; Orkila Capital minority since 2021",
+     "owner_type": "corporate",
+     "ubo_country": "BEL",
+     "start": "pre-2000",
+     "end": null,
+     "pct": 71.89,
+     "sources": [
+      "https://www.edgepedia.org/club-brugge-kv"
+     ],
+     "confidence": "C",
+     "note": "Start date of Grizzly's control not sourced; Orkila Capital minority investment in 2021 (€20m capital increase). Full history since 2000 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021",
+     "buyer": "Orkila Capital",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.edgepedia.org/club-brugge-kv"
+     ],
+     "confidence": "C",
+     "note": "Minority investment within €20m capital increase; Orkila's ticket not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "krc-genk",
+   "name": "KRC Genk",
+   "history": [
+    {
+     "owner_name": "Local shareholder base (KRC Genk N.V. football company since early 2026) with NXTPLAY minority since June 2026",
+     "owner_type": "corporate",
+     "ubo_country": "BEL",
+     "start": "pre-2000",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay",
+      "https://www.brusselstimes.com/belgium/2166853/thibaut-courtois-invests-in-krc-genk/"
+     ],
+     "confidence": "B",
+     "note": "Football operations moved into a separate company open to investors in early 2026; NXTPLAY (Thibaut Courtois co-founded) took a minority stake with a board seat on 1 June 2026. Majority holder(s) of the new company not identified; earlier history not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-01",
+     "buyer": "NXTPLAY (Thibaut Courtois and partners)",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.krcgenk.be/en/news/6343/welcome-home-thibaut-courtois-invests-in-krc-genk-via-nxtplay"
+     ],
+     "confidence": "B",
+     "note": "Minority investment; stake size and price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "kaa-gent",
+   "name": "KAA Gent",
+   "history": [
+    {
+     "owner_name": "Sam Baro (via KrosPoint)",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": "2023-07-20",
+     "end": null,
+     "pct": 99,
+     "sources": [
+      "https://www.edgepedia.org/k-a-a-gent",
+      "https://gentnews.info/en/",
+      "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent"
+     ],
+     "confidence": "B",
+     "note": "Takeover ratified 20 July 2023; VDK Bank transferred its remaining shares to KrosPoint in Nov 2026, taking Baro to just under 99% (City of Ghent and two small holders retain minor stakes). Ownership before 2023 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-11-27",
+     "buyer": "KrosPoint (Sam Baro)",
+     "seller": "VDK Bank",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 400000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://gentnews.info/en/",
+      "https://ground.news/article/vdk-bank-withdraws-from-shareholding-of-football-club-aa-gent"
+     ],
+     "confidence": "B",
+     "note": "€400,000 is the consideration paid into the KAA Gent Foundation, not a share price."
+    }
+   ]
+  },
+  {
+   "id": "kv-kortrijk",
+   "name": "KV Kortrijk",
+   "history": [
+    {
+     "owner_name": "Vincent Tan",
+     "owner_type": "individual",
+     "ubo_country": "MYS",
+     "start": "2015-05-12",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KV_Kortrijk"
+     ],
+     "confidence": "B",
+     "note": "Bought the club on 12 May 2015 for a reported €5m (Wikipedia; original source not opened). Ownership before 2015 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-05-12",
+     "buyer": "Vincent Tan",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 5000000,
+     "price_original": {
+      "amount": 5000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KV_Kortrijk"
+     ],
+     "confidence": "C",
+     "note": "€5m figure from Wikipedia only."
+    }
+   ]
+  },
+  {
+   "id": "raal-la-louviere",
+   "name": "RAAL La Louvière",
+   "history": [
+    {
+     "owner_name": "Salvatore Curaba (with ~300 supporter-shareholders)",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": "2017-02",
+     "end": null,
+     "pct": 70,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_(94)",
+      "https://www.lavenir.net/sports/football/d1a/2025/08/09/le-projet-raal-est-bien-lance-mais-son-president-salvatore-curaba-ne-va-pas-sarreter-H47ET7GD45D7JCI3FZMUEXGBQBI/"
+     ],
+     "confidence": "B",
+     "note": "Curaba stated in Aug 2025 he holds 70% and aims to go below 50% via popular shareholding; current exact split not verified."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "kv-mechelen",
+   "name": "Yellow Red KV Mechelen",
+   "history": [
+    {
+     "owner_name": "Philippe van Esch",
+     "owner_type": "individual",
+     "ubo_country": "NLD",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://salarysport.com/football/belgian-pro-league/kv-mechelen/staff/"
+     ],
+     "confidence": "C",
+     "note": "Single aggregator source; stake and start date not sourced. History since 2000 not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "oh-leuven",
+   "name": "Oud-Heverlee Leuven",
+   "history": [
+    {
+     "owner_name": "King Power International Co Ltd (95.43%), Aiyawatt Srivaddhanaprabha (4.1%), Oud-Heverlee VZW (0.47%)",
+     "owner_type": "mco_holding",
+     "ubo_country": "THA",
+     "start": "2017",
+     "end": null,
+     "pct": 95.43,
+     "sources": [
+      "https://www.pappers.be/fr/company/oh-leuven-0668426703",
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+     ],
+     "confidence": "B",
+     "note": "King Power (Srivaddhanaprabha family, also Leicester City owners) since 2017; sale process ended Nov 2026 with King Power retaining the club. Pre-2017 history not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017",
+     "buyer": "King Power",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Oud-Heverlee_Leuven"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sint-truidense-vv",
+   "name": "Sint-Truidense VV (STVV)",
+   "history": [
+    {
+     "owner_name": "DMM.com (control) with Japanet Holdings 19.9% since July 2025",
+     "owner_type": "corporate",
+     "ubo_country": "JPN",
+     "start": "2017-11-15",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sint-Truidense_VV",
+      "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+     ],
+     "confidence": "B",
+     "note": "DMM.com acquired 99% on 15 November 2017; Japanet Holdings bought 19.9% from DMM in July 2025 (minority). Ownership before 2017 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2025-07",
+     "buyer": "Japanet Holdings",
+     "seller": "DMM.com",
+     "stake_pct": 19.9,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.farpostanalytics.com/en/insights/stvv-japan-europe-pipeline"
+     ],
+     "confidence": "C",
+     "note": "Minority deal; price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "standard-liege",
+   "name": "Standard Liège",
+   "history": [
+    {
+     "owner_name": "Bruno Venanzi",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": "2022-04-19",
+     "pct": null,
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners"
+     ],
+     "confidence": "A",
+     "note": "Start date of Venanzi's control not sourced this session."
+    },
+    {
+     "owner_name": "777 Partners",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2022-04-19",
+     "end": "2024-09-01",
+     "pct": 100,
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners",
+      "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777"
+     ],
+     "confidence": "A",
+     "note": "100% purchase agreed March 2022, closed 19 April 2022; transferred to creditor A-CAP after 777's bankruptcy."
+    },
+    {
+     "owner_name": "Advantage Capital Holdings (A-CAP)",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2024-09-01",
+     "end": "2025-06-06",
+     "pct": null,
+     "sources": [
+      "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+     ],
+     "confidence": "A",
+     "note": "Creditor-in-control period."
+    },
+    {
+     "owner_name": "Giacomo Angelini (SDL Holding)",
+     "owner_type": "individual",
+     "ubo_country": "ITA",
+     "start": "2025-06-06",
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+     ],
+     "confidence": "A",
+     "note": "Share transfer plus €28.7m capital increase completed June 2025."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-04-19",
+     "buyer": "777 Partners",
+     "seller": "Bruno Venanzi",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2025-06-06",
+     "buyer": "Giacomo Angelini (SDL Holding)",
+     "seller": "A-CAP",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://standard.be/fr/news/communique-du-standard-de-liege-3",
+      "https://www.brusselstimes.com/1615652/standard-completes-share-transfer-to-ceo-angelini-and-capital-increase"
+     ],
+     "confidence": "A",
+     "note": "€28.7m was a capital increase, not a purchase price."
+    }
+   ]
+  },
+  {
+   "id": "union-saint-gilloise",
+   "name": "Royale Union Saint-Gilloise",
+   "history": [
+    {
+     "owner_name": "Tony Bloom (via Langford Holdings Limited)",
+     "owner_type": "individual",
+     "ubo_country": "ENG",
+     "start": "2018-05",
+     "end": "2023-07",
+     "pct": 94.08,
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+     ],
+     "confidence": "B",
+     "note": "Bloom's Langford Holdings bought 94.08% in May 2018."
+    },
+    {
+     "owner_name": "Alex Muzio (75% of Langford Holdings) with Tony Bloom (~25%)",
+     "owner_type": "individual",
+     "ubo_country": "ENG",
+     "start": "2023-07",
+     "end": null,
+     "pct": 99.44,
+     "sources": [
+      "https://rusg.brussels/en/club/board",
+      "https://rusg.brussels/fr/club/la-gestion-du-club",
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+     ],
+     "confidence": "A",
+     "note": "Club website: Langford Holdings owns 99.44%; Muzio holds 75% of Langford (only voting-rights holder), Bloom ~25%; restructured July 2023 for UEFA multi-club rules."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2018-05",
+     "buyer": "Langford Holdings Limited (Tony Bloom / Alex Muzio)",
+     "seller": null,
+     "stake_pct": 94.08,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2023-06-15",
+     "buyer": "Alex Muzio",
+     "seller": "Tony Bloom",
+     "stake_pct": 75,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.nytimes.com/athletic/6539836/2025/08/15/premier-league-club-owners-who/",
+      "https://www.dhnet.be/sports/football/division-1a/union-saint-gilloise/2023/11/29/meme-si-bloom-sest-desinvesti-lunion-fait-des-benefices-pour-la-premiere-fois-et-nous-serons-encore-en-boni-pour-2023-24-WOPO5WSFGVCHZM5XHPJO3Q5IIE/"
+     ],
+     "confidence": "B",
+     "note": "Sale of 75% of the parent Langford Holdings for UEFA multi-club compliance; price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "kvc-westerlo",
+   "name": "KVC Westerlo",
+   "history": [
+    {
+     "owner_name": "Oktay Ercan",
+     "owner_type": "individual",
+     "ubo_country": "TUR",
+     "start": "2019-06-18",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KVC_Westerlo"
+     ],
+     "confidence": "B",
+     "note": "Turkish businessman Ercan took over on 18 June 2019 and remains in control. Ownership before 2019 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2019-06-18",
+     "buyer": "Oktay Ercan",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/KVC_Westerlo"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "sv-zulte-waregem",
+   "name": "SV Zulte Waregem",
+   "history": [
+    {
+     "owner_name": "Tony Beeuwsaert",
+     "owner_type": "individual",
+     "ubo_country": "BEL",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.levif.be/sport/foot/zulte-waregem-saison-2025-2026-la-presentation"
+     ],
+     "confidence": "B",
+     "note": "Majority shareholder; son Michiel Beeuwsaert is CEO. Start date and stake not sourced; earlier history not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "lommel",
+   "name": "Lommel SK",
+   "history": [
+    {
+     "owner_name": "City Football Group (CFG)",
+     "owner_type": "mco_holding",
+     "ubo_country": "ARE",
+     "start": "2020-05",
+     "end": null,
+     "pct": 99,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Lommel_SK",
+      "https://coyneconsultancy.substack.com/p/the-belgian-branch-of-the-city-football"
+     ],
+     "confidence": "B",
+     "note": "CFG (majority-owned by Abu Dhabi United Group / Sheikh Mansour, state-linked) bought 99% in May 2020; €23m capital increase in Oct 2026 (cumulative €98.8m since 2020). Ownership before 2020 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2020-05",
+     "buyer": "City Football Group",
+     "seller": null,
+     "stake_pct": 99,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Lommel_SK"
+     ],
+     "confidence": "C",
+     "note": "Purchase price described as 'minimal' in secondary sources; no figure disclosed."
+    },
+    {
+     "date": "2026-10-27",
+     "buyer": "City Football Group",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 23000000,
+     "price_original": {
+      "amount": 23000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://nutmegpress.com/lommel-sk-city-football-group-project/",
+      "https://getfootballnewsbene.com/pro-league/lommel-sk/"
+     ],
+     "confidence": "C",
+     "note": "€23m capital injection (not a change of control)."
+    }
+   ]
+  },
+  {
+   "id": "fc-basel",
+   "name": "FC Basel 1893",
+   "history": [
+    {
+     "owner_name": "Bernhard Burgener (majority of FC Basel Holding AG)",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": "2021-05-11",
+     "pct": null,
+     "sources": [
+      "https://www.edgepedia.org/fc-basel"
+     ],
+     "confidence": "B",
+     "note": "Start date of Burgener's control not sourced this session."
+    },
+    {
+     "owner_name": "FC Basel Holding AG shareholder group led by David Degen (holding 75% of FC Basel 1893 AG; association 25%)",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": "2021-05-11",
+     "end": null,
+     "pct": 75,
+     "sources": [
+      "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432",
+      "https://en.wikipedia.org/wiki/FC_Basel",
+      "https://www.edgepedia.org/fc-basel"
+     ],
+     "confidence": "B",
+     "note": "Degen took 91.96% of the holding from Burgener in May 2021 then resold shares so no single holder has a majority (Degen 40%, Rey 18.41%, Rey-Krayer 18.41%, investor group 15.14%, corporates 8.04% per announced distribution)."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-05-11",
+     "buyer": "David Degen",
+     "seller": "Bernhard Burgener",
+     "stake_pct": 91.96,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.edgepedia.org/fc-basel",
+      "https://www.24heures.ch/david-degen-est-le-nouveau-proprietaire-du-fc-bale-525137903432"
+     ],
+     "confidence": "B",
+     "note": "Out-of-court settlement; price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "grasshopper-club-zurich",
+   "name": "Grasshopper Club Zürich",
+   "history": [
+    {
+     "owner_name": "Champion Union HK Holding Limited",
+     "owner_type": "corporate",
+     "ubo_country": "CHN",
+     "start": "2020-04",
+     "end": "2024",
+     "pct": 90,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Zurich",
+      "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
+     ],
+     "confidence": "B",
+     "note": "Ownership before 2020 (17 years of instability) not dated this session."
+    },
+    {
+     "owner_name": "Los Angeles FC",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2024",
+     "end": "2026-06-29",
+     "pct": 96.5,
+     "sources": [
+      "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577",
+      "https://www.sportcal.com/news/lafc-sells-swiss-side-grasshopper-after-fan-protests-citing-consolidation/"
+     ],
+     "confidence": "B",
+     "note": "Exact acquisition date not sourced."
+    },
+    {
+     "owner_name": "Bridge Football Group Switzerland AG",
+     "owner_type": "mco_holding",
+     "ubo_country": "CHN",
+     "start": "2026-06-29",
+     "end": null,
+     "pct": 96.47,
+     "sources": [
+      "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football",
+      "https://fcbusiness.co.uk/news/lafc-sell-majority-stake-in-grasshopper-club-zurich/"
+     ],
+     "confidence": "B",
+     "note": "Bridge acquired LAFC's 96.47% stake on 29 June 2026; backers reported as primarily China-based, UBOs not verified."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-29",
+     "buyer": "Bridge Football Group Switzerland AG",
+     "seller": "Los Angeles FC",
+     "stake_pct": 96.47,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://news.bloomberglaw.com/mergers-and-acquisitions/grasshopper-club-zurich-sold-by-la-team-to-bridge-football"
+     ],
+     "confidence": "B",
+     "note": "Financial terms not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "fc-lausanne-sport",
+   "name": "FC Lausanne-Sport",
+   "history": [
+    {
+     "owner_name": "INEOS (Jim Ratcliffe)",
+     "owner_type": "corporate",
+     "ubo_country": "GBR",
+     "start": "2017-11-13",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lausanne-Sport",
+      "https://www.rts.ch/sport/football/2026/article/lausanne-sport-le-groupe-ineos-cherche-un-repreneur-29397644.html",
+      "https://www.nytimes.com/athletic/7723604/2026/10/26/ineos-jim-ratcliffe-lausanne-sport"
+     ],
+     "confidence": "B",
+     "note": "Club website: on 1 March 2026 legal ownership moved to an independent UK company under a blind trust, with INEOS regaining 'the entirety of its participations' per the April 2026 licence statement. On 26 Oct 2026 INEOS put the club up for sale (no buyer yet). Ownership before 2017 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2017-11-13",
+     "buyer": "INEOS",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lausanne-Sport"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-lugano",
+   "name": "FC Lugano",
+   "history": [
+    {
+     "owner_name": "Angelo Renzetti",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": "2021-08-18",
+     "pct": null,
+     "sources": [
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+     ],
+     "confidence": "B",
+     "note": "Start date not sourced this session."
+    },
+    {
+     "owner_name": "Joe Mansueto",
+     "owner_type": "individual",
+     "ubo_country": "USA",
+     "start": "2021-08-18",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Lugano",
+      "https://www.lequipe.fr/Football/Actualites/Leader-de-c4-et-du-championnat-suisse-proprietaire-americain-et-nouveau-stade-lugano-les-ambitions-d-un-trouble-fete/1744660"
+     ],
+     "confidence": "B",
+     "note": "Mansueto (also Chicago Fire FC owner) since 18 August 2021."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2021-08-18",
+     "buyer": "Joe Mansueto",
+     "seller": "Angelo Renzetti",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-luzern",
+   "name": "FC Luzern",
+   "history": [
+    {
+     "owner_name": "FCL Holding AG (71% of FC Luzern-Innerschweiz AG)",
+     "owner_type": "corporate",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": null,
+     "pct": 71,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Luzern",
+      "https://www.northdata.com/FC%20Luzern-Innerschweiz%20AG,%20Luzern/CHE-112.620.948"
+     ],
+     "confidence": "C",
+     "note": "Start date, remaining 29% and chain above FCL Holding AG not sourced; history since 2000 not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "servette-fc",
+   "name": "Servette FC",
+   "history": [
+    {
+     "owner_name": "Fondation 1890 (Geneva foundation funded mainly by Fondation Hans Wilsdorf/Rolex)",
+     "owner_type": "corporate",
+     "ubo_country": "CHE",
+     "start": "2015-06",
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC",
+      "https://www.letemps.ch/sport/didier-fischer-quitte-la-presidence-de-la-fondation-1890-proprietaire-des-quatre-servette"
+     ],
+     "confidence": "B",
+     "note": "Foundation has held 100% of Servette Football Club 1890 SA since June 2015; presidency passed from Didier Fischer to Grégoire Pictet on 1 Jan 2026. Ownership before 2015 not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-06",
+     "buyer": "Fondation 1890",
+     "seller": null,
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Servette_FC"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-sion",
+   "name": "FC Sion",
+   "history": [
+    {
+     "owner_name": "Christian Constantin",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": "2003",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.rts.ch/sport/football/2026/article/fc-sion-christian-constantin-vise-le-haut-du-tableau-29310737.html",
+      "https://www.lenouvelliste.ch/valais/christian-constantin-sa-en-litige-avec-le-fisc-genevois-sur-ses-deductions-pour-le-fc-sion-1523600"
+     ],
+     "confidence": "B",
+     "note": "Constantin president and owner continuously since 2003; exact stake not sourced. Ownership before 2003 not sourced this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "fc-st-gallen",
+   "name": "FC St. Gallen 1879",
+   "history": [
+    {
+     "owner_name": "Dispersed private shareholders (no controlling owner identified)",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
+     ],
+     "confidence": "C",
+     "note": "May 2026: four major shareholders incl. Patrick Thoma (15%) sold and left, shrinking the group from 10 to 6; post-reset register not sourced. History since 2000 not established this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-05",
+     "buyer": null,
+     "seller": "Patrick Thoma and three other major shareholders",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
+     ],
+     "confidence": "B",
+     "note": "Exit of four major shareholders; buyers and price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "fc-thun",
+   "name": "FC Thun",
+   "history": [
+    {
+     "owner_name": "Pacific Media Group / Chien Lee / The Seelig Group consortium with Beat Fahrni (local co-owners)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "USA",
+     "start": "2015-11",
+     "end": "2026-10-20",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Thun",
+      "https://www.bbc.com/sport/football/articles/c0433176p6zo"
+     ],
+     "confidence": "B",
+     "note": "US consortium entered Nov 2015 with CHF 1m for ~5% plus CHF 2.5m planned toward ~20%."
+    },
+    {
+     "owner_name": "Berner Oberland United AG (Alexander Lühr) 58%; Pacific Media Group 8%; members' club 4%; ~1,800 small shareholders 30%",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": "2026-10-20",
+     "end": null,
+     "pct": 58,
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/",
+      "https://www.blick.ch/fr/sport/football/super_league/thoune-dominik-albrecht-de-retour-comme-directeur-sportif/j2s7clk"
+     ],
+     "confidence": "B",
+     "note": "Lühr bought Fahrni's shares on 20 Oct 2026; voting rights capped at 35% by statutes."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-11",
+     "buyer": "Pacific Media Group, Chien Lee, The Seelig Group",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": 1000000,
+      "currency": "CHF"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.lematin.ch/story/non-le-fc-thoune-n-a-pas-vendu-son-ame-246585626824"
+     ],
+     "confidence": "B",
+     "note": "CHF 1m for ~5% initially; completion of the planned CHF 2.5m second tranche not verified."
+    },
+    {
+     "date": "2026-10-20",
+     "buyer": "Berner Oberland United AG (Alexander Lühr)",
+     "seller": "Beat Fahrni",
+     "stake_pct": 58,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://directoroffootball.com/dominik-albrecht-returns-to-fc-thun-geschaftsleiter-sport/"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-vaduz",
+   "name": "FC Vaduz",
+   "history": [
+    {
+     "owner_name": "House of Liechtenstein (per secondary sources)",
+     "owner_type": "family",
+     "ubo_country": "LIE",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://tifo.si/fc-vaduz",
+      "https://alchetron.com/FC-Vaduz"
+     ],
+     "confidence": "C",
+     "note": "Only weak aggregator sources name the Princely House as owner; start date and stake not sourced. History since 2000 not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "bsc-young-boys",
+   "name": "BSC Young Boys",
+   "history": [
+    {
+     "owner_name": "Jöggi Rihs (Hans-Ueli Rihs) and family, with Stefan Rihs (since 2022) and Christoph Spycher (since Feb 2024) as minority co-owners",
+     "owner_type": "family",
+     "ubo_country": "CHE",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.bscyb.ch/news?nID=13988",
+      "https://www.forbes.com/profile/hans-ueli-rihs/"
+     ],
+     "confidence": "B",
+     "note": "Club statement (8 Feb 2024) confirms Rihs majority, Stefan Rihs' 2022 stake and Spycher's Feb 2024 minority purchase. Exact percentages and pre-Rihs history not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-02-08",
+     "buyer": "Christoph Spycher",
+     "seller": "Rihs family",
+     "stake_pct": null,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.bscyb.ch/news?nID=13988"
+     ],
+     "confidence": "A",
+     "note": "Minority stake transfer; size and price not disclosed."
+    }
+   ]
+  },
+  {
+   "id": "fc-zurich",
+   "name": "FC Zürich",
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "as-saint-etienne",
+   "name": "AS Saint-Étienne",
+   "history": [
+    {
+     "owner_name": "Bernard Caïazzo and Roland Romeyer",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": "2004",
+     "end": "2024-06-03",
+     "pct": null,
+     "sources": [
+      "https://www.sudouest.fr/sport/football/ligue1/ligue-1-saint-etienne-rachete-par-un-fonds-d-investissement-americain-3048819.php",
+      "https://www.tl7.fr/actualites-loire/actualite/actualite_1/officiel-l-as-saint-etienne-est-la-propriete-de-kilmer-sport_9270.html"
+     ],
+     "confidence": "B",
+     "note": "The pair led the club from 2004."
+    },
+    {
+     "owner_name": "Kilmer Sports Ventures (Larry Tanenbaum)",
+     "owner_type": "us_sports_group",
+     "ubo_country": "CAN",
+     "start": "2024-06-03",
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://www.asse.fr/fr/actualites/kilmer-sports-devient-l-unique-actionnaire-de-l-as-saint-etienne-ivan-gazidis-prend-la-presidence-du-club-ac36775"
+     ],
+     "confidence": "A",
+     "note": "Sole shareholder since 3 June 2024; Ivan Gazidis president. Tanenbaum holds 80% of Kilmer; his Nov 2026 MLSE sale to Rogers (C$4.35bn) concerns MLSE, not ASSE."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2024-06-03",
+     "buyer": "Kilmer Sports Ventures",
+     "seller": "Roland Romeyer and Bernard Caïazzo",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.asse.fr/fr/actualites/kilmer-sports-devient-l-unique-actionnaire-de-l-as-saint-etienne-ivan-gazidis-prend-la-presidence-du-club-ac36775"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "as-nancy-lorraine",
+   "name": "AS Nancy-Lorraine",
+   "history": [
+    {
+     "owner_name": "Sino-American investment fund",
+     "owner_type": "corporate",
+     "ubo_country": null,
+     "start": "2020",
+     "end": "2023-07",
+     "pct": null,
+     "sources": [
+      "https://www.estrepublicain.fr/sport/asnl"
+     ],
+     "confidence": "B",
+     "note": "Identity of the fund not sourced; ownership before 2020 not established this session."
+    },
+    {
+     "owner_name": "Krishen Sud and Chien Lee (Sivik Football Investments LLC / ASNL Holdings LLC)",
+     "owner_type": "individual",
+     "ubo_country": "USA",
+     "start": "2023-07",
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/AS_Nancy_Lorraine",
+      "https://www.estrepublicain.fr/sport/2026/11/19/krishen-sud-on-n-est-pas-deuxieme-par-hasard-estime-l-actionnaire-principal-de-l-as-nancy-lorraine"
+     ],
+     "confidence": "B",
+     "note": "Consolidated June 2023, effective July 2023; Sud main shareholder (59% per aggregator, unverified), Lee board chairman."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "stade-reims",
+   "name": "Stade de Reims",
+   "history": [
+    {
+     "owner_name": "Jean-Pierre Caillot",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Stade_de_Reims"
+     ],
+     "confidence": "C",
+     "note": "Owner/president per Wikipedia; start date and stake not sourced; earlier history not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "fc-metz",
+   "name": "FC Metz",
+   "history": [
+    {
+     "owner_name": "Carlo Molinari era",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": "2009-06-09",
+     "pct": null,
+     "sources": [
+      "https://www.edgepedia.org/fc-metz"
+     ],
+     "confidence": "C",
+     "note": "Start date not sourced."
+    },
+    {
+     "owner_name": "Bernard Serin",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": "2009-06-09",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.edgepedia.org/fc-metz",
+      "https://www.transfermarkt.us/fc-metz/mitarbeiter/verein/347",
+      "https://topupsportnews.co.uk/2026/09/18/fin-dune-ere-bernard-serin-confirme-son-depart-surprise-de-la-presidence-du/"
+     ],
+     "confidence": "B",
+     "note": "Invested from 2006, majority shareholder from June 2009; Sept 2026 confirmed departure from presidency and is seeking a buyer (no transaction completed as of Nov 2026)."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "pau-fc",
+   "name": "Pau FC",
+   "history": [
+    {
+     "owner_name": "Bernard Laporte-Fray",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Pau_FC",
+      "https://www.paufc.fr/club"
+     ],
+     "confidence": "B",
+     "note": "100% of SASP Pau FC per club website; start date not sourced; earlier history not established this session."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "red-star-fc",
+   "name": "Red Star FC",
+   "history": [
+    {
+     "owner_name": "Patrice Haddad",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": "2022-05",
+     "pct": null,
+     "sources": [
+      "https://www.thepitch.report/en/reports/red-star"
+     ],
+     "confidence": "B",
+     "note": "Start date not sourced."
+    },
+    {
+     "owner_name": "777 Partners",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2022-05",
+     "end": "2024-07",
+     "pct": 100,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_FC",
+      "https://www.thepitch.report/en/reports/red-star"
+     ],
+     "confidence": "B",
+     "note": "Purchase announced April/May 2022."
+    },
+    {
+     "owner_name": "A-CAP (Advantage Capital Holdings)",
+     "owner_type": "private_equity",
+     "ubo_country": "USA",
+     "start": "2024-07",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://theesk.org/2026/11/18/the-analysis-series-a-cap-777-partners-the-former-777-football-portfolio-the-position-at-november-2026/",
+      "https://seinesaintdenis.fr/actualite/sport-loisirs/Sport/football/Patrice-Haddad-president-du-Red-Star-%C2%AB-Un-jour-nous-aurons-une-equipe-avec-100-de-joueurs-de-Seine-Saint-Denis-%C2%BB"
+     ],
+     "confidence": "B",
+     "note": "Creditor takeover after 777's bankruptcy; collateral owned via credit bid of June 2025. One aggregator lists Haddad ~75% / Réalités 17.2% — unresolved disagreement."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2022-05",
+     "buyer": "777 Partners",
+     "seller": "Patrice Haddad",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Red_Star_FC"
+     ],
+     "confidence": "B",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-annecy",
+   "name": "FC Annecy",
+   "history": [
+    {
+     "owner_name": "Philippe Rey-Gorrez (70%) with V Sports (30% since 2 June 2026)",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": 70,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Annecy",
+      "https://www.fc-annecy.fr/news/fiche-actualite/communique-officiel-du-fc-annecy-6a1e9b302b452",
+      "https://www.sport365.fr/annecy-nouvel-actionnaire-entre-capital-10825671.html"
+     ],
+     "confidence": "B",
+     "note": "V Sports (Aston Villa owners, Sawiris/Edens) took ~30% via capital increase on 2 June 2026 (€4.5m per Le Dauphiné Libéré via Sport365; club statement gives no figures). Rey-Gorrez's 70% and start date not verified from Grade A source."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-02",
+     "buyer": "V Sports",
+     "seller": null,
+     "stake_pct": 30,
+     "price_eur": 4500000,
+     "price_original": {
+      "amount": 4500000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.sport365.fr/annecy-nouvel-actionnaire-entre-capital-10825671.html"
+     ],
+     "confidence": "C",
+     "note": "Press estimate; club communiqué does not state figures."
+    }
+   ]
+  },
+  {
+   "id": "dijon-fco",
+   "name": "Dijon FCO",
+   "history": [
+    {
+     "owner_name": "Pierre-Henri Deballon",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://contactout.com/company/Dijon-FCO-DFCO-69645"
+     ],
+     "confidence": "C",
+     "note": "Aggregator sources only; stake, start date and earlier history not sourced."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "usl-dunkerque",
+   "name": "USL Dunkerque",
+   "history": [
+    {
+     "owner_name": "Amissos Group (Yüksel Yıldırım)",
+     "owner_type": "corporate",
+     "ubo_country": "TUR",
+     "start": "2023-07-04",
+     "end": null,
+     "pct": 85,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque",
+      "https://en.wikipedia.org/wiki/USL_Dunkerque"
+     ],
+     "confidence": "B",
+     "note": "Yıldırım (also Samsunspor owner) bought 85% on 4 July 2023; remaining 15% and pre-2023 history not sourced this session."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2023-07-04",
+     "buyer": "Amissos Group",
+     "seller": null,
+     "stake_pct": 85,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque"
+     ],
+     "confidence": "C",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "rodez-af",
+   "name": "Rodez AF",
+   "history": [
+    {
+     "owner_name": "Pierre-Olivier Murat",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://leagueday.app/football/ligue-2/2027/team/ROD"
+     ],
+     "confidence": "C",
+     "note": "Aggregator source only; stake, start date and earlier history not sourced."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "fc-nantes",
+   "name": "FC Nantes",
+   "history": [
+    {
+     "owner_name": "Waldemar Kita",
+     "owner_type": "individual",
+     "ubo_country": "POL",
+     "start": "2007",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/FC_Nantes",
+      "https://www.franceinfo.fr/sports/foot/accord-de-principe-pour-la-vente-du-club-de-football-fc-nantes_8216080.html"
+     ],
+     "confidence": "B",
+     "note": "Owned since summer 2007. Sale agreement in principle with Phenix Sports Invest (30 Sept 2026, reported €125m) collapsed on 22 October 2026; Kita remains owner."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-09-30",
+     "buyer": "Phenix Sports Invest (Paulo Tavares consortium)",
+     "seller": "Waldemar Kita",
+     "stake_pct": null,
+     "price_eur": 125000000,
+     "price_original": {
+      "amount": 125000000,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://rmcsport.bfmtv.com/football/ligue-2/un-accord-signe-pour-la-vente-du-fc-nantes-bientot-le-clap-de-fin-pour-la-famille-kita_AV-202609290956.html",
+      "https://www.football-ecology.org/en/football-news/ligue-2/fc-nantes-kita-ends-phenix-capital-talks-no-buyer"
+     ],
+     "confidence": "B",
+     "note": "Reported agreement-in-principle value; deal collapsed 22 Oct 2026, no change of control."
+    }
+   ]
+  },
+  {
+   "id": "ea-guingamp",
+   "name": "En Avant Guingamp",
+   "history": [
+    {
+     "owner_name": "Collective of ~144 local shareholders (no controlling owner)",
+     "owner_type": "members",
+     "ubo_country": "FRA",
+     "start": null,
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.ouest-france.fr/sport/football/ea-guingamp/"
+     ],
+     "confidence": "B",
+     "note": "Seeking a new shareholder; talks with Cyril Hanouna abandoned 24 Nov 2026. Capital split and start of current structure not sourced."
+    }
+   ],
+   "deals": []
+  },
+  {
+   "id": "us-boulogne",
+   "name": "US Boulogne",
+   "history": [],
+   "deals": []
+  },
+  {
+   "id": "stade-lavallois",
+   "name": "Stade Lavallois",
+   "history": [
+    {
+     "owner_name": "Collective of local entrepreneurs (8 shareholders 88% incl. Lactalis; SAS Tango 10%; association 2%)",
+     "owner_type": "corporate",
+     "ubo_country": "FRA",
+     "start": "2004",
+     "end": null,
+     "pct": 88,
+     "sources": [
+      "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220",
+      "https://www.radiofrance.fr/ici/podcasts/l-info-d-ici-ici-mayenne/football-comment-le-stade-lavallois-compte-t-il-retrouver-la-ligue-1-dans-les-cinq-ans-a-venir-4636210"
+     ],
+     "confidence": "B",
+     "note": "Bought for a symbolic €1 ~20 years ago (approx. 2004) with €1m injected; individual stakes within the 88% not disclosed."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2004",
+     "buyer": "Local entrepreneur collective",
+     "seller": null,
+     "stake_pct": null,
+     "price_eur": 1,
+     "price_original": {
+      "amount": 1,
+      "currency": "EUR"
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.lefigaro.fr/societes/ce-modele-economique-original-qui-porte-le-stade-lavallois-20241220"
+     ],
+     "confidence": "B",
+     "note": "Symbolic-euro purchase; start year approximate ('about twenty years ago' in a 2024 article)."
+    }
+   ]
+  },
+  {
+   "id": "clermont-foot-63",
+   "name": "Clermont Foot 63",
+   "history": [
+    {
+     "owner_name": "Ahmet Schaefer (Coresports Alliance)",
+     "owner_type": "individual",
+     "ubo_country": "CHE",
+     "start": "2019",
+     "end": "2026-06-21",
+     "pct": null,
+     "sources": [
+      "https://www.footmercato.net/a6980972663340359684-clermont-annonce-la-cession-du-club-a-stephane-tessier"
+     ],
+     "confidence": "B",
+     "note": "Bought the club seven years before the 2026 sale (i.e. 2019); exact date not sourced."
+    },
+    {
+     "owner_name": "Stéphane Tessier (ABL Finance)",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": "2026-06-21",
+     "end": null,
+     "pct": 94.33,
+     "sources": [
+      "https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621",
+      "https://www.clermontfoot.com/le-clermont-foot-63-ouvre-un-nouveau-chapitre"
+     ],
+     "confidence": "A",
+     "note": "Club statement: 94.33% of the SASP sold by Coresports Alliance to ABL Finance; Tessier officially took over."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2026-06-21",
+     "buyer": "Stéphane Tessier (ABL Finance)",
+     "seller": "Ahmet Schaefer (Coresports Alliance)",
+     "stake_pct": 94.33,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "fc-sochaux-montbeliard",
+   "name": "FC Sochaux-Montbéliard",
+   "history": [
+    {
+     "owner_name": "PSA Peugeot Citroën",
+     "owner_type": "corporate",
+     "ubo_country": "FRA",
+     "start": "pre-2000",
+     "end": "2015-07-06",
+     "pct": 100,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation"
+     ],
+     "confidence": "A",
+     "note": "Peugeot ownership dated to 1928 per club history (start pre-2000)."
+    },
+    {
+     "owner_name": "Tech Pro Technology",
+     "owner_type": "corporate",
+     "ubo_country": "CHN",
+     "start": "2015-07-06",
+     "end": "2020-04-27",
+     "pct": 100,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation"
+     ],
+     "confidence": "A",
+     "note": null
+    },
+    {
+     "owner_name": "Nenking Group",
+     "owner_type": "corporate",
+     "ubo_country": "CHN",
+     "start": "2020-04-27",
+     "end": "2023-08-25",
+     "pct": 100,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation",
+      "https://www.ici.fr/sports/football/fc-sochaux-la-vente-actee-nenking-passe-officiellement-la-main-au-consortium-fcsm-2028-2635068"
+     ],
+     "confidence": "A",
+     "note": null
+    },
+    {
+     "owner_name": "FCSM 2028 consortium (~48 local investors ~93.4% + Sociochaux supporters' association ~6.6%)",
+     "owner_type": "members",
+     "ubo_country": "FRA",
+     "start": "2023-08-25",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation",
+      "https://fr.wikipedia.org/wiki/Football_Club_Sochaux-Montb%C3%A9liard"
+     ],
+     "confidence": "A",
+     "note": "Capital split per French Wikipedia citing local reporting."
+    }
+   ],
+   "deals": [
+    {
+     "date": "2015-07-06",
+     "buyer": "Tech Pro Technology",
+     "seller": "PSA Peugeot Citroën",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2020-04-27",
+     "buyer": "Nenking Group",
+     "seller": "Tech Pro Technology",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.fcsochaux.fr/organisation"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    },
+    {
+     "date": "2023-08-25",
+     "buyer": "FCSM 2028 consortium",
+     "seller": "Nenking Group",
+     "stake_pct": 100,
+     "price_eur": null,
+     "price_original": {
+      "amount": null,
+      "currency": null
+     },
+     "includes_debt": null,
+     "sources": [
+      "https://www.ici.fr/sports/football/fc-sochaux-la-vente-actee-nenking-passe-officiellement-la-main-au-consortium-fcsm-2028-2635068"
+     ],
+     "confidence": "A",
+     "note": "Price not disclosed in sources opened."
+    }
+   ]
+  },
+  {
+   "id": "grenoble-foot-38",
+   "name": "Grenoble Foot 38",
+   "history": [
+    {
+     "owner_name": "Index Corporation (Japan)",
+     "owner_type": "corporate",
+     "ubo_country": "JPN",
+     "start": null,
+     "end": "2011-07",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+     ],
+     "confidence": "C",
+     "note": "Professional club liquidated July 2011 with €2.9m debts; start of Index ownership not sourced."
+    },
+    {
+     "owner_name": "City of Grenoble",
+     "owner_type": "state_linked",
+     "ubo_country": "FRA",
+     "start": "2011-07",
+     "end": "2015",
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+     ],
+     "confidence": "C",
+     "note": null
+    },
+    {
+     "owner_name": "Stéphane Rosnoblet",
+     "owner_type": "individual",
+     "ubo_country": "FRA",
+     "start": "2015",
+     "end": null,
+     "pct": null,
+     "sources": [
+      "https://en.wikipedia.org/wiki/Grenoble_Foot_38"
+     ],
+     "confidence": "C",
+     "note": "Stake and price not sourced."
+    }
+   ],
+   "deals": []
+  }
+ ],
+ "open_questions": [
+  "Coverage limitation: ~105 of the ~170 listed clubs could not be researched within this session's browsing budget and have empty history/deals arrays. Uncovered clubs by group — Italy: cagliari, como, genoa, lecce, monza, parma, sassuolo, torino, venezia, palermo, arezzo, ascoli, avellino, benevento, carrarese, catanzaro, cesena, cremonese, empoli, hellas-verona, juve-stabia, mantova, modena, padova, pisa, sampdoria, sudtirol, vicenza, virtus-entella; England: astonvilla, bournemouth, brentford, brighton, coventry, palace, hull, ipswich, leeds, newcastle, forest, sunderland, birmingham, blackburn, bristolcity, burnley, charlton, derby, leicester, middlesbrough, millwall, norwich, oxford, portsmouth, preston, qpr, sheffwed, sheffutd, southampton, stoke, swansea, watford, wba, wolves, wrexham, westham; Spain: atletico-madrid, athletic-club, osasuna, real-sociedad, valencia, espanyol, getafe, elche, alaves, celta, levante, deportivo, racing-santander, malaga, girona, ad-ceuta, albacete-balompie, burgos-cf, cadiz-cf, cd-castellon, cd-eldense, cd-leganes, cd-tenerife, ce-sabadell, celta-fortuna, cordoba-cf, granada-cf, r-sociedad-b, rcd-mallorca, real-oviedo, real-sporting, real-valladolid, sd-eibar, ud-almeria, ud-las-palmas; Germany: hamburg, hoffenheim, stuttgart, augsburg; France L1: monaco, lyon, lille, lens, nice, strasbourg, toulouse, brest, lorient, le-mans, le-havre, paris-fc, angers, troyes; Scotland: all 12 clubs; Portugal: all 18 clubs; Netherlands: all 18 clubs; Denmark: all 12 clubs; CFG portfolio clubs: melbourne, torque, shenzhen, bahia, mumbai, yokohama.",
+  "Sevilla: presidency timeline found (Alés 2000-03, Del Nido 2003-13) but control structure of the listed SAD (shareholders ≥10%) not sourced; left empty rather than conflating presidency with ownership.",
+  "FC Zürich: no ownership source opened this session; legal form and controllers unverified.",
+  "FC Luzern: holders of the remaining 29% of FC Luzern-Innerschweiz AG and the chain above FCL Holding AG not sourced; start date of current control unknown.",
+  "US Boulogne: no sources opened; all fields empty.",
+  "Atalanta: control holder(s) between 2000 and June 2010 (before Percassi) not sourced.",
+  "Bologna: controlling owners 2000-2010 not sourced.",
+  "Arsenal: the 2018 buyout of Usmanov's Red & White Securities (30.04%) is known to have completed full Kroenke ownership but was not sourced this session, so the history entry keeps the April 2011 66.64% figure.",
+  "Napoli: the two local-press articles give differing purchase figures (~€30m vs 'more than €32m'); both kept in the note rather than averaged.",
+  "Bayern: the club's own article states the eV holds 70% of the AG, which conflicts with the commonly cited 75%; the article's figure is reported in the note and pct left null pending verification.",
+  "Several histories rely on Wikipedia/aggregator snippets (Grade C) where the underlying primary sources were not opened: Grenoble, Rodez, Dijon, Reims, Vaduz, Mechelen, Kortrijk price, Pau start date."
+ ]
+}

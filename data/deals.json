@@ -9196,5 +9196,37 @@
    "en": "The foundation profile identifies Ramírez as majority shareholder since 2005 and notes the club's insolvency at that time. The exact transaction date, share percentage and consideration were not disclosed.",
    "it": ""
   }
+ },
+ {
+  "id": "swansea-2024-11-23-0",
+  "date": "2024-11-23",
+  "club": "swansea",
+  "buyer": [
+   "swansea-football-llc",
+   "nigel-morris"
+  ],
+  "seller": [
+   "Steve Kaplan, Jason Levien, Jake Silverstein and partners"
+  ],
+  "stake_pct": 74.95,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://swanseacity.com/club/ownership-statement",
+   "https://www.swanseacity.com/news/swansea-city-afc-ownership-update",
+   "https://nation.cymru/sport/swansea-city-chairman-andy-coleman-and-partners-complete-takeover"
+  ],
+  "confidence": "A",
+  "verification": "verified",
+  "note": {
+   "en": "EFL cleared the change of majority ownership on 23 Nov 2024; buyers committed more than £20m of new money to the club. Price not disclosed.",
+   "it": "L’EFL ha approvato il cambio di proprietà il 23 novembre 2024; i compratori hanno portato oltre £20m di capitale nuovo nel club. Prezzo non comunicato."
+  }
  }
 ]

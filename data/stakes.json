@@ -397,8 +397,8 @@
   "target": "swansea",
   "pct": 68,
   "control": true,
-  "start": null,
-  "end": null,
+  "start": "2016-07",
+  "end": "2024-11-23",
   "vehicle": null,
   "sources": [
    "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
@@ -527,7 +527,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "barcelona-members-socis-of-fc-barcelona-None",
@@ -544,7 +545,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "athletic-club-members-socios-of-athletic-club-None",
@@ -1933,7 +1935,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "marseille-frank-mccourt-mccourt-global-2016-10",
@@ -2482,7 +2485,7 @@
   "target": "bayern",
   "pct": 70,
   "control": true,
-  "start": "2002",
+  "start": null,
   "end": null,
   "vehicle": null,
   "sources": [
@@ -2492,7 +2495,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "bayern-adidas-ag-2002",
@@ -4029,7 +4033,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "liverpool-tom-hicks-and-george-gillett-2007-02",
@@ -4172,7 +4177,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "tottenham-enic-lewis-family-trust-75-daniel-levy-family-tr-2001",
@@ -9584,7 +9590,8 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "kaa-gent-krospoint-2023-07-20",
@@ -11511,7 +11518,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "fc-sochaux-montbeliard-tech-pro-technology-2015-07-06",
@@ -12304,6 +12312,167 @@
   ],
   "confidence": "B",
   "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "arsenal-arsenal-dispersed-shareholders-pre2000",
+  "owner": "arsenal-dispersed-shareholders",
+  "target_type": "club",
+  "target": "arsenal",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2011-04",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_Arsenal_F.C._&_W.F.C.",
+   "https://en.wikipedia.org/wiki/Arsenal_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "manutd-manutd-plc-dispersed-pre2000",
+  "owner": "manutd-plc-dispersed",
+  "target_type": "club",
+  "target": "manutd",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2005-05",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manchester_United_F.C.",
+   "https://www.reuters.com/lifestyle/sports/short-history-manchester-uniteds-ownership-2022-11-23/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "chelsea-ken-bates-pre2000",
+  "owner": "ken-bates",
+  "target_type": "club",
+  "target": "chelsea",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2003-06",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chelsea_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "everton-bill-kenwright-true-blue-holdings-pre2000",
+  "owner": "bill-kenwright-true-blue-holdings",
+  "target_type": "club",
+  "target": "everton",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2016-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/articles/czen1w8rr03o",
+   "https://brandsownedby.com/who-owns-everton-fc/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "lazio-lazio-caretaker-bank-pool-2002",
+  "owner": "lazio-caretaker-bank-pool",
+  "target_type": "club",
+  "target": "lazio",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2004-07-19",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_SS_Lazio"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bologna-bologna-2010-consortium-zanetti-2010",
+  "owner": "bologna-2010-consortium-zanetti",
+  "target_type": "club",
+  "target": "bologna",
+  "pct": null,
+  "control": true,
+  "start": "2010",
+  "end": "2014-10-15",
+  "vehicle": null,
+  "sources": [
+   "https://apnews.com/tacopina-and-saputo-presented-as-bologna-owners-e671dcbdf2434cb6a6f99f2524913f99"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "swansea-swansea-football-llc-2024-11-23",
+  "owner": "swansea-football-llc",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 77.41,
+  "control": true,
+  "start": "2024-11-23",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://swanseacity.com/club/ownership-statement",
+   "https://www.swanseacity.com/news/swansea-city-afc-ownership-update"
+  ],
+  "confidence": "A",
+  "verification": "verified",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "swansea-nigel-morris-2024-11-23",
+  "owner": "nigel-morris",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 14.04,
+  "control": false,
+  "start": "2024-11-23",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://swanseacity.com/club/ownership-statement"
+  ],
+  "confidence": "A",
+  "verification": "verified",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "swansea-swansea-city-supporters-society-pre2000",
+  "owner": "swansea-city-supporters-society",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 7.59,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://swanseacity.com/club/ownership-statement"
+  ],
+  "confidence": "A",
+  "verification": "verified",
   "last_checked": "2026-12-03"
  }
 ]

@@ -7408,5 +7408,113 @@
    "en": "Former largest shareholder of CD Tenerife.",
    "it": ""
   }
+ },
+ {
+  "id": "arsenal-dispersed-shareholders",
+  "name": "Arsenal Holdings plc – no controlling shareholder (Hill-Wood, Fiszman, Dein, Bracewell-Smith)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "manutd-plc-dispersed",
+  "name": "Manchester United plc – listed, no controlling shareholder",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ken-bates",
+  "name": "Ken Bates",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bill-kenwright-true-blue-holdings",
+  "name": "Bill Kenwright (True Blue Holdings)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lazio-caretaker-bank-pool",
+  "name": "Caretaker managers and bank pool (after Cirio/Cragnotti collapse)",
+  "type": "other",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bologna-2010-consortium-zanetti",
+  "name": "Bologna 2010 consortium (incl. Massimo Zanetti)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "swansea-football-llc",
+  "name": "Swansea Football LLC (Andy Coleman, Brett Cravatt, Jason Cohen)",
+  "type": "entrepreneur",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "Coleman is also a DC United (MLS) investor; Cravatt and Cohen run a private-equity firm.",
+   "it": ""
+  }
+ },
+ {
+  "id": "nigel-morris",
+  "name": "Nigel Morris",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "swansea-city-supporters-society",
+  "name": "Swansea City Supporters Society Ltd",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

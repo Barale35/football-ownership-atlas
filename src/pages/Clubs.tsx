@@ -172,10 +172,10 @@ function OwnershipTree({ c }: { c: Club }) {
 function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) => void }) {
   const { lang } = useLang()
   const it = lang === 'it'
-  const periods = stakesOf('club', c.id).filter((s) => s.control && s.start).sort((a, b) => String(a.start).localeCompare(String(b.start)))
+  const periods = stakesOf('club', c.id).filter((s) => s.control && (s.start || s.pre2000)).sort((a, b) => String(a.start ?? '1999').localeCompare(String(b.start ?? '1999')))
   if (!periods.length) return <p className="px-4 py-6 text-sm text-muted">{it ? 'Nessun periodo di controllo datato.' : 'No dated control periods.'}</p>
   const y = (d: string | null) => (d ? Number(d.slice(0, 4)) + (d.length >= 7 ? (Number(d.slice(5, 7)) - 1) / 12 : 0) : 2026.95)
-  const min = Math.max(2000, Math.floor(Math.min(...periods.map((p) => y(p.start))))), max = 2027
+  const min = Math.max(2000, Math.floor(Math.min(...periods.map((p) => (p.start ? y(p.start) : 1999))))), max = 2027
   const pos = (v: number) => ((Math.max(v, min) - min) / (max - min)) * 100
   const shades = ['#0A0A0A', '#5A5A5A', '#0060F0', '#8A8A8A', '#2F2F2F', '#A3A3A3']
   const ticks = Array.from({ length: max - min + 1 }, (_, i) => min + i).filter((t) => (t - min) % (max - min > 14 ? 4 : 2) === 0)
@@ -183,9 +183,9 @@ function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) =
     <div className="px-4 py-4">
       <div className="relative h-9">
         {periods.map((p, i) => {
-          const a = pos(y(p.start)), b = pos(y(p.end))
+          const a = p.start ? pos(y(p.start)) : 0, b = pos(y(p.end))
           return (
-            <button key={p.id} onClick={() => onPick(p.start ?? '', p.end ?? '9999')} title={`${ownerById[p.owner]?.name}: ${p.start} – ${p.end ?? (it ? 'oggi' : 'today')}`}
+            <button key={p.id} onClick={() => onPick(p.start ?? '', p.end ?? '9999')} title={`${ownerById[p.owner]?.name}: ${p.start ?? (it ? 'prima del 2000' : 'before 2000')} – ${p.end ?? (it ? 'oggi' : 'today')}`}
               className="absolute top-0 h-9 overflow-hidden rounded-[3px] border border-white px-2 text-left text-[11px] text-white hover:brightness-110" style={{ left: `${a}%`, width: `${Math.max(b - a, 0.8)}%`, background: TYPE_COLOR[ownerById[p.owner]?.type] ?? shades[i % shades.length] }}>
               <span className="block truncate leading-9">{ownerById[p.owner]?.name.split(' (')[0]}</span>
             </button>

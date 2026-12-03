@@ -86,7 +86,7 @@
  },
  {
   "id": "atletico-madrid-2021-3",
-  "date": "2021",
+  "date": "2021-06-28",
   "club": "atletico-madrid",
   "buyer": [
    "ares-management-funds"
@@ -94,7 +94,7 @@
   "seller": [
    "Atletico HoldCo (new shares)"
   ],
-  "stake_pct": null,
+  "stake_pct": 33.96,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -102,20 +102,26 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "holding-level capital increase",
+  "structure": "capital_increase",
   "sources": [
+   "https://www.sportspro.com/news/finance-investment/atletico-madrid-ares-management-capital-debt-holding-company-shareholders/",
+   "https://frontofficesports.com/article/atletico-madrid-agrees-to-216m-capital-increase-with-ares/",
    "https://footballbenchmark.com/e/blog/28466/355783"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Part of a EUR 181.8m capital increase at Atletico HoldCo (holding company), giving Ares roughly a third of HoldCo; Ares' own contribution not split out. Indirect minority stake in the club.",
+   "en": "Not a share purchase: Ares Management subscribed a capital increase of €181,876,542 (972,082 shares at €187.10 each: €8.50 nominal + €178.60 premium) receiving a 33.96% stake in Atlético Madrid's new holding company. The full amount is recorded as investment commitment, not purchase price. Stake is in the holding company, not the club directly.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 181876542,
+   "currency": "EUR"
   }
  },
  {
   "id": "atletico-madrid-2026-03-4",
-  "date": "2026-03",
+  "date": "2026-03-12",
   "club": "atletico-madrid",
   "buyer": [],
   "seller": [
@@ -123,24 +129,29 @@
   ],
   "stake_pct": 55,
   "price_eur": null,
-  "implied_value_eur": null,
+  "implied_value_eur": 2500000000,
   "price_original": {
    "amount": null,
    "currency": null
   },
   "includes_debt": null,
-  "structure": "share purchase; shareholders also approved up to EUR 100m of additional equity/strategic capital",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.apollo.com/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644",
+   "https://www.reuters.com/sports/soccer/apollo-closes-acquisition-atletico-madrid-stake-2026-03-12",
+   "https://www.calcioefinanza.it/2026/03/12/apollo-azionista-maggioranza-atletico-madrid-aumento-capitale/",
    "https://forbes.es/sports/825395/apollo-adquiere-el-55-del-atletico-de-madrid-y-lo-valora-en-mas-de-2-000-millones/",
-   "https://theobjective.com/deportes/futbol/2025-11-10/gil-cerezo-atletico-madrid-apollo/",
-   "https://www.apollo.com/institutional/insights-news/pressreleases/2025/11/atl-tico-de-madrid-to-welcome-apollo-sports-capital-as-majority-shareholder-3184397",
-   "https://www.apollo.com/institutional/insights-news/pressreleases/2026/03/apollo-sports-capital-completes-transaction-to-become-majority-shareholder-of-atl-tico-de-madrid-3254644"
+   "https://theobjective.com/deportes/futbol/2025-11-10/gil-cerezo-atletico-madrid-apollo/"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Announced 10 Nov 2025, closed 12 Mar 2026 (Apollo). Terms not disclosed. Reported valuations differ: about EUR 2.2bn / USD 2.55bn (Sportico via Sportcal) and over EUR 2bn (Forbes Espana). Stake % is a press figure.",
+   "en": "Apollo's own press release (grade A) confirms Apollo Sports Capital completed the acquisition of a majority (55%) stake from Quantum Pacific, Ares Management, Miguel Ángel Gil and Enrique Cerezo on 2026-03-12, but discloses no price. Sources close to the deal (Reuters, via Expansión; Calcio e Finanza) value the club at approximately €2.5bn including debt — recorded as implied 100% valuation; the actual consideration for the 55% was not stated, so price is null. Calcio e Finanza also mentions a capital increase of up to €100m alongside the deal.",
    "it": ""
+  },
+  "implied_value_100pct": {
+   "amount": 2500000000,
+   "currency": "EUR"
   }
  },
  {
@@ -464,7 +475,7 @@
  },
  {
   "id": "atalanta-2022-02-1",
-  "date": "2022-02",
+  "date": "2022-02-19",
   "club": "atalanta",
   "buyer": [],
   "seller": [
@@ -478,14 +489,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Purchase of 55% of the holding La Dea Srl, which then held about 86% of Atalanta",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.ansa.it/sito/notizie/sport/calcio/2022/02/19/businessman-pagliuca-acquista-il-55-dellatalanta_b4831d67-62fc-4ea6-81df-2c350e642e1c.html",
+   "https://www.reuters.com/lifestyle/sports/investors-led-by-boston-celtics-co-owner-buy-into-italy-soccer-club-atalanta-2022-02-19",
+   "https://www.ilfoglio.it/economia/2022/02/21/news/il-capolavoro-di-percassi-che-con-latalanta-ha-venduto-un-pezzo-di-cuore--147231",
    "https://www.calcioefinanza.it/2022/02/19/cessione-atalanta-ufficiale-pagliuca/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Announced 19 Feb 2022; price not disclosed. Look-through stake in Atalanta at the time about 47% (55% x 86%), not stated by the source.",
+   "en": "Consideration not disclosed by the club. Sources conflict: ANSA reports 'more than €400m' for 55% of La Dea Srl (the Percassi sub-holding owning ~86% of Atalanta); Il Foglio says €270–280m for that 55%; Reuters cites sources valuing Atalanta at ~€500m including debt. No grade-A figure, so price is null with all figures reported. Stake is 55% of La Dea Srl (indirect stake in the club).",
    "it": ""
   }
  },
@@ -599,13 +613,13 @@
  },
  {
   "id": "fiorentina-2019-06-0",
-  "date": "2019-06",
+  "date": "2019-06-06",
   "club": "fiorentina",
   "buyer": [],
   "seller": [
    "Della Valle family"
   ],
-  "stake_pct": null,
+  "stake_pct": 100,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -613,14 +627,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/",
+   "https://sport.sky.it/calciomercato/2019/06/04/fiorentina-news-commisso-della-valle",
+   "https://www.gazzetta.it/en/football/teams/fiorentina/transfer-market/19-08-2026/fiorentina-receive-100m-boost-from-commisso-family-after-rocco-s-death.shtml",
    "https://www.ilpost.it/2019/06/06/fiorentina-commisso/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price estimated at 160-170m (range, not disclosed officially), covering players, corporate structures and brand. Stake not stated.",
+   "en": "Deal terms officially undisclosed. Sources conflict: Reuters reported ~€160m; Sky Sport reported an agreement at €170m; Gazzetta dello Sport (2026) states Commisso paid €143m for the shares with a final deal valuation of €170m including closing costs. No grade-A figure, so price is null with all three reported.",
    "it": ""
   }
  },
@@ -799,7 +816,7 @@
  },
  {
   "id": "inter-2024-05-3",
-  "date": "2024-05",
+  "date": "2024-05-22",
   "club": "inter",
   "buyer": [],
   "seller": [
@@ -813,17 +830,18 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Enforcement of pledge on Great Horizon S.à r.l. shares by Security Agent GLAS Trust after non-repayment of a 3-year loan (275m at 12%, May 2021) maturing 21 May 2024, with ~395m outstanding",
+  "structure": "debt_for_equity",
   "sources": [
+   "https://www.inter.it/en/news/corporate-communication-05-23-2024",
+   "https://www.reuters.com/sports/soccer/soccer-oaktree-says-it-has-taken-ownership-inter-milan-after-missed-payment-2024-05-22/",
+   "https://www.milbank.com/en/news/milbank-advises-oaktree-capital-management-in-assuming-ownership-of-inter-milan-football-club.html",
    "https://inter.it/en/news/corporate-communication-05-23-2024",
-   "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/",
-   "https://www.calcioefinanza.it/?p=153630",
-   "https://www.cbssports.com/soccer/news/inter-sale-what-takeover-by-american-fund-oaktree-means-for-the-serie-a-champions"
+   "https://www.agi.it/sport/news/2024-05-22/ufficiale-l-inter-di-oaktree-26486028/"
   ],
   "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "No cash price: debt-for-control enforcement. 395m is the outstanding loan, not a valuation.",
+   "en": "No purchase price: Oaktree took indirect control of 99.6% of Inter on 2024-05-22 by enforcing its pledge over the Luxembourg holding chain (68.55%) after Suning/Zhang failed to repay a loan with an outstanding balance of approximately €395m, plus a receiver sale of LionRock's 30.01%. The €395m is the defaulted loan balance (confirmed by Inter's own communication and Milbank), not a price paid or debt assumed in a purchase; price stays null.",
    "it": ""
   }
  },
@@ -887,7 +905,7 @@
  },
  {
   "id": "milan-2018-07-1",
-  "date": "2018-07",
+  "date": "2018-07-10",
   "club": "milan",
   "buyer": [
    "elliott"
@@ -903,16 +921,18 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Debt default / enforcement of pledge over shares after Li failed to repay a 32m advance for a capital increase; total exposure 303m loan+bonds",
+  "structure": "debt_for_equity",
   "sources": [
+   "https://editorial.uefa.com/resources/025c-0f121caf7f0c-a81ed31365f5-1000/cas_2018_a_5808_ac_milan_v_uefa.pdf",
+   "https://www.ansa.it/sito/notizie/sport/calcio/2018/07/10/singer-si-e-preso-il-milancon-elliott-al-top-in-europa_a9561ac1-718b-4bd9-acb1-faba25f21876.html",
+   "https://en.wikipedia.org/wiki/Elliott_Investment_Management",
    "https://www.calcioefinanza.it/2026/01/31/quanto-ha-guadagnato-elliott-milan-singer/",
-   "https://www.football-italia.net/124293/official-elliott-now-own-milan",
-   "https://www.insideworldfootball.com/2018/07/12/elliott-takes-control-ac-milan-throws-club-another-e50m/"
+   "https://www.football-italia.net/124293/official-elliott-now-own-milan"
   ],
-  "confidence": "B",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "No price. Elliott then injected ~50m immediately and about 538m in total.",
+   "en": "No cash purchase price: Elliott took control of Rossoneri Sport Investment Lux (99.93% of AC Milan) on 2018-07-10 after Yonghong Li defaulted on Elliott's financing; confirmed by the CAS award (grade A) and Elliott's own statement (via ANSA). Wikipedia states Li defaulted on a €415m debt to Elliott; that figure is enforcement of a loan, not a purchase price, so price stays null.",
    "it": ""
   }
  },
@@ -979,7 +999,7 @@
  },
  {
   "id": "monza-2025-09-1",
-  "date": "2025-09",
+  "date": "2025-09-25",
   "club": "monza",
   "buyer": [
    "blv"
@@ -988,23 +1008,25 @@
    "Fininvest"
   ],
   "stake_pct": 80,
-  "price_eur": null,
+  "price_eur": 30000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 30000000,
+   "currency": "EUR"
   },
   "includes_debt": true,
-  "structure": "Two-step sale of 100%: 80% at first closing 25 Sept 2025, 20% by June 2026",
+  "structure": "share_purchase",
   "sources": [
+   "https://global.espn.com/football/story/_/id/46379053/adriano-galliani-berlusconi-monza-us-takeover",
+   "https://www.acmonza.com/en/news/beckett-layne-ventures-finalizes-the-acquisition-of-ac-monza/",
+   "https://www.ansa.it/english/news/sports/2025/09/25/berlusconi-family-completes-sale-of-monza_1607456d-01b7-486f-9fb0-b92ecc46cc72.html",
    "https://en.ilsole24ore.com/art/monza-officially-passes-us-fund-beckett-layne-ventures-AH887MpC",
-   "https://www.calcioefinanza.it/?p=204212",
-   "https://www.calciomercato.com/notizie/monza-ufficiale-la-cessione-del-100-delle-quote-del-club-il-comunicato/blt5e0047dffbb84a7f"
+   "https://www.calcioefinanza.it/?p=204212"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Il Sole 24 Ore: deal based on an enterprise value of approximately 45m and equity value of 30m for 100% (\"approximately\"); price for the 80% not disclosed.",
+   "en": "Officially undisclosed; ESPN reports BLV 'is paying a reported €30 million' with control of an 80% stake transferred at the first closing on 2025-09-25 (residual 20% by June 2026). Ansa and BeBeez report the deal values Monza at ~€45m including debts — a different concept, noted; implied_value_100pct left null since the €45m includes debt. Date: our database says 2025-09; first closing 2025-09-25.",
    "it": ""
   }
  },
@@ -1040,7 +1062,7 @@
  },
  {
   "id": "parma-2020-09-0",
-  "date": "2020-09",
+  "date": "2020-09-18",
   "club": "parma",
   "buyer": [
    "krause"
@@ -1049,22 +1071,25 @@
    "Nuovo Inizio (Parma entrepreneurs)"
   ],
   "stake_pct": 90,
-  "price_eur": null,
+  "price_eur": 26990100,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 26990100,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "Also 99% of Progetto Stadio Parma srl",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.calcioefinanza.it/2024/10/21/quanto-ha-speso-krause-per-il-parma/",
+   "https://www.reuters.com/sports/soccer-parma-taken-over-by-us-based-krause-group-2020-09-18/",
+   "https://www.desmoinesregister.com/story/money/business/2020/09/15/kum-go-owners-krause-group-bid-italian-soccer-team-parma/5803987002/",
    "https://www.calcioefinanza.it/2020/09/18/ufficiale-krause-e-il-nuovo-proprietario-del-parma/",
    "https://www.calcioefinanza.it/2024/10/09/krause-sale-al-99-del-parma-nuovo-inizio-esce-dal-club/"
   ],
-  "confidence": "B",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Deed signed 18 Sept 2020. Price not disclosed; a 2024 article refers to \"about 100m\" in connection with the 2020 transaction without saying whether it is price or total commitment.",
+   "en": "Calcio e Finanza, consulting official company documents, states Krause Group paid exactly €26,990,100 for 90% of Parma Calcio 1913 (price already set in 2020). Conflicting valuation reports (FT/Forbes: deal 'valued the club at over $100m/€100m') refer to a broader valuation including commitments, not the share price, and are noted but not adopted; implied 100% value left null since no source states it for the equity alone.",
    "it": ""
   }
  },
@@ -1184,7 +1209,7 @@
  },
  {
   "id": "venezia-2020-02-0",
-  "date": "2020-02",
+  "date": "2020-02-18",
   "club": "venezia",
   "buyer": [
    "vfc"
@@ -1200,14 +1225,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.legab.it/news/67530-2",
+   "https://borsaefinanza.it/duncan-niederauer-chi-e-presidente-venezia-patrimonio/",
+   "https://www.corrieredellosport.it/news/calcio/serie-b/venezia/2020/02/19-66934227/venezia_nuova_proprieta_via_tacopina_ecco_niederauer",
    "https://www.calcioefinanza.it/?p=56742"
   ],
-  "confidence": "B",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "Club statement (via Lega B) confirms VFC Newco 2020 LLC acquired 100% of Venezia FC on 2020-02-18; no price disclosed. A single grade-C source (Calcio e Finanza/borsaefinanza) says the Newco took over 100% 'for a figure close to €20m overall'; given the vague wording and single source, price is set to null (undisclosed).",
    "it": ""
   }
  },
@@ -1618,7 +1646,7 @@
  },
  {
   "id": "psg-2023-12-3",
-  "date": "2023-12",
+  "date": "2023-12-07",
   "club": "psg",
   "buyer": [
    "arctos-partners"
@@ -1627,22 +1655,25 @@
    "Qatar Sports Investments"
   ],
   "stake_pct": 12.5,
-  "price_eur": null,
+  "price_eur": 530000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 530000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "minority sale",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.reuters.com/sports/soccer/us-private-equity-group-arctos-acquires-minority-stake-psg-2023-12-07/",
+   "https://www.france24.com/en/live-news/20231207-us-firm-arctos-partners-acquires-minority-stake-in-paris-saint-germain-club",
+   "https://www.nytimes.com/athletic/5120171/2023/12/07/psg-us-investment-takeover/",
    "https://uk.finance.yahoo.com/news/soccer-u-private-equity-group-141406467.html",
    "https://www.bloomberg.com/news/articles/2023-12-07/paris-saint-germain-valued-at-4-billion-after-selling-stake"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed. Reported valuation about EUR 4bn (FT/Bloomberg, people familiar). Announced 7 Dec 2023.",
+   "en": "Officially undisclosed (club/PSG gave no figures). A source close to QSI told AFP that Arctos took 12.5% at a €4.25bn valuation, putting the investment at about €530m; L'Équipe (via Calcio e Finanza) states €531.25m. The ~€530m AFP figure is adopted. Implied 100% valuation conflicts across grade-B sources: €4bn (FT via Reuters, Bloomberg, ESPN) vs €4.25bn (The Athletic, AFP), so implied_value_100pct is null with both noted.",
    "it": ""
   }
  },
@@ -1704,7 +1735,7 @@
  },
  {
   "id": "lyon-2022-12-0",
-  "date": "2022-12",
+  "date": "2022-12-19",
   "club": "lyon",
   "buyer": [
    "eagle-football-holdings-bidco-john-textor"
@@ -1713,22 +1744,29 @@
    "Pathé (SOJER, OJEJ), IDG European Sports Investment, Holnest (Aulas)"
   ],
   "stake_pct": 77.49,
-  "price_eur": null,
+  "price_eur": 327358102,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 327358102,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "secondary purchase of 39,201,514 shares + OSRANEs at EUR 3.00/share plus reserved capital increase of EUR 85,999,998",
+  "structure": "share_purchase",
   "sources": [
+   "https://live.euronext.com/en/products/equities/company-news/2022-12-19-closing-transactions-eagle-football",
+   "https://www.sportspromedia.com/news/olympique-lyon-john-textor-eagle-football-ligue-one-acquisition/",
+   "https://theesk.org/2026/06/29/the-analysis-series-olympique-lyonnais-two-ownership-transactions-the-2022-eagle-football-john-textor-acquisition-and-the-2026-michele-kang-olympe-bidco-acquisition/",
    "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307468807_20221223.pdf"
   ],
   "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Per-share price EUR 3.00 disclosed; the filing does not state a total consideration, so price_eur left null. stake_pct is the resulting holding (77.49% of capital, 75.54% of voting rights), not the block acquired.",
+   "en": "Price computed from OL Groupe's closing release (Euronext, 19 Dec 2022): 39,201,514 shares at €3.00 and 789,824 OSRANEs at €265.57 = €327,358,102. OL Groupe's Euronext closing release (grade A) states Eagle acquired 39,201,514 OL Groupe shares at €3.00 per share and 789,824 OSRANEs at €265.57 per OSRANE from Pathé, IDG Capital and Holnest, giving 77.49% non-diluted. No aggregate total is stated in the filing, so price is left null rather than computed; a grade-C source (The Esk) aggregates ~€327.4m. Eagle also committed to an €86m capital increase (kept separate). Implied valuation conflicts (The Esk: €884m enterprise value post-capital-increase / ~€529.5m equity at €3/share; Inside World Football: ~€800m), so implied_value_100pct is null.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 86000000,
+   "currency": "EUR"
   }
  },
  {
@@ -2016,7 +2054,7 @@
  },
  {
   "id": "toulouse-2020-07-0",
-  "date": "2020-07",
+  "date": "2020-07-20",
   "club": "toulouse",
   "buyer": [
    "redbird"
@@ -2025,28 +2063,31 @@
    "Olivier Sadran"
   ],
   "stake_pct": 85,
-  "price_eur": null,
+  "price_eur": 10691712,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 10691712,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "acquisition of majority stake",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.globenewswire.com/news-release/2020/07/20/2064187/0/en/redbird-capital-partners-acquires-majority-stake-in-toulouse-football-club.html",
+   "https://deals.footballbusinessdesk.com/deals/redbird-toulouse-2020",
+   "https://www.lequipe.fr/Football/Article/A-toulouse-trois-ans-d-idylle-avec-redbird/1393893",
    "https://www.tendanceouest.com/actualite-367687-foot-le-toulouse-fc-l2-vendu-au-fonds-americain-redbird.html",
    "https://www.unquote.com/france/official-record/3020317/redbird-capital-acquires-toulouse-football-club"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed; L'Équipe had previously reported EUR 20m (cited by AFP) - unconfirmed, so price_eur left null. Announced 20 Jul 2020.",
+   "en": "Officially undisclosed at announcement. Company filings cited by Football Business Desk state Toulouse Loisirs sold 113,762 shares of Toulouse Football Club to FootballCo B.V. for €10,691,712 (the 85% stake); L'Équipe later described 'a little over €10 million'. Earlier media estimates of €20m (L'Équipe pre-close) are noted but superseded by the filing figure. Implied 100% value not stated by any source, so null.",
    "it": ""
   }
  },
  {
   "id": "lorient-2023-01-0",
-  "date": "2023-01",
+  "date": "2023-01-13",
   "club": "lorient",
   "buyer": [
    "foley"
@@ -2062,20 +2103,23 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "significant minority stake with option to invest further",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.barrons.com/news/bournemouth-owner-bill-foley-buys-stake-in-french-club-lorient-01673613009",
+   "https://www.sportspro.com/news/finance-investment/bill-foley-lorient-investment-ownership-stake-ligue-1-bournemouth/",
+   "https://www.cannaeholdings.com/news-releases/news-release-details/black-knight-football-club-led-managing-general-partner-william",
    "https://www.nhl.com/goldenknights/news/black-knight-football-club-fc-lorient-announce-strategic-partnership-339887390"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Announced 12 Jan 2023; percentage and price not disclosed. Seller inferred (Féry was owner) - release does not name a seller.",
+   "en": "Undisclosed: FC Lorient and Cannae Holdings announced Black Knight Football's 'significant minority ownership interest' on 2023-01-13; the percentage and value were not revealed. SportsPro reports the Daily Mail claimed an initial ~33% stake, but this was never officially confirmed, so stake is left as reported-only.",
    "it": ""
   }
  },
  {
   "id": "lorient-2026-01-1",
-  "date": "2026-01",
+  "date": "2026-01-28",
   "club": "lorient",
   "buyer": [
    "foley"
@@ -2083,23 +2127,26 @@
   "seller": [
    "Loïc Féry"
   ],
-  "stake_pct": null,
-  "price_eur": null,
+  "stake_pct": 60,
+  "price_eur": 60000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 60000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "contribution of Féry's stake into BKFC in exchange for BKFC shares (reported intent)",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.cannaeholdings.com/node/12936/pdf",
+   "https://deals.footballbusinessdesk.com/deals/black-knight-football-fc-lorient-2026",
+   "https://apnews.com/article/lorient-ligue-1-black-knight-ce35a2db5e8dc3d1c6429edd9d7cd480",
    "https://www.foxsports.com/articles/soccer/black-knight-becomes-sole-shareholder-of-ligue-1-lorient-as-part-of-multiclub-ownership-strategy",
    "https://www.foxsports.com/articles/soccer/president-of-ligue-1-club-lorient-plans-to-fold-stake-into-black-knight-football-club-group"
   ],
-  "confidence": "B",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed. BKFC becomes 100% owner; Féry becomes BKFC shareholder. Exact share-swap mechanics not stated.",
+   "en": "Cannae Holdings (NYSE: CNNE) press release, 2026-01-28 (grade A as issuer statement): Black Knight Football Club purchased the remaining 60% equity interest in FC Lorient from Loïc Féry for total consideration of approximately €60m, becoming sole shareholder (Football Business Desk cites the release; AP confirms the takeover). A grade-C source (BrandsOwnedBy) gives £52.114m for the same stake — noted as a discrepancy/currency variant, not adopted.",
    "it": ""
   }
  },
@@ -4139,7 +4186,7 @@
  },
  {
   "id": "mancity-2022-11-5",
-  "date": "2022-11",
+  "date": "2022-11-28",
   "club": "mancity",
   "buyer": [
    "silverlake"
@@ -4147,7 +4194,7 @@
   "seller": [
    "China Media Capital"
   ],
-  "stake_pct": 7.24,
+  "stake_pct": 3.62,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -4155,14 +4202,17 @@
    "currency": null
   },
   "includes_debt": false,
-  "structure": "Secondary purchase split equally; Silver Lake to more than 18%, CMC to c.1%",
+  "structure": "share_purchase",
   "sources": [
+   "https://multiples.vc/private-comps/city-football-group",
+   "https://www.sportcal.com/news/silver-lake-expands-city-football-group-stake-to-18-with-cmc-stepping-back/",
+   "https://www.calcioefinanza.it/2022/11/25/silver-lake-city-football-group/",
    "https://www.insideworldfootball.com/2022/11/28/silver-lake-buys-second-tranche-cmc-shares-man-city-owner-city-football-group/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "CFG shareholder deal, recorded on club id mancity: the target is City Football Group Ltd (parent of Manchester City and the other CFG clubs), not Manchester City FC directly. 'No value has been put on the acquisition'.",
+   "en": "Undisclosed: in November 2022 China Media Capital sold its 7.24% block in City Football Group, split equally between Silver Lake and Sheikh Mansour's Newton Investment and Development; no price or valuation was disclosed by CFG or Silver Lake (Calcio e Finanza). Stake corrected to ~3.62% for Silver Lake (half of the 7.24% block); our database's 7.24% appears to reflect the whole CMC block, not Silver Lake's purchase. This is a secondary sale of CFG shares, not a direct Man City stake.",
    "it": ""
   }
  },
@@ -4592,7 +4642,7 @@
  },
  {
   "id": "girona-2020-08-1",
-  "date": "2020-08",
+  "date": "2020-08-28",
   "club": "girona",
   "buyer": [
    "marcelo-claure"
@@ -4608,15 +4658,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisizione di una partecipazione azionaria nel gruppo Girona Football Group. La nuova struttura dichiarata era CFG 47%, Claure 35% e Girona Football Group 16%.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.gironafc.cat/en/news/marcelo-claure-strengthen-the-girona-fc-project",
+   "https://www.cityam.com/who-owns-girona-now-how-much-did-city-football-group-pay-in-2017/",
    "https://statics-maker.llt-services.com/gir/documents/2026/02/11/b927fc0d-ed55-40e4-9d7c-aac4aba8e50a-814.pdf",
    "https://www.gironafc.cat/en/historia"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "[external AI research] Le percentuali della struttura iniziale differiscono leggermente dalle percentuali risultanti dai conti 2024/25.",
+   "en": "Club announcement confirms Claure bought 35% of the shares (from Pere Guardiola's holding), leaving CFG at 47% and Girona Football Group at 16%. Fee undisclosed (City AM: 'sold for an undisclosed fee'). Post-deal shareholding split differs slightly between the club announcement (47/35/16) and Diari de Girona (51/35/15); club statement preferred.",
    "it": ""
   }
  },
@@ -4945,7 +4997,7 @@
  },
  {
   "id": "fulham-2013-07-0",
-  "date": "2013-07",
+  "date": "2013-07-12",
   "club": "fulham",
   "buyer": [
    "khan"
@@ -4961,15 +5013,18 @@
    "currency": "GBP"
   },
   "includes_debt": false,
-  "structure": "100% acquisition, debt-free",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.com/sport/football/23297785",
+   "https://www.nytimes.com/athletic/5923137/2024/11/18/premier-league-investment-owner-ranking/",
+   "https://edition.cnn.com/2013/07/12/sport/football/fulham-al-fayed-khan/index.html",
    "https://legalclarity.org/who-owns-fulham-fc-the-khan-family-explained/",
    "https://www.fulhamweb.co.uk/mohamed-al-fayed-sells-fulham-fc-to-shahid-khan.aspx"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "[external AI research] Reported estimates £150-200m but not officially confirmed; null used",
+   "en": "Officially undisclosed: Khan called the price 'highly confidential'. Sources disagree: BBC reported £150m–£200m; The Athletic states £150m; CNN reported ~$225–230m. Per conflict rule price is null; the £150m–£200m range and The Athletic's £150m are reported here without adopting either.",
    "it": ""
   }
  },
@@ -5003,7 +5058,7 @@
  },
  {
   "id": "leeds-2023-07-0",
-  "date": "2023-07",
+  "date": "2023-07-17",
   "club": "leeds",
   "buyer": [
    "49ers"
@@ -5011,23 +5066,30 @@
   "seller": [
    "Andrea Radrizzani"
   ],
-  "stake_pct": null,
+  "stake_pct": 100,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
+   "amount": 170000000,
    "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": "Full takeover completing prior minority stake",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.com/sport/football/66228583",
+   "https://www.nytimes.com/athletic/4598069/2023/07/17/leeds-takeover-49ers-enterprises/",
+   "https://www.nytimes.com/athletic/4588627/2023/06/09/what-does-49ers-enterprises-takeover-mean-for-leeds-united/",
    "https://legalclarity.org/who-owns-leeds-united-current-owners-and-investors/"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "[external AI research] Reported valuation ~£170m at time but not confirmed as exact equity price",
+   "en": "EFL approved the 49ers Enterprises takeover, reported by the BBC at £170m. The Athletic states the 100% buy-out from Andrea Radrizzani values Leeds at around £170m (49ers already held 44% since 2021); The Athletic also quotes $209m as what the club would have cost 'starting from scratch' — a different concept, noted not adopted. £170m is a widely reported, not officially confirmed, figure that serves as both the deal value and the stated 100% valuation.",
    "it": ""
+  },
+  "implied_value_100pct": {
+   "amount": 170000000,
+   "currency": "GBP"
   }
  },
  {
@@ -5380,7 +5442,7 @@
  },
  {
   "id": "le-havre-2025-06-1",
-  "date": "2025-06",
+  "date": "2025-06-01",
   "club": "le-havre",
   "buyer": [
    "blue-crow-sports-group"
@@ -5396,15 +5458,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Cession de la société luxembourgeoise détentrice de la majorité (Football Club Investment), et non une cession directe des actions du club. Signature rapportée le 2025-06-27 (« c'est signé ») ; présentation publique le 2025-07-02.",
+  "structure": "share_purchase",
   "sources": [
+   "https://financialfootball.de/en/club/le-havre-ac/",
    "https://www.leparisien.fr/sports/football/ligue-1/ligue-1-le-havre-vendu-au-fonds-dinvestissement-americain-blue-crow-sports-group-27-06-2025-SLQBUREJOJAAFIGDQJVVYWIOCA.php",
    "https://www.ouest-france.fr/sport/football/le-havre-ac/le-havre-ac-le-nouveau-proprietaire-du-club-blue-crow-souhaite-stabiliser-lequipe-en-ligue-1-2fc9c8ae-5737-11f0-9771-bf42ae6be7a5"
   ],
-  "confidence": "B",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "[external AI research] Montant non communiqué. Écart de libellé du pourcentage : 96 % (Ouest-France) contre 96,21 % (AFP).",
+   "en": "Undisclosed: Financial Football (Swiss Ramble-affiliated analysis) records Blue Crow Sports Group (Jeff Luhnow) as 96.21% largest shareholder of Le Havre AC since June 2025 and explicitly states 'purchase price not published'; names of small shareholders also not given. Single specialist source for the stake figure, hence confidence C.",
    "it": ""
   }
  },
@@ -5693,7 +5756,7 @@
  },
  {
   "id": "cesena-2021-12-0",
-  "date": "2021-12",
+  "date": "2021-12-20",
   "club": "cesena",
   "buyer": [
    "jrl-investment-partners-llc"
@@ -5702,27 +5765,29 @@
    "Holding CFC S.p.A."
   ],
   "stake_pct": 60,
-  "price_eur": null,
+  "price_eur": 1800000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 1800000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "Acquisition of 60% of Cesena FC.",
+  "structure": "share_purchase",
   "sources": [
+   "https://sport.sky.it/calcio/serie-c/2021/12/20/cesena-calcio-jrl-investment-partners-llc",
+   "https://corrieredibologna.corriere.it/bologna/altro-sport/21_dicembre_20/cesena-calcio-diventa-americano-condor-agostini-cda-d9f94014-61ba-11ec-b6ae-1369014436a7.shtml",
    "https://www.cesenafc.com/it/society/news/la-jrl-investment-partners-llc-acquisisce-il-60-percent-del-cesena-fc"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club announcement does not disclose the consideration.",
+   "en": "Sky Sport and Corriere della Sera/Corriere di Bologna report JRL Investment Partners (Robert Lewis, John Aiello) paid €1.8m for 60% of Cesena FC from Holding CFC SpA; club statement confirms the transfer but not the price.",
    "it": ""
   }
  },
  {
   "id": "cesena-2022-11-1",
-  "date": "2022-11",
+  "date": "2022-11-28",
   "club": "cesena",
   "buyer": [
    "jrl-investment-partners-llc"
@@ -5738,14 +5803,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of the remaining shares; JRL became sole shareholder.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.cesenafc.com/en/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc",
+   "https://www.corriereromagna.it/sport/calcio/cesena/calcio-c-adesso-c-e-anche-la-firma-il-cesena-e-tutto-della-jrl-acquisito-il-restante-40-dalla-holding-cfc-MXCR427964",
    "https://www.cesenafc.com/it/society/news/jrl-investment-partners-llc-diventa-socio-unico-del-cesena-fc"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club announcement does not disclose the consideration.",
+   "en": "Undisclosed: club statement confirms the transfer of the remaining 40% from Holding CFC SpA to JRL Investment Partners LLC (making it sole owner) on 2022-11-28; CorrierRomagna reports only that the offer was 'deemed adequate' by the holding, with no figure disclosed.",
    "it": ""
   }
  },
@@ -5789,21 +5856,24 @@
    "Maurizio Setti"
   ],
   "stake_pct": 100,
-  "price_eur": null,
+  "price_eur": 75000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 75000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "Acquisition of 100% of the club.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc",
+   "https://www.calcioefinanza.it/2025/01/15/chi-e-presidio-investors-verona/",
+   "https://www.reuters.com/sports/soccer/us-presidio-investors-takes-over-italys-hellas-verona-2025-01-15/",
    "https://www.hellasverona.it/en/news/presidio-investors-finalize-the-acquisition-of-hellas-verona-fc?cat=669"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The official announcement does not disclose the consideration or treatment of debt.",
+   "en": "Officially undisclosed (club/Presidio statement gives no figure). Calcio e Finanza and Inside World Football report Presidio paid/raised about €75m for the 100% controlling stake, with further relegation-avoidance bonuses; Reuters' source values the club at €120–130m including debts. The ~€75m reported figure is adopted; the €120–130m valuation (different concept, includes debt) is noted and implied_value_100pct left null. Date: closing announced 2025-01-15 (our database says 2025-01-16).",
    "it": ""
   }
  },
@@ -6250,18 +6320,21 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 6000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": "Acquisition of HFC Holdings Limited's 60% shareholding, followed by capital investment and conversion of an outstanding mortgage into share capital.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.reuters.com/article/us-soccer-scotland-hib-idUSKCN1TX1D7",
+   "https://dailybusinessgroup.co.uk/2019/07/tycoon-poised-for-hibs-deal-rogic-on-zenit-radar/",
+   "https://www.edinburghlive.co.uk/sport/football/ron-gordon-net-worth-hibs-16523414",
    "https://find-and-update.company-information.service.gov.uk/company/SC005323/filing-history/MzI2MTYwNzM4MGFkaXF6a2N4/document#page=5"
   ],
-  "confidence": "A",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "The accounts disclose a £2,262,006 mortgage conversion and a separate £1.25 million cash investment after the acquisition. These amounts are not identified as the purchase consideration for the 60% shareholding.",
+   "en": "Officially undisclosed. Scottish press (Daily Business, Edinburgh Live) reported Gordon paid 'in the region of £6m' for the majority stake from Tom Farmer and Rod Petrie via Bydand/Byland Sports; Reuters confirmed the takeover but no price, and noted a seven-figure cash injection into the club (amount unspecified). Exact stake not stated in sources (our data says 60%); price is a single local-press figure, hence confidence C.",
    "it": ""
   }
  },
@@ -6361,29 +6434,40 @@
    "andrew-cavenagh"
   ],
   "seller": [],
-  "stake_pct": null,
+  "stake_pct": 51,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 75000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": "Acquisition of a majority shareholding. A separate £20 million investment commitment was announced, subject to shareholder approval.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.nfl.com/news/u-s-group-including-49ers-enterprises-buys-majority-stake-of-glasgow-club-rangers",
+   "https://www.thenational.scot/sport/25203842.rangers-takeover-price-revealed-club-value-laid-bare",
+   "https://www.sportcal.com/newsletters/deal-focus-rangers-acquired-by-49ers-backed-cavenagh-consortium/",
    "https://find-and-update.company-information.service.gov.uk/company/SC437060/persons-with-significant-control",
    "https://www.rangers.co.uk/article/rangers-football-club-announces-new-majority-ownership/6cgvZMFmPnn3uwA9RolPq4?pubDate=20250531"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The official club announcement confirms the change of majority ownership but does not state the purchase consideration or exact percentage. The £20 million commitment is a separate investment commitment, not a disclosed acquisition price.",
+   "en": "Officially undisclosed (Rangers: 'the purchase price was not disclosed'). ITV News (via The National) and Sportcal report the Cavenagh/49ers Enterprises consortium paid in the region of £75m for a 51% stake, valuing the club at nearly £150m; the club separately committed the new investors to an immediate £20m investment (kept separate from the price). Reported figures, not official.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 20000000,
+   "currency": "GBP"
+  },
+  "implied_value_100pct": {
+   "amount": 150000000,
+   "currency": "GBP"
   }
  },
  {
   "id": "st-johnstone-2024-07-0",
-  "date": "2024-07",
+  "date": "2024-07-08",
   "club": "st-johnstone",
   "buyer": [
    "saints-in-america-llc"
@@ -6391,7 +6475,7 @@
   "seller": [
    "Geoff Brown"
   ],
-  "stake_pct": 76,
+  "stake_pct": 75,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -6399,15 +6483,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Transfer of a controlling 76% shareholding to the Adam Webb-led ownership vehicle.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.com/sport/football/articles/cv2g7qzw19xo",
+   "https://www.skysports.com/football/news/13175105/st-johnstone-american-adam-webb-completes-takeover-of-scottish-premiership-club",
    "https://find-and-update.company-information.service.gov.uk/company/SC007629/persons-with-significant-control",
    "https://www.perthstjohnstonefc.co.uk/member/adam-webb/"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club confirms completion in July 2024. No purchase price or debt treatment was disclosed in the opened sources.",
+   "en": "Undisclosed: Adam Webb (Saints in America) completed the purchase of Geoff Brown's holding in July 2024; no price was disclosed. Stake discrepancy: BBC and Sky state Webb bought Brown's 75% holding, versus 76% in our database. 'Net proceeds' of the sale are to be invested by Brown in a community hub (not a club investment commitment).",
    "it": ""
   }
  },
@@ -6516,20 +6602,22 @@
   "includes_debt": null,
   "structure": "Agreement for a majority stake. Percentage and price not disclosed. Members approved SDUQ-to-SAD conversion on 2026-11-27.",
   "sources": [
+   "https://www.krausegroup.com/krause-group-to-acquire-majority-stake-in-casa-pia-ac/",
+   "https://www.calcioefinanza.it/2026/07/21/krause-group-azionista-maggioranza-casa-pia/",
+   "https://db.marising.com/clubs/pt-casa-pia",
    "https://casapiaac.pt/noticia?n=355",
-   "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac",
-   "https://www.ojogo.pt/futebol/artigo/casa-pia-aprova-transformacao-em-sad-e-mantem-ligacao-ao-krause-group/18153210"
+   "https://www.krausegroup.com/news/krause-group-to-acquire-majority-stake-in-casa-pia-ac"
   ],
   "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Company release describes an agreement subject to customary conditions. Club and O Jogo later speak of it as already a majority.",
+   "en": "Undisclosed and not yet closed: Krause Group's own announcement (2026-07-17) is an agreement to acquire a majority ownership stake in Casa Pia AC, subject to regulatory approvals and the club company's conversion into a SAD; no price, exact stake percentage or commitment disclosed (Krause statement is grade A for the deal's existence; Clubs DB confirms no money terms are public and completion was not verified as of October/November 2026).",
    "it": ""
   }
  },
  {
   "id": "estoril-praia-2026-0",
-  "date": "2026",
+  "date": "2026-01-01",
   "club": "estoril-praia",
   "buyer": [
    "pitville-three-limited"
@@ -6547,12 +6635,13 @@
   "includes_debt": null,
   "structure": "Change of registered holder inside the same group. Not described as a third-party sale.",
   "sources": [
+   "https://nacloset.com/en/blog/fpf-confirma-mudancas-acionistas-no-estrela-da-amadora/",
    "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
   ],
-  "confidence": "B",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "No price. Control did not leave the Globalon universe on the evidence opened.",
+   "en": "No transaction price found: in 2025/26 the 92.27% of Estoril Praia SAD previously held by Globalon Football Holding Group (Blitzer's vehicle) appears registered under Pitville Three Limited, a consortium with links to the Globalon group (Portuguese FPF registration reporting, grade C). This appears to be a change of holding vehicle within the same ownership group rather than a third-party sale; no price or structure disclosed.",
    "it": ""
   }
  },
@@ -6622,7 +6711,7 @@
   "seller": [
    "Moreirense FC"
   ],
-  "stake_pct": null,
+  "stake_pct": 62.5,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -6630,14 +6719,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of a majority interest. Nasdaq does not state the percentage or the price.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.cannaeholdings.com/news-releases/news-release-details/cannae-holdings-inc-announces-black-knight-football-clubs",
+   "https://www.nhl.com/goldenknights/news/black-knight-football-club-acquires-a-majority-interest-in-moreirense-futebol-clube-a-portuguese-primeira-football-club",
+   "https://www.orclandfc.com/moreirense-fc-joins-black-knight-football-club/",
    "https://www.nasdaq.com/press-release/cannae-holdings-inc-announces-black-knight-football-clubs-acquisition-majority"
   ],
-  "confidence": "A",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "Later registers: Maisfutebol in November 2025 said 70%; FPF 2026/27 filing says 66.67%. No purchase price on the pages opened.",
+   "en": "Price conflicts across sources and is set to null: a grade-C ownership database (BrandsOwnedBy) says BKFC UK paid £13.035m for 70% in June 2025; MCO Insights describes £15.8m as a commitment; OrlandFC describes a '€15.8m investment' for 62.5% of the SAD rising to 70%. Official Cannae/BKFC press releases disclose no figure. Stake: 62.5% of Moreirense FC – Futebol SAD at closing with a path to 70% (our database's figure is unstated in official sources).",
    "it": ""
   }
  },
@@ -6697,7 +6789,7 @@
   "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "The announcement identifies the Binnie family as investors and owners of Lighthouse Sports. Neither the purchase price nor the exact percentage acquired was disclosed.",
+   "en": "Undisclosed: AC Horsens' own statement (2023-11-02) confirms the US-based Binnie family (via Lighthouse Sports Inc.) secured an investment shareholding in the club; no stake percentage, price or commitment was disclosed.",
    "it": ""
   }
  },
@@ -6746,15 +6838,18 @@
    "currency": "DKK per share"
   },
   "includes_debt": null,
-  "structure": "Voluntary public tender offer for Brøndby IF shares. GFH became a 50% shareholder; Jan Bech Andersen remained a significant shareholder and acted in concert with GFH.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.reuters.com/lifestyle/sports/danish-soccer-club-brondby-receives-offer-global-football-holdings-2022-10-28/",
+   "https://in.marketscreener.com/quote/stock/BRONDBYERNES-IF-FODBOLD-A-1412847/news/GFH-gains-majority-ownership-in-Danish-football-club-Brondby-IF-47082830/",
+   "https://accura.dk/en/cases/public-takeover-of-brondby-if/",
    "https://brondby.com/klubben/investor/aktionaerbogen",
    "https://brondby.com/nyheder/herrer/2022/oktober/brondby-if-og-jan-bech-andersen-indgar-aftale-med-global-football-holdings"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The disclosed DKK 0.55 is an offer price per share, not the aggregate consideration for the acquisition. The total price paid and debt treatment were not disclosed in the opened sources.",
+   "en": "Public takeover offer priced at DKK 0.55 per share (Reuters, 2022-10-28); GFH (Blitzer's Global Football Holdings) completed the bid and gained just over 50% of capital and votes (MarketScreener/Finwire, 2022-12-28). No aggregate total consideration for the stake was disclosed in the sources found, so price is null; only the per-share offer price of DKK 0.55 is documented.",
    "it": ""
   }
  },
@@ -7010,7 +7105,7 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of a minority, non-controlling stake in Lyngby Boldklub. The announcement also referred to an option to acquire a further 10%.",
+  "structure": "share_purchase",
   "sources": [
    "https://www.inquirer.com/soccer/philadelphia-union-lyngby-denmark-20240528.html",
    "https://www.philadelphiaunion.com/news/union-sports-entertainment-announce-strategic-investment-in-lyngby-boldklub-of-the-danish-superliga"
@@ -7018,7 +7113,7 @@
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The initial 10% figure is reported by The Philadelphia Inquirer. The additional 10% was an option; exercise of that option has not been verified.",
+   "en": "Undisclosed: Union Sports & Entertainment (Philadelphia Union) announced on 2024-05-28 the purchase of a 10% minority, non-controlling stake in Lyngby Boldklub, with an option for a further 10%; no price was disclosed.",
    "it": ""
   }
  },
@@ -7125,19 +7220,21 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 160000000,
+   "currency": "DKK"
   },
   "includes_debt": null,
-  "structure": "Acquisition of 80% of the professional football business by Trivela Group V ApS. Papirfabrikken Invest A/S retained 20%.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.marketscreener.com/quote/stock/PAPIRFABRIKKEN-INVEST-A-S-1413015/news/Trivela-Group-UK-LLC-completed-the-acquisition-of-80-stake-in-Silkeborg-If-A-S-from-Silkeborg-IF-In-48596924/",
+   "https://fctoolshub.com/en/database/fc27/multi-ownership/trivela-group",
    "https://www.silkeborgif.com/wp-content/uploads/2025/06/Aarsrapport-2024-SIF.pdf#page=24",
    "https://www.tas-cas.org/generated/assets/lists/feb900ba-1137-4b78-a9ff-d68af7869087/11495_Arbitral_Award__for_publ._.pdf#page=3"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The completion date and 80% stake are confirmed in the annual report and CAS award. The purchase price was not disclosed.",
+   "en": "Trivela Group UK LLC completed the acquisition of 80% of Silkeborg IF A/S from Silkeborg IF Invest A/S for approximately DKK 160m (MarketScreener transactions data, completion 2024-12-11 — two days before the date in our database, 2024-12-18). A secondary source (FCToolshub) says 'around 162 million kroner'; the DKK 160m figure is adopted and the 162m variant noted.",
    "it": ""
   }
  },
@@ -7159,14 +7256,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of control by US investor Robert Platek.",
+  "structure": "share_purchase",
   "sources": [
+   "https://offthepitch.com/a/michael-dell-associate-and-prominent-lender-southampton-and-derby-county-buys-danish-first-tier",
+   "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-linked-investor-robert-platek-completes-takeover-of-european-club-2979345",
    "https://soenderjyskefodbold.dk/historien/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club history records the change of ownership in September 2020. The precise stake and transaction price were not disclosed in the opened source.",
+   "en": "Undisclosed: Off The Pitch and local press confirm Robert Platek (MSD Capital) led a full buyout of Sønderjyske involving a 'significant financial consolidation' for the club; neither party disclosed financial details. Exact stake not stated (full buyout per Off The Pitch).",
    "it": ""
   }
  },
@@ -7343,7 +7442,7 @@
  },
  {
   "id": "sk-beveren-2020-09-0",
-  "date": "2020-09",
+  "date": "2020-09-13",
   "club": "sk-beveren",
   "buyer": [
    "global-football-holdings-lp"
@@ -7359,14 +7458,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.lesoir.be/324682/article/2020-09-13/officiel-waasland-beveren-repris-par-la-societe-americaine-bolt-football",
+   "https://www.insideworldfootball.com/2020/09/14/us-investors-bolt-take-leap-belgian-football-waasland-beveren-buy/",
    "https://en.wikipedia.org/wiki/SK_Beveren"
   ],
-  "confidence": "C",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed in sources opened.",
+   "en": "Club statement (via Le Soir) confirms Bolt Football Holdings (David Blitzer, Jahm Najafi, Jeff Moorad) acquired approximately 97% of Waasland-Beveren (renamed SK Beveren in 2022); price undisclosed.",
    "it": ""
   }
  },
@@ -7399,7 +7500,7 @@
  },
  {
   "id": "sporting-charleroi-2023-12-0",
-  "date": "2023-12",
+  "date": "2023-12-08",
   "club": "sporting-charleroi",
   "buyer": [
    "david-helmer"
@@ -7413,42 +7514,55 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Minority stake via existing shares plus capital increase (Catalytik vehicle)",
+  "structure": "capital_increase",
   "sources": [
+   "https://www.dhnet.be/sports/football/division-1a/charleroi/2023/12/08/charleroi-presente-son-nouvel-investisseur-a-la-presse-direct-T7UODN547BAHDNEDERXL2ECX54/",
+   "https://www.dhnet.be/sports/football/division-1a/charleroi/2023/12/08/ce-nest-pas-un-sac-de-billets-les-questions-autour-de-larrivee-de-david-helmer-le-nouvel-investisseur-du-sporting-charleroi-KNB2XRJYTFDAXHAQHDUJE3L7YE/",
    "https://www.sporting-charleroi.be/news/communique-de-presse-nouvelle-structure-et-gouvernance/"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "David Helmer's entry was via a €6m capital increase ('David apporte une augmentation de capital de 6 millions d'euros' — Mehdi Bayat, DH); the total investment and any price paid for shares were not disclosed (Debecq: 'question trop personnelle'). Purchase price null; €6m recorded as capital-increase commitment. Exact stake not disclosed.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 6000000,
+   "currency": "EUR"
   }
  },
  {
   "id": "club-brugge-2021-0",
-  "date": "2021",
+  "date": "2021-07-02",
   "club": "club-brugge",
   "buyer": [
    "orkila-capital"
   ],
   "seller": [],
-  "stake_pct": null,
-  "price_eur": null,
+  "stake_pct": 23.26,
+  "price_eur": 30000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 30000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "Minority investment within €20m capital increase",
+  "structure": "mixed",
   "sources": [
+   "https://www.lalibre.be/economie/entreprises-startup/2021/07/02/le-club-de-bruges-conclut-un-partenariat-avec-orkila-capital-pour-20-millions-deuros-6ITELOX46ZA23CMRY3V3FGSQTY/",
+   "https://www.lesoir.be/381877/article/2021-07-02/le-fonds-dinvestissement-orika-capital-devient-actionnaire-du-fc-bruges",
+   "https://www.sportbusiness.com/news/orkila-capital-acquires-23-3-per-cent-stake-in-club-brugge/",
    "https://www.edgepedia.org/club-brugge-kv"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Orkila's individual ticket size not disclosed in sources opened.",
+   "en": "Mixed structure per club announcement: €20m capital injection into the club plus €30m paid to existing shareholders for shares, totalling €50m, giving Orkila 23.26% (Grizzly Sports retains 71.89%). Implied 100% valuation conflicts across sources (Tifosy: €128.8m; InvestmentNews citing president Bart Verhaeghe: €215m), so implied_value_100pct is null with both noted.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 20000000,
+   "currency": "EUR"
   }
  },
  {
@@ -7655,22 +7769,25 @@
    "Bruno Venanzi"
   ],
   "stake_pct": 100,
-  "price_eur": null,
+  "price_eur": 55000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 55000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "100% share purchase; closing 19 April 2022",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.lequipe.fr/Football/Actualites/Le-standard-de-liege-officialise-sa-reprise-par-le-fonds-d-investissement-americain-777-partners/1321667",
+   "https://deals.footballbusinessdesk.com/deals/777partners-standard-liege-2022",
+   "https://news.bloomberglaw.com/mergers-and-acquisitions/miami-investment-firm-to-buy-belgian-soccer-club-standard-liege",
    "https://standard.be/fr/news/le-standard-de-liege-rejoint-officiellement-la-famille-777",
    "https://standard.be/fr/news/rachat-de-la-sa-standard-de-liege-par-777-partners"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed in sources opened.",
+   "en": "Officially undisclosed (club and 777 Partners gave no figure). Several Belgian media consistently cite €55m for 100% of the club's shares (L'Équipe: 'le rachat s'élèverait à 55 millions d'euros'); it is not established whether this includes assumption of debt, and it excludes the separately-acquired stadium/real-estate entity (Immobilière du Standard de Liège), whose price was not disclosed.",
    "it": ""
   }
  },
@@ -7684,7 +7801,7 @@
   "seller": [
    "777 Partners (as bankrupt/creditor-in-control)"
   ],
-  "stake_pct": null,
+  "stake_pct": 100,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -7694,13 +7811,16 @@
   "includes_debt": null,
   "structure": "Transfer to 777's creditor after 777 bankruptcy (London court, Oct 2024)",
   "sources": [
+   "https://mergr.com/transaction/advantage-capital-management-acquires-standard-de-liege-sa",
+   "https://www.lesoir.be/625251/article/2024-09-26/vente-du-standard-de-liege-les-proprietaires-americains-esperent-recevoir-un-peu",
+   "https://www.afp.com/fr/infos/cap-annonce-la-cession-reussie-de-standard-de-liege-sa-et-dimmobiliere-du-standard-de-liege",
    "https://en.wikipedia.org/wiki/Standard_Li%C3%A8ge",
    "https://standard.be/fr/news/le-standard-de-liege-et-a-cap-ouvrent-un-nouveau-chapitre-prometteur-pour-les-rouches"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Exact mechanics and price not disclosed in sources opened.",
+   "en": "Undisclosed: A-CAP took over Standard Liège (club and stadium company) from 777 Partners on 2024-09-01 as part of the 777 collapse resolution; no price was disclosed. Le Soir reported the American owners 'hoped to receive a little more than €15m' from a sale — an expectation, not a transaction price, so price stays null.",
    "it": ""
   }
  },
@@ -7820,7 +7940,7 @@
  },
  {
   "id": "ado-den-haag-2022-0",
-  "date": "2022",
+  "date": "2022-02-01",
   "club": "ado-den-haag",
   "buyer": [
    "bolt-ado-den-haag-llc"
@@ -7838,14 +7958,19 @@
   "includes_debt": null,
   "structure": "Acquisition of the controlling shareholding following the club's restructuring and insolvency-related proceedings.",
   "sources": [
+   "https://www.omroepwest.nl/sport/4532978/miljardair-david-blitzer-nieuwe-eigenaar-ado-dit-is-de-redder-van-de-haagse-club",
    "https://adodenhaag.nl/images/jaarverslagen/jaarrekening2024-25.pdf#page=2",
    "https://adodenhaag.nl/nl/nieuws/laatste-nieuws/1e-elftal/10041-whoa-akkoord-goedgekeurd"
   ],
-  "confidence": "A",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "The final ownership structure is confirmed by the annual report. The aggregate transaction price and precise closing date were not disclosed in the opened sources. The proposed Globalon transaction was not completed.",
+   "en": "Purchase price undisclosed. Omroep West (regional Dutch broadcaster, grade C) reports Blitzer personally put up the required €7.5m to rescue the club; it is not stated whether this was a share price or a recapitalisation, so it is recorded as an investment commitment and structure is left undisclosed.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 7500000,
+   "currency": "EUR"
   }
  },
  {
@@ -8139,7 +8264,7 @@
  },
  {
   "id": "grasshopper-club-zurich-2024-1",
-  "date": "2024",
+  "date": "2024-01-18",
   "club": "grasshopper-club-zurich",
   "buyer": [
    "los-angeles-fc"
@@ -8155,14 +8280,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.transfermarkt.us/lafc-buy-grasshopper-club-quot-iconic-brand-in-swiss-and-european-football-quot-/view/news/432572",
+   "https://turnstilehq.substack.com/p/lafc-grasshopper-bridge-football-group",
    "https://www.bluewin.ch/en/sport/football/17-years-of-chaos-at-gc-a-chronology-of-horror-li.3607577"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Exact date and price not disclosed in sources opened.",
+   "en": "Undisclosed: at the January 2024 announcement press conference, vice-president Andras Gurovits confirmed LAFC holds 96.5% of the shares but initial purchase-price details were not revealed. A later grade-C analysis (Turnstile) says the price was 'reported below the 2020 entry' without a figure; price stays null.",
    "it": ""
   }
  },
@@ -8233,7 +8360,7 @@
   "seller": [
    "Angelo Renzetti"
   ],
-  "stake_pct": null,
+  "stake_pct": 100,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -8241,14 +8368,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.chicagofirefc.com/news/chicago-fire-fc-owner-and-chairman-joe-mansueto-purchases-swiss-super-league-clu",
+   "https://www.liberatv.ch/news/bar-sport/1529936/mansueto-si-presenta-lugano-voglio-investire-e-vincere",
+   "https://www.sportsbusinessjournal.com/Daily/Global/2021/08/18/Mansueto-Lugano.aspx",
    "https://www.rsi.ch/info/ticino-grigioni-e-insubria/FC-Lugano-i-segreti-del-successo-bianconero--4187678.html"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed in sources opened.",
+   "en": "Undisclosed: contracts for the sale of 100% of F.C. Lugano SA's share capital to Mansueto's Walden Football LLC were signed 2021-08-13 and announced 2021-08-18; no price was disclosed by the club, buyer, or press.",
    "it": ""
   }
  },
@@ -8308,13 +8438,13 @@
  },
  {
   "id": "fc-thun-2015-11-0",
-  "date": "2015-11",
+  "date": "2019-11",
   "club": "fc-thun",
   "buyer": [
    "pacific-media-group"
   ],
   "seller": [],
-  "stake_pct": null,
+  "stake_pct": 20,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -8322,16 +8452,21 @@
    "currency": "CHF"
   },
   "includes_debt": null,
-  "structure": "Initial CHF 1m payment for ~5% of FC Thun Berner Oberland SA, with a further CHF 2.5m planned to reach ~20%",
+  "structure": "capital_increase",
   "sources": [
-   "https://en.wikipedia.org/wiki/FC_Thun",
-   "https://www.lematin.ch/story/non-le-fc-thoune-n-a-pas-vendu-son-ame-246585626824"
+   "https://www.swissinfo.ch/fre/une-manne-de-3-millions-de-francs-pour-le-fc-thoune/45394912",
+   "https://www.lematin.ch/story/non-le-fc-thoune-n-a-pas-vendu-son-ame-246585626824",
+   "https://en.wikipedia.org/wiki/FC_Thun"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Figures from Le Matin at the time of entry; whether the second tranche completed as planned not verified.",
+   "en": "Date discrepancy: our database says 2015-11, but Swiss sources (Keystone-ATS/swissinfo, Le Matin) place Pacific Media Group's entry into FC Thun's capital in November 2019. It was a capital injection of CHF 3m (CHF 1m paid upfront for ~5%, a further CHF 2.5m taking PMG to ~20%), not a share purchase, so no purchase price exists. PMG did not take control.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 3000000,
+   "currency": "CHF"
   }
  },
  {
@@ -8423,13 +8558,54 @@
  },
  {
   "id": "red-star-fc-2022-05-0",
-  "date": "2022-05",
+  "date": "2022-05-11",
   "club": "red-star-fc",
   "buyer": [
    "777"
   ],
   "seller": [
    "Patrice Haddad"
+  ],
+  "stake_pct": 100,
+  "price_eur": 13530000,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 13530000,
+   "currency": "EUR"
+  },
+  "includes_debt": null,
+  "structure": "share_purchase",
+  "sources": [
+   "https://www.redstar.fr/2022-05-11/communique-officiel-2/communique-officiel-51/",
+   "https://deals.footballbusinessdesk.com/deals/777partners-redstar-2022",
+   "https://www.lefigaro.fr/flash-actu/foot-le-red-star-vendu-a-un-fonds-americain-malgre-la-contestation-des-supporters-20220511",
+   "https://en.wikipedia.org/wiki/Red_Star_FC",
+   "https://www.thepitch.report/en/reports/red-star"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Conflict resolved in favour of the DNCG regulatory filing (grade A document, reviewed by investigative reporting per Football Business Desk): purchase price €13.53m (€8.53m upfront plus up to €5m in five-year earn-outs), within €16.17m of verified deal funding that also included a €2m operational injection and repayment of €5.64m in pre-existing shareholder loans at closing. General media widely cited an unsourced ~€19m (Le Figaro: €10–19m); that conflict is noted here. Club statement disclosed no price.",
+   "it": ""
+  },
+  "investment_commitment": {
+   "amount": 2000000,
+   "currency": "EUR"
+  },
+  "debt_assumed": {
+   "amount": 5640000,
+   "currency": "EUR"
+  }
+ },
+ {
+  "id": "red-star-fc-2024-07-1",
+  "date": "2024-07-01",
+  "club": "red-star-fc",
+  "buyer": [
+   "advantage-capital-holdings-a-cap"
+  ],
+  "seller": [
+   "777 Partners (creditor takeover after bankruptcy)"
   ],
   "stake_pct": 100,
   "price_eur": null,
@@ -8439,44 +8615,15 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
-  "sources": [
-   "https://en.wikipedia.org/wiki/Red_Star_FC",
-   "https://www.thepitch.report/en/reports/red-star"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "note": {
-   "en": "Price not disclosed in sources opened.",
-   "it": ""
-  }
- },
- {
-  "id": "red-star-fc-2024-07-1",
-  "date": "2024-07",
-  "club": "red-star-fc",
-  "buyer": [
-   "advantage-capital-holdings-a-cap"
-  ],
-  "seller": [
-   "777 Partners (creditor takeover after bankruptcy)"
-  ],
-  "stake_pct": null,
-  "price_eur": null,
-  "implied_value_eur": null,
-  "price_original": {
-   "amount": null,
-   "currency": null
-  },
-  "includes_debt": null,
   "structure": "Creditor assumed control of 777's football assets; collateral owned via credit bid of June 2025",
   "sources": [
-   "https://theesk.org/2026/11/18/the-analysis-series-a-cap-777-partners-the-former-777-football-portfolio-the-position-at-november-2026/"
+   "https://theesk.org/2026/11/18/the-analysis-series-a-cap-777-partners-the-former-777-football-portfolio-the-position-at-november-2026/",
+   "https://www.afp.com/fr/infos/cap-annonce-la-cession-reussie-de-standard-de-liege-sa-et-dimmobiliere-du-standard-de-liege"
   ],
-  "confidence": "B",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "Not an arm's-length sale; no consideration disclosed.",
+   "en": "No sale price: A-CAP (Advantage Capital Holdings), 777 Partners' lender, asserted control of Red Star FC in July 2024 (announced to the clubs; SDNY preliminary injunction followed on 8 July) and later formalised its position via a credit bid in June 2025 — no purchase price was ever disclosed for the transfer from 777. Structure effectively a lender takeover/credit bid, not a conventional purchase; recorded as undisclosed. Main source is a specialist blog (The Esk), hence confidence C.",
    "it": ""
   }
  },
@@ -8805,21 +8952,24 @@
    "Previous shareholders, including Felipe Moreno and Victoria Pavón"
   ],
   "stake_pct": 99.1,
-  "price_eur": null,
+  "price_eur": 39000000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 39000000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": "Acquisition of a 99.1% controlling shareholding.",
+  "structure": "share_purchase",
   "sources": [
+   "https://www.cdleganes.com/en/news/official-statement-blue-crow-sports-group-acquires-99-1-of-the-shares-of-c-d-leganes",
+   "https://deals.footballbusinessdesk.com/deals/blue-crow-leganes-2022",
+   "https://en.wikipedia.org/wiki/History_of_CD_Legan%C3%A9s",
    "https://www.cdleganes.com/noticias/comunicado-oficial-blue-crow-adquiere-el-991-de-las-acciones-del-c-d-leganes"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club confirms the shareholding acquired by Blue Crow. The transaction price was not disclosed.",
+   "en": "Club statement gave no price. Spanish reporting (via Football Business Desk and Wikipedia's History of CD Leganés) puts the share-purchase consideration at €39m for ~99% of the capital, with sellers separately retaining rights to roughly €35–44m of the club's accumulated undistributed profits; a 2Playbook piece describes the whole transaction as 'approximately €77m'. The €39m equity price is adopted; the ~€77m total (different monetary concept) is noted as a conflict.",
    "it": ""
   }
  },
@@ -8911,7 +9061,7 @@
  },
  {
   "id": "cordoba-cf-2024-1",
-  "date": "2024",
+  "date": "2024-07-24",
   "club": "cordoba-cf",
   "buyer": [
    "park-bench-cf-llc"
@@ -8927,15 +9077,21 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of a minority shareholding.",
+  "structure": "capital_increase",
   "sources": [
+   "https://www.eldiadecordoba.es/cordobacf/cuentas-cordoba-cf-park-bench-aporto-ocho-millones-euros_0_2006303060.html",
+   "https://cordopolis.eldiario.es/deportes/ccf/park-bench-entra-cordoba-cf-37-acciones_1_11747897.html",
    "https://palco23.mundodeportivo.com/clubes/el-cordoba-cf-sin-nuevos-inversores-a-la-vista-el-reparto-es-estable-y-no-hay-ninguna-operacion-en-marcha"
   ],
-  "confidence": "B",
+  "confidence": "A",
   "verification": "to_verify",
   "note": {
-   "en": "The current 37% holding is reported by Palco23. The exact closing date, price and selling shareholder were not identified.",
+   "en": "Not a share purchase: per Córdoba CF's own accounts (cited by El Día de Córdoba), Park Bench CF LLC funded an entire capital increase of €8m (22,192 new shares at €1 nominal plus €7,977,808 share premium, notarised 2024-07-24), giving it 37% of Unión Futbolística Cordobesa SA (the SAD holding Córdoba CF) alongside Infinity/Strive Sports (63%). The €8m is a capital contribution, not a purchase price, so price is null. Date discrepancy: our database says 2024 (year only); the notarial deed is 2024-07-24 and the club announced it in September/October 2024.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 8000000,
+   "currency": "EUR"
   }
  },
  {
@@ -8969,7 +9125,7 @@
  },
  {
   "id": "rcd-mallorca-2026-06-30-0",
-  "date": "2026-06-30",
+  "date": "2023-06-30",
   "club": "rcd-mallorca",
   "buyer": [
    "andy-kohlberg-led-shareholder-group"
@@ -8985,14 +9141,16 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": "Acquisition of shares from the previous investor group, resulting in Andy Kohlberg becoming majority shareholder.",
+  "structure": "share_purchase",
   "sources": [
-   "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado"
+   "https://www.rcdmallorca.es/en/news/el-rcd-mallorca-reorganiza-su-accionariado",
+   "https://www.sportspromedia.com/news/real-mallorca-laliga-andy-kohlberg-shares-acquistion-sarver/",
+   "https://www.majorcadailybulletin.com/sport/real-mallorca/2023/06/19/114173/north-american-andy-kohlberg-takes-over-from-robert-sarver-real-mallorca-main-shareholder.html"
   ],
-  "confidence": "A",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "The club confirmed the change of majority ownership but did not disclose the exact stake transferred or purchase consideration.",
+   "en": "Date discrepancy: our database dates this deal 2026-06-30, but the transaction it corresponds to is the shareholder reorganisation effective 2023-06-30, when Andy Kohlberg acquired the shares of Robert Sarver and other investors to become majority shareholder (club statement). Price undisclosed in all sources. For context only: the original 2016 consortium takeover was reported by Forbes at ~$21m total — a different, earlier deal, not adopted.",
    "it": ""
   }
  },
@@ -9216,17 +9374,22 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
-   "https://swanseacity.com/club/ownership-statement",
    "https://www.swanseacity.com/news/swansea-city-afc-ownership-update",
+   "https://www.bbc.co.uk/sport/football/articles/cqxw11w3egro",
+   "https://swanseacity.com/club/ownership-statement",
    "https://nation.cymru/sport/swansea-city-chairman-andy-coleman-and-partners-complete-takeover"
   ],
   "confidence": "A",
   "verification": "verified",
   "note": {
-   "en": "EFL cleared the change of majority ownership on 23 Nov 2024; buyers committed more than £20m of new money to the club. Price not disclosed.",
+   "en": "Undisclosed: club statement (2024-11-23) confirms Coleman, Cravatt, Morris and Cohen purchased the remaining shares of Kaplan, Levien, Silverstein and partners (the 74.95% majority block); no price disclosed. As part of the transaction the new owners are 'injecting more than £20 million into the club' — recorded as investment commitment (amount stated as 'more than £20m').",
    "it": "L’EFL ha approvato il cambio di proprietà il 23 novembre 2024; i compratori hanno portato oltre £20m di capitale nuovo nel club. Prezzo non comunicato."
+  },
+  "investment_commitment": {
+   "amount": 20000000,
+   "currency": "GBP"
   }
  },
  {
@@ -9413,18 +9576,21 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 40000000,
+   "currency": "GBP"
   },
-  "includes_debt": null,
-  "structure": null,
+  "includes_debt": true,
+  "structure": "mixed",
   "sources": [
+   "https://www.twtd.co.uk/ipswich-town-news/40054/town-takeover-completed/",
+   "https://www.eadt.co.uk/news/21281658.ipswich-town-takeover-marcus-evans-sells-club-american-investors-40m/",
+   "https://www.twtd.co.uk/ipswich-town-news/40166/plc-to-continue-to-own-12.5-per-cent-of-town",
    "https://www.sportsdunia.com/football-teams/ipswich-town-owners"
   ],
-  "confidence": "C",
+  "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Reported ~£40m takeover.",
+   "en": "TWTD and EADT report a £40m deal for Marcus Evans's 87.5% stake (price to MEG was 35p per share per the PLC letter). The £40m covered Evans's equity plus a payment for property and purchase of some debt previously owed to the ME Group (amounts not broken out), so structure is recorded as mixed and includes_debt=true with debt amount undisclosed. Widely reported figure, not officially confirmed.",
    "it": ""
   }
  },
@@ -9581,18 +9747,21 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 75000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.com/sport/football/36864075",
+   "https://bbc.com/sport/football/60393740",
+   "https://www.bbc.com/sport/football/42379755",
    "https://www.bbc.co.uk/sport/football/36849464"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed (reported ~£100m valuation).",
+   "en": "BBC reported the consortium spent around £75m on the 68% controlling stake. Implied 100% valuation conflicts across BBC articles (£100m in 2019/2022 reports, £110m in a 2017 report), so implied_value_100pct is null with both figures noted. Price is a reported, not official, figure.",
    "it": ""
   }
  },
@@ -9639,14 +9808,17 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "mixed",
   "sources": [
+   "https://www.bbc.com/sport/football/66192434",
+   "https://swissramble.substack.com/p/birmingham-city-finances-202324",
+   "https://fanbanter.co.uk/new-owner-outlines-plans-after-completing-takeover-of-birmingham-city-in-historic-day-for-club/",
    "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Reported ~£30m-£40m; not officially disclosed.",
+   "en": "Undisclosed: Knighthead's affiliate Shelby Companies Limited acquired 45.98% of Birmingham City Ltd plus 100% of the St Andrew's stadium from Birmingham Sports Holdings and Oriental Rainbow Investments (club statement via BBC; Swiss Ramble). No price was disclosed for either element; structure is mixed (club shares + stadium).",
    "it": ""
   }
  },
@@ -9777,18 +9949,21 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 6000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "http://news.bbc.co.uk/sport1/hi/football/teams/l/leicester_city/6355687.stm",
+   "https://www.bbc.com/sport/football/articles/c708gx8v52lo",
+   "https://www.bbc.com/sport/football/31897956",
    "https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C."
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "Mandarić did not reveal the amount at completion (BBC, 2007-02-13); BBC subsequently and repeatedly states he bought Leicester City for £6m in 2007. Reported figure, not an official one. Exact stake acquired not stated in sources.",
    "it": ""
   }
  },
@@ -9862,15 +10037,22 @@
    "currency": null
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "debt_for_equity",
   "sources": [
+   "https://www.canaries.co.uk/content/club-statement-october-23-2024",
+   "https://www.linklaters.com/about-us/news-and-deals/deals/2024/october/linklaters-advises-norfolk-fb-holdings-on-its-increased-shareholding-in-norwich-city-fc",
+   "https://www.eveningnews24.co.uk/sport/24978326.norwich-city-mark-attanasio-completes-delia-smith-takeover",
    "https://www.bbc.com/news/articles/ceq59ev0e3lo"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "No purchase price: shareholders approved the deal on 2024-10-23/24 allotting convertible D Preference Shares and E Preference Shares to Norfolk FB Holdings (Attanasio); the club stated the transaction 'involved no payment to Delia and Michael'. On 2025-03-01 Attanasio's loans — reported by the Eastern Daily Press/Evening News at £59m — converted into ordinary equity, taking Norfolk Holdings to ~85%. The £59m is converted debt (investment via loans), not a price paid for shares.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 59000000,
+   "currency": "GBP"
   }
  },
  {
@@ -9912,19 +10094,26 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 5670000,
+   "currency": "GBP"
   },
-  "includes_debt": null,
-  "structure": null,
+  "includes_debt": false,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.co.uk/sport/football/40789323",
+   "https://www.skysports.com/football/news/10972234/michael-eisner-completes-takeover-of-portsmouth",
+   "https://labusinessjournal.com/media/sports-media/tornante-co-purchase-english-football-club-portsmo/",
    "https://swissramble.substack.com/p/portsmouth-finances-2022-23"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed (reported ~£5.7m).",
+   "en": "BBC and Sky report Tornante offered £5.67m for 100% and committed an extra £10m of investment (kept separate). LA Business Journal reported ~$7.5m purchase price and ~$13m future investments (USD equivalents, not adopted as price). Tornante's own announcement described the deal as undisclosed.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 10000000,
+   "currency": "GBP"
   }
  },
  {
@@ -10020,19 +10209,26 @@
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 20000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "mixed",
   "sources": [
+   "https://www.nytimes.com/athletic/7247993/2026/05/02/sheffield-wednesday-takeover-new-owner/",
+   "https://www.reuters.com/5f374b32b07b/sports/soccer/sheffield-wednesday-out-administration-after-sale-arise-capital-completed-2026-05-02/",
+   "https://www.thestar.co.uk/sport/football/sheffield-wednesday/sheffield-wednesday-creditors-8625685",
    "https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "The Athletic reports Arise Capital Partners (David Storch) became preferred bidder with a £20m agreement on 2026-03-11 and completed the takeover on 2026-05-02, taking the club out of administration; an earlier valuation 'in excess of £32m' was rejected (Reuters). Structure is an administration sale: Wednesday 1867 Limited acquired the business and certain assets of the club (not a normal share purchase), hence 'mixed'. The Sheffield Star reports £12,162,600 of share capital injected into the holding company post-takeover, recorded as investment commitment.",
    "it": ""
+  },
+  "investment_commitment": {
+   "amount": 12162600,
+   "currency": "GBP"
   }
  },
  {
@@ -10266,22 +10462,25 @@
   "seller": [
    "Wrexham Supporters Trust"
   ],
-  "stake_pct": null,
+  "stake_pct": 100,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 2000000,
+   "currency": "GBP"
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.bbc.co.uk/sport/football/56001854",
+   "https://www.nytimes.com/athletic/4223928/2021/02/09/actors-ryan-reynolds-and-rob-mcelhenney-complete-wrexham-takeover/",
+   "https://apnews.com/article/ryan-reynolds-movies-rob-mcelhenney-wales-soccer-83c904d8c2e8f4affece96fb13011624",
    "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Formal completion of takeover.",
+   "en": "BBC and The Athletic state Reynolds and McElhenney made a £2m investment in the club under the terms of the takeover from the supporters' trust; AP framed the same deal as a $2.5m takeover. The £2m is the figure the sources attach to the deal; whether it is strictly a share price or an investment is not decomposed in the sources.",
    "it": ""
   }
  },
@@ -10822,22 +11021,25 @@
   "seller": [
    "Estoril Praia shareholders"
   ],
-  "stake_pct": null,
-  "price_eur": null,
+  "stake_pct": 74.5,
+  "price_eur": 6500000,
   "implied_value_eur": null,
   "price_original": {
-   "amount": null,
-   "currency": null
+   "amount": 6500000,
+   "currency": "EUR"
   },
   "includes_debt": null,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
+   "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2019/03/16/brasileira-traffic-fica-perto-de-vender-estoril-a-americanos-por-r-27-mi.htm",
+   "https://www.record.pt/futebol/futebol-nacional/liga-betclic/estoril/detalhe/sad-do-estoril-ja-foi-vendida-por-6-milhoes",
+   "https://estorilpraia.pt/blog/estoril-praia-sad-as-a-new-owner",
    "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
   ],
   "confidence": "B",
   "verification": "to_verify",
   "note": {
-   "en": "Price not disclosed.",
+   "en": "Date discrepancy: our database says 2019-05-01; the club/MSP announcement of completion is 2019-07-24. Buyer was an MSP Sports Capital co-led North American group including David Blitzer (club statement names the group, not Blitzer individually). UOL reported €6.5m for Traffic's 74.5% stake; Record reported '6 million' for the Traffic stake (>75%). Official price undisclosed. UOL's €6.5m is adopted as the reported figure; Record's rounded €6m noted as a slight discrepancy.",
    "it": ""
   }
  },
@@ -11301,7 +11503,7 @@
   "seller": [
    "Previous owners"
   ],
-  "stake_pct": null,
+  "stake_pct": 81,
   "price_eur": null,
   "implied_value_eur": null,
   "price_original": {
@@ -11309,14 +11511,16 @@
    "currency": null
   },
   "includes_debt": true,
-  "structure": null,
+  "structure": "share_purchase",
   "sources": [
-   "https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club"
+   "https://fr.wikipedia.org/wiki/Royal_Charleroi_Sporting_Club",
+   "https://www.lalibre.be/economie/entreprises-startup/2002/07/28/le-ba-ba-dabbas-bayat-2TKP7CPQSNCYPBR55HKHMLZDPA/",
+   "https://www.rtbf.be/article/les-aveux-d-abbas-bayat-7845289"
   ],
-  "confidence": "B",
+  "confidence": "C",
   "verification": "to_verify",
   "note": {
-   "en": "Club was bought out of debt; price not disclosed.",
+   "en": "wikipedia and Belgian press (La Libre, RTBF) confirm Bayat's group Chaudfontaine bought the debt-laden club on 2000-07-12, initially 81% of shares; no purchase price ever disclosed. RTBF mentions an estimated contribution of €750,000 at the time of the takeover, but this is not stated as a purchase price, so price is null (undisclosed).",
    "it": ""
   }
  },

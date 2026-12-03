@@ -485,7 +485,7 @@
   "target": "westham",
   "pct": 46,
   "control": false,
-  "start": null,
+  "start": "2026-09-04",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -493,7 +493,8 @@
   ],
   "confidence": "B",
   "verification": "verified",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "lead": true
  },
  {
   "id": "westham-sullivan-None",
@@ -679,7 +680,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "villarreal-fernando-roig-1997",
@@ -813,7 +815,7 @@
   "owner": "jose-maria-del-nido-benavente-and-family",
   "target_type": "club",
   "target": "sevilla",
-  "pct": null,
+  "pct": 28,
   "control": false,
   "start": null,
   "end": null,
@@ -823,7 +825,9 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "lead": true,
+  "pre2000": true
  },
  {
   "id": "valencia-dispersed-shareholders-juan-soler-largest-up-to--None",
@@ -3774,7 +3778,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "augsburg-hofmann-investoren-gmbh-None",
@@ -7086,7 +7091,7 @@
   "owner": "falkirk-supporters-society-limited",
   "target_type": "club",
   "target": "falkirk",
-  "pct": null,
+  "pct": 25,
   "control": false,
   "start": "2021",
   "end": null,
@@ -7097,7 +7102,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "lead": true
  },
  {
   "id": "hearts-foundation-of-hearts-limited-2021-08",
@@ -8548,15 +8554,16 @@
   "target": "agf",
   "pct": null,
   "control": false,
-  "start": "",
+  "start": "2007",
   "end": null,
   "vehicle": "HV Aarhus ApS",
   "sources": [
    "https://cde-agf-cms-prod.azureedge.net/media/w3yfmkhg/selskabsmeddelelse-nr-3-2026-storaktion%C3%A6rmeddelelse.pdf#page=2"
   ],
-  "confidence": "A",
+  "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "lead": true
  },
  {
   "id": "brondby-if-global-football-holdings-lp-2023-01-04",
@@ -10030,13 +10037,13 @@
   "target": "az",
   "pct": 100,
   "control": true,
-  "start": "",
+  "start": "2010",
   "end": null,
   "vehicle": "AZ Holding B.V.",
   "sources": [
    "https://6833437.fs1.hubspotusercontent-na1.net/hubfs/6833437/AZ%20Jaarrekening%202025-2026.pdf"
   ],
-  "confidence": "A",
+  "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  },
@@ -10074,7 +10081,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "fc-groningen-stichting-houdstermaatschappij-aandelen-fc-groni-",
@@ -10589,7 +10597,7 @@
   "target": "fc-basel",
   "pct": 75,
   "control": true,
-  "start": null,
+  "start": "2021-05-11",
   "end": null,
   "vehicle": "FC Basel Holding AG → FC Basel 1893 AG (professional operations)",
   "sources": [
@@ -10888,24 +10896,6 @@
    "https://www.rts.ch/sport/football/2026/article/fc-sion-christian-constantin-vise-le-haut-du-tableau-29310737.html"
   ],
   "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-03"
- },
- {
-  "id": "fc-st-gallen-dispersed-private-shareholders-no-controlling-ow-None",
-  "owner": "dispersed-private-shareholders-no-controlling-ow",
-  "target_type": "club",
-  "target": "fc-st-gallen",
-  "pct": null,
-  "control": false,
-  "start": null,
-  "end": null,
-  "vehicle": "Fussballclub St. Gallen 1879 AG",
-  "sources": [
-   "https://www.edgepedia.org/fc-st-gallen",
-   "https://www.rts.ch/info/regions/autres-cantons/2026/article/matthias-huppi-conserve-la-presidence-du-fc-st-gall-apres-plusieurs-jours-de-flou-29255365.html"
-  ],
-  "confidence": "C",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  },
@@ -11386,7 +11376,7 @@
   "target": "rodez-af",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2006",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -11410,24 +11400,6 @@
    "https://en.wikipedia.org/wiki/FC_Nantes",
    "https://www.football-ecology.org/en/football-news/ligue-2/fc-nantes-kita-ends-phenix-capital-talks-no-buyer",
    "https://www.franceinfo.fr/sports/foot/accord-de-principe-pour-la-vente-du-club-de-football-fc-nantes_8216080.html"
-  ],
-  "confidence": "B",
-  "verification": "to_verify",
-  "last_checked": "2026-12-03"
- },
- {
-  "id": "ea-guingamp-collective-of-144-local-shareholders-no-controll-None",
-  "owner": "collective-of-144-local-shareholders-no-controll",
-  "target_type": "club",
-  "target": "ea-guingamp",
-  "pct": null,
-  "control": false,
-  "start": null,
-  "end": null,
-  "vehicle": null,
-  "sources": [
-   "https://sportish.co/ea-guingamp-scraps-meeting-with-tv-host-cyril-hanouna/",
-   "https://www.ouest-france.fr/sport/football/ea-guingamp/"
   ],
   "confidence": "B",
   "verification": "to_verify",
@@ -17512,6 +17484,169 @@
   "sources": [
    "https://fr.wikipedia.org/wiki/Football_Club_de_Nantes",
    "https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "celtic-dermot-desmond-1999",
+  "owner": "dermot-desmond",
+  "target_type": "club",
+  "target": "celtic",
+  "pct": 34.6,
+  "control": false,
+  "start": "1999",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC003487/persons-with-significant-control",
+   "https://www.67hailhail.com/news/who-is-dermot-desmond-get-to-know-celtics-supremo-and-major-shareholder-since-1999/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true
+ },
+ {
+  "id": "fc-st-gallen-dolf-fruh-pre2000",
+  "owner": "dolf-fruh",
+  "target_type": "club",
+  "target": "fc-st-gallen",
+  "pct": 48.86,
+  "control": false,
+  "start": null,
+  "end": "2017-11-13",
+  "vehicle": null,
+  "sources": [
+   "https://www.srf.ch/news/fc-st-gallen-das-krisenjahr-im-rueckblick"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true,
+  "pre2000": true
+ },
+ {
+  "id": "fc-st-gallen-edgar-oehler-2017-11-13",
+  "owner": "edgar-oehler",
+  "target_type": "club",
+  "target": "fc-st-gallen",
+  "pct": 25,
+  "control": false,
+  "start": "2017-11-13",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.srf.ch/news/knall-beim-fc-st-gallen-matthias-hueppi-wird-neuer-praesident"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true
+ },
+ {
+  "id": "ea-guingamp-noel-le-graet-1986",
+  "owner": "noel-le-graet",
+  "target_type": "club",
+  "target": "ea-guingamp",
+  "pct": 20,
+  "control": false,
+  "start": "1986",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.journaldunet.com/economie/magazine/1027969-ils-depensent-des-millions-pour-leur-sport-fetiche/1027981-noel-le-graet"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true
+ },
+ {
+  "id": "sudtirol-hans-krapf-pre2000",
+  "owner": "hans-krapf",
+  "target_type": "club",
+  "target": "sudtirol",
+  "pct": 36,
+  "control": false,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.legab.it/seriebkt/il-modello-vincente-del-sudtirol"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true
+ },
+ {
+  "id": "cadiz-cf-grupo-septien-2026-07-03",
+  "owner": "grupo-septien",
+  "target_type": "club",
+  "target": "cadiz-cf",
+  "pct": 30.93,
+  "control": false,
+  "start": "2026-07-03",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.marca.com/futbol/cadiz/2026/11/25/asi-reparte-cadiz-despachos-septien-contreras-suman-mayoria.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "lead": true
+ },
+ {
+  "id": "r-sociedad-b-dispersed-shareholders-statutory-cap-of-2-per-sh-pre2000",
+  "owner": "dispersed-shareholders-statutory-cap-of-2-per-sh",
+  "target_type": "club",
+  "target": "r-sociedad-b",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://www.realsociedad.eus/es/club/historia"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sd-eibar-sd-eibar-dispersed-pre2000",
+  "owner": "sd-eibar-dispersed",
+  "target_type": "club",
+  "target": "sd-eibar",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://thesefootballtimes.co/2016/02/23/the-brave-rise-of-small-town-fan-owned-sd-eibar/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ce-sabadell-adam-rothstein-2024-05",
+  "owner": "adam-rothstein",
+  "target_type": "club",
+  "target": "ce-sabadell",
+  "pct": null,
+  "control": true,
+  "start": "2024-05",
+  "end": null,
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/CE_Sabadell_FC"
   ],
   "confidence": "B",
   "verification": "to_verify",

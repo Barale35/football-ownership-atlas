@@ -172,7 +172,7 @@ function OwnershipTree({ c }: { c: Club }) {
 function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) => void }) {
   const { lang } = useLang()
   const it = lang === 'it'
-  const periods = stakesOf('club', c.id).filter((s) => s.control && (s.start || s.pre2000)).sort((a, b) => String(a.start ?? '1999').localeCompare(String(b.start ?? '1999')))
+  const periods = stakesOf('club', c.id).filter((s) => (s.control || s.lead) && (s.start || s.pre2000)).sort((a, b) => String(a.start ?? '1999').localeCompare(String(b.start ?? '1999')))
   if (!periods.length) return <p className="px-4 py-6 text-sm text-muted">{it ? 'Nessun periodo di controllo datato.' : 'No dated control periods.'}</p>
   const y = (d: string | null) => (d ? Number(d.slice(0, 4)) + (d.length >= 7 ? (Number(d.slice(5, 7)) - 1) / 12 : 0) : 2026.95)
   const min = Math.max(2000, Math.floor(Math.min(...periods.map((p) => (p.start ? y(p.start) : 1999))))), max = 2027

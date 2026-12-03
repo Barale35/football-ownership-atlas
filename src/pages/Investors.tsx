@@ -14,14 +14,14 @@ function useMix() {
   return useMemo(() => YEARS.map((y) => {
     const counts: Record<string, number> = {}
     clubs.forEach((c) => {
-      const s = stakes.find((x) => x.target_type === 'club' && x.target === c.id && x.control && (startYear(x) ?? 9999) <= y && (!x.end || Number(x.end.slice(0, 4)) > y))
+      const s = stakes.find((x) => x.target_type === 'club' && x.target === c.id && (x.control || x.lead) && (startYear(x) ?? 9999) <= y && (!x.end || Number(x.end.slice(0, 4)) > y))
       if (!s || !ownerById[s.owner]) return
       const t = ultimate(s.owner).type
       counts[t] = (counts[t] ?? 0) + 1
     })
     const total = Object.values(counts).reduce((a, b) => a + b, 0)
     // Clubs in the database (outside MLS, whose clubs were mostly founded later) with no documented controller that year
-    const scope = clubs.filter((c) => c.league !== 'usa-1').length + clubs.filter((c) => c.league === 'usa-1' && stakes.some((x) => x.target === c.id && x.control && (startYear(x) ?? 9999) <= y)).length
+    const scope = clubs.filter((c) => c.league !== 'usa-1').length + clubs.filter((c) => c.league === 'usa-1' && stakes.some((x) => x.target === c.id && (x.control || x.lead) && (startYear(x) ?? 9999) <= y)).length
     return { y, counts, total, missing: Math.max(0, scope - total) }
   }), [])
 }
@@ -213,7 +213,7 @@ export function InvestorPage({ id }: { id: string }) {
             <tr key={s.id} className="border-b border-line last:border-0">
               <td className="px-4 py-2.5"><EntityLink href={`#/${s.target_type}/${s.target}`}>{name(s)}</EntityLink>{s.target_type === 'club' && <span className="ml-2 text-[12px] text-muted">{leagueById[clubById[s.target]?.league]?.name}</span>}</td>
               <td className="num px-4 py-2.5 text-right">{fmtPct(s.pct)}</td>
-              <td className="px-4 py-2.5 text-[12px] text-muted">{s.control ? (it ? 'controllo' : 'control') : (it ? 'minoranza' : 'minority')}</td>
+              <td className="px-4 py-2.5 text-[12px] text-muted">{s.control ? (it ? 'controllo' : 'control') : s.lead ? (it ? 'primo azionista' : 'largest holder') : (it ? 'minoranza' : 'minority')}</td>
               <td className="num px-4 py-2.5 text-right text-[12px] text-muted">{s.start?.slice(0, 7) ?? (s.pre2000 ? '< 2000' : '—')} – {s.end?.slice(0, 7) ?? (it ? 'oggi' : 'today')}</td>
               <td className="px-4 py-2.5 text-right"><Provenance title={`${o.name} → ${name(s)}`} sources={s.sources} confidence={s.confidence} verification={s.verification} /></td>
             </tr>

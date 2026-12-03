@@ -9,7 +9,7 @@ import fxJson from '@data/fx_rates.json'
 export type L10n = { en: string; it: string }
 export type Club = { id: string; name: string; league: string; country: string; city: string; stadium: string | null; ownership_model: string; coverage: 'full' | 'base' }
 export type Owner = { id: string; name: string; type: string; hq_country: string; ubo_country: string; state_link: string | null; note: L10n; us_franchise?: boolean }
-export type Stake = { id: string; owner: string; target_type: 'club' | 'owner'; target: string; pct: number | null; control: boolean; start: string | null; end: string | null; vehicle: string | null; sources: string[]; confidence: 'A' | 'B' | 'C'; verification: 'verified' | 'to_verify'; last_checked: string; pre2000?: boolean }
+export type Stake = { id: string; owner: string; target_type: 'club' | 'owner'; target: string; pct: number | null; control: boolean; start: string | null; end: string | null; vehicle: string | null; sources: string[]; confidence: 'A' | 'B' | 'C'; verification: 'verified' | 'to_verify'; last_checked: string; pre2000?: boolean; lead?: boolean }
 export type Stadium = { id: string; name: string; city: string; capacity: number; opened: number; club_owned: string; owner_type: string; note: L10n; verification: string }
 export type League = { id: string; name: string; country: string | null; tier: number | null; coverage: string }
 export type Deal = { id: string; date: string; club: string; buyer: string[]; seller: string[]; stake_pct: number | null; price_eur: number | null; implied_value_eur: number | null; structure: string | null; sources: string[]; confidence: string; note: L10n }
@@ -31,11 +31,14 @@ export const leagueById = byId(leagues)
 export const nation = (c: string) => (['ENG', 'WAL', 'SCO', 'NIR'].includes(c) ? 'GBR' : c)
 
 export const isCurrent = (s: Stake) => !s.end
+/** Stake that defines who a club 'belongs to' over time: control, or the largest shareholder where nobody controls. */
+export const isReference = (s: Stake) => s.control || !!s.lead
 /** Start year; control that began before 2000 with no exact date counts as 1999. */
 export const startYear = (s: Stake) => (s.start ? Number(s.start.slice(0, 4)) : s.pre2000 ? 1999 : null)
 export const stakesOf = (type: 'club' | 'owner', id: string) => stakes.filter((s) => s.target_type === type && s.target === id)
 export const currentStakes = (type: 'club' | 'owner', id: string) => stakesOf(type, id).filter(isCurrent)
-export const controller = (clubId: string) => currentStakes('club', clubId).find((s) => s.control) ?? currentStakes('club', clubId).sort((a, b) => (b.pct ?? 0) - (a.pct ?? 0))[0]
+/** Controlling stake; where nobody controls, the largest shareholder (lead) is the reference owner. */
+export const controller = (clubId: string) => currentStakes('club', clubId).find((s) => s.control) ?? currentStakes('club', clubId).find((s) => s.lead) ?? currentStakes('club', clubId).sort((a, b) => (b.pct ?? 0) - (a.pct ?? 0))[0]
 
 /** Walks up the ownership chain (owner owned by owner...) and returns the ultimate controlling owner. */
 export function ultimate(ownerId: string, depth = 0): Owner {

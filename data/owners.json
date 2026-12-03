@@ -10480,5 +10480,89 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "dermot-desmond",
+  "name": "Dermot Desmond",
+  "type": "entrepreneur",
+  "hq_country": "IRL",
+  "ubo_country": "IRL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "edgar-oehler",
+  "name": "Edgar Oehler (East Swiss entrepreneurs group)",
+  "type": "entrepreneur",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "noel-le-graet",
+  "name": "Noël Le Graët (Groupe Le Graët)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hans-krapf",
+  "name": "Hans (Johann) Krapf",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "grupo-septien",
+  "name": "Grupo Septien",
+  "type": "entrepreneur",
+  "hq_country": "MEX",
+  "ubo_country": "MEX",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sd-eibar-dispersed",
+  "name": "SD Eibar small shareholders (no controlling holder)",
+  "type": "members",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "adam-rothstein",
+  "name": "Adam Rothstein (with Pau Morilla-Giner)",
+  "type": "entrepreneur",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

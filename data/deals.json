@@ -9228,5 +9228,811 @@
    "en": "EFL cleared the change of majority ownership on 23 Nov 2024; buyers committed more than £20m of new money to the club. Price not disclosed.",
    "it": "L’EFL ha approvato il cambio di proprietà il 23 novembre 2024; i compratori hanno portato oltre £20m di capitale nuovo nel club. Prezzo non comunicato."
   }
+ },
+ {
+  "id": "bournemouth-2011-12-01-h0",
+  "date": "2011-12-01",
+  "club": "bournemouth",
+  "buyer": [
+   "maxim-demin"
+  ],
+  "seller": [
+   "Eddie Mitchell / consortium"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Maxim_Demin"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported £850,000 for initial share.",
+   "it": ""
+  }
+ },
+ {
+  "id": "brentford-2006-01-20-h0",
+  "date": "2006-01-20",
+  "club": "brentford",
+  "buyer": [],
+  "seller": [
+   "Ron Noades (Altonwood)"
+  ],
+  "stake_pct": 60,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5500000,
+   "currency": "GBP"
+  },
+  "includes_debt": true,
+  "structure": null,
+  "sources": [
+   "https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "£5.5m refinancing package incl. debt.",
+   "it": ""
+  }
+ },
+ {
+  "id": "brighton-2009-05-18-h0",
+  "date": "2009-05-18",
+  "club": "brighton",
+  "buyer": [
+   "bloom"
+  ],
+  "seller": [
+   "Dick Knight and shareholders"
+  ],
+  "stake_pct": 75.61,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 18000000,
+   "currency": "GBP"
+  },
+  "includes_debt": true,
+  "structure": null,
+  "sources": [
+   "https://www.theargus.co.uk/news/4378140.property-baron-takes-over-as-brighton-and-hove-albion-chairman/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Loan-to-equity conversion rather than cash purchase.",
+   "it": ""
+  }
+ },
+ {
+  "id": "palace-2021-08-11-h0",
+  "date": "2021-08-11",
+  "club": "palace",
+  "buyer": [],
+  "seller": [
+   "CPFC 2010 shareholders"
+  ],
+  "stake_pct": 40,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 87500000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://justapedia.org/wiki/Crystal_Palace_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "hull-2007-06-11-h0",
+  "date": "2007-06-11",
+  "club": "hull",
+  "buyer": [
+   "paul-duffen-russell-bartlett-consortium"
+  ],
+  "seller": [
+   "Adam Pearson"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 13000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported £13m.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ipswich-2007-12-17-h0",
+  "date": "2007-12-17",
+  "club": "ipswich",
+  "buyer": [
+   "marcus-evans"
+  ],
+  "seller": [
+   "Ipswich Town plc shareholders"
+  ],
+  "stake_pct": 87.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 12000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcus_Evans"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "£12m equity injection alongside purchase; total consideration not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "ipswich-2021-04-07-h1",
+  "date": "2021-04-07",
+  "club": "ipswich",
+  "buyer": [
+   "gamechanger"
+  ],
+  "seller": [
+   "Marcus Evans"
+  ],
+  "stake_pct": 87.5,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.sportsdunia.com/football-teams/ipswich-town-owners"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported ~£40m takeover.",
+   "it": ""
+  }
+ },
+ {
+  "id": "leeds-2005-01-21-h0",
+  "date": "2005-01-21",
+  "club": "leeds",
+  "buyer": [
+   "ken-bates"
+  ],
+  "seller": [
+   "Krasner consortium"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 10000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sunderland-2006-07-27-h0",
+  "date": "2006-07-27",
+  "club": "sunderland",
+  "buyer": [],
+  "seller": [
+   "Bob Murray and shareholders"
+  ],
+  "stake_pct": 89.13,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 10000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Drumaville_Consortium"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "westham-2006-11-21-h0",
+  "date": "2006-11-21",
+  "club": "westham",
+  "buyer": [],
+  "seller": [
+   "Terry Brown and shareholders"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 85000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "westham-2010-01-19-h1",
+  "date": "2010-01-19",
+  "club": "westham",
+  "buyer": [
+   "david-sullivan-david-gold"
+  ],
+  "seller": [
+   "CB Holding (Straumur)"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Club valued at £105m; cash consideration not fully disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "westham-2026-09-04-h2",
+  "date": "2026-09-04",
+  "club": "westham",
+  "buyer": [
+   "kretinsky"
+  ],
+  "seller": [
+   "Gold family trust and shareholders"
+  ],
+  "stake_pct": 46,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.reuters.com/sports/soccer/czech-billionaire-kretinsky-becomes-largest-shareholder-west-ham-2026-09-04/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "swansea-2016-07-21-h0",
+  "date": "2016-07-21",
+  "club": "swansea",
+  "buyer": [],
+  "seller": [
+   "Existing shareholders"
+  ],
+  "stake_pct": 68,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.co.uk/sport/football/36849464"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed (reported ~£100m valuation).",
+   "it": ""
+  }
+ },
+ {
+  "id": "birmingham-2009-10-01-h0",
+  "date": "2009-10-01",
+  "club": "birmingham",
+  "buyer": [],
+  "seller": [
+   "Sullivan, Gold and shareholders"
+  ],
+  "stake_pct": 90,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 81500000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "birmingham-2023-07-13-h1",
+  "date": "2023-07-13",
+  "club": "birmingham",
+  "buyer": [],
+  "seller": [
+   "Birmingham Sports Holdings (Trillion Trophy Asia)"
+  ],
+  "stake_pct": 45.98,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported ~£30m-£40m; not officially disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "blackburn-2010-11-19-h0",
+  "date": "2010-11-19",
+  "club": "blackburn",
+  "buyer": [],
+  "seller": [
+   "Jack Walker Settlement Trust"
+  ],
+  "stake_pct": 99.9,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 23000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+   "https://www.bbc.com/news/newsbeat-11798099"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Initial reports £23m; later BBC reporting cited £43m including debt.",
+   "it": ""
+  }
+ },
+ {
+  "id": "burnley-2020-12-31-h0",
+  "date": "2020-12-31",
+  "club": "burnley",
+  "buyer": [],
+  "seller": [
+   "Mike Garlick and shareholders"
+  ],
+  "stake_pct": 84,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 170000000,
+   "currency": "GBP"
+  },
+  "includes_debt": true,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Burnley_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "charlton-2014-01-03-h0",
+  "date": "2014-01-03",
+  "club": "charlton",
+  "buyer": [
+   "roland-duchatelet"
+  ],
+  "seller": [
+   "Tony Jimenez & Michael Slater"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 14000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "derby-2022-07-01-h0",
+  "date": "2022-07-01",
+  "club": "derby",
+  "buyer": [
+   "clowes"
+  ],
+  "seller": [
+   "Quantuma (administrators) / Mel Morris"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/61927037"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "leicester-2007-02-13-h0",
+  "date": "2007-02-13",
+  "club": "leicester",
+  "buyer": [
+   "milan-mandaric"
+  ],
+  "seller": [
+   "Leicester City plc shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "leicester-2010-08-01-h1",
+  "date": "2010-08-01",
+  "club": "leicester",
+  "buyer": [],
+  "seller": [
+   "Milan Mandarić"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "millwall-2007-03-02-h0",
+  "date": "2007-03-02",
+  "club": "millwall",
+  "buyer": [],
+  "seller": [
+   "Existing shareholders"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Millwall_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "£5m investment for control.",
+   "it": ""
+  }
+ },
+ {
+  "id": "norwich-2024-10-24-h0",
+  "date": "2024-10-24",
+  "club": "norwich",
+  "buyer": [],
+  "seller": [
+   "Delia Smith & Michael Wynn-Jones and shareholders"
+  ],
+  "stake_pct": 85,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.com/news/articles/ceq59ev0e3lo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "oxford-2022-09-19-h0",
+  "date": "2022-09-19",
+  "club": "oxford",
+  "buyer": [],
+  "seller": [
+   "Sumrith Thanakarnjanasuth and shareholders"
+  ],
+  "stake_pct": 51,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.co.uk/sport/football/63039758"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "portsmouth-2017-08-03-h0",
+  "date": "2017-08-03",
+  "club": "portsmouth",
+  "buyer": [],
+  "seller": [
+   "Pompey Supporters' Trust"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://swissramble.substack.com/p/portsmouth-finances-2022-23"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed (reported ~£5.7m).",
+   "it": ""
+  }
+ },
+ {
+  "id": "preston-2010-06-04-h0",
+  "date": "2010-06-04",
+  "club": "preston",
+  "buyer": [],
+  "seller": [
+   "Preston North End plc shareholders"
+  ],
+  "stake_pct": 51.4,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "5p per share offer; total not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "qpr-2011-08-18-h0",
+  "date": "2011-08-18",
+  "club": "qpr",
+  "buyer": [],
+  "seller": [
+   "Flavio Briatore / Bernie Ecclestone"
+  ],
+  "stake_pct": 66,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "note": {
+   "en": "Rumoured ~£35m; not officially disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "qpr-2023-07-10-h1",
+  "date": "2023-07-10",
+  "club": "qpr",
+  "buyer": [],
+  "seller": [
+   "Tony Fernandes"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/66152568"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sheffwed-2026-05-02-h0",
+  "date": "2026-05-02",
+  "club": "sheffwed",
+  "buyer": [],
+  "seller": [
+   "Administrators / Dejphon Chansiri"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Price not disclosed.",
+   "it": ""
+  }
  }
 ]

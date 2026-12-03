@@ -7516,5 +7516,821 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "manchester-city-plc",
+  "name": "Manchester City plc (widely held shareholders)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "doug-ellis",
+  "name": "Doug Ellis",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jeff-mostyn-steve-sly",
+  "name": "Jeff Mostyn & Steve Sly",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "administration-sport-6",
+  "name": "Administration / Sport-6 (Paul Baker)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "adam-murry-consortium",
+  "name": "Adam Murry consortium (incl. Eddie Mitchell, Jeff Mostyn, Steve Sly, Neill Blake)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ron-noades",
+  "name": "Ron Noades (Altonwood)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bees-united",
+  "name": "Bees United (Brentford Supporters' Trust)",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "dick-knight",
+  "name": "Dick Knight",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sisu-capital",
+  "name": "Sisu Capital (Otium Entertainment Group)",
+  "type": "private_equity",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "simon-jordan",
+  "name": "Simon Jordan (CPFC 2000)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cpfc-2010",
+  "name": "CPFC 2010 (Steve Parish, Martin Long, Stephen Browett, Jeremy Hosking)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "cpfc-2010-consortium-eagle-football-holdings",
+  "name": "CPFC 2010 consortium & Eagle Football Holdings (John Textor)",
+  "type": "sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "administration",
+  "name": "Administration (following Nick Buchanan consortium)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "adam-pearson",
+  "name": "Adam Pearson",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "paul-duffen-russell-bartlett-consortium",
+  "name": "Paul Duffen / Russell Bartlett consortium",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ipswich-town-plc",
+  "name": "Ipswich Town plc (widely held shareholders)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "marcus-evans",
+  "name": "Marcus Evans",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "leeds-united-plc",
+  "name": "Leeds United plc (widely held shareholders)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gerald-krasner-consortium",
+  "name": "Gerald Krasner consortium (Adulant Force Ltd)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gfh-capital",
+  "name": "GFH Capital",
+  "type": "private_equity",
+  "hq_country": "BHR",
+  "ubo_country": "BHR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "massimo-cellino",
+  "name": "Massimo Cellino (Eleonora Sport Ltd)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nigel-doughty",
+  "name": "Nigel Doughty",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "bob-murray",
+  "name": "Bob Murray",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "drumaville-consortium",
+  "name": "Drumaville Consortium (Niall Quinn)",
+  "type": "entrepreneur",
+  "hq_country": "IRL",
+  "ubo_country": "IRL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ellis-short",
+  "name": "Ellis Short",
+  "type": "entrepreneur",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "terry-brown",
+  "name": "Terry Brown",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "icelandic-consortium",
+  "name": "Icelandic consortium (Eggert Magnússon / Björgólfur Guðmundsson; later CB Holding / Straumur)",
+  "type": "corporate",
+  "hq_country": "ISL",
+  "ubo_country": "ISL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-sullivan-david-gold",
+  "name": "David Sullivan & David Gold",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tony-petty",
+  "name": "Tony Petty",
+  "type": "entrepreneur",
+  "hq_country": "AUS",
+  "ubo_country": "AUS",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "local-consortium-swansea-city-supporters-trust",
+  "name": "Local consortium / Swansea City Supporters' Trust (Mel Nurse-led)",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "carson-yeung",
+  "name": "Carson Yeung (Grandtop / Birmingham International Holdings; Trillion Trophy Asia from 2016)",
+  "type": "entrepreneur",
+  "hq_country": "HKG",
+  "ubo_country": "HKG",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jack-walker",
+  "name": "Jack Walker",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jack-walker-settlement-trust",
+  "name": "Jack Walker Settlement Trust (Jersey)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "barry-kilby",
+  "name": "Barry Kilby",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-banaszkiewicz-mike-garlick",
+  "name": "John Banaszkiewicz & Mike Garlick",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "mike-garlick",
+  "name": "Mike Garlick",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tony-jimenez-michael-slater",
+  "name": "Tony Jimenez & Michael Slater",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "roland-duchatelet",
+  "name": "Roland Duchâtelet (Staprix NV)",
+  "type": "entrepreneur",
+  "hq_country": "BEL",
+  "ubo_country": "BEL",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "thomas-sandgaard",
+  "name": "Thomas Sandgaard",
+  "type": "entrepreneur",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lionel-pickering",
+  "name": "Lionel Pickering",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jeremy-keith-john-sleightholme-steve-harding",
+  "name": "Jeremy Keith, John Sleightholme & Steve Harding ('the three amigos')",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "peter-gadsby-consortium-general-sports-syndicate",
+  "name": "Peter Gadsby consortium / General Sports Syndicate (Andy Appleby from 2008)",
+  "type": "sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "mel-morris",
+  "name": "Mel Morris",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "administration-2",
+  "name": "Administration (Quantuma)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "leicester-city-plc",
+  "name": "Leicester City plc (widely held shareholders)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "new-fox-consortium",
+  "name": "New Fox consortium (Gary Lineker & local businessmen)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "milan-mandaric",
+  "name": "Milan Mandarić",
+  "type": "entrepreneur",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "theo-paphitis",
+  "name": "Theo Paphitis",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-berylson",
+  "name": "John Berylson (Chestnut Hill Ventures)",
+  "type": "sports_group",
+  "hq_country": "USA",
+  "ubo_country": "USA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "delia-smith-michael-wynn-jones",
+  "name": "Delia Smith & Michael Wynn-Jones",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "firoz-kassam",
+  "name": "Firoz Kassam",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ian-lenagan",
+  "name": "Ian Lenagan (Woodstock Partners Ltd)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "darryl-eales",
+  "name": "Darryl Eales (with Lenagan family)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sumrith-tiger-thanakarnjanasuth",
+  "name": "Sumrith 'Tiger' Thanakarnjanasuth",
+  "type": "entrepreneur",
+  "hq_country": "THA",
+  "ubo_country": "THA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sacha-gaydamak",
+  "name": "Sacha Gaydamak",
+  "type": "entrepreneur",
+  "hq_country": "ISR",
+  "ubo_country": "ISR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ali-al-faraj",
+  "name": "Ali Al-Faraj",
+  "type": "entrepreneur",
+  "hq_country": "SAU",
+  "ubo_country": "SAU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "balram-chainrai",
+  "name": "Balram Chainrai",
+  "type": "entrepreneur",
+  "hq_country": "HKG",
+  "ubo_country": "HKG",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "convers-sports-initiatives",
+  "name": "Convers Sports Initiatives (Vladimir Antonov)",
+  "type": "corporate",
+  "hq_country": "RUS",
+  "ubo_country": "RUS",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pompey-supporters-trust",
+  "name": "Pompey Supporters' Trust",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "preston-north-end-plc",
+  "name": "Preston North End plc (widely held shareholders; Trevor Hemmings 28%)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "trevor-hemmings",
+  "name": "Trevor Hemmings (Deepdale PNE Holdings / Wordon Ltd)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "estate-of-trevor-hemmings",
+  "name": "Estate of Trevor Hemmings",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "chris-wright",
+  "name": "Chris Wright",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "flavio-briatore-bernie-ecclestone",
+  "name": "Flavio Briatore & Bernie Ecclestone (with Lakshmi Mittal)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tony-fernandes-ruben-gnanalingam-kamarudin-meran",
+  "name": "Tony Fernandes, Ruben Gnanalingam, Kamarudin Meranun (with Mittal family)",
+  "type": "entrepreneur",
+  "hq_country": "MYS",
+  "ubo_country": "MYS",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "board-led-ownership",
+  "name": "Board-led ownership (Dave Richards to 2000; Dave Allen chairman 2003-2007)",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "dejphon-chansiri",
+  "name": "Dejphon Chansiri",
+  "type": "entrepreneur",
+  "hq_country": "THA",
+  "ubo_country": "THA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "administration-2-2",
+  "name": "Administration",
+  "type": "other",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

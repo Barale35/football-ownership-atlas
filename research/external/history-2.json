@@ -1,0 +1,425 @@
+{
+  "scope": "Ownership history since 2000",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "mancity",
+      "name": "Manchester City FC",
+      "history": [
+        { "owner_name": "Manchester City plc (widely held shareholders)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2007-06", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Manchester_City_F.C._ownership_and_finances](https://en.wikipedia.org/wiki/Manchester_City_F.C._ownership_and_finances)"], "confidence": "C", "note": "Publicly listed company with no single controlling shareholder until 2007." },
+        { "owner_name": "Thaksin Shinawatra (UK Sports Investments Ltd)", "owner_type": "individual", "ubo_country": "THA", "start": "2007-07", "end": "2008-09-01", "pct": 75, "sources": ["[https://en.wikipedia.org/wiki/Manchester_City_F.C._ownership_and_finances](https://en.wikipedia.org/wiki/Manchester_City_F.C._ownership_and_finances)", "http://news.bbc.co.uk/sol/ukfs_sport/mobile/newsid_7590000/newsid_7591700/7591735.stm"], "confidence": "B", "note": "Takeover completed July 2007." },
+        { "owner_name": "Abu Dhabi United Group / City Football Group (Sheikh Mansour bin Zayed Al Nahyan)", "owner_type": "state_linked", "ubo_country": "ARE", "start": "2008-09-01", "end": null, "pct": 100, "sources": ["[https://www.bbc.com/sport/football/45256691](https://www.bbc.com/sport/football/45256691)", "[https://www.skysports.com/football/news/4188033/city-takeover-completed](https://www.skysports.com/football/news/4188033/city-takeover-completed)"], "confidence": "B", "note": "Deal agreed 1 Sep 2008, completed 23 Sep 2008; CFG formed 2013 as holding vehicle." }
+      ],
+      "deals": [
+        { "date": "2008-09-01", "buyer": "Abu Dhabi United Group", "seller": "Thaksin Shinawatra (UKSIL)", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 200000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/45256691](https://www.bbc.com/sport/football/45256691)"], "confidence": "B", "note": "Reported £200m deal including debt." }
+      ]
+    },
+    {
+      "id": "astonvilla",
+      "name": "Aston Villa FC",
+      "history": [
+        { "owner_name": "Doug Ellis", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2006-09-19", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Doug_Ellis](https://en.wikipedia.org/wiki/Doug_Ellis)"], "confidence": "B", "note": "Ellis was chairman and controlling shareholder until sale." },
+        { "owner_name": "Randy Lerner", "owner_type": "individual", "ubo_country": "USA", "start": "2006-09-19", "end": "2018-07-20", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Doug_Ellis](https://en.wikipedia.org/wiki/Doug_Ellis)", "http://news.bbc.co.uk/sport1/hi/football/teams/a/aston_villa/4789693.stm"], "confidence": "B", "note": "Takeover completed 19 Sep 2006." },
+        { "owner_name": "NSWE Group / V Sports (Nassef Sawiris & Wes Edens)", "owner_type": "us_sports_group", "ubo_country": "EGY", "start": "2018-07-20", "end": null, "pct": 55, "sources": ["[https://en.wikipedia.org/wiki/Aston_Villa_F._C](https://en.wikipedia.org/wiki/Aston_Villa_F._C).", "[https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._](https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._)(1961%E2%80%93present)"], "confidence": "B", "note": "Sawiris (Egypt) and Edens (USA) acquired 55% controlling stake; later increased towards 100%." }
+      ],
+      "deals": [
+        { "date": "2006-09-19", "buyer": "Randy Lerner", "seller": "Doug Ellis and shareholders", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 62600000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Doug_Ellis](https://en.wikipedia.org/wiki/Doug_Ellis)"], "confidence": "B", "note": "" },
+        { "date": "2018-07-20", "buyer": "NSWE Group (Sawiris/Edens)", "seller": "Randy Lerner", "stake_pct": 55, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._](https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._)(1961%E2%80%93present)"], "confidence": "B", "note": "Price not disclosed at announcement." }
+      ]
+    },
+    {
+      "id": "bournemouth",
+      "name": "AFC Bournemouth",
+      "history": [
+        { "owner_name": "Jeff Mostyn & Steve Sly", "owner_type": "individual", "ubo_country": "GBR", "start": "2007-03", "end": "2008-02", "pct": null, "sources": ["[https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm](https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm)"], "confidence": "B", "note": "Control 2000-2007 unclear (succession of chairmen); Mostyn/Sly bought club March 2007." },
+        { "owner_name": "Administration / Sport-6 (Paul Baker)", "owner_type": "other", "ubo_country": "GBR", "start": "2008-02", "end": "2009-06-22", "pct": null, "sources": ["[https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm](https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm)"], "confidence": "B", "note": "Administration Feb 2008; sold to Sport-6 after CVA failure; 17-point penalty." },
+        { "owner_name": "Adam Murry consortium (incl. Eddie Mitchell, Jeff Mostyn, Steve Sly, Neill Blake)", "owner_type": "individual", "ubo_country": "GBR", "start": "2009-06-22", "end": "2011-12", "pct": null, "sources": ["http://www.bbc.co.uk/sport1/mobile/football/teams/b/bournemouth/8110892.stm"], "confidence": "B", "note": "" },
+        { "owner_name": "Maxim Demin (with Eddie Mitchell to 2013; sole from 2015)", "owner_type": "individual", "ubo_country": "RUS", "start": "2011-12", "end": "2022-12-13", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Maxim_Demin](https://en.wikipedia.org/wiki/Maxim_Demin)"], "confidence": "B", "note": "Demin co-owner from 2011; sold 25% to Peak6 2015, repurchased 2019; 100% by 2022." },
+        { "owner_name": "Black Knight Football Club (Bill Foley)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022-12-13", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Maxim_Demin](https://en.wikipedia.org/wiki/Maxim_Demin)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2011-12-01", "buyer": "Maxim Demin", "seller": "Eddie Mitchell / consortium", "stake_pct": 50, "price_eur": null, "price_original": { "amount": 850000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Maxim_Demin](https://en.wikipedia.org/wiki/Maxim_Demin)"], "confidence": "C", "note": "Reported £850,000 for initial share." },
+        { "date": "2022-12-13", "buyer": "Black Knight Football Club (Bill Foley)", "seller": "Maxim Demin", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Maxim_Demin](https://en.wikipedia.org/wiki/Maxim_Demin)"], "confidence": "B", "note": "Price not officially disclosed." }
+      ]
+    },
+    {
+      "id": "brentford",
+      "name": "Brentford FC",
+      "history": [
+        { "owner_name": "Ron Noades (Altonwood)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2006-01-20", "pct": 60, "sources": ["[https://www.brentfordfc.com/en/news/ron-noades-1937-2013_58490](https://www.brentfordfc.com/en/news/ron-noades-1937-2013_58490)", "[https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/](https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/)"], "confidence": "B", "note": "Noades chairman/owner from 1998." },
+        { "owner_name": "Bees United (Brentford Supporters' Trust)", "owner_type": "members", "ubo_country": "GBR", "start": "2006-01-20", "end": "2012-06-28", "pct": 60, "sources": ["[https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/](https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/)", "[https://www.brentfordfc.com/en/news/2006-2016-an-incredible-decade-for-brentford-football-club_64032](https://www.brentfordfc.com/en/news/2006-2016-an-incredible-decade-for-brentford-football-club_64032)"], "confidence": "B", "note": "Trust raised £5.5m to buy 60% from Altonwood." },
+        { "owner_name": "Matthew Benham", "owner_type": "individual", "ubo_country": "GBR", "start": "2012-06-28", "end": null, "pct": 100, "sources": ["[https://www.beesunited.org.uk/heritage/how-matthew-benham-came-to-own-the-bees/](https://www.beesunited.org.uk/heritage/how-matthew-benham-came-to-own-the-bees/)", "[https://www.brentfordfc.com/en/news/benham-gains-full-brentford-shareholding_61689](https://www.brentfordfc.com/en/news/benham-gains-full-brentford-shareholding_61689)"], "confidence": "B", "note": "Bought controlling (96%) stake 28 June 2012; 100% by Feb 2014." }
+      ],
+      "deals": [
+        { "date": "2006-01-20", "buyer": "Bees United", "seller": "Ron Noades (Altonwood)", "stake_pct": 60, "price_eur": null, "price_original": { "amount": 5500000, "currency": "GBP" }, "includes_debt": true, "sources": ["[https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/](https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/)"], "confidence": "B", "note": "£5.5m refinancing package incl. debt." },
+        { "date": "2012-06-28", "buyer": "Matthew Benham", "seller": "Bees United", "stake_pct": 96, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.beesunited.org.uk/heritage/how-matthew-benham-came-to-own-the-bees/](https://www.beesunited.org.uk/heritage/how-matthew-benham-came-to-own-the-bees/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "brighton",
+      "name": "Brighton & Hove Albion FC",
+      "history": [
+        { "owner_name": "Dick Knight", "owner_type": "individual", "ubo_country": "GBR", "start": "1997", "end": "2009-05-18", "pct": 29.61, "sources": ["[https://en.wikipedia.org/wiki/Dick_Knight_](https://en.wikipedia.org/wiki/Dick_Knight_)(businessman)"], "confidence": "B", "note": "Knight led fan takeover in 1997; largest shareholder (29.61% in 2005) and chairman." },
+        { "owner_name": "Tony Bloom", "owner_type": "individual", "ubo_country": "GBR", "start": "2009-05-18", "end": null, "pct": 75.61, "sources": ["[https://www.theargus.co.uk/news/4378140.property-baron-takes-over-as-brighton-and-hove-albion-chairman/](https://www.theargus.co.uk/news/4378140.property-baron-takes-over-as-brighton-and-hove-albion-chairman/)", "[https://en.wikipedia.org/wiki/Tony_Bloom](https://en.wikipedia.org/wiki/Tony_Bloom)"], "confidence": "B", "note": "Converted £18m of loans into shares for 75.61% holding." }
+      ],
+      "deals": [
+        { "date": "2009-05-18", "buyer": "Tony Bloom", "seller": "Dick Knight and shareholders", "stake_pct": 75.61, "price_eur": null, "price_original": { "amount": 18000000, "currency": "GBP" }, "includes_debt": true, "sources": ["[https://www.theargus.co.uk/news/4378140.property-baron-takes-over-as-brighton-and-hove-albion-chairman/](https://www.theargus.co.uk/news/4378140.property-baron-takes-over-as-brighton-and-hove-albion-chairman/)"], "confidence": "B", "note": "Loan-to-equity conversion rather than cash purchase." }
+      ]
+    },
+    {
+      "id": "coventry",
+      "name": "Coventry City FC",
+      "history": [
+        { "owner_name": "Sisu Capital (Otium Entertainment Group)", "owner_type": "private_equity", "ubo_country": "GBR", "start": "2007-12-14", "end": "2023-01-10", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/History_of_Coventry_City_F.C](https://en.wikipedia.org/wiki/History_of_Coventry_City_F.C).", "[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)"], "confidence": "B", "note": "Ranson/Sisu takeover completed 14 Dec 2007 hours before administration. Control 2000-2007 unclear (board/shareholders)." },
+        { "owner_name": "Doug King", "owner_type": "individual", "ubo_country": "GBR", "start": "2023-01-10", "end": null, "pct": 100, "sources": ["[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)", "[https://en.wikipedia.org/wiki/History_of_Coventry_City_F.C](https://en.wikipedia.org/wiki/History_of_Coventry_City_F.C)."], "confidence": "B", "note": "EFL ratified 85% stake 10 Jan 2023; bought remaining 15% on 27 Jan 2023." }
+      ],
+      "deals": [
+        { "date": "2023-01-10", "buyer": "Doug King", "seller": "Sisu Capital", "stake_pct": 85, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "palace",
+      "name": "Crystal Palace FC",
+      "history": [
+        { "owner_name": "Simon Jordan (CPFC 2000)", "owner_type": "individual", "ubo_country": "GBR", "start": "2000-07", "end": "2010-01-26", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Crystal_Palace_F.C](https://en.wikipedia.org/wiki/History_of_Crystal_Palace_F.C).", "[https://justapedia.org/wiki/Crystal_Palace_F.C](https://justapedia.org/wiki/Crystal_Palace_F.C)."], "confidence": "B", "note": "Jordan bought near-bankrupt club from Jerry Lim, July 2000; company entered administration January 2010." },
+        { "owner_name": "Administration (P&A Partnership, Brendan Guilfoyle)", "owner_type": "other", "ubo_country": "GBR", "start": "2010-01-26", "end": "2010-06-22", "pct": null, "sources": ["[https://justapedia.org/wiki/Crystal_Palace_F.C](https://justapedia.org/wiki/Crystal_Palace_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "CPFC 2010 (Steve Parish, Martin Long, Stephen Browett, Jeremy Hosking)", "owner_type": "individual", "ubo_country": "GBR", "start": "2010-06-22", "end": "2021-08-11", "pct": 100, "sources": ["[https://justapedia.org/wiki/Crystal_Palace_F.C](https://justapedia.org/wiki/Crystal_Palace_F.C)."], "confidence": "B", "note": "Four fans, 25% each; CVA accepted 20 Aug 2010." },
+        { "owner_name": "CPFC 2010 consortium & Eagle Football Holdings (John Textor)", "owner_type": "mco_holding", "ubo_country": "USA", "start": "2021-08-11", "end": "2025-07-24", "pct": 43, "sources": ["[https://justapedia.org/wiki/Crystal_Palace_F.C](https://justapedia.org/wiki/Crystal_Palace_F.C).", "[https://www.bbc.com/sport/football/articles/c6282gl2z52o](https://www.bbc.com/sport/football/articles/c6282gl2z52o)"], "confidence": "B", "note": "Textor bought ~40% (later ~43-45%) for £87.5m; control shared with Parish-led consortium." },
+        { "owner_name": "Woody Johnson (with CPFC 2010 consortium)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2025-07-24", "end": null, "pct": 43, "sources": ["[https://www.bbc.com/sport/football/articles/c6282gl2z52o](https://www.bbc.com/sport/football/articles/c6282gl2z52o)", "[https://apnews.com/article/crystal-palace-sale-woody-johnson-a1c6e39ce02e96e8fc8c76004190266b](https://apnews.com/article/crystal-palace-sale-woody-johnson-a1c6e39ce02e96e8fc8c76004190266b)"], "confidence": "B", "note": "Johnson completed purchase of Eagle Football's 43% stake; Parish consortium retains balance." }
+      ],
+      "deals": [
+        { "date": "2021-08-11", "buyer": "Eagle Football Holdings (John Textor)", "seller": "CPFC 2010 shareholders", "stake_pct": 40, "price_eur": null, "price_original": { "amount": 87500000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://justapedia.org/wiki/Crystal_Palace_F.C](https://justapedia.org/wiki/Crystal_Palace_F.C)."], "confidence": "B", "note": "" },
+        { "date": "2025-07-24", "buyer": "Woody Johnson", "seller": "Eagle Football Holdings (John Textor)", "stake_pct": 43, "price_eur": null, "price_original": { "amount": 190000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/articles/c6282gl2z52o](https://www.bbc.com/sport/football/articles/c6282gl2z52o)"], "confidence": "B", "note": "Reported ~£190m." }
+      ]
+    },
+    {
+      "id": "hull",
+      "name": "Hull City AFC",
+      "history": [
+        { "owner_name": "Administration (following Nick Buchanan consortium)", "owner_type": "other", "ubo_country": "GBR", "start": "2000-01-01", "end": "2001-03-12", "pct": null, "sources": ["[https://twohundredpercent.net/club-crisis-index/hull-city/](https://twohundredpercent.net/club-crisis-index/hull-city/)", "http://news.bbc.co.uk/sport1/hi/football/teams/h/hull_city/1216281.stm"], "confidence": "B", "note": "Club in administration; sold by administrators March 2001." },
+        { "owner_name": "Adam Pearson", "owner_type": "individual", "ubo_country": "GBR", "start": "2001-03-12", "end": "2007-06-11", "pct": 100, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/h/hull_city/1216281.stm", "[https://en.wikipedia.org/wiki/Hull_City_A.F.C](https://en.wikipedia.org/wiki/Hull_City_A.F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Paul Duffen / Russell Bartlett consortium", "owner_type": "individual", "ubo_country": "GBR", "start": "2007-06-11", "end": "2010-11-10", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Hull_City_A.F.C](https://en.wikipedia.org/wiki/Hull_City_A.F.C)."], "confidence": "B", "note": "Reported £13m sale." },
+        { "owner_name": "Assem & Ehab Allam (Allamhouse Ltd)", "owner_type": "family", "ubo_country": "EGY", "start": "2010-11-10", "end": "2022-01-19", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/History_of_Hull_City_A.F.C](https://en.wikipedia.org/wiki/History_of_Hull_City_A.F.C).", "[https://www.bbc.com/sport/football/60062087](https://www.bbc.com/sport/football/60062087)"], "confidence": "B", "note": "" },
+        { "owner_name": "Acun Ilıcalı (Acun Medya)", "owner_type": "individual", "ubo_country": "TUR", "start": "2022-01-19", "end": null, "pct": 100, "sources": ["[https://www.bbc.com/sport/football/60062087](https://www.bbc.com/sport/football/60062087)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2007-06-11", "buyer": "Paul Duffen / Russell Bartlett consortium", "seller": "Adam Pearson", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 13000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Hull_City_A.F.C](https://en.wikipedia.org/wiki/Hull_City_A.F.C)."], "confidence": "B", "note": "Reported £13m." },
+        { "date": "2022-01-19", "buyer": "Acun Ilıcalı (Acun Medya)", "seller": "Allam family", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/60062087](https://www.bbc.com/sport/football/60062087)"], "confidence": "B", "note": "Price not disclosed; club debts >£30m reported." }
+      ]
+    },
+    {
+      "id": "ipswich",
+      "name": "Ipswich Town FC",
+      "history": [
+        { "owner_name": "Ipswich Town plc (widely held shareholders)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2007-12-17", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Marcus_Evans](https://en.wikipedia.org/wiki/Marcus_Evans)", "http://news.bbc.co.uk/sport2/mobile/football/teams/i/ipswich_town/7144881.stm"], "confidence": "B", "note": "Publicly listed, no controlling shareholder." },
+        { "owner_name": "Marcus Evans", "owner_type": "individual", "ubo_country": "GBR", "start": "2007-12-17", "end": "2021-04-07", "pct": 87.5, "sources": ["http://news.bbc.co.uk/sport2/mobile/football/teams/i/ipswich_town/7144881.stm", "[https://www.bbc.com/sport/football/56662790](https://www.bbc.com/sport/football/56662790)"], "confidence": "B", "note": "87.5% controlling stake; injected £12m." },
+        { "owner_name": "Gamechanger 20 Ltd (ORG / US consortium)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2021-04-07", "end": null, "pct": 87.5, "sources": ["[https://www.bbc.com/sport/football/56662790](https://www.bbc.com/sport/football/56662790)", "[https://en.wikipedia.org/wiki/Ipswich_Town_F.C](https://en.wikipedia.org/wiki/Ipswich_Town_F.C)."], "confidence": "B", "note": "Evans retained minority; plc shareholders retained 12.5%." }
+      ],
+      "deals": [
+        { "date": "2007-12-17", "buyer": "Marcus Evans", "seller": "Ipswich Town plc shareholders", "stake_pct": 87.5, "price_eur": null, "price_original": { "amount": 12000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Marcus_Evans](https://en.wikipedia.org/wiki/Marcus_Evans)"], "confidence": "B", "note": "£12m equity injection alongside purchase; total consideration not disclosed." },
+        { "date": "2021-04-07", "buyer": "Gamechanger 20 Ltd", "seller": "Marcus Evans", "stake_pct": 87.5, "price_eur": null, "price_original": { "amount": 40000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.sportsdunia.com/football-teams/ipswich-town-owners](https://www.sportsdunia.com/football-teams/ipswich-town-owners)"], "confidence": "C", "note": "Reported ~£40m takeover." }
+      ]
+    },
+    {
+      "id": "leeds",
+      "name": "Leeds United FC",
+      "history": [
+        { "owner_name": "Leeds United plc (widely held shareholders)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2004-03-19", "pct": null, "sources": ["[https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294](https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294)"], "confidence": "B", "note": "Plc and holding company placed in administration March 2004 with £103m debts." },
+        { "owner_name": "Gerald Krasner consortium (Adulant Force Ltd)", "owner_type": "other", "ubo_country": "GBR", "start": "2004-03-19", "end": "2005-01-21", "pct": 100, "sources": ["[https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294](https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294)", "[https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm](https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm)"], "confidence": "B", "note": "" },
+        { "owner_name": "Ken Bates (Forward Sports Fund)", "owner_type": "individual", "ubo_country": "GBR", "start": "2005-01-21", "end": "2012-11-21", "pct": 100, "sources": ["[https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm](https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm)", "[https://en.wikipedia.org/wiki/Leeds_United_F.C](https://en.wikipedia.org/wiki/Leeds_United_F.C)."], "confidence": "B", "note": "Bought 50% for £10m, later full control." },
+        { "owner_name": "GFH Capital", "owner_type": "private_equity", "ubo_country": "BHR", "start": "2012-11-21", "end": "2014-02-01", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C](https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C)."], "confidence": "B", "note": "Reported £52m." },
+        { "owner_name": "Massimo Cellino (Eleonora Sport Ltd)", "owner_type": "individual", "ubo_country": "ITA", "start": "2014-02-01", "end": "2017-01-04", "pct": 75, "sources": ["[https://it.wikipedia.org/wiki/Leeds_United_Football_Club](https://it.wikipedia.org/wiki/Leeds_United_Football_Club)", "[https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C](https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Andrea Radrizzani (Aser Ventures)", "owner_type": "individual", "ubo_country": "ITA", "start": "2017-01-04", "end": "2023-07-17", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C](https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C)."], "confidence": "B", "note": "Bought 50% from Cellino Jan 2017, full control later in 2017." },
+        { "owner_name": "49ers Enterprises (Denise & John York family)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2023-07-17", "end": null, "pct": 100, "sources": ["[https://it.wikipedia.org/wiki/Leeds_United_Football_Club](https://it.wikipedia.org/wiki/Leeds_United_Football_Club)"], "confidence": "B", "note": "Reported £170m takeover completed summer 2023." }
+      ],
+      "deals": [
+        { "date": "2005-01-21", "buyer": "Ken Bates (Forward Sports Fund)", "seller": "Krasner consortium", "stake_pct": 50, "price_eur": null, "price_original": { "amount": 10000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm](https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm)"], "confidence": "B", "note": "" },
+        { "date": "2023-07-17", "buyer": "49ers Enterprises", "seller": "Andrea Radrizzani", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 170000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://it.wikipedia.org/wiki/Leeds_United_Football_Club](https://it.wikipedia.org/wiki/Leeds_United_Football_Club)"], "confidence": "C", "note": "Reported £170m." }
+      ]
+    },
+    {
+      "id": "newcastle",
+      "name": "Newcastle United FC",
+      "history": [
+        { "owner_name": "Freddy Shepherd & Douglas Hall", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2007-07", "pct": 41, "sources": ["[https://en.wikipedia.org/wiki/History_of_Newcastle_United_F.C](https://en.wikipedia.org/wiki/History_of_Newcastle_United_F.C)."], "confidence": "B", "note": "Combined Hall family and Shepherd stakes controlled the club; chairman Shepherd." },
+        { "owner_name": "Mike Ashley (St James Holdings Ltd)", "owner_type": "individual", "ubo_country": "GBR", "start": "2007-07", "end": "2021-10-07", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Newcastle_United_F.C](https://en.wikipedia.org/wiki/Newcastle_United_F.C)."], "confidence": "B", "note": "Bought Hall/Shepherd combined ~41% in 2007, later ~100%." },
+        { "owner_name": "Public Investment Fund (80%), PCP Capital Partners & RB Sports & Media (10% each)", "owner_type": "state_linked", "ubo_country": "SAU", "start": "2021-10-07", "end": null, "pct": 80, "sources": ["[https://en.wikipedia.org/wiki/Newcastle_United_F.C](https://en.wikipedia.org/wiki/Newcastle_United_F.C).", "[https://en.wikipedia.org/wiki/History_of_Newcastle_United_F.C](https://en.wikipedia.org/wiki/History_of_Newcastle_United_F.C)."], "confidence": "B", "note": "Saudi PIF-led takeover completed 7 Oct 2021 (~£300m)." }
+      ],
+      "deals": [
+        { "date": "2021-10-07", "buyer": "PIF / PCP / RB Sports & Media", "seller": "Mike Ashley (St James Holdings)", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 300000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Newcastle_United_F.C](https://en.wikipedia.org/wiki/Newcastle_United_F.C)."], "confidence": "B", "note": "Widely reported ~£300m; not officially disclosed." }
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "Nottingham Forest FC",
+      "history": [
+        { "owner_name": "Nigel Doughty", "owner_type": "individual", "ubo_country": "GBR", "start": "1999", "end": "2012-07-11", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Nottingham_Forest_F.C](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C)."], "confidence": "B", "note": "Doughty owned from 1999; died February 2012; estate sold July 2012." },
+        { "owner_name": "Al-Hasawi family (Fawaz Al-Hasawi)", "owner_type": "family", "ubo_country": "KWT", "start": "2012-07-11", "end": "2017-05-18", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Nottingham_Forest_F.C](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Evangelos Marinakis", "owner_type": "individual", "ubo_country": "GRC", "start": "2017-05-18", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Nottingham_Forest_F.C](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C)."], "confidence": "B", "note": "Completed takeover 18 May 2017." }
+      ],
+      "deals": [
+        { "date": "2017-05-18", "buyer": "Evangelos Marinakis", "seller": "Al-Hasawi family", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Nottingham_Forest_F.C](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C)."], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sunderland",
+      "name": "Sunderland AFC",
+      "history": [
+        { "owner_name": "Bob Murray", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2006-07-27", "pct": 56.8, "sources": ["[https://en.wikipedia.org/wiki/Bob_Murray_](https://en.wikipedia.org/wiki/Bob_Murray_)(businessman)", "[https://en.wikipedia.org/wiki/Drumaville_Consortium](https://en.wikipedia.org/wiki/Drumaville_Consortium)"], "confidence": "B", "note": "Murray chairman/controlling shareholder from 1986." },
+        { "owner_name": "Drumaville Consortium (Niall Quinn)", "owner_type": "individual", "ubo_country": "IRL", "start": "2006-07-27", "end": "2009-05", "pct": 89.13, "sources": ["[https://en.wikipedia.org/wiki/Drumaville_Consortium](https://en.wikipedia.org/wiki/Drumaville_Consortium)", "http://news.bbc.co.uk/sport1/hi/football/teams/s/sunderland/5222096.stm"], "confidence": "B", "note": "£10m takeover; full control 27 July 2006." },
+        { "owner_name": "Ellis Short", "owner_type": "individual", "ubo_country": "USA", "start": "2009-05", "end": "2018-05", "pct": 100, "sources": ["[https://www.safc.com/club-information/history/timeline](https://www.safc.com/club-information/history/timeline)", "[https://rokerreport.sbnation.com/2025/7/28/24473559/sunderlands-owners-rated-who-has-been-our-best-and-worst](https://rokerreport.sbnation.com/2025/7/28/24473559/sunderlands-owners-rated-who-has-been-our-best-and-worst)"], "confidence": "B", "note": "Short gained controlling interest Sept 2008, completed full takeover May 2009." },
+        { "owner_name": "Stewart Donald & Charlie Methven consortium", "owner_type": "individual", "ubo_country": "GBR", "start": "2018-05", "end": "2021-12-28", "pct": null, "sources": ["[https://www.chroniclelive.co.uk/sport/football/football-news/sir-bob-murray-distraught-at-sunderlands-struggles-in-league-one-17223408](https://www.chroniclelive.co.uk/sport/football/football-news/sir-bob-murray-distraught-at-sunderlands-struggles-in-league-one-17223408)"], "confidence": "B", "note": "Bought club from Short after relegation to League One." },
+        { "owner_name": "Kyril Louis-Dreyfus", "owner_type": "individual", "ubo_country": "FRA", "start": "2021-12-28", "end": null, "pct": 41, "sources": ["[https://www.safc.com/club-information/history/timeline](https://www.safc.com/club-information/history/timeline)", "[https://rokerreport.sbnation.com/2025/7/28/24473559/sunderlands-owners-rated-who-has-been-our-best-and-worst](https://rokerreport.sbnation.com/2025/7/28/24473559/sunderlands-owners-rated-who-has-been-our-best-and-worst)"], "confidence": "B", "note": "Acquired controlling interest Dec 2021; became majority shareholder June 2022 (~61% then 65%+)." }
+      ],
+      "deals": [
+        { "date": "2006-07-27", "buyer": "Drumaville Consortium", "seller": "Bob Murray and shareholders", "stake_pct": 89.13, "price_eur": null, "price_original": { "amount": 10000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Drumaville_Consortium](https://en.wikipedia.org/wiki/Drumaville_Consortium)"], "confidence": "B", "note": "" }
+      ]
+    },
+    {
+      "id": "westham",
+      "name": "West Ham United FC",
+      "history": [
+        { "owner_name": "Terry Brown", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2006-11-21", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Terry_Brown_](https://en.wikipedia.org/wiki/Terry_Brown_)(football_chairman)", "[https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson](https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson)"], "confidence": "B", "note": "Brown chairman/owner until sale; made £33.4m on his shares." },
+        { "owner_name": "Icelandic consortium (Eggert Magnússon / Björgólfur Guðmundsson; later CB Holding / Straumur)", "owner_type": "corporate", "ubo_country": "ISL", "start": "2006-11-21", "end": "2010-01-19", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C](https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C).", "[https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson](https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson)"], "confidence": "B", "note": "£85m takeover; control passed to Straumur bank after 2008 crisis." },
+        { "owner_name": "David Sullivan & David Gold", "owner_type": "individual", "ubo_country": "GBR", "start": "2010-01-19", "end": "2026-09-04", "pct": 38.8, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C](https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C).", "[https://www.bbc.com/sport/football/articles/cr4v23llny6o](https://www.bbc.com/sport/football/articles/cr4v23llny6o)"], "confidence": "B", "note": "Bought 50% Jan 2010 valuing club at £105m; Gold died 2023, stake to family trust; Křetínský bought 27% in 2021." },
+        { "owner_name": "Daniel Křetínský (1890s Holdings a.s)", "owner_type": "individual", "ubo_country": "CZE", "start": "2026-09-04", "end": null, "pct": 46, "sources": ["[https://www.reuters.com/sports/soccer/czech-billionaire-kretinsky-becomes-largest-shareholder-west-ham-2026-09-04/](https://www.reuters.com/sports/soccer/czech-billionaire-kretinsky-becomes-largest-shareholder-west-ham-2026-09-04/)", "[https://www.nytimes.com/athletic/7565592/2026/09/04/daniel-kretinsky-west-ham-shares-sullivan-gold](https://www.nytimes.com/athletic/7565592/2026/09/04/daniel-kretinsky-west-ham-shares-sullivan-gold)"], "confidence": "B", "note": "Křetínský agreed to raise stake from 27% to 46%, becoming largest shareholder; Sullivan 40%." }
+      ],
+      "deals": [
+        { "date": "2006-11-21", "buyer": "Icelandic consortium (Magnússon/Guðmundsson)", "seller": "Terry Brown and shareholders", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 85000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson](https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson)"], "confidence": "B", "note": "" },
+        { "date": "2010-01-19", "buyer": "David Sullivan & David Gold", "seller": "CB Holding (Straumur)", "stake_pct": 50, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C](https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C)."], "confidence": "B", "note": "Club valued at £105m; cash consideration not fully disclosed." },
+        { "date": "2026-09-04", "buyer": "Daniel Křetínský (1890s Holdings)", "seller": "Gold family trust and shareholders", "stake_pct": 46, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.reuters.com/sports/soccer/czech-billionaire-kretinsky-becomes-largest-shareholder-west-ham-2026-09-04/](https://www.reuters.com/sports/soccer/czech-billionaire-kretinsky-becomes-largest-shareholder-west-ham-2026-09-04/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "swansea",
+      "name": "Swansea City AFC",
+      "history": [
+        { "owner_name": "Tony Petty", "owner_type": "individual", "ubo_country": "AUS", "start": "2001-09", "end": "2002-01-24", "pct": 100, "sources": ["[https://www.bbc.com/news/uk-wales-south-west-wales-21512013](https://www.bbc.com/news/uk-wales-south-west-wales-21512013)", "[https://en.wikipedia.org/wiki/Swansea_City_A.F.C](https://en.wikipedia.org/wiki/Swansea_City_A.F.C)."], "confidence": "B", "note": "Bought from Mike Lewis for £1; ownership 2000-Sep 2001 unclear (see open questions)." },
+        { "owner_name": "Local consortium / Swansea City Supporters' Trust (Mel Nurse-led)", "owner_type": "members", "ubo_country": "GBR", "start": "2002-01-24", "end": "2016-07-21", "pct": 21.1, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/s/swansea_city/1781625.stm", "[https://www.bbc.com/sport/football/36830629](https://www.bbc.com/sport/football/36830629)"], "confidence": "B", "note": "Shared ownership: largest holders OTH Ltd 23.7%, Katzen/Crevoiserat 21.1%, Supporters' Trust 21.1%, Huw Jenkins 13.2%." },
+        { "owner_name": "Levien & Kaplan consortium (Swansea City LLC)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2016-07-21", "end": "2024-11-23", "pct": 68, "sources": ["[https://www.bbc.co.uk/sport/football/36849464](https://www.bbc.co.uk/sport/football/36849464)"], "confidence": "B", "note": "Trust retained 21%." },
+        { "owner_name": "Swansea Football LLC (Andy Coleman, Brett Cravatt, Nigel Morris, Jason Cohen)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024-11-23", "end": null, "pct": 71.18, "sources": ["[https://www.bbc.com/sport/football/articles/ceqxpv0n2vqo](https://www.bbc.com/sport/football/articles/ceqxpv0n2vqo)"], "confidence": "B", "note": "Levien/Kaplan sold remaining shares to fellow shareholders Nov 2024." }
+      ],
+      "deals": [
+        { "date": "2016-07-21", "buyer": "Levien & Kaplan consortium", "seller": "Existing shareholders", "stake_pct": 68, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.co.uk/sport/football/36849464](https://www.bbc.co.uk/sport/football/36849464)"], "confidence": "B", "note": "Price not disclosed (reported ~£100m valuation)." },
+        { "date": "2024-11-23", "buyer": "Coleman/Cravatt/Morris/Cohen group", "seller": "Jason Levien & Steve Kaplan", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/articles/ceqxpv0n2vqo](https://www.bbc.com/sport/football/articles/ceqxpv0n2vqo)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "birmingham",
+      "name": "Birmingham City FC",
+      "history": [
+        { "owner_name": "David Sullivan & David Gold (and Ralph Gold)", "owner_type": "individual", "ubo_country": "GBR", "start": "1993", "end": "2009-10-01", "pct": null, "sources": ["[https://www.edgepedia.org/birmingham-city-f-c](https://www.edgepedia.org/birmingham-city-f-c)", "[https://bbc.co.uk/sport/football/61370562](https://bbc.co.uk/sport/football/61370562)"], "confidence": "B", "note": "Yeung bought 29.9% in July 2007 but full takeover only in 2009." },
+        { "owner_name": "Carson Yeung (Grandtop / Birmingham International Holdings; Trillion Trophy Asia from 2016)", "owner_type": "individual", "ubo_country": "HKG", "start": "2009-10-01", "end": "2023-07-13", "pct": 96, "sources": ["[https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings](https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings)", "[https://www.birminghammail.co.uk/sport/football/football-news/birmingham-city-takeover-timeline-how-12008294](https://www.birminghammail.co.uk/sport/football/football-news/birmingham-city-takeover-timeline-how-12008294)"], "confidence": "B", "note": "£81.5m takeover completed October 2009." },
+        { "owner_name": "Shelby Companies Ltd (Knighthead Capital Management, Tom Wagner)", "owner_type": "private_equity", "ubo_country": "USA", "start": "2023-07-13", "end": null, "pct": 96.64, "sources": ["[https://en.wikipedia.org/wiki/Birmingham_City_F.C](https://en.wikipedia.org/wiki/Birmingham_City_F.C).", "[https://www.edgepedia.org/birmingham-city-f-c](https://www.edgepedia.org/birmingham-city-f-c)"], "confidence": "B", "note": "Controlling stake plus stadium 13 July 2023; later 96.64%." }
+      ],
+      "deals": [
+        { "date": "2009-10-01", "buyer": "Carson Yeung (Grandtop International)", "seller": "Sullivan, Gold and shareholders", "stake_pct": 90, "price_eur": null, "price_original": { "amount": 81500000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings](https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings)"], "confidence": "B", "note": "" },
+        { "date": "2023-07-13", "buyer": "Shelby Companies Ltd (Knighthead)", "seller": "Birmingham Sports Holdings (Trillion Trophy Asia)", "stake_pct": 45.98, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Birmingham_City_F.C](https://en.wikipedia.org/wiki/Birmingham_City_F.C)."], "confidence": "B", "note": "Reported ~£30m-£40m; not officially disclosed." }
+      ]
+    },
+    {
+      "id": "blackburn",
+      "name": "Blackburn Rovers FC",
+      "history": [
+        { "owner_name": "Jack Walker", "owner_type": "individual", "ubo_country": "GBR", "start": "1991", "end": "2000-08", "pct": 99.9, "sources": ["[https://en.wikipedia.org/wiki/Jack_Walker](https://en.wikipedia.org/wiki/Jack_Walker)"], "confidence": "B", "note": "Walker died August 2000." },
+        { "owner_name": "Jack Walker Settlement Trust (Jersey)", "owner_type": "other", "ubo_country": "GBR", "start": "2000-08", "end": "2010-11-19", "pct": 99.9, "sources": ["[https://en.wikipedia.org/wiki/Jack_Walker](https://en.wikipedia.org/wiki/Jack_Walker)", "[https://www.independent.co.uk/sport/football/premier-league/blackburn-takeover-completed-2138510.html](https://www.independent.co.uk/sport/football/premier-league/blackburn-takeover-completed-2138510.html)"], "confidence": "B", "note": "" },
+        { "owner_name": "Venky's London Ltd (V H Group / Rao family)", "owner_type": "corporate", "ubo_country": "IND", "start": "2010-11-19", "end": null, "pct": 99.9, "sources": ["[https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C](https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C).", "[https://www.independent.co.uk/sport/football/premier-league/blackburn-takeover-completed-2138510.html](https://www.independent.co.uk/sport/football/premier-league/blackburn-takeover-completed-2138510.html)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2010-11-19", "buyer": "Venky's London Ltd (V H Group)", "seller": "Jack Walker Settlement Trust", "stake_pct": 99.9, "price_eur": null, "price_original": { "amount": 23000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C](https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C).", "[https://www.bbc.com/news/newsbeat-11798099](https://www.bbc.com/news/newsbeat-11798099)"], "confidence": "B", "note": "Initial reports £23m; later BBC reporting cited £43m including debt." }
+      ]
+    },
+    {
+      "id": "bristolcity",
+      "name": "Bristol City FC",
+      "history": [
+        { "owner_name": "Steve Lansdown", "owner_type": "individual", "ubo_country": "GBR", "start": "2002", "end": null, "pct": null, "sources": ["[https://www.itv.com/news/westcountry/2025-09-24/could-a-bristol-city-takeover-be-in-the-pipeline](https://www.itv.com/news/westcountry/2025-09-24/could-a-bristol-city-takeover-be-in-the-pipeline)"], "confidence": "B", "note": "Lansdown involved since 1996, became official owner and chairman in 2002. Prior controlling ownership 2000-2002 unclear (see open questions)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "burnley",
+      "name": "Burnley FC",
+      "history": [
+        { "owner_name": "Barry Kilby", "owner_type": "individual", "ubo_country": "GBR", "start": "1998", "end": "2012", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Burnley_F.C](https://en.wikipedia.org/wiki/Burnley_F.C)."], "confidence": "B", "note": "Kilby major shareholder and chairman 1998-2012." },
+        { "owner_name": "John Banaszkiewicz & Mike Garlick", "owner_type": "individual", "ubo_country": "GBR", "start": "2012", "end": "2015-05-28", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Burnley_F.C](https://en.wikipedia.org/wiki/Burnley_F.C)."], "confidence": "B", "note": "Co-chairmen; largest shareholders." },
+        { "owner_name": "Mike Garlick", "owner_type": "individual", "ubo_country": "GBR", "start": "2015-05-28", "end": "2020-12-31", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Burnley_F.C](https://en.wikipedia.org/wiki/Burnley_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "ALK Capital (Velocity Sports Partners, Alan Pace)", "owner_type": "private_equity", "ubo_country": "USA", "start": "2020-12-31", "end": null, "pct": 84, "sources": ["[https://en.wikipedia.org/wiki/History_of_Burnley_F.C](https://en.wikipedia.org/wiki/History_of_Burnley_F.C).", "[https://www.premierleague.com/en/news/1961150](https://www.premierleague.com/en/news/1961150)"], "confidence": "B", "note": "£170m for 84% stake; takeover loan transferred to club." }
+      ],
+      "deals": [
+        { "date": "2020-12-31", "buyer": "ALK Capital", "seller": "Mike Garlick and shareholders", "stake_pct": 84, "price_eur": null, "price_original": { "amount": 170000000, "currency": "GBP" }, "includes_debt": true, "sources": ["[https://en.wikipedia.org/wiki/History_of_Burnley_F.C](https://en.wikipedia.org/wiki/History_of_Burnley_F.C)."], "confidence": "B", "note": "" }
+      ]
+    },
+    {
+      "id": "charlton",
+      "name": "Charlton Athletic FC",
+      "history": [
+        { "owner_name": "Tony Jimenez & Michael Slater", "owner_type": "individual", "ubo_country": "GBR", "start": "2011", "end": "2014-01-03", "pct": 100, "sources": ["[https://talksport.com/football/100462/charlton-taken-over-standard-liege-owner-duchatelet-14010374119/](https://talksport.com/football/100462/charlton-taken-over-standard-liege-owner-duchatelet-14010374119/)"], "confidence": "C", "note": "Co-owners since 2011; control 2000-2011 unclear (board/shareholders, see open questions)." },
+        { "owner_name": "Roland Duchâtelet (Staprix NV)", "owner_type": "individual", "ubo_country": "BEL", "start": "2014-01-03", "end": "2020-01-02", "pct": 100, "sources": ["[https://www.bbc.com/sport/football/50975796](https://www.bbc.com/sport/football/50975796)", "[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "B", "note": "£14m deal." },
+        { "owner_name": "East Street Investments (Tahnoon Nimer / Matt Southall; Paul Elliott consortium from June 2020)", "owner_type": "corporate", "ubo_country": "ARE", "start": "2020-01-02", "end": "2020-09", "pct": 100, "sources": ["[https://www.bbc.com/sport/football/50975796](https://www.bbc.com/sport/football/50975796)", "[https://bbc.com/sport/football/52993505](https://bbc.com/sport/football/52993505)"], "confidence": "B", "note": "Elliott consortium bought ESI in June 2020; EFL approval pending." },
+        { "owner_name": "Thomas Sandgaard", "owner_type": "individual", "ubo_country": "DNK", "start": "2020-09", "end": "2023-07", "pct": 100, "sources": ["[https://www.bbc.com/sport/football/articles/cn4yjp7v9pxo](https://www.bbc.com/sport/football/articles/cn4yjp7v9pxo)"], "confidence": "B", "note": "Sandgaard assumed control September 2020 after EFL approval." },
+        { "owner_name": "SE7 Partners / Global Football Partners (Charlie Methven et al.)", "owner_type": "corporate", "ubo_country": "GBR", "start": "2023-07", "end": null, "pct": 100, "sources": ["[https://www.reuters.com/sports/methvens-se7-partners-agree-deal-buy-charlton-2023-06-05/](https://www.reuters.com/sports/methvens-se7-partners-agree-deal-buy-charlton-2023-06-05/)", "[https://www.bbc.com/sport/football/articles/cn4yjp7v9pxo](https://www.bbc.com/sport/football/articles/cn4yjp7v9pxo)"], "confidence": "B", "note": "EFL-approved takeover from Sandgaard completed July 2023." }
+      ],
+      "deals": [
+        { "date": "2014-01-03", "buyer": "Roland Duchâtelet (Staprix NV)", "seller": "Tony Jimenez & Michael Slater", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 14000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "B", "note": "" }
+      ]
+    },
+    {
+      "id": "derby",
+      "name": "Derby County FC",
+      "history": [
+        { "owner_name": "Lionel Pickering", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2003-10", "pct": null, "sources": ["[https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407](https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407)"], "confidence": "C", "note": "" },
+        { "owner_name": "Jeremy Keith, John Sleightholme & Steve Harding ('the three amigos')", "owner_type": "individual", "ubo_country": "GBR", "start": "2003-10", "end": "2006", "pct": null, "sources": ["[https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407](https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407)"], "confidence": "C", "note": "Bought for a nominal £3 in October 2003." },
+        { "owner_name": "Peter Gadsby consortium / General Sports Syndicate (Andy Appleby from 2008)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2006", "end": "2015-09", "pct": null, "sources": ["[https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407](https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407)", "[https://www.dcfc.co.uk/news/2015/05/the-history-of-derby-county](https://www.dcfc.co.uk/news/2015/05/the-history-of-derby-county)"], "confidence": "C", "note": "Local consortium ('league of gentlemen') from 2006; US General Sports Syndicate (Appleby) bought club January 2008; exact control dates uncertain." },
+        { "owner_name": "Mel Morris", "owner_type": "individual", "ubo_country": "GBR", "start": "2015-09", "end": "2021-09-22", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Derby_County_F.C](https://en.wikipedia.org/wiki/Derby_County_F.C)."], "confidence": "B", "note": "Morris became outright owner in 2015; invested over £200m." },
+        { "owner_name": "Administration (Quantuma)", "owner_type": "other", "ubo_country": "GBR", "start": "2021-09-22", "end": "2022-07-01", "pct": null, "sources": ["[https://www.bbc.com/sport/football/61927037](https://www.bbc.com/sport/football/61927037)"], "confidence": "B", "note": "" },
+        { "owner_name": "David Clowes (Clowes Developments)", "owner_type": "corporate", "ubo_country": "GBR", "start": "2022-07-01", "end": null, "pct": 100, "sources": ["[https://www.bbc.com/sport/football/61927037](https://www.bbc.com/sport/football/61927037)"], "confidence": "B", "note": "Clowes had bought Pride Park in June 2022." }
+      ],
+      "deals": [
+        { "date": "2022-07-01", "buyer": "David Clowes (Clowes Developments)", "seller": "Quantuma (administrators) / Mel Morris", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/61927037](https://www.bbc.com/sport/football/61927037)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "leicester",
+      "name": "Leicester City FC",
+      "history": [
+        { "owner_name": "Leicester City plc (widely held shareholders)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2002-10-21", "pct": null, "sources": ["http://swissramble.blogspot.com/2011/03/all-change-at-leicester-city.html"], "confidence": "B", "note": "Entered administration 21 October 2002 with debts from new stadium and ITV Digital collapse." },
+        { "owner_name": "New Fox consortium (Gary Lineker & local businessmen)", "owner_type": "individual", "ubo_country": "GBR", "start": "2002-10-21", "end": "2007-02-13", "pct": null, "sources": ["http://swissramble.blogspot.com/2011/03/all-change-at-leicester-city.html", "[https://www.lexology.com/library/detail.aspx?g=a8b1e51d-d1a9-490e-9d9f-f67931cb768c](https://www.lexology.com/library/detail.aspx?g=a8b1e51d-d1a9-490e-9d9f-f67931cb768c)"], "confidence": "B", "note": "Bought club out of administration for £5m; exited administration early 2003." },
+        { "owner_name": "Milan Mandarić", "owner_type": "individual", "ubo_country": "USA", "start": "2007-02-13", "end": "2010-08", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C](https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C).", "[https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf](https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf)"], "confidence": "B", "note": "Bought club from 55 shareholders February 2007." },
+        { "owner_name": "King Power International (Asian Football Investments; Vichai then Aiyawatt Srivaddhanaprabha)", "owner_type": "family", "ubo_country": "THA", "start": "2010-08", "end": null, "pct": 100, "sources": ["[https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf](https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf)", "[https://en.wikipedia.org/wiki/Leicester_City_F.C](https://en.wikipedia.org/wiki/Leicester_City_F.C)."], "confidence": "B", "note": "Vichai died October 2018; son Aiyawatt ('Top') controls." }
+      ],
+      "deals": [
+        { "date": "2007-02-13", "buyer": "Milan Mandarić", "seller": "Leicester City plc shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C](https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C)."], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2010-08-01", "buyer": "Asian Football Investments (King Power)", "seller": "Milan Mandarić", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf](https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "middlesbrough",
+      "name": "Middlesbrough FC",
+      "history": [
+        { "owner_name": "Steve Gibson (Gibson family / Bulkhaul)", "owner_type": "individual", "ubo_country": "GBR", "start": "1994", "end": null, "pct": 90, "sources": ["[https://en.wikipedia.org/wiki/Steve_Gibson_](https://en.wikipedia.org/wiki/Steve_Gibson_)(businessman)", "[https://www.boro.news/club/owners/](https://www.boro.news/club/owners/)"], "confidence": "B", "note": "Gibson bought Scottish & Newcastle's shares in 1993 and became chairman/owner in 1994 with ~90%." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "millwall",
+      "name": "Millwall FC",
+      "history": [
+        { "owner_name": "Theo Paphitis", "owner_type": "individual", "ubo_country": "GBR", "start": "1997", "end": "2007-03", "pct": null, "sources": ["http://swissramble.blogspot.com/2016/07/millwall-hard-times.html"], "confidence": "C", "note": "Paphitis bought club out of administration 1997 and was chairman/main shareholder; exact shareholding unclear." },
+        { "owner_name": "John Berylson (Chestnut Hill Ventures)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2007-03", "end": "2023-06-27", "pct": 70, "sources": ["[https://en.wikipedia.org/wiki/Millwall_F.C](https://en.wikipedia.org/wiki/Millwall_F.C).", "http://swissramble.blogspot.com/2016/07/millwall-hard-times.html"], "confidence": "B", "note": "CHV invested £5m March 2007, held just over 70% (later ~94%); Berylson died 27 June 2023." },
+        { "owner_name": "James Berylson (Chestnut Hill Ventures)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2023-06-27", "end": null, "pct": 94, "sources": ["[https://www.matchdayfinance.com/post/millwall-financial-results-2024-25](https://www.matchdayfinance.com/post/millwall-financial-results-2024-25)", "[https://www.nytimes.com/athletic/4742312/2023/08/04/millwall-john-berylson-death-summer/](https://www.nytimes.com/athletic/4742312/2023/08/04/millwall-john-berylson-death-summer/)"], "confidence": "B", "note": "Inherited father's shares; chairman and controlling owner." }
+      ],
+      "deals": [
+        { "date": "2007-03-02", "buyer": "Chestnut Hill Ventures (John Berylson)", "seller": "Existing shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": 5000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Millwall_F.C](https://en.wikipedia.org/wiki/Millwall_F.C)."], "confidence": "B", "note": "£5m investment for control." }
+      ]
+    },
+    {
+      "id": "norwich",
+      "name": "Norwich City FC",
+      "history": [
+        { "owner_name": "Delia Smith & Michael Wynn-Jones", "owner_type": "family", "ubo_country": "GBR", "start": "1998", "end": "2024-10-24", "pct": 53, "sources": ["[https://en.wikipedia.org/wiki/Michael_Wynn-Jones](https://en.wikipedia.org/wiki/Michael_Wynn-Jones)", "[https://www.bbc.com/news/articles/ceq59ev0e3lo](https://www.bbc.com/news/articles/ceq59ev0e3lo)"], "confidence": "B", "note": "Joint majority shareholders from 1998 (63% in 1998, 53% by 2015)." },
+        { "owner_name": "Norfolk Holdings Group (Mark Attanasio)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024-10-24", "end": null, "pct": 85, "sources": ["[https://www.canaries.co.uk/board-and-exec](https://www.canaries.co.uk/board-and-exec)", "[https://bbc.co.uk/sport/football/articles/c4ge7rljm2zo](https://bbc.co.uk/sport/football/articles/c4ge7rljm2zo)"], "confidence": "B", "note": "Attanasio had bought 40.4% April 2024; majority (85%) approved by shareholders October 2024, completed March 2025." }
+      ],
+      "deals": [
+        { "date": "2024-10-24", "buyer": "Norfolk Holdings Group (Mark Attanasio)", "seller": "Delia Smith & Michael Wynn-Jones and shareholders", "stake_pct": 85, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/news/articles/ceq59ev0e3lo](https://www.bbc.com/news/articles/ceq59ev0e3lo)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "oxford",
+      "name": "Oxford United FC",
+      "history": [
+        { "owner_name": "Firoz Kassam", "owner_type": "individual", "ubo_country": "GBR", "start": "1999", "end": "2008", "pct": 89.9, "sources": ["[https://www.wikiwand.com/en/articles/Oxford_United](https://www.wikiwand.com/en/articles/Oxford_United)", "[https://www.oufc.co.uk/club-history/uniteds-history](https://www.oufc.co.uk/club-history/uniteds-history)"], "confidence": "B", "note": "Bought Robin Herd's 89.9% for £1 in April 1999." },
+        { "owner_name": "Ian Lenagan (Woodstock Partners Ltd)", "owner_type": "individual", "ubo_country": "GBR", "start": "2008", "end": "2014-07-04", "pct": null, "sources": ["[https://www.oufc.co.uk/club-history/uniteds-history](https://www.oufc.co.uk/club-history/uniteds-history)", "[https://www.bbc.com/sport/football/28146442](https://www.bbc.com/sport/football/28146442)"], "confidence": "B", "note": "Nick Merry chairman at point of sale; Lenagan owner for eight years to 2014." },
+        { "owner_name": "Darryl Eales (with Lenagan family)", "owner_type": "individual", "ubo_country": "GBR", "start": "2014-07-04", "end": "2018-02-21", "pct": null, "sources": ["[https://www.oufc.co.uk/news/2014/july/oxford-united-statements](https://www.oufc.co.uk/news/2014/july/oxford-united-statements)", "[https://www.oxfordmail.co.uk/sport/16042298.oxford-united-takeover-darryl-eales-timeline/](https://www.oxfordmail.co.uk/sport/16042298.oxford-united-takeover-darryl-eales-timeline/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Sumrith 'Tiger' Thanakarnjanasuth", "owner_type": "individual", "ubo_country": "THA", "start": "2018-02-21", "end": "2022-09-19", "pct": null, "sources": ["[https://find-and-update.company-information.service.gov.uk/company/00470509/filing-history?page=2](https://find-and-update.company-information.service.gov.uk/company/00470509/filing-history?page=2)", "[https://bbc.co.uk/sport/football/43154066](https://bbc.co.uk/sport/football/43154066)"], "confidence": "B", "note": "PSC notification 21 Feb 2018." },
+        { "owner_name": "Anindya Bakrie & Erick Thohir", "owner_type": "individual", "ubo_country": "IDN", "start": "2022-09-19", "end": null, "pct": 51, "sources": ["[https://www.bbc.co.uk/sport/football/63039758](https://www.bbc.co.uk/sport/football/63039758)", "[https://www.oufc.co.uk/news/2022/september/club-statement-board-changes](https://www.oufc.co.uk/news/2022/september/club-statement-board-changes)"], "confidence": "B", "note": "Controlling 51% effective 19 Sep 2022; Thanakarnjanasuth remains minority shareholder." }
+      ],
+      "deals": [
+        { "date": "2022-09-19", "buyer": "Anindya Bakrie & Erick Thohir", "seller": "Sumrith Thanakarnjanasuth and shareholders", "stake_pct": 51, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.co.uk/sport/football/63039758](https://www.bbc.co.uk/sport/football/63039758)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "portsmouth",
+      "name": "Portsmouth FC",
+      "history": [
+        { "owner_name": "Milan Mandarić", "owner_type": "individual", "ubo_country": "USA", "start": "1998", "end": "2006-01-04", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Portsmouth_F.C](https://en.wikipedia.org/wiki/Portsmouth_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Milan Mandarić & Sacha Gaydamak (50/50)", "owner_type": "individual", "ubo_country": "ISR", "start": "2006-01-04", "end": "2006-07-19", "pct": 50, "sources": ["[https://www.nytimes.com/athletic/4454346/2023/04/29/portsmouth-and-fan-ownership/?eafs_enabled=false](https://www.nytimes.com/athletic/4454346/2023/04/29/portsmouth-and-fan-ownership/?eafs_enabled=false)"], "confidence": "B", "note": "Gaydamak bought 50% January 2006." },
+        { "owner_name": "Sacha Gaydamak", "owner_type": "individual", "ubo_country": "ISR", "start": "2006-07-19", "end": "2009-08", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/History_of_Portsmouth_F.C](https://en.wikipedia.org/wiki/History_of_Portsmouth_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Sulaiman Al-Fahim", "owner_type": "individual", "ubo_country": "ARE", "start": "2009-08", "end": "2009-10-05", "pct": 90, "sources": ["[https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html](https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html)"], "confidence": "B", "note": "" },
+        { "owner_name": "Ali Al-Faraj", "owner_type": "individual", "ubo_country": "SAU", "start": "2009-10-05", "end": "2010-02-04", "pct": 90, "sources": ["[https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html](https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html)"], "confidence": "B", "note": "Club entered administration February 2010." },
+        { "owner_name": "Balram Chainrai", "owner_type": "individual", "ubo_country": "HKG", "start": "2010-02-04", "end": "2011-06-01", "pct": 90, "sources": ["[https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html](https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html)", "[https://www.portsmouth.co.uk/news/jailed-vladimir-antonov-and-the-infamous-owners-in-turbulent-portsmouth-times-1317431](https://www.portsmouth.co.uk/news/jailed-vladimir-antonov-and-the-infamous-owners-in-turbulent-portsmouth-times-1317431)"], "confidence": "B", "note": "Took 90% after Al-Faraj default; administration period." },
+        { "owner_name": "Convers Sports Initiatives (Vladimir Antonov)", "owner_type": "corporate", "ubo_country": "RUS", "start": "2011-06-01", "end": "2013-04", "pct": 100, "sources": ["[https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html](https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html)", "[https://www.espn.co.uk/football/story/_/id/37403497/portsmouth-looking-long-slide-bottom](https://www.espn.co.uk/football/story/_/id/37403497/portsmouth-looking-long-slide-bottom)"], "confidence": "B", "note": "CSI administration Nov 2011; club administration Feb 2012; Chainrai interim periods; sold to Supporters' Trust April 2013." },
+        { "owner_name": "Pompey Supporters' Trust", "owner_type": "members", "ubo_country": "GBR", "start": "2013-04", "end": "2017-08-03", "pct": 100, "sources": ["[https://swissramble.substack.com/p/portsmouth-finances-2022-23](https://swissramble.substack.com/p/portsmouth-finances-2022-23)", "[https://www.nytimes.com/athletic/4454346/2023/04/29/portsmouth-and-fan-ownership/?eafs_enabled=false](https://www.nytimes.com/athletic/4454346/2023/04/29/portsmouth-and-fan-ownership/?eafs_enabled=false)"], "confidence": "B", "note": "Trust of ~2,368 shareholders; voted to sell May 2017." },
+        { "owner_name": "The Tornante Company (Michael Eisner)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2017-08-03", "end": null, "pct": 100, "sources": ["[https://swissramble.substack.com/p/portsmouth-finances-2022-23](https://swissramble.substack.com/p/portsmouth-finances-2022-23)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2017-08-03", "buyer": "The Tornante Company (Michael Eisner)", "seller": "Pompey Supporters' Trust", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://swissramble.substack.com/p/portsmouth-finances-2022-23](https://swissramble.substack.com/p/portsmouth-finances-2022-23)"], "confidence": "B", "note": "Price not disclosed (reported ~£5.7m)." }
+      ]
+    },
+    {
+      "id": "preston",
+      "name": "Preston North End FC",
+      "history": [
+        { "owner_name": "Preston North End plc (widely held shareholders; Trevor Hemmings 28%)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2010-06-04", "pct": 28, "sources": ["[https://www.skysports.com/football/news/6190597/hemmings-triggers-preston-bid](https://www.skysports.com/football/news/6190597/hemmings-triggers-preston-bid)", "[https://www.thebusinessdesk.com/northwest/news/25856-hemmings-takes-control-of-preston-north-end](https://www.thebusinessdesk.com/northwest/news/25856-hemmings-takes-control-of-preston-north-end)"], "confidence": "B", "note": "No single controlling owner; Hemmings largest shareholder at 28%." },
+        { "owner_name": "Trevor Hemmings (Deepdale PNE Holdings / Wordon Ltd)", "owner_type": "individual", "ubo_country": "GBR", "start": "2010-06-04", "end": "2021-10-11", "pct": 51.4, "sources": ["[https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm](https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm)", "[https://en.wikipedia.org/wiki/Preston_North_End_F.C](https://en.wikipedia.org/wiki/Preston_North_End_F.C)."], "confidence": "B", "note": "Hemmings died 11 October 2021." },
+        { "owner_name": "Estate of Trevor Hemmings", "owner_type": "other", "ubo_country": "GBR", "start": "2021-10-11", "end": "2023-09-20", "pct": 100, "sources": ["[https://www.pnefc.net/club/company-details/](https://www.pnefc.net/club/company-details/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Conway Trust (Hemmings family discretionary trust)", "owner_type": "family", "ubo_country": "GBR", "start": "2023-09-20", "end": null, "pct": 100, "sources": ["[https://www.pnefc.net/club/company-details/](https://www.pnefc.net/club/company-details/)", "[https://www.pnefc.net/news/2023/october/update-on-club-ownership/](https://www.pnefc.net/news/2023/october/update-on-club-ownership/)"], "confidence": "B", "note": "Shares in Wordon Ltd transferred to Conway Trust on settlement of estate 20 Sep 2023." }
+      ],
+      "deals": [
+        { "date": "2010-06-04", "buyer": "Trevor Hemmings (Deepdale PNE Holdings)", "seller": "Preston North End plc shareholders", "stake_pct": 51.4, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm](https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm)"], "confidence": "B", "note": "5p per share offer; total not disclosed." }
+      ]
+    },
+    {
+      "id": "qpr",
+      "name": "Queens Park Rangers FC",
+      "history": [
+        { "owner_name": "Chris Wright", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2001", "pct": null, "sources": ["[https://rfantasyisland.boards.net/thread/1712/history-qpr-ownership?page=3](https://rfantasyisland.boards.net/thread/1712/history-qpr-ownership?page=3)"], "confidence": "C", "note": "Wright owner/chairman until 2001; succession 2001-2007 (Bill Power consortium, then Gianni Paladini) unclear (see open questions)." },
+        { "owner_name": "Flavio Briatore & Bernie Ecclestone (with Lakshmi Mittal)", "owner_type": "individual", "ubo_country": "ITA", "start": "2007-09", "end": "2011-08-18", "pct": 66, "sources": ["[https://www.telegraph.co.uk/finance/markets/2815025/Bernie-Ecclestone-snaps-up-QPR.html](https://www.telegraph.co.uk/finance/markets/2815025/Bernie-Ecclestone-snaps-up-QPR.html)", "[https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C](https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C)."], "confidence": "B", "note": "£14m offer September 2007; Mittal family bought 33% (via Mittal) in Dec 2007." },
+        { "owner_name": "Tony Fernandes, Ruben Gnanalingam, Kamarudin Meranun (with Mittal family)", "owner_type": "individual", "ubo_country": "MYS", "start": "2011-08-18", "end": "2023-07-10", "pct": 66, "sources": ["[https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C](https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C).", "[https://www.bbc.com/sport/football/66152568](https://www.bbc.com/sport/football/66152568)"], "confidence": "B", "note": "Fernandes bought Ecclestone's 66% (~£35m reported)." },
+        { "owner_name": "Ruben Gnanalingam (Total Soccer Growth Holdings)", "owner_type": "individual", "ubo_country": "MYS", "start": "2023-07-10", "end": null, "pct": 55, "sources": ["[https://www.bbc.com/sport/football/66152568](https://www.bbc.com/sport/football/66152568)", "[https://queenparknews.co.uk/news/queens-park-rangers-ruben-475b](https://queenparknews.co.uk/news/queens-park-rangers-ruben-475b)"], "confidence": "B", "note": "Fernandes sold all shares July 2023; Gnanalingam majority (~55-60%); Mittal family 11%." }
+      ],
+      "deals": [
+        { "date": "2011-08-18", "buyer": "Tony Fernandes (with Gnanalingam/Meranun)", "seller": "Flavio Briatore / Bernie Ecclestone", "stake_pct": 66, "price_eur": null, "price_original": { "amount": 35000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C](https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C)."], "confidence": "C", "note": "Rumoured ~£35m; not officially disclosed." },
+        { "date": "2023-07-10", "buyer": "Ruben Gnanalingam group", "seller": "Tony Fernandes", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/66152568](https://www.bbc.com/sport/football/66152568)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "sheffwed",
+      "name": "Sheffield Wednesday FC",
+      "history": [
+        { "owner_name": "Board-led ownership (Dave Richards to 2000; Dave Allen chairman 2003-2007)", "owner_type": "other", "ubo_country": "GBR", "start": "pre-2000", "end": "2010-12-14", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C](https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C).", "[https://www.yorkshirepost.co.uk/sport/football/extra-time-but-owls-hoping-to-avoid-penalties-1950254](https://www.yorkshirepost.co.uk/sport/football/extra-time-but-owls-hoping-to-avoid-penalties-1950254)"], "confidence": "C", "note": "No clear single controlling owner 2000-2010; club near insolvency 2010 (see open questions)." },
+        { "owner_name": "Milan Mandarić (UK Football Investments)", "owner_type": "individual", "ubo_country": "USA", "start": "2010-12-14", "end": "2015-01-29", "pct": 99.7, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/s/sheff_wed/9226161.stm", "[https://www.rte.ie/sport/soccer/2010/1129/273677-sheffieldwednesday/](https://www.rte.ie/sport/soccer/2010/1129/273677-sheffieldwednesday/)"], "confidence": "B", "note": "Shareholders sold to Mandarić for £1 nominal (deal valued ~£8m incl. debt)." },
+        { "owner_name": "Dejphon Chansiri", "owner_type": "individual", "ubo_country": "THA", "start": "2015-01-29", "end": "2025-10", "pct": 100, "sources": ["[https://bbc.co.uk/sport/football/31040959](https://bbc.co.uk/sport/football/31040959)"], "confidence": "B", "note": "Thai consortium takeover completed January 2015; club entered administration October 2025." },
+        { "owner_name": "Administration", "owner_type": "other", "ubo_country": "GBR", "start": "2025-10", "end": "2026-05-02", "pct": null, "sources": ["[https://www.skysports.com/football/news/13539108/sheffield-wednesday-david-storch-and-arise-capital-partners-consortium-complete-takeover](https://www.skysports.com/football/news/13539108/sheffield-wednesday-david-storch-and-arise-capital-partners-consortium-complete-takeover)"], "confidence": "B", "note": "" },
+        { "owner_name": "Arise Capital Partners LLC (David Storch)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2026-05-02", "end": null, "pct": 100, "sources": ["[https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751](https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751)", "[https://www.reuters.com/sports/soccer/sheffield-wednesday-out-administration-after-sale-arise-capital-completed-2026-05-02/](https://www.reuters.com/sports/soccer/sheffield-wednesday-out-administration-after-sale-arise-capital-completed-2026-05-02/)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2026-05-02", "buyer": "Arise Capital Partners LLC (David Storch)", "seller": "Administrators / Dejphon Chansiri", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751](https://apnews.com/article/sheffield-wednesday-takeover-consortium-e9eabf30a8f0a479512587ad270f4751)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Manchester City 2000-2007: exact controlling-shareholder status of the plc (widely held) needs company-register confirmation; Thaksin takeover price (reported ~£81.6m) not verified.",
+    "Bournemouth 2000-2007: controlling ownership before Mostyn/Sly (March 2007) not established; Demin/Mitchell split 2011-2013 needs primary-source confirmation.",
+    "Coventry City 2000-2007: controlling ownership before Sisu (December 2007) not established.",
+    "Crystal Palace: precise split of control between CPFC 2010 consortium and Eagle Football/Johnson (43-45%) requires Companies House filing.",
+    "Swansea City 2000-Sep 2001: owner before Mike Lewis/Tony Petty not established.",
+    "Bristol City 2000-2002: controlling owner before Lansdown's 2002 takeover not established.",
+    "Charlton Athletic 2000-2011: controlling ownership between the plc/board era and Jimenez/Slater (2011) not established.",
+    "Derby County 2006-2015: exact transition dates between Gadsby consortium, General Sports Syndicate (Appleby, 2008) and Mel Morris (2015) need Companies House confirmation.",
+    "QPR 2001-2007: chain of control between Chris Wright (to 2001), the Bill Power consortium and Gianni Paladini (2005-2007) not fully established.",
+    "Sheffield Wednesday 2000-2010: no single controlling owner identified; Dave Richards/Dave Allen/board-era shareholdings need Companies House records.",
+    "Millwall 2000-2007: Theo Paphitis's exact shareholding/control level needs Companies House confirmation.",
+    "Burnley 2012-2020: precise shareholding percentages of Kilby, Banaszkiewicz and Garlick not established.",
+    "Sunderland 2018-2021: exact stakes of Donald/Methven consortium and sale price to Louis-Dreyfus not disclosed.",
+    "West Ham 2026: Křetínský's increase to 46% agreed 4 Sep 2026; completion/registration should be verified against Companies House.",
+    "Several deal prices (Newcastle 2021, Forest 2017, Hull 2022, Coventry 2023, Ipswich 2021, Swansea 2016/2024, Norwich 2024, Oxford 2022, Charlton 2023, Portsmouth 2017) were never officially disclosed."
+  ]
+}
+
+Clubs fully covered since 2000: 12 (mancity, astonvilla, brentford, brighton, hull, leeds, forest, westham, swansea, birmingham, blackburn, burnley, middlesbrough, norwich, oxford, portsmouth, preston, qpr, sheffwed — with minor notes).
+Clubs with gaps: bournemouth (2000-07), coventry (2000-07), bristolcity (2000-02), charlton (2000-11), derby (2006-15 detail), qpr (2001-07), sheffwed (2000-10), millwall (2000-07 detail), swansea (2000-01).
+Changes of control found: 74.
+Prices found: 17.

@@ -91,7 +91,7 @@
   "target": "birmingham",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2023-07-13",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -108,7 +108,7 @@
   "target": "blackburn",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2010-11-19",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -125,7 +125,7 @@
   "target": "bristolcity",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2002",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -142,7 +142,7 @@
   "target": "burnley",
   "pct": 50.38,
   "control": true,
-  "start": null,
+  "start": "2020-12-31",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -159,7 +159,7 @@
   "target": "charlton",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2023-07",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -176,7 +176,7 @@
   "target": "derby",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2022-07-01",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -193,7 +193,7 @@
   "target": "leicester",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2010-08",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -210,7 +210,7 @@
   "target": "middlesbrough",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "1994",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -227,7 +227,7 @@
   "target": "millwall",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2023-06-27",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -244,7 +244,7 @@
   "target": "norwich",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2024-10-24",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -261,7 +261,7 @@
   "target": "oxford",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2022-09-19",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -278,7 +278,7 @@
   "target": "portsmouth",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2017-08-03",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -295,7 +295,7 @@
   "target": "preston",
   "pct": 51.4,
   "control": true,
-  "start": null,
+  "start": "2023-09-20",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -312,7 +312,7 @@
   "target": "qpr",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2023-07-10",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -329,7 +329,7 @@
   "target": "sheffwed",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2026-05-02",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -4087,7 +4087,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "newcastle-ashley-2007-05",
@@ -12473,6 +12474,1284 @@
   ],
   "confidence": "A",
   "verification": "verified",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "mancity-manchester-city-plc-pre2000",
+  "owner": "manchester-city-plc",
+  "target_type": "club",
+  "target": "mancity",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-06",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Manchester_City_F.C._ownership_and_finances"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "astonvilla-doug-ellis-pre2000",
+  "owner": "doug-ellis",
+  "target_type": "club",
+  "target": "astonvilla",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2006-09-19",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Doug_Ellis"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "bournemouth-jeff-mostyn-steve-sly-2007-03",
+  "owner": "jeff-mostyn-steve-sly",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": null,
+  "control": true,
+  "start": "2007-03",
+  "end": "2008-02",
+  "vehicle": null,
+  "sources": [
+   "https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bournemouth-administration-sport-6-2008-02",
+  "owner": "administration-sport-6",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": null,
+  "control": true,
+  "start": "2008-02",
+  "end": "2009-06-22",
+  "vehicle": null,
+  "sources": [
+   "https://bbc.com/sport1/hi/football/teams/b/bournemouth/8110892.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bournemouth-adam-murry-consortium-2009-06-22",
+  "owner": "adam-murry-consortium",
+  "target_type": "club",
+  "target": "bournemouth",
+  "pct": null,
+  "control": true,
+  "start": "2009-06-22",
+  "end": "2011-12",
+  "vehicle": null,
+  "sources": [
+   "http://www.bbc.co.uk/sport1/mobile/football/teams/b/bournemouth/8110892.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "brentford-ron-noades-pre2000",
+  "owner": "ron-noades",
+  "target_type": "club",
+  "target": "brentford",
+  "pct": 60,
+  "control": true,
+  "start": null,
+  "end": "2006-01-20",
+  "vehicle": null,
+  "sources": [
+   "https://www.brentfordfc.com/en/news/ron-noades-1937-2013_58490",
+   "https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "brentford-bees-united-2006-01-20",
+  "owner": "bees-united",
+  "target_type": "club",
+  "target": "brentford",
+  "pct": 60,
+  "control": true,
+  "start": "2006-01-20",
+  "end": "2012-06-28",
+  "vehicle": null,
+  "sources": [
+   "https://www.beesunited.org.uk/in-focus/bees-united-appoint-greg-dyke-as-new-chairman-v15-189/",
+   "https://www.brentfordfc.com/en/news/2006-2016-an-incredible-decade-for-brentford-football-club_64032"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "brighton-dick-knight-1997",
+  "owner": "dick-knight",
+  "target_type": "club",
+  "target": "brighton",
+  "pct": 29.61,
+  "control": true,
+  "start": "1997",
+  "end": "2009-05-18",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dick_Knight_(businessman)"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "coventry-sisu-capital-2007-12-14",
+  "owner": "sisu-capital",
+  "target_type": "club",
+  "target": "coventry",
+  "pct": 100,
+  "control": true,
+  "start": "2007-12-14",
+  "end": "2023-01-10",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Coventry_City_F.C.",
+   "https://www.bbc.co.uk/sport/football/64432560"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palace-simon-jordan-2000-07",
+  "owner": "simon-jordan",
+  "target_type": "club",
+  "target": "palace",
+  "pct": null,
+  "control": true,
+  "start": "2000-07",
+  "end": "2010-01-26",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Crystal_Palace_F.C.",
+   "https://justapedia.org/wiki/Crystal_Palace_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palace-cpfc-2010-2010-06-22",
+  "owner": "cpfc-2010",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 100,
+  "control": true,
+  "start": "2010-06-22",
+  "end": "2021-08-11",
+  "vehicle": null,
+  "sources": [
+   "https://justapedia.org/wiki/Crystal_Palace_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "palace-cpfc-2010-consortium-eagle-football-holdings-2021-08-11",
+  "owner": "cpfc-2010-consortium-eagle-football-holdings",
+  "target_type": "club",
+  "target": "palace",
+  "pct": 43,
+  "control": true,
+  "start": "2021-08-11",
+  "end": "2025-07-24",
+  "vehicle": null,
+  "sources": [
+   "https://justapedia.org/wiki/Crystal_Palace_F.C.",
+   "https://www.bbc.com/sport/football/articles/c6282gl2z52o"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hull-administration-2000-01-01",
+  "owner": "administration",
+  "target_type": "club",
+  "target": "hull",
+  "pct": null,
+  "control": true,
+  "start": "2000-01-01",
+  "end": "2001-03-12",
+  "vehicle": null,
+  "sources": [
+   "https://twohundredpercent.net/club-crisis-index/hull-city/",
+   "http://news.bbc.co.uk/sport1/hi/football/teams/h/hull_city/1216281.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hull-adam-pearson-2001-03-12",
+  "owner": "adam-pearson",
+  "target_type": "club",
+  "target": "hull",
+  "pct": 100,
+  "control": true,
+  "start": "2001-03-12",
+  "end": "2007-06-11",
+  "vehicle": null,
+  "sources": [
+   "http://news.bbc.co.uk/sport1/hi/football/teams/h/hull_city/1216281.stm",
+   "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hull-paul-duffen-russell-bartlett-consortium-2007-06-11",
+  "owner": "paul-duffen-russell-bartlett-consortium",
+  "target_type": "club",
+  "target": "hull",
+  "pct": null,
+  "control": true,
+  "start": "2007-06-11",
+  "end": "2010-11-10",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ipswich-ipswich-town-plc-pre2000",
+  "owner": "ipswich-town-plc",
+  "target_type": "club",
+  "target": "ipswich",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-12-17",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Marcus_Evans",
+   "http://news.bbc.co.uk/sport2/mobile/football/teams/i/ipswich_town/7144881.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ipswich-marcus-evans-2007-12-17",
+  "owner": "marcus-evans",
+  "target_type": "club",
+  "target": "ipswich",
+  "pct": 87.5,
+  "control": true,
+  "start": "2007-12-17",
+  "end": "2021-04-07",
+  "vehicle": null,
+  "sources": [
+   "http://news.bbc.co.uk/sport2/mobile/football/teams/i/ipswich_town/7144881.stm",
+   "https://www.bbc.com/sport/football/56662790"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leeds-leeds-united-plc-pre2000",
+  "owner": "leeds-united-plc",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004-03-19",
+  "vehicle": null,
+  "sources": [
+   "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "leeds-gerald-krasner-consortium-2004-03-19",
+  "owner": "gerald-krasner-consortium",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": 100,
+  "control": true,
+  "start": "2004-03-19",
+  "end": "2005-01-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/the-highs-and-lows-of-leeds-united-owners-since-gerald-krasners-consortium-took-over-on-this-day-in-2004-2490294",
+   "https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leeds-ken-bates-2005-01-21",
+  "owner": "ken-bates",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": 100,
+  "control": true,
+  "start": "2005-01-21",
+  "end": "2012-11-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport1/hi/football/teams/l/leeds_united/4191871.stm",
+   "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leeds-gfh-capital-2012-11-21",
+  "owner": "gfh-capital",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": 100,
+  "control": true,
+  "start": "2012-11-21",
+  "end": "2014-02-01",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leeds-massimo-cellino-2014-02-01",
+  "owner": "massimo-cellino",
+  "target_type": "club",
+  "target": "leeds",
+  "pct": 75,
+  "control": true,
+  "start": "2014-02-01",
+  "end": "2017-01-04",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Leeds_United_Football_Club",
+   "https://en.wikipedia.org/wiki/History_of_Leeds_United_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "forest-nigel-doughty-1999",
+  "owner": "nigel-doughty",
+  "target_type": "club",
+  "target": "forest",
+  "pct": 100,
+  "control": true,
+  "start": "1999",
+  "end": "2012-07-11",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sunderland-bob-murray-pre2000",
+  "owner": "bob-murray",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 56.8,
+  "control": true,
+  "start": null,
+  "end": "2006-07-27",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bob_Murray_(businessman)",
+   "https://en.wikipedia.org/wiki/Drumaville_Consortium"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sunderland-drumaville-consortium-2006-07-27",
+  "owner": "drumaville-consortium",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 89.13,
+  "control": true,
+  "start": "2006-07-27",
+  "end": "2009-05",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Drumaville_Consortium",
+   "http://news.bbc.co.uk/sport1/hi/football/teams/s/sunderland/5222096.stm"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sunderland-ellis-short-2009-05",
+  "owner": "ellis-short",
+  "target_type": "club",
+  "target": "sunderland",
+  "pct": 100,
+  "control": true,
+  "start": "2009-05",
+  "end": "2018-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.safc.com/club-information/history/timeline",
+   "https://rokerreport.sbnation.com/2025/7/28/24473559/sunderlands-owners-rated-who-has-been-our-best-and-worst"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "westham-terry-brown-pre2000",
+  "owner": "terry-brown",
+  "target_type": "club",
+  "target": "westham",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2006-11-21",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Terry_Brown_(football_chairman)",
+   "https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "westham-icelandic-consortium-2006-11-21",
+  "owner": "icelandic-consortium",
+  "target_type": "club",
+  "target": "westham",
+  "pct": 100,
+  "control": true,
+  "start": "2006-11-21",
+  "end": "2010-01-19",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C.",
+   "https://en.wikipedia.org/wiki/Eggert_Magn%C3%BAsson"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "westham-david-sullivan-david-gold-2010-01-19",
+  "owner": "david-sullivan-david-gold",
+  "target_type": "club",
+  "target": "westham",
+  "pct": 38.8,
+  "control": true,
+  "start": "2010-01-19",
+  "end": "2026-09-04",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_West_Ham_United_F.C.",
+   "https://www.bbc.com/sport/football/articles/cr4v23llny6o"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "swansea-tony-petty-2001-09",
+  "owner": "tony-petty",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 100,
+  "control": true,
+  "start": "2001-09",
+  "end": "2002-01-24",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/news/uk-wales-south-west-wales-21512013",
+   "https://en.wikipedia.org/wiki/Swansea_City_A.F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "swansea-local-consortium-swansea-city-supporters-trust-2002-01-24",
+  "owner": "local-consortium-swansea-city-supporters-trust",
+  "target_type": "club",
+  "target": "swansea",
+  "pct": 21.1,
+  "control": true,
+  "start": "2002-01-24",
+  "end": "2016-07-21",
+  "vehicle": null,
+  "sources": [
+   "http://news.bbc.co.uk/sport1/hi/football/teams/s/swansea_city/1781625.stm",
+   "https://www.bbc.com/sport/football/36830629"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "birmingham-david-sullivan-david-gold-1993",
+  "owner": "david-sullivan-david-gold",
+  "target_type": "club",
+  "target": "birmingham",
+  "pct": null,
+  "control": true,
+  "start": "1993",
+  "end": "2009-10-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.edgepedia.org/birmingham-city-f-c",
+   "https://bbc.co.uk/sport/football/61370562"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "birmingham-carson-yeung-2009-10-01",
+  "owner": "carson-yeung",
+  "target_type": "club",
+  "target": "birmingham",
+  "pct": 96,
+  "control": true,
+  "start": "2009-10-01",
+  "end": "2023-07-13",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Birmingham_Sports_Holdings",
+   "https://www.birminghammail.co.uk/sport/football/football-news/birmingham-city-takeover-timeline-how-12008294"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "blackburn-jack-walker-1991",
+  "owner": "jack-walker",
+  "target_type": "club",
+  "target": "blackburn",
+  "pct": 99.9,
+  "control": true,
+  "start": "1991",
+  "end": "2000-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Walker"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "blackburn-jack-walker-settlement-trust-2000-08",
+  "owner": "jack-walker-settlement-trust",
+  "target_type": "club",
+  "target": "blackburn",
+  "pct": 99.9,
+  "control": true,
+  "start": "2000-08",
+  "end": "2010-11-19",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jack_Walker",
+   "https://www.independent.co.uk/sport/football/premier-league/blackburn-takeover-completed-2138510.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burnley-barry-kilby-1998",
+  "owner": "barry-kilby",
+  "target_type": "club",
+  "target": "burnley",
+  "pct": null,
+  "control": true,
+  "start": "1998",
+  "end": "2012",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burnley_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burnley-john-banaszkiewicz-mike-garlick-2012",
+  "owner": "john-banaszkiewicz-mike-garlick",
+  "target_type": "club",
+  "target": "burnley",
+  "pct": null,
+  "control": true,
+  "start": "2012",
+  "end": "2015-05-28",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burnley_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "burnley-mike-garlick-2015-05-28",
+  "owner": "mike-garlick",
+  "target_type": "club",
+  "target": "burnley",
+  "pct": null,
+  "control": true,
+  "start": "2015-05-28",
+  "end": "2020-12-31",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burnley_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "charlton-tony-jimenez-michael-slater-2011",
+  "owner": "tony-jimenez-michael-slater",
+  "target_type": "club",
+  "target": "charlton",
+  "pct": 100,
+  "control": true,
+  "start": "2011",
+  "end": "2014-01-03",
+  "vehicle": null,
+  "sources": [
+   "https://talksport.com/football/100462/charlton-taken-over-standard-liege-owner-duchatelet-14010374119/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "charlton-roland-duchatelet-2014-01-03",
+  "owner": "roland-duchatelet",
+  "target_type": "club",
+  "target": "charlton",
+  "pct": 100,
+  "control": true,
+  "start": "2014-01-03",
+  "end": "2020-01-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/50975796",
+   "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "charlton-thomas-sandgaard-2020-09",
+  "owner": "thomas-sandgaard",
+  "target_type": "club",
+  "target": "charlton",
+  "pct": 100,
+  "control": true,
+  "start": "2020-09",
+  "end": "2023-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/articles/cn4yjp7v9pxo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "derby-lionel-pickering-pre2000",
+  "owner": "lionel-pickering",
+  "target_type": "club",
+  "target": "derby",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2003-10",
+  "vehicle": null,
+  "sources": [
+   "https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "derby-jeremy-keith-john-sleightholme-steve-harding-2003-10",
+  "owner": "jeremy-keith-john-sleightholme-steve-harding",
+  "target_type": "club",
+  "target": "derby",
+  "pct": null,
+  "control": true,
+  "start": "2003-10",
+  "end": "2006",
+  "vehicle": null,
+  "sources": [
+   "https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "derby-peter-gadsby-consortium-general-sports-syndicate-2006",
+  "owner": "peter-gadsby-consortium-general-sports-syndicate",
+  "target_type": "club",
+  "target": "derby",
+  "pct": null,
+  "control": true,
+  "start": "2006",
+  "end": "2015-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.derbytelegraph.co.uk/news/business/who-could-buy-derby-county-2617407",
+   "https://www.dcfc.co.uk/news/2015/05/the-history-of-derby-county"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "derby-mel-morris-2015-09",
+  "owner": "mel-morris",
+  "target_type": "club",
+  "target": "derby",
+  "pct": 100,
+  "control": true,
+  "start": "2015-09",
+  "end": "2021-09-22",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Derby_County_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "derby-administration-2-2021-09-22",
+  "owner": "administration-2",
+  "target_type": "club",
+  "target": "derby",
+  "pct": null,
+  "control": true,
+  "start": "2021-09-22",
+  "end": "2022-07-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport/football/61927037"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leicester-leicester-city-plc-pre2000",
+  "owner": "leicester-city-plc",
+  "target_type": "club",
+  "target": "leicester",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2002-10-21",
+  "vehicle": null,
+  "sources": [
+   "http://swissramble.blogspot.com/2011/03/all-change-at-leicester-city.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "leicester-new-fox-consortium-2002-10-21",
+  "owner": "new-fox-consortium",
+  "target_type": "club",
+  "target": "leicester",
+  "pct": null,
+  "control": true,
+  "start": "2002-10-21",
+  "end": "2007-02-13",
+  "vehicle": null,
+  "sources": [
+   "http://swissramble.blogspot.com/2011/03/all-change-at-leicester-city.html",
+   "https://www.lexology.com/library/detail.aspx?g=a8b1e51d-d1a9-490e-9d9f-f67931cb768c"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leicester-milan-mandaric-2007-02-13",
+  "owner": "milan-mandaric",
+  "target_type": "club",
+  "target": "leicester",
+  "pct": null,
+  "control": true,
+  "start": "2007-02-13",
+  "end": "2010-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Leicester_City_F.C.",
+   "https://resources.lcfc.com/leicesterfc/document/2020/03/11/42923ebd-1095-45ae-b14c-c34938214ea4/Media-Guide-11-March-2020.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "millwall-theo-paphitis-1997",
+  "owner": "theo-paphitis",
+  "target_type": "club",
+  "target": "millwall",
+  "pct": null,
+  "control": true,
+  "start": "1997",
+  "end": "2007-03",
+  "vehicle": null,
+  "sources": [
+   "http://swissramble.blogspot.com/2016/07/millwall-hard-times.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "millwall-john-berylson-2007-03",
+  "owner": "john-berylson",
+  "target_type": "club",
+  "target": "millwall",
+  "pct": 70,
+  "control": true,
+  "start": "2007-03",
+  "end": "2023-06-27",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Millwall_F.C.",
+   "http://swissramble.blogspot.com/2016/07/millwall-hard-times.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "norwich-delia-smith-michael-wynn-jones-1998",
+  "owner": "delia-smith-michael-wynn-jones",
+  "target_type": "club",
+  "target": "norwich",
+  "pct": 53,
+  "control": true,
+  "start": "1998",
+  "end": "2024-10-24",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Michael_Wynn-Jones",
+   "https://www.bbc.com/news/articles/ceq59ev0e3lo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "oxford-firoz-kassam-1999",
+  "owner": "firoz-kassam",
+  "target_type": "club",
+  "target": "oxford",
+  "pct": 89.9,
+  "control": true,
+  "start": "1999",
+  "end": "2008",
+  "vehicle": null,
+  "sources": [
+   "https://www.wikiwand.com/en/articles/Oxford_United",
+   "https://www.oufc.co.uk/club-history/uniteds-history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "oxford-ian-lenagan-2008",
+  "owner": "ian-lenagan",
+  "target_type": "club",
+  "target": "oxford",
+  "pct": null,
+  "control": true,
+  "start": "2008",
+  "end": "2014-07-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.oufc.co.uk/club-history/uniteds-history",
+   "https://www.bbc.com/sport/football/28146442"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "oxford-darryl-eales-2014-07-04",
+  "owner": "darryl-eales",
+  "target_type": "club",
+  "target": "oxford",
+  "pct": null,
+  "control": true,
+  "start": "2014-07-04",
+  "end": "2018-02-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.oufc.co.uk/news/2014/july/oxford-united-statements",
+   "https://www.oxfordmail.co.uk/sport/16042298.oxford-united-takeover-darryl-eales-timeline/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "oxford-sumrith-tiger-thanakarnjanasuth-2018-02-21",
+  "owner": "sumrith-tiger-thanakarnjanasuth",
+  "target_type": "club",
+  "target": "oxford",
+  "pct": null,
+  "control": true,
+  "start": "2018-02-21",
+  "end": "2022-09-19",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/00470509/filing-history?page=2",
+   "https://bbc.co.uk/sport/football/43154066"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-milan-mandaric-1998",
+  "owner": "milan-mandaric",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": null,
+  "control": true,
+  "start": "1998",
+  "end": "2006-01-04",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-sacha-gaydamak-2006-07-19",
+  "owner": "sacha-gaydamak",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": 100,
+  "control": true,
+  "start": "2006-07-19",
+  "end": "2009-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Portsmouth_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-ali-al-faraj-2009-10-05",
+  "owner": "ali-al-faraj",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": 90,
+  "control": true,
+  "start": "2009-10-05",
+  "end": "2010-02-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-balram-chainrai-2010-02-04",
+  "owner": "balram-chainrai",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": 90,
+  "control": true,
+  "start": "2010-02-04",
+  "end": "2011-06-01",
+  "vehicle": null,
+  "sources": [
+   "https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html",
+   "https://www.portsmouth.co.uk/news/jailed-vladimir-antonov-and-the-infamous-owners-in-turbulent-portsmouth-times-1317431"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-convers-sports-initiatives-2011-06-01",
+  "owner": "convers-sports-initiatives",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": 100,
+  "control": true,
+  "start": "2011-06-01",
+  "end": "2013-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.telegraph.co.uk/sport/football/teams/portsmouth/6917874/Portsmouth-crisis-timeline.html",
+   "https://www.espn.co.uk/football/story/_/id/37403497/portsmouth-looking-long-slide-bottom"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "portsmouth-pompey-supporters-trust-2013-04",
+  "owner": "pompey-supporters-trust",
+  "target_type": "club",
+  "target": "portsmouth",
+  "pct": 100,
+  "control": true,
+  "start": "2013-04",
+  "end": "2017-08-03",
+  "vehicle": null,
+  "sources": [
+   "https://swissramble.substack.com/p/portsmouth-finances-2022-23",
+   "https://www.nytimes.com/athletic/4454346/2023/04/29/portsmouth-and-fan-ownership/?eafs_enabled=false"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "preston-preston-north-end-plc-pre2000",
+  "owner": "preston-north-end-plc",
+  "target_type": "club",
+  "target": "preston",
+  "pct": 28,
+  "control": true,
+  "start": null,
+  "end": "2010-06-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.skysports.com/football/news/6190597/hemmings-triggers-preston-bid",
+   "https://www.thebusinessdesk.com/northwest/news/25856-hemmings-takes-control-of-preston-north-end"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "preston-trevor-hemmings-2010-06-04",
+  "owner": "trevor-hemmings",
+  "target_type": "club",
+  "target": "preston",
+  "pct": 51.4,
+  "control": true,
+  "start": "2010-06-04",
+  "end": "2021-10-11",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.com/sport1/hi/football/teams/p/preston/8722002.stm",
+   "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "preston-estate-of-trevor-hemmings-2021-10-11",
+  "owner": "estate-of-trevor-hemmings",
+  "target_type": "club",
+  "target": "preston",
+  "pct": 100,
+  "control": true,
+  "start": "2021-10-11",
+  "end": "2023-09-20",
+  "vehicle": null,
+  "sources": [
+   "https://www.pnefc.net/club/company-details/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "qpr-chris-wright-pre2000",
+  "owner": "chris-wright",
+  "target_type": "club",
+  "target": "qpr",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2001",
+  "vehicle": null,
+  "sources": [
+   "https://rfantasyisland.boards.net/thread/1712/history-qpr-ownership?page=3"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "qpr-flavio-briatore-bernie-ecclestone-2007-09",
+  "owner": "flavio-briatore-bernie-ecclestone",
+  "target_type": "club",
+  "target": "qpr",
+  "pct": 66,
+  "control": true,
+  "start": "2007-09",
+  "end": "2011-08-18",
+  "vehicle": null,
+  "sources": [
+   "https://www.telegraph.co.uk/finance/markets/2815025/Bernie-Ecclestone-snaps-up-QPR.html",
+   "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "qpr-tony-fernandes-ruben-gnanalingam-kamarudin-meran-2011-08-18",
+  "owner": "tony-fernandes-ruben-gnanalingam-kamarudin-meran",
+  "target_type": "club",
+  "target": "qpr",
+  "pct": 66,
+  "control": true,
+  "start": "2011-08-18",
+  "end": "2023-07-10",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+   "https://www.bbc.com/sport/football/66152568"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sheffwed-board-led-ownership-pre2000",
+  "owner": "board-led-ownership",
+  "target_type": "club",
+  "target": "sheffwed",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2010-12-14",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+   "https://www.yorkshirepost.co.uk/sport/football/extra-time-but-owls-hoping-to-avoid-penalties-1950254"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sheffwed-milan-mandaric-2010-12-14",
+  "owner": "milan-mandaric",
+  "target_type": "club",
+  "target": "sheffwed",
+  "pct": 99.7,
+  "control": true,
+  "start": "2010-12-14",
+  "end": "2015-01-29",
+  "vehicle": null,
+  "sources": [
+   "http://news.bbc.co.uk/sport1/hi/football/teams/s/sheff_wed/9226161.stm",
+   "https://www.rte.ie/sport/soccer/2010/1129/273677-sheffieldwednesday/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sheffwed-dejphon-chansiri-2015-01-29",
+  "owner": "dejphon-chansiri",
+  "target_type": "club",
+  "target": "sheffwed",
+  "pct": 100,
+  "control": true,
+  "start": "2015-01-29",
+  "end": "2025-10",
+  "vehicle": null,
+  "sources": [
+   "https://bbc.co.uk/sport/football/31040959"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sheffwed-administration-2-2-2025-10",
+  "owner": "administration-2-2",
+  "target_type": "club",
+  "target": "sheffwed",
+  "pct": null,
+  "control": true,
+  "start": "2025-10",
+  "end": "2026-05-02",
+  "vehicle": null,
+  "sources": [
+   "https://www.skysports.com/football/news/13539108/sheffield-wednesday-david-storch-and-arise-capital-partners-consortium-complete-takeover"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
   "last_checked": "2026-12-03"
  }
 ]

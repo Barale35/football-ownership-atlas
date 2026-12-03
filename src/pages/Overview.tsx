@@ -12,7 +12,7 @@ export function priceText(d: Deal) {
   return null
 }
 
-type Period = 'all' | '2015' | '2020'
+type Period = 'all' | 'pre' | '2015' | '2020'
 
 function CapitalBalance() {
   const { lang } = useLang()
@@ -21,22 +21,26 @@ function CapitalBalance() {
   const [sort, setSort] = useState<'net' | 'out' | 'in'>('net')
   const rows = useMemo(() => {
     const m = new Map<string, { out: number; inn: number; n: number }>()
-    let reported = 0, converted = 0
+    let reported = 0, converted = 0, undated = 0
+    // Non-overlapping periods, so that Before 2015 + 2015–2019 + 2020+ (+ undated) = All
+    const inPeriod = (y: number) => period === 'all' || (period === 'pre' ? y < 2015 : period === '2015' ? y >= 2015 && y <= 2019 : y >= 2020)
     deals.forEach((d) => {
       // Bahia 2023: the BRL figure is a multi-year commitment, not a price paid
       if (d.club === 'bahia') return
       const v = eurValue(d), buyer = dealBuyer(d)
       if (!v || !buyer || !clubById[d.club]) return
-      if (period !== 'all' && String(d.date) < period) return
       const from = ultimate(buyer).ubo_country, to = nation(clubById[d.club].country)
       if (!from || from === to) return
+      const y = parseInt(String(d.date ?? '').slice(0, 4), 10)
+      if (Number.isNaN(y)) { if (period === 'all') undated++; else return }
+      else if (!inPeriod(y)) return
       v.kind === 'reported' ? reported++ : converted++
       const a = m.get(from) ?? { out: 0, inn: 0, n: 0 }; a.out += v.eur; a.n++; m.set(from, a)
       const b = m.get(to) ?? { out: 0, inn: 0, n: 0 }; b.inn += v.eur; b.n++; m.set(to, b)
     })
     const list = [...m.entries()].map(([iso, v]) => ({ iso, ...v, net: v.out - v.inn }))
     list.sort((a, b) => sort === 'net' ? b.net - a.net : sort === 'out' ? b.out - a.out : b.inn - a.inn)
-    return { list, used: reported + converted, reported, converted }
+    return { list, used: reported + converted, reported, converted, undated }
   }, [period, sort])
   const max = Math.max(1, ...rows.list.map((r) => Math.abs(r.net)))
   const Btn = ({ on, onClick, children }: { on: boolean; onClick: () => void; children: React.ReactNode }) =>
@@ -51,7 +55,8 @@ function CapitalBalance() {
         <div className="flex items-center gap-3">
           <div className="flex rounded-md border border-line p-0.5">
             <Btn on={period === 'all'} onClick={() => setPeriod('all')}>{it ? 'Tutto' : 'All'}</Btn>
-            <Btn on={period === '2015'} onClick={() => setPeriod('2015')}>2015+</Btn>
+            <Btn on={period === 'pre'} onClick={() => setPeriod('pre')}>{it ? '< 2015' : '< 2015'}</Btn>
+            <Btn on={period === '2015'} onClick={() => setPeriod('2015')}>2015–19</Btn>
             <Btn on={period === '2020'} onClick={() => setPeriod('2020')}>2020+</Btn>
           </div>
           <div className="flex rounded-md border border-line p-0.5">
@@ -78,8 +83,8 @@ function CapitalBalance() {
         ))}
       </ul>
       <div className="border-t border-line px-5 py-3 text-[11px] text-muted">
-        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo pubblico: ${rows.reported} in euro dalle fonti, ${rows.converted} convertite dal prezzo originale al cambio medio annuo BCE dell’anno dell’operazione. Prezzi per la quota acquistata; operazioni senza prezzo escluse.`
-          : `Based on ${rows.used} cross-border deals with a disclosed price: ${rows.reported} in euros from sources, ${rows.converted} converted from the original currency at the ECB annual average rate for the deal year. Prices are for the stake bought; deals without a price are excluded.`}
+        {it ? `Calcolato su ${rows.used} operazioni transfrontaliere con prezzo pubblico: ${rows.reported} in euro dalle fonti, ${rows.converted} convertite dal prezzo originale al cambio medio annuo BCE dell’anno dell’operazione. Prezzi per la quota acquistata; operazioni senza prezzo escluse. I periodi non si sovrappongono: prima del 2015 + 2015–19 + 2020+ = Tutto${rows.undated ? ` (più ${rows.undated} operazioni senza data, contate solo in Tutto)` : ''}.`
+          : `Based on ${rows.used} cross-border deals with a disclosed price: ${rows.reported} in euros from sources, ${rows.converted} converted from the original currency at the ECB annual average rate for the deal year. Prices are for the stake bought; deals without a price are excluded. Periods do not overlap: before 2015 + 2015–19 + 2020+ = All${rows.undated ? ` (plus ${rows.undated} undated deals, counted only in All)` : ''}.`}
       </div>
     </section>
   )

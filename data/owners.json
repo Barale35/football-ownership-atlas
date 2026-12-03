@@ -9808,5 +9808,677 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "akosua-puni-essien",
+  "name": "Akosua Puni Essien (bought the club at auction after bankruptcy)",
+  "type": "entrepreneur",
+  "hq_country": "GHA",
+  "ubo_country": "GHA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "vittorio-cecchi-gori",
+  "name": "Vittorio Cecchi Gori (family)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nicola-colombo",
+  "name": "Nicola Colombo (bought at bankruptcy auction)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giovanni-bovini",
+  "name": "Giovanni Bovini (from 2000-01 season)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "local-industrialists-led-by-roberto-benigni",
+  "name": "Local industrialists led by Roberto Benigni (president notary Nazzareno Cappelli, from 1995 rescue)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "marble-sector-entrepreneurs-luciano-grassi-gaspa",
+  "name": "Marble-sector entrepreneurs Luciano Grassi & Gaspare Menotti (1980s-90s era) and later owners; Raffaele Tartaglia before failure",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sagevan",
+  "name": "SAGEVAN (families Gemignani & Vanelli, marble sector)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "lugaresi-family",
+  "name": "Lugaresi family (Edmeo then Giorgio Lugaresi, presidents since 1980)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "igor-campedelli",
+  "name": "Igor Campedelli",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gruppo-mastagni",
+  "name": "Gruppo Mastagni (50% from 6 July 2000) and prior owners (era Luzzara)",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giovanni-arvedi",
+  "name": "Giovanni Arvedi",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "nardino-previdi",
+  "name": "Nardino Previdi (president before 2009; earlier chain incl. Pastorello, Arvedi d'Emilei)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giovanni-martinelli",
+  "name": "Giovanni Martinelli",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "serafino-di-loreto-sandro-musso",
+  "name": "Serafino Di Loreto & Sandro Musso (ex-owners whose debts doomed the club)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "antonio-esposito",
+  "name": "Antonio Esposito (from August 2014 sale; ex-president of Marino Calcio)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "heirs-of-gigi-montagnani",
+  "name": "Heirs of Gigi Montagnani (50%) & Romano Amadei (Longobarda; 50% from 2001)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "mantovani-heirs",
+  "name": "Mantovani heirs (Enrico & Francesca; family owned the club 1979-2002)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "riccardo-garrone",
+  "name": "Riccardo Garrone (San Quirico SpA; later son Edoardo)",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "plc-era-board",
+  "name": "PLC-era board (chairmen Bryan Richardson, Mike McGinnity; Geoffrey Robinson MP major shareholder)",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "rupert-lowe",
+  "name": "Rupert Lowe (chairman/majority influence 1996-2006)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "paul-thompson",
+  "name": "Paul Thompson (chairman; quit September 2002 after rift with Megson)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sir-jack-hayward",
+  "name": "Sir Jack Hayward (owner/chairman 1990-2007)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "alex-hamilton",
+  "name": "Alex Hamilton (Hong Kong-based businessman; bought 1999)",
+  "type": "entrepreneur",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "neville-dickens-geoff-moss",
+  "name": "Neville Dickens & Geoff Moss (local businessmen; from 2004; Ian Roberts later joined)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "chris-robinson",
+  "name": "Chris Robinson (chief executive/major shareholder)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "vladimir-romanov",
+  "name": "Vladimir Romanov (UBIG, Lithuania)",
+  "type": "entrepreneur",
+  "hq_country": "LTU",
+  "ubo_country": "LTU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-chapman",
+  "name": "John Chapman (pre-1998 owner)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "david-murray",
+  "name": "David Murray (Murray International Holdings; 85.3%)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "craig-whyte",
+  "name": "Craig Whyte (Wavetower Limited)",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sevco-charles-green-consortium",
+  "name": "Sevco / Charles Green consortium (new company, 2012)",
+  "type": "entrepreneur",
+  "hq_country": null,
+  "ubo_country": null,
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "dave-king-led-board",
+  "name": "Dave King-led board (from EGM 2015)",
+  "type": "entrepreneur",
+  "hq_country": "RSA",
+  "ubo_country": "RSA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ssv-markranstadt",
+  "name": "SSV Markranstädt (fifth-tier club whose playing licence was bought)",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tsg-1899-hoffenheim",
+  "name": "TSG 1899 Hoffenheim (association; supported financially by Dietmar Hopp from 1989)",
+  "type": "members",
+  "hq_country": "DEU",
+  "ubo_country": "DEU",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "horsens-fs",
+  "name": "Horsens fS (Horsens Forenede Sportsklubber; member association, 100%)",
+  "type": "members",
+  "hq_country": "DNK",
+  "ubo_country": "DNK",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "josep-guso-josep-rofes",
+  "name": "Josep Gusó & Josep Rofes (former president and shareholder)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "local-business-group-led-by-ramon-vilaro-joaquim",
+  "name": "Local business group led by Ramón Vilaró, Joaquim Boadas & Josep Delgado",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "tvse-futbol",
+  "name": "TVSE Fútbol (Jean-Louis Dutaret & Samir Boudjemaa, ex-Canal+ France executives)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ayuntamiento-de-getafe",
+  "name": "Ayuntamiento de Getafe (majority shareholder, 47.7%, since the 1996 SAD conversion)",
+  "type": "other",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gonzalo-anton",
+  "name": "Gonzalo Antón (president; 71% with a partner holding 11%)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pedro-villarroel",
+  "name": "Pedro Villarroel (majority; donated 70.3% to the club's foundation in February 2008)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "antonio-asensio",
+  "name": "Antonio Asensio (Grupo Zeta; bought the club in 1997-98)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pepe-gil",
+  "name": "Pepe Gil (president before Hamido)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ruben-fernandez",
+  "name": "Rubén Fernández (owner from 2005)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "fernandez-fermoselle-family",
+  "name": "Fernández Fermoselle family (sold 70% to two Madrid groups in 2000)",
+  "type": "entrepreneur",
+  "hq_country": "ESP",
+  "ubo_country": "ESP",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ville-de-lille-saems",
+  "name": "Ville de Lille / SAEMS (public-semi-public structure to 2000)",
+  "type": "other",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "luc-dayan-francis-graille",
+  "name": "Luc Dayan & Francis Graille (bought for a symbolic franc in 1999; SAOS then SASP 2000-2004)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "pool-of-local-investors",
+  "name": "Pool of local investors (Egon Gindorf, Patrick Adler, Pierre Schmidt, Philippe Ginestet; bought back from IMG in 2003)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "henri-legarda",
+  "name": "Henri Legarda (majority shareholder 2001-2013)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ville-du-mans",
+  "name": "Ville du Mans (2013-2018)",
+  "type": "other",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jean-pierre-louvel",
+  "name": "Jean-Pierre Louvel (president 2000-2015; ownership structure not established)",
+  "type": "other",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "guy-cotret",
+  "name": "Guy Cotret (and other shareholders; Ferracci an administrator from 2006)",
+  "type": "other",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "alain-bompard-era",
+  "name": "Alain Bompard era (SAOS then SASP; Thomas Schmider and Jean-Claude Perrin shareholders at the 2004 sale)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jacques-rousselot",
+  "name": "Jacques Rousselot (majority shareholder 1994 - December 2020)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "eric-charrier",
+  "name": "Éric Charrier (club ceded by the Bobigny court in June 2003; SASP Red Star 1897 created July 2003)",
+  "type": "entrepreneur",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "ville-de-nantes-association",
+  "name": "Ville de Nantes / association (SAOS from 1992)",
+  "type": "other",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "socpresse",
+  "name": "Socpresse (Serge Dassault's press group)",
+  "type": "corporate",
+  "hq_country": "FRA",
+  "ubo_country": "FRA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

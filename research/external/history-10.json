@@ -1,0 +1,449 @@
+{
+  "scope": "Ownership history since 2000, focused on owners before the current one",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "atalanta",
+      "name": "Atalanta BC",
+      "history": [
+        { "owner_name": "Antonio Percassi (via Percassi/Odissea holding)", "owner_type": "individual", "ubo_country": "ITA", "start": "1990", "end": null, "pct": 45, "sources": ["[https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio](https://it.wikipedia.org/wiki/Atalanta_Bergamasca_Calcio)", "[https://www.virgilio.it/sport/calcio/squadre/atalanta/](https://www.virgilio.it/sport/calcio/squadre/atalanta/)"], "confidence": "B", "note": "Took over the club in 1990 and was sole controller until 2022, when a US consortium bought 55% for ~€200m; Percassi retains 45% and remains the largest individual shareholder. No change of control between 2000 and 2022." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "como",
+      "name": "Como 1907",
+      "history": [
+        { "owner_name": "Akosua Puni Essien (bought the club at auction after bankruptcy)", "owner_type": "individual", "ubo_country": "GHA", "start": "2017", "end": "2019-04-04", "pct": null, "sources": ["[https://www.comofootball.com/storia/](https://www.comofootball.com/storia/)", "[https://www.ecodibergamo.it/stories/premium/corner/stories/dal-fallimento-al-red-carpet-storia-del-como-o_2785925_11/](https://www.ecodibergamo.it/stories/premium/corner/stories/dal-fallimento-al-red-carpet-storia-del-como-o_2785925_11/)"], "confidence": "B", "note": "Won the fourth auction for €237,000 and renamed the club FC Como. Ownership 2000-2017 (post-2004 bankruptcy refoundation) not established." },
+        { "owner_name": "SENT Entertainment (Robert & Michael Hartono, Djarum Group, Indonesia)", "owner_type": "corporate", "ubo_country": "IDN", "start": "2019-04-04", "end": null, "pct": null, "sources": ["[https://puntero.eu/como-calcio-storia-rinascita/](https://puntero.eu/como-calcio-storia-rinascita/)", "[https://www.ultimouomo.com/cosa-sta-succedendo-como-fabregas-henry-dennis-wise](https://www.ultimouomo.com/cosa-sta-succedendo-como-fabregas-henry-dennis-wise)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2019-04-04", "buyer": "SENT Entertainment (Hartono brothers)", "seller": "Akosua Puni Essien", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://puntero.eu/como-calcio-storia-rinascita/](https://puntero.eu/como-calcio-storia-rinascita/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fiorentina",
+      "name": "ACF Fiorentina",
+      "history": [
+        { "owner_name": "Vittorio Cecchi Gori (family)", "owner_type": "family", "ubo_country": "ITA", "start": "pre-2000", "end": "2002", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/ACF_Fiorentina](https://it.wikipedia.org/wiki/ACF_Fiorentina)"], "confidence": "B", "note": "Original club declared bankrupt in 2002; refounded as Florentia Viola in August 2002." },
+        { "owner_name": "Diego & Andrea Della Valle (from 2002 refoundation)", "owner_type": "family", "ubo_country": "ITA", "start": "2002-08", "end": "2019-06-06", "pct": 100, "sources": ["[https://it.wikipedia.org/wiki/Storia_dell](https://it.wikipedia.org/wiki/Storia_dell)'ACF_Fiorentina", "[https://www.ilsole24ore.com/art/la-fiorentina-venduta-all-italo-americano-rocco-commisso-breve-l-annuncio-ACRtNOM](https://www.ilsole24ore.com/art/la-fiorentina-venduta-all-italo-americano-rocco-commisso-breve-l-annuncio-ACRtNOM)"], "confidence": "B", "note": "Bought the refounded club (Florentia Viola) in August 2002; renamed ACF Fiorentina in 2004." },
+        { "owner_name": "Rocco Commisso (Mediacom)", "owner_type": "individual", "ubo_country": "USA", "start": "2019-06-06", "end": null, "pct": 100, "sources": ["[https://it.wikipedia.org/wiki/Presidenti_dell](https://it.wikipedia.org/wiki/Presidenti_dell)'ACF_Fiorentina", "[https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/](https://www.reuters.com/article/sports/-us-billionaire-commisso-buys-italys-fiorentina-idUSKCN1T71MH/)"], "confidence": "B", "note": "Bought 100%; Commisso died 16 January 2026 (succession within family per reports)." }
+      ],
+      "deals": [
+        { "date": "2019-06-06", "buyer": "Rocco Commisso", "seller": "Della Valle family", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://it.wikipedia.org/wiki/Diego_Della_Valle](https://it.wikipedia.org/wiki/Diego_Della_Valle)"], "confidence": "B", "note": "Price not officially disclosed (reports around €160-180m)." }
+      ]
+    },
+    {
+      "id": "genoa",
+      "name": "Genoa CFC",
+      "history": [
+        { "owner_name": "Enrico Preziosi", "owner_type": "individual", "ubo_country": "ITA", "start": "2003", "end": "2021-11-15", "pct": null, "sources": ["[https://www.lastampa.it/sport/calcio/2021/11/15/news/genoa_preziosi_firma_la_cessione_a_777_partners_zangrillo_e_il_nuovo_presidente_-413199/](https://www.lastampa.it/sport/calcio/2021/11/15/news/genoa_preziosi_firma_la_cessione_a_777_partners_zangrillo_e_il_nuovo_presidente_-413199/)"], "confidence": "B", "note": "Took over in 2003 (start of an 18-year era). Control 2000-2003 not established." },
+        { "owner_name": "777 Partners (USA)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2021-11-15", "end": null, "pct": 99.99, "sources": ["[https://www.nss-sports.com/it/long-form/47143/proprieta-americane-calcio-italiano-inter-milan-roma](https://www.nss-sports.com/it/long-form/47143/proprieta-americane-calcio-italiano-inter-milan-roma)", "[https://www.lastampa.it/sport/calcio/2021/11/15/news/genoa_preziosi_firma_la_cessione_a_777_partners_zangrillo_e_il_nuovo_presidente_-413199/](https://www.lastampa.it/sport/calcio/2021/11/15/news/genoa_preziosi_firma_la_cessione_a_777_partners_zangrillo_e_il_nuovo_presidente_-413199/)"], "confidence": "B", "note": "Bought ~99.99% for ~€150m including debt (reported); 777's later insolvency has left the club's ultimate control unclear in available sources." }
+      ],
+      "deals": [
+        { "date": "2021-11-15", "buyer": "777 Partners", "seller": "Enrico Preziosi", "stake_pct": 99.99, "price_eur": 150000000, "price_original": { "amount": 150000000, "currency": "EUR" }, "includes_debt": true, "sources": ["[https://www.nss-sports.com/it/long-form/47143/proprieta-americane-calcio-italiano-inter-milan-roma](https://www.nss-sports.com/it/long-form/47143/proprieta-americane-calcio-italiano-inter-milan-roma)"], "confidence": "C", "note": "Reported ~€150m including debts; not officially confirmed." }
+      ]
+    },
+    {
+      "id": "monza",
+      "name": "AC Monza",
+      "history": [
+        { "owner_name": "Nicola Colombo (bought at bankruptcy auction)", "owner_type": "individual", "ubo_country": "ITA", "start": "2015", "end": "2018-09-28", "pct": null, "sources": ["[https://ilmonzasiamonoi.it/storia/chi-possiede-il-monza-beckett-layne-ventures/](https://ilmonzasiamonoi.it/storia/chi-possiede-il-monza-beckett-layne-ventures/)"], "confidence": "B", "note": "Ownership 2000-2015 (club in financial crisis, refounded) not established." },
+        { "owner_name": "Fininvest (Silvio & Paolo Berlusconi, with Adriano Galliani)", "owner_type": "family", "ubo_country": "ITA", "start": "2018-09-28", "end": "2025-09-29", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/AC_Monza](https://en.wikipedia.org/wiki/AC_Monza)", "[https://www.acmonza.com/it/news/28-settembre-2018-29-settembre-2025-semplicemente-grazie/](https://www.acmonza.com/it/news/28-settembre-2018-29-settembre-2025-semplicemente-grazie/)"], "confidence": "B", "note": "Bought 100% for ~€3m; Galliani CEO/vice-president." },
+        { "owner_name": "Beckett Layne Ventures (US fund)", "owner_type": "private_equity", "ubo_country": "USA", "start": "2025-09-29", "end": null, "pct": 100, "sources": ["[https://www.metropolisweb.it/2025/09/25/galliani-vende-monza-si-chiude-lera-berlusconi/](https://www.metropolisweb.it/2025/09/25/galliani-vende-monza-si-chiude-lera-berlusconi/)", "[https://www.ilgiorno.it/monza-brianza/economia/cessione-monza-fininvest-latf4kc5](https://www.ilgiorno.it/monza-brianza/economia/cessione-monza-fininvest-latf4kc5)"], "confidence": "B", "note": "Bought 80% in September 2025 and the remaining 20% by June 2026." }
+      ],
+      "deals": [
+        { "date": "2018-09-28", "buyer": "Fininvest", "seller": "Nicola Colombo", "stake_pct": 100, "price_eur": 3000000, "price_original": { "amount": 3000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/AC_Monza](https://en.wikipedia.org/wiki/AC_Monza)"], "confidence": "B", "note": "" },
+        { "date": "2025-09-29", "buyer": "Beckett Layne Ventures", "seller": "Fininvest", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.metropolisweb.it/2025/09/25/galliani-vende-monza-si-chiude-lera-berlusconi/](https://www.metropolisweb.it/2025/09/25/galliani-vende-monza-si-chiude-lera-berlusconi/)"], "confidence": "B", "note": "Price not disclosed; remaining 20% ceded by June 2026." }
+      ]
+    },
+    {
+      "id": "napoli",
+      "name": "SSC Napoli",
+      "history": [
+        { "owner_name": "Previous shareholders (club bankrupt 2004)", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2004-09-06", "pct": null, "sources": ["[https://it.wikipedia.org/?curid=12164](https://it.wikipedia.org/?curid=12164)"], "confidence": "B", "note": "SSC Napoli declared bankrupt in 2004." },
+        { "owner_name": "Aurelio De Laurentiis (via Filmauro)", "owner_type": "individual", "ubo_country": "ITA", "start": "2004-09-06", "end": null, "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Aurelio_De_Laurentiis](https://it.wikipedia.org/wiki/Aurelio_De_Laurentiis)", "[https://www.repubblica.it/rubriche/la-storia/2012/02/07/news/libro_turano_capitolo_de_laurentiis-29484704/](https://www.repubblica.it/rubriche/la-storia/2012/02/07/news/libro_turano_capitolo_de_laurentiis-29484704/)"], "confidence": "B", "note": "Bought the sporting title from the bankruptcy trustees for ~€30-32m (reported figures conflict); founded Napoli Soccer, renamed SSC Napoli in 2006. Still owner as of research date." }
+      ],
+      "deals": [
+        { "date": "2004-09-06", "buyer": "Aurelio De Laurentiis (Filmauro)", "seller": "Bankruptcy trustees of SSC Napoli", "stake_pct": null, "price_eur": 30000000, "price_original": { "amount": 30000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.spazionapoli.it/2026/06/01/presidenti-ssc-napoli-storia/](https://www.spazionapoli.it/2026/06/01/presidenti-ssc-napoli-storia/)", "[https://www.repubblica.it/rubriche/la-storia/2012/02/07/news/libro_turano_capitolo_de_laurentiis-29484704/](https://www.repubblica.it/rubriche/la-storia/2012/02/07/news/libro_turano_capitolo_de_laurentiis-29484704/)"], "confidence": "C", "note": "Reported €30m (spazionapoli) vs €32m (Repubblica); left at €30m with note." }
+      ]
+    },
+    {
+      "id": "sassuolo",
+      "name": "US Sassuolo Calcio",
+      "history": [
+        { "owner_name": "Previous local owners", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2003", "pct": null, "sources": ["[https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/](https://www.sassuolocalcio.it/club/la-nostra-storia/dalle-origini/)"], "confidence": "C", "note": "Not identified." },
+        { "owner_name": "Giorgio Squinzi / Mapei (now Squinzi family)", "owner_type": "corporate", "ubo_country": "ITA", "start": "2003", "end": null, "pct": null, "sources": ["[https://www.generaziones.it/wp-content/uploads/2021/05/generazione-S.pdf](https://www.generaziones.it/wp-content/uploads/2021/05/generazione-S.pdf)", "[https://www.sassuolonews.net/news/il-sassuolo-dell-era-squinzi-mapei-30527](https://www.sassuolonews.net/news/il-sassuolo-dell-era-squinzi-mapei-30527)"], "confidence": "B", "note": "Sponsor from 2002, owner from 2003 (bought for a reported €35,000); after Squinzi's death (2019) control rests with the family via Mapei." }
+      ],
+      "deals": [
+        { "date": "2003", "buyer": "Giorgio Squinzi (Mapei)", "seller": "Previous owners", "stake_pct": null, "price_eur": 35000, "price_original": { "amount": 35000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.sassuolonews.net/news/il-sassuolo-dell-era-squinzi-mapei-30527](https://www.sassuolonews.net/news/il-sassuolo-dell-era-squinzi-mapei-30527)"], "confidence": "C", "note": "Reported €35,000." }
+      ]
+    },
+    {
+      "id": "arezzo",
+      "name": "SS Arezzo",
+      "history": [
+        { "owner_name": "Giovanni Bovini (from 2000-01 season)", "owner_type": "individual", "ubo_country": "ITA", "start": "2000", "end": "2010", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Storia_della_Societ%C3%A0_Sportiva_Arezzo](https://it.wikipedia.org/wiki/Storia_della_Societ%C3%A0_Sportiva_Arezzo)"], "confidence": "C", "note": "Chain of owners between Bovini and the 2010 bankruptcy not established; club went bankrupt in 2010 and again (as the refounded company) in 2018." },
+        { "owner_name": "Guglielmo Manzo (Gelmax S.r.l.)", "owner_type": "individual", "ubo_country": "ITA", "start": "2020", "end": null, "pct": null, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-s-s-arezzo/](https://www.pianetaempoli.it/la-storia-degli-altri-s-s-arezzo/)", "[https://www.williamhill.it/news/stipendi-arezzo-calcio](https://www.williamhill.it/news/stipendi-arezzo-calcio)"], "confidence": "B", "note": "Acquired the club in 2020 after the 2018 failure; owners 2010-2020 not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "ascoli",
+      "name": "Ascoli Calcio 1898 FC",
+      "history": [
+        { "owner_name": "Local industrialists led by Roberto Benigni (president notary Nazzareno Cappelli, from 1995 rescue)", "owner_type": "individual", "ubo_country": "ITA", "start": "1995", "end": "2013-12-17", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Ascoli_Calcio_1898_FC](https://it.wikipedia.org/wiki/Ascoli_Calcio_1898_FC)"], "confidence": "C", "note": "Interim presidents (Manocchio, Nicoletti) in the early 2000s; club declared bankrupt 17 December 2013. Control 2000-2013 not fully established." },
+        { "owner_name": "Post-bankruptcy refoundation owners (2014 onwards)", "owner_type": "other", "ubo_country": "ITA", "start": "2014", "end": null, "pct": null, "sources": ["[https://www.storiedicalcio.org/2026/08/30/ascoli-calcio-1898-fc/](https://www.storiedicalcio.org/2026/08/30/ascoli-calcio-1898-fc/)"], "confidence": "C", "note": "Current owner and the chain since the 2014 refoundation not established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "carrarese",
+      "name": "Carrarese Calcio 1908",
+      "history": [
+        { "owner_name": "Marble-sector entrepreneurs Luciano Grassi & Gaspare Menotti (1980s-90s era) and later owners; Raffaele Tartaglia before failure", "owner_type": "individual", "ubo_country": "ITA", "start": "pre-2000", "end": "2016-03-11", "pct": null, "sources": ["[https://carraresecalcio1908.it/la-nostra-storia/](https://carraresecalcio1908.it/la-nostra-storia/)", "[https://borsaefinanza.it/fabio-oppicelli-chi-e-presidente-carrarese/](https://borsaefinanza.it/fabio-oppicelli-chi-e-presidente-carrarese/)"], "confidence": "C", "note": "Chain 2000-2016 (incl. a 'cordata vip' and Tartaglia) not fully established; club declared bankrupt 11 March 2016." },
+        { "owner_name": "SAGEVAN (families Gemignani & Vanelli, marble sector)", "owner_type": "corporate", "ubo_country": "ITA", "start": "2016-12", "end": null, "pct": null, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-carrarese/](https://www.pianetaempoli.it/la-storia-degli-altri-carrarese/)", "[https://it.wikipedia.org/wiki/Carrarese_Calcio_1908](https://it.wikipedia.org/wiki/Carrarese_Calcio_1908)"], "confidence": "B", "note": "Group of local entrepreneurs incl. Gemignani/Vanelli took over in December 2016 after the bankruptcy; current president Fabio Oppicelli." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "catanzaro",
+      "name": "US Catanzaro 1929",
+      "history": [
+        { "owner_name": "Cosentino family (post-2011 bankruptcy refoundation)", "owner_type": "family", "ubo_country": "ITA", "start": "2011", "end": "2017-07-06", "pct": null, "sources": ["[https://passionecatanzaro.it/storia/](https://passionecatanzaro.it/storia/)", "http://www.cornermessina.it/catanzaro-la-missione-della-famiglia-noto-28621"], "confidence": "B", "note": "FC Catanzaro declared bankrupt 24 February 2011; Cosentino family ran the refounded club until 2017. Ownership 2000-2011 not established." },
+        { "owner_name": "Noto family (AZ S.p.A.; Floriano Noto)", "owner_type": "family", "ubo_country": "ITA", "start": "2017-07-06", "end": null, "pct": 85, "sources": ["[https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929](https://it.wikipedia.org/wiki/Unione_Sportiva_Catanzaro_1929)", "[https://passionecatanzaro.it/storia/](https://passionecatanzaro.it/storia/)"], "confidence": "B", "note": "Bought 85% in July 2017; now holds 100% via AZ S.p.A." }
+      ],
+      "deals": [
+        { "date": "2017-07-06", "buyer": "Noto family (AZ S.p.A.)", "seller": "Cosentino family", "stake_pct": 85, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://passionecatanzaro.it/storia/](https://passionecatanzaro.it/storia/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "cesena",
+      "name": "Cesena FC",
+      "history": [
+        { "owner_name": "Lugaresi family (Edmeo then Giorgio Lugaresi, presidents since 1980)", "owner_type": "family", "ubo_country": "ITA", "start": "pre-2000", "end": "2007-12-21", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Cesena_Football_Club](https://it.wikipedia.org/wiki/Cesena_Football_Club)"], "confidence": "B", "note": "Giorgio Lugaresi sold the majority to Campedelli in December 2007 after 27 years of family presidency." },
+        { "owner_name": "Igor Campedelli", "owner_type": "individual", "ubo_country": "ITA", "start": "2007-12-21", "end": "2018-07", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Cesena_Football_Club](https://it.wikipedia.org/wiki/Cesena_Football_Club)"], "confidence": "B", "note": "Club failed to register for Serie B in July 2018 and was excluded; refounded as Cesena FC." },
+        { "owner_name": "US investors (refounded Cesena FC; 28 local shareholders initially, then US co-presidents)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2018-07", "end": null, "pct": 100, "sources": ["[https://it.wikipedia.org/wiki/Cesena_Football_Club](https://it.wikipedia.org/wiki/Cesena_Football_Club)", "[https://www.corriereromagna.it/sport/calcio/cesena/cesena-l-orgoglio-di-nicola-campedelli-vincere-qui-mi-mancava-sono-felice-di-esserci-riuscito-NM718179](https://www.corriereromagna.it/sport/calcio/cesena/cesena-l-orgoglio-di-nicola-campedelli-vincere-qui-mi-mancava-sono-felice-di-esserci-riuscito-NM718179)"], "confidence": "C", "note": "After the refoundation, 28 shareholders restarted the club; two US co-presidents later took 60% (2020-22) and 100% (28 November 2022). Names of the US owners not established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "cremonese",
+      "name": "US Cremonese",
+      "history": [
+        { "owner_name": "Gruppo Mastagni (50% from 6 July 2000) and prior owners (era Luzzara)", "owner_type": "corporate", "ubo_country": "ITA", "start": "2000-07-06", "end": "2007-06-27", "pct": 50, "sources": ["[https://www.bustocco.it/LaProssimaAvversaria/2007-08/cremonese_andata.htm](https://www.bustocco.it/LaProssimaAvversaria/2007-08/cremonese_andata.htm)", "[https://it.wikipedia.org/wiki/Unione_Sportiva_Cremonese](https://it.wikipedia.org/wiki/Unione_Sportiva_Cremonese)"], "confidence": "C", "note": "Mastagni bought 50% for €1.55m (3bn old lire) in 2000; club in financial crisis by 2007. Full control chain 2000-2007 not established." },
+        { "owner_name": "Giovanni Arvedi", "owner_type": "individual", "ubo_country": "ITA", "start": "2007-06-27", "end": null, "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Giovanni_Arvedi](https://it.wikipedia.org/wiki/Giovanni_Arvedi)", "[https://www.laprovinciacr.it/news/sport/388804/calcio-cremonese-15-anni-fa-al-via-la-rinascita-guidata-da-arvedi.html](https://www.laprovinciacr.it/news/sport/388804/calcio-cremonese-15-anni-fa-al-via-la-rinascita-guidata-da-arvedi.html)"], "confidence": "B", "note": "Acquired the club on 27 June 2007; still owner (honorary president)." }
+      ],
+      "deals": [
+        { "date": "2007-06-27", "buyer": "Giovanni Arvedi", "seller": "Mastagni group and other shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.laprovinciacr.it/news/sport/388804/calcio-cremonese-15-anni-fa-al-via-la-rinascita-guidata-da-arvedi.html](https://www.laprovinciacr.it/news/sport/388804/calcio-cremonese-15-anni-fa-al-via-la-rinascita-guidata-da-arvedi.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "hellas-verona",
+      "name": "Hellas Verona FC",
+      "history": [
+        { "owner_name": "Nardino Previdi (president before 2009; earlier chain incl. Pastorello, Arvedi d'Emilei)", "owner_type": "individual", "ubo_country": "ITA", "start": "pre-2000", "end": "2009-01", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Storia_dell](https://it.wikipedia.org/wiki/Storia_dell)'Hellas_Verona_Football_Club", "[https://it.wikipedia.org/wiki/Giovanni_Martinelli_](https://it.wikipedia.org/wiki/Giovanni_Martinelli_)(imprenditore)"], "confidence": "C", "note": "Chain 2000-2009 (Mazzi, Pastorello, Arvedi d'Emilei, Previdi) not fully established." },
+        { "owner_name": "Giovanni Martinelli", "owner_type": "individual", "ubo_country": "ITA", "start": "2009-01", "end": "2013-03-07", "pct": 80, "sources": ["[https://it.wikipedia.org/wiki/Giovanni_Martinelli_](https://it.wikipedia.org/wiki/Giovanni_Martinelli_)(imprenditore)"], "confidence": "B", "note": "Owner and president for three and a half seasons; sold 80% to Setti in June 2012 and the remaining 20% on 7 March 2013." },
+        { "owner_name": "Maurizio Setti", "owner_type": "individual", "ubo_country": "ITA", "start": "2013-03-07", "end": null, "pct": 100, "sources": ["[https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club](https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club)"], "confidence": "B", "note": "Sole owner since March 2013 (ex-vice-president of Bologna)." }
+      ],
+      "deals": [
+        { "date": "2012-06-23", "buyer": "Maurizio Setti", "seller": "Giovanni Martinelli", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club](https://it.wikipedia.org/wiki/Hellas_Verona_Football_Club)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "juve-stabia",
+      "name": "Juve Stabia",
+      "history": [
+        { "owner_name": "Previous owners (club bankrupt 2001; refounded)", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2001", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Associazione_Calcio_Juve_Stabia](https://it.wikipedia.org/wiki/Associazione_Calcio_Juve_Stabia)"], "confidence": "C", "note": "Ownership 2000-2001 and of the refounded club not established." },
+        { "owner_name": "Langella brothers (XX Settembre Holding, 48%) & Brera Holdings (52%, since ~2022)", "owner_type": "family", "ubo_country": "ITA", "start": "pre-2022", "end": null, "pct": 48, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-jive-stabia/](https://www.pianetaempoli.it/la-storia-degli-altri-jive-stabia/)", "[https://forbes.it/2025/12/12/brera-holdings-calcio-cripto-sfiorare-camorra-acquisto-juve-stabia](https://forbes.it/2025/12/12/brera-holdings-calcio-cripto-sfiorare-camorra-acquisto-juve-stabia)"], "confidence": "C", "note": "Brera Holdings (Irish-listed, founded on the 2000 Milan club Brera Calcio) holds 52%; Andrea Langella president. Start dates of both holdings not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "mantova",
+      "name": "Mantova 1911",
+      "history": [
+        { "owner_name": "Serafino Di Loreto & Sandro Musso (ex-owners whose debts doomed the club)", "owner_type": "individual", "ubo_country": "ITA", "start": "pre-2000", "end": "2010", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Mantova_1911](https://it.wikipedia.org/wiki/Mantova_1911)"], "confidence": "C", "note": "Dates approximate; a Roman consortium took over but could not service the debts; club failed around 2010." },
+        { "owner_name": "Antonio Esposito (from August 2014 sale; ex-president of Marino Calcio)", "owner_type": "individual", "ubo_country": "ITA", "start": "2014-08", "end": null, "pct": null, "sources": ["[https://www.senato.it/show-doc?leg=17&tipodoc=Sindisp&id=801798&idoggetto=0](https://www.senato.it/show-doc?leg=17&tipodoc=Sindisp&id=801798&idoggetto=0)"], "confidence": "C", "note": "Single source; current ownership and the chain 2010-2014 not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "modena",
+      "name": "Modena FC",
+      "history": [
+        { "owner_name": "Heirs of Gigi Montagnani (50%) & Romano Amadei (Longobarda; 50% from 2001)", "owner_type": "family", "ubo_country": "ITA", "start": "2001", "end": "2017-11-28", "pct": 50, "sources": ["[https://www.gazzettadimodena.it/sport/2026/08/03/news/ore-d-ansia-per-romano-amadei-e-ricoverato-in-rianimazione-1.100902364](https://www.gazzettadimodena.it/sport/2026/08/03/news/ore-d-ansia-per-romano-amadei-e-ricoverato-in-rianimazione-1.100902364)", "[https://modenacalcio.com/storia/](https://modenacalcio.com/storia/)"], "confidence": "B", "note": "Amadei took 50% in 2001 from Montagnani's heirs; Antonio Caliendo (ex-agent) led the club from 2013; Modena FC 1912 declared bankrupt 28 November 2017." },
+        { "owner_name": "Modena FC 2018 (refounded; later chaired by Carlo Rivetti)", "owner_type": "other", "ubo_country": "ITA", "start": "2018", "end": null, "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Modena_Football_Club_2018](https://it.wikipedia.org/wiki/Modena_Football_Club_2018)", "[https://borsaefinanza.it/carlo-rivetti-chi-e-cosa-fa-presidente-modena/](https://borsaefinanza.it/carlo-rivetti-chi-e-cosa-fa-presidente-modena/)"], "confidence": "C", "note": "Refounded club's shareholder chain (incl. Rivetti's role since 2023) not fully established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "padova",
+      "name": "Calcio Padova",
+      "history": [
+        { "owner_name": "Previous owners (club bankrupt after 2013-14 season)", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2014", "pct": null, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-il-padova/](https://www.pianetaempoli.it/la-storia-degli-altri-il-padova/)"], "confidence": "C", "note": "Chain 2000-2014 not established." },
+        { "owner_name": "Post-2014 refoundation owners", "owner_type": "other", "ubo_country": "ITA", "start": "2014", "end": null, "pct": null, "sources": ["[https://www.wikiwand.com/it/Calcio_Padova](https://www.wikiwand.com/it/Calcio_Padova)"], "confidence": "C", "note": "Current owner and chain since the refoundation not established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "pisa",
+      "name": "Pisa Sporting Club",
+      "history": [
+        { "owner_name": "Previous owners (club bankrupt and refounded in 2009)", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2009", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Pisa_Sporting_Club](https://it.wikipedia.org/wiki/Pisa_Sporting_Club)"], "confidence": "C", "note": "Ownership 2000-2009 not established; club refounded in 2009." },
+        { "owner_name": "Post-2009 owners (incl. the Anselmi era often cited)", "owner_type": "other", "ubo_country": "ITA", "start": "2009", "end": null, "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Pisa_Sporting_Club](https://it.wikipedia.org/wiki/Pisa_Sporting_Club)"], "confidence": "C", "note": "Current owner and the chain since 2009 not established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "sampdoria",
+      "name": "UC Sampdoria",
+      "history": [
+        { "owner_name": "Mantovani heirs (Enrico & Francesca; family owned the club 1979-2002)", "owner_type": "family", "ubo_country": "ITA", "start": "pre-2000", "end": "2002-01-11", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/UC_Sampdoria](https://en.wikipedia.org/wiki/UC_Sampdoria)", "[https://www.sampstory.it/storia/uc-sampdoria/](https://www.sampstory.it/storia/uc-sampdoria/)"], "confidence": "B", "note": "Riccardo Garrone rescued the club from probable bankruptcy on 11 January 2002." },
+        { "owner_name": "Riccardo Garrone (San Quirico SpA; later son Edoardo)", "owner_type": "family", "ubo_country": "ITA", "start": "2002-01-11", "end": "2014-06-12", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Storia_dell](https://it.wikipedia.org/wiki/Storia_dell)'Unione_Calcio_Sampdoria", "[https://www.corriere.it/sport/calcio/14_giugno_12/calcio-venduta-sampdoria-comprata-imprenditore-romano-2a0a6744-f216-11e3-9d0d-44dc1b5aab8c.shtml](https://www.corriere.it/sport/calcio/14_giugno_12/calcio-venduta-sampdoria-comprata-imprenditore-romano-2a0a6744-f216-11e3-9d0d-44dc1b5aab8c.shtml)"], "confidence": "B", "note": "Garrone died in 2013; son Edoardo sold in 2014 under family pressure." },
+        { "owner_name": "Massimo Ferrero (Sport Spettacolo Holding)", "owner_type": "individual", "ubo_country": "ITA", "start": "2014-06-12", "end": "2023-05-30", "pct": null, "sources": ["[https://www.ilpost.it/2023/05/31/investitori-matteo-manfredi-andrea-radrizzani-acquisto-sampdoria/](https://www.ilpost.it/2023/05/31/investitori-matteo-manfredi-andrea-radrizzani-acquisto-sampdoria/)"], "confidence": "B", "note": "Took the club for free (control package ceded at no charge); after his December 2022 arrest the club was placed in a trust." },
+        { "owner_name": "Matteo Manfredi & Andrea Radrizzani (via capital increase)", "owner_type": "individual", "ubo_country": "ITA", "start": "2023-05-30", "end": null, "pct": null, "sources": ["[https://www.ilpost.it/2023/05/31/investitori-matteo-manfredi-andrea-radrizzani-acquisto-sampdoria/](https://www.ilpost.it/2023/05/31/investitori-matteo-manfredi-andrea-radrizzani-acquisto-sampdoria/)", "[https://sport.sky.it/calcio/serie-a/2023/05/30/sampdoria-cessione-ferrero-radrizzani-news](https://sport.sky.it/calcio/serie-a/2023/05/30/sampdoria-cessione-ferrero-radrizzani-news)"], "confidence": "B", "note": "Took control via a capital increase after Ferrero's consent; club restarted in Serie B." }
+      ],
+      "deals": [
+        { "date": "2014-06-12", "buyer": "Massimo Ferrero", "seller": "Edoardo Garrone (San Quirico SpA)", "stake_pct": null, "price_eur": 0, "price_original": { "amount": 0, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://it.wikipedia.org/wiki/Storia_dell](https://it.wikipedia.org/wiki/Storia_dell)'Unione_Calcio_Sampdoria"], "confidence": "B", "note": "Control package ceded free of charge ('a titolo gratuito')." },
+        { "date": "2023-05-30", "buyer": "Manfredi & Radrizzani", "seller": "Massimo Ferrero (via trust)", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.corriere.it/sport/calcio/serie-a/23_maggio_30/massimo-ferrero-ho-venduto-sampdoria-radrizzani-8c16c7a0-ff24-11ed-8a6d-60b8b4b1a1ff.shtml](https://www.corriere.it/sport/calcio/serie-a/23_maggio_30/massimo-ferrero-ho-venduto-sampdoria-radrizzani-8c16c7a0-ff24-11ed-8a6d-60b8b4b1a1ff.shtml)"], "confidence": "B", "note": "Via capital increase; price not disclosed." }
+      ]
+    },
+    {
+      "id": "virtus-entella",
+      "name": "Virtus Entella",
+      "history": [
+        { "owner_name": "Previous owners (club renamed Virtus Entella in 2005)", "owner_type": "other", "ubo_country": "ITA", "start": "pre-2000", "end": "2007", "pct": null, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-virtus-entella/](https://www.pianetaempoli.it/la-storia-degli-altri-virtus-entella/)"], "confidence": "C", "note": "Not identified." },
+        { "owner_name": "Antonio Gozzi (Gruppo Duferco)", "owner_type": "individual", "ubo_country": "ITA", "start": "2007", "end": null, "pct": null, "sources": ["[https://www.pianetaempoli.it/la-storia-degli-altri-virtus-entella/](https://www.pianetaempoli.it/la-storia-degli-altri-virtus-entella/)", "[https://it.wikipedia.org/wiki/Storia_della_Virtus_Entella](https://it.wikipedia.org/wiki/Storia_della_Virtus_Entella)"], "confidence": "B", "note": "Owner since 2007; steel multinational Duferco's chairman." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "bournemouth",
+      "name": "AFC Bournemouth",
+      "history": [
+        { "owner_name": "Five-man consortium incl. Eddie Mitchell (from June 2009); earlier local owners", "owner_type": "individual", "ubo_country": "GBR", "start": "2009-06", "end": "2011-10", "pct": 50, "sources": ["[https://www.bbc.co.uk/sport/football/23932105](https://www.bbc.co.uk/sport/football/23932105)"], "confidence": "B", "note": "Mitchell chaired the club; ownership 2000-2009 not established." },
+        { "owner_name": "Maxim Demin (Russian businessman; 50% from Oct 2011, 100% from Sept 2013)", "owner_type": "individual", "ubo_country": "RUS", "start": "2011-10", "end": "2022", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/AFC_Bournemouth](https://en.wikipedia.org/wiki/AFC_Bournemouth)", "[https://www.bbc.co.uk/sport/football/23932105](https://www.bbc.co.uk/sport/football/23932105)"], "confidence": "B", "note": "" },
+        { "owner_name": "Black Knight Football Club (Bill Foley)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022", "end": null, "pct": null, "sources": ["[https://www.sportsdunia.com/football-teams/afc-bournemouth-owners](https://www.sportsdunia.com/football-teams/afc-bournemouth-owners)"], "confidence": "B", "note": "" }
+      ],
+      "deals": []
+    },
+    {
+      "id": "coventry",
+      "name": "Coventry City",
+      "history": [
+        { "owner_name": "PLC-era board (chairmen Bryan Richardson, Mike McGinnity; Geoffrey Robinson MP major shareholder)", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2007-12-14", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Coventry_City_F.C](https://en.wikipedia.org/wiki/Coventry_City_F.C).", "[https://www.bbc.com/news/articles/c754g41q9npo](https://www.bbc.com/news/articles/c754g41q9npo)"], "confidence": "B", "note": "Club on the brink of administration in December 2007 after years of debt." },
+        { "owner_name": "Sisu Capital (hedge fund; Joy Seppala; via Sconset Capital LP / Otium Entertainment)", "owner_type": "private_equity", "ubo_country": "GBR", "start": "2007-12-14", "end": "2023-01-27", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Coventry_City_F.C](https://en.wikipedia.org/wiki/Coventry_City_F.C).", "[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)"], "confidence": "B", "note": "Fans' ordinary shares sold for 1p each; takeover completed with half an hour to spare." },
+        { "owner_name": "Doug King", "owner_type": "individual", "ubo_country": "GBR", "start": "2023-01-27", "end": null, "pct": null, "sources": ["[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)"], "confidence": "B", "note": "Bought out Sisu to become sole owner." }
+      ],
+      "deals": [
+        { "date": "2023-01-27", "buyer": "Doug King", "seller": "Sisu Capital", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.co.uk/sport/football/64432560](https://www.bbc.co.uk/sport/football/64432560)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "bristolcity",
+      "name": "Bristol City",
+      "history": [
+        { "owner_name": "Steve Lansdown (co-founder of Hargreaves Lansdown; owner and chairman since 2002)", "owner_type": "individual", "ubo_country": "GBR", "start": "2002", "end": null, "pct": null, "sources": ["[https://www.itv.com/news/westcountry/2025-09-24/could-a-bristol-city-takeover-be-in-the-pipeline](https://www.itv.com/news/westcountry/2025-09-24/could-a-bristol-city-takeover-be-in-the-pipeline)"], "confidence": "B", "note": "Relationship with the club dates to 1996; formal ownership from 2002. No change of control since; a 2025 takeover was rumoured but not completed." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "charlton",
+      "name": "Charlton Athletic",
+      "history": [
+        { "owner_name": "PLC era under Richard Murray (chairman 1995-2008); actual controlling shareholders not established", "owner_type": "corporate", "ubo_country": "GBR", "start": "pre-2000", "end": "2014-01", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "C", "note": "Behind-the-scenes owner in later years reportedly property developer Kevin Cash (single source)." },
+        { "owner_name": "Roland Duchâtelet", "owner_type": "individual", "ubo_country": "BEL", "start": "2014-01", "end": "2019-11", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "B", "note": "Bought the club for £14m; part of his multi-club network." },
+        { "owner_name": "East Street Investments (ESI)", "owner_type": "corporate", "ubo_country": null, "start": "2019-11", "end": "2020-09-25", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C).", "[https://www.selondoner.co.uk/sport/08122025-charlton-athletic-the-rise-the-fall-and-the-rise-again](https://www.selondoner.co.uk/sport/08122025-charlton-athletic-the-rise-the-fall-and-the-rise-again)"], "confidence": "B", "note": "" },
+        { "owner_name": "Thomas Sandgaard", "owner_type": "individual", "ubo_country": "DNK", "start": "2020-09-25", "end": "2023", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Current owners (post-2023; reported US-led group)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2023", "end": null, "pct": null, "sources": ["[https://www.selondoner.co.uk/sport/08122025-charlton-athletic-the-rise-the-fall-and-the-rise-again](https://www.selondoner.co.uk/sport/08122025-charlton-athletic-the-rise-the-fall-and-the-rise-again)"], "confidence": "C", "note": "Current ownership details not established in the sources found." }
+      ],
+      "deals": [
+        { "date": "2014-01-01", "buyer": "Roland Duchâtelet", "seller": "Charlton shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": 14000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Charlton_Athletic_F.C](https://en.wikipedia.org/wiki/Charlton_Athletic_F.C)."], "confidence": "B", "note": "£14m deal." }
+      ]
+    },
+    {
+      "id": "southampton",
+      "name": "Southampton FC",
+      "history": [
+        { "owner_name": "Rupert Lowe (chairman/majority influence 1996-2006)", "owner_type": "individual", "ubo_country": "GBR", "start": "1996", "end": "2006-06", "pct": null, "sources": ["[https://www.wikiwand.com/en/Southampton_F.C](https://www.wikiwand.com/en/Southampton_F.C).", "[https://brandsownedby.com/who-owns-southampton-fc/](https://brandsownedby.com/who-owns-southampton-fc/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Michael Wilde (Jersey businessman; major shareholder and chairman from 2006)", "owner_type": "individual", "ubo_country": null, "start": "2006-06", "end": "2009-07", "pct": null, "sources": ["[https://www.wikiwand.com/en/Southampton_F.C](https://www.wikiwand.com/en/Southampton_F.C).", "[https://onefootball.com/it/notizie/explained-how-southampton-fcs-owner-dragan-solak-got-rich-38425627](https://onefootball.com/it/notizie/explained-how-southampton-fcs-owner-dragan-solak-got-rich-38425627)"], "confidence": "B", "note": "Club went into administration in April 2009." },
+        { "owner_name": "Markus Liebherr (Swiss; bought out of administration summer 2009)", "owner_type": "individual", "ubo_country": "CHE", "start": "2009-07", "end": "2010", "pct": 100, "sources": ["[https://www.sportsdunia.com/football-teams/southampton-owners](https://www.sportsdunia.com/football-teams/southampton-owners)", "[https://onefootball.com/it/notizie/explained-how-southampton-fcs-owner-dragan-solak-got-rich-38425627](https://onefootball.com/it/notizie/explained-how-southampton-fcs-owner-dragan-solak-got-rich-38425627)"], "confidence": "B", "note": "Died in 2010; daughter Katharina Liebherr inherited." },
+        { "owner_name": "Katharina Liebherr (100% to 2017; 20% thereafter)", "owner_type": "family", "ubo_country": "CHE", "start": "2010", "end": "2022-01", "pct": 100, "sources": ["[https://www.sportsdunia.com/football-teams/southampton-owners](https://www.sportsdunia.com/football-teams/southampton-owners)"], "confidence": "B", "note": "Sold 80% to Gao Jisheng in August 2017 for ~£210m." },
+        { "owner_name": "Gao Jisheng (80%, 2017-2022) with Katharina Liebherr (20%)", "owner_type": "individual", "ubo_country": "CHN", "start": "2017-08", "end": "2022-01", "pct": 80, "sources": ["[https://www.wikiwand.com/en/Southampton_F.C](https://www.wikiwand.com/en/Southampton_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Sport Republic (Dragan Solak; 80%) with Katharina Liebherr (20%)", "owner_type": "individual", "ubo_country": null, "start": "2022-01", "end": null, "pct": 80, "sources": ["[https://www.sportsdunia.com/football-teams/southampton-owners](https://www.sportsdunia.com/football-teams/southampton-owners)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2017-08", "buyer": "Gao Jisheng", "seller": "Katharina Liebherr", "stake_pct": 80, "price_eur": null, "price_original": { "amount": 210000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.wikiwand.com/en/Southampton_F.C](https://www.wikiwand.com/en/Southampton_F.C)."], "confidence": "B", "note": "~£210m." }
+      ]
+    },
+    {
+      "id": "swansea",
+      "name": "Swansea City",
+      "history": [
+        { "owner_name": "Mike Lewis (£1, July 2001) then Tony Petty-led Australian consortium (£1, 2001)", "owner_type": "individual", "ubo_country": null, "start": "2001-07", "end": "2002-01", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Swansea_City_A.F.C](https://en.wikipedia.org/wiki/Swansea_City_A.F.C)."], "confidence": "B", "note": "Petty's regime sparked supporter protests; ownership 2000-2001 not established." },
+        { "owner_name": "Local consortium led by Mel Nurse (with Huw Jenkins chairman from Jan 2002); shareholders incl. OTH Ltd (Martin Morgan), Redi Plastics (Huw Jenkins), Five Thirty (Brian Katzen), Swansea Jacks (van Zweden/Morgan), Swans Trust ~20%", "owner_type": "individual", "ubo_country": "GBR", "start": "2002-01", "end": "2016-06", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Swansea_City_A.F.C](https://en.wikipedia.org/wiki/Swansea_City_A.F.C).", "[https://www.swanstrust.co.uk/about/history-of-the-swans-trust/](https://www.swanstrust.co.uk/about/history-of-the-swans-trust/)"], "confidence": "B", "note": "Largest single shareholder: Morgan family 23.7% via OTH Ltd; Supporters' Trust 21.1%." },
+        { "owner_name": "US consortium (Jason Levien & Steve Kaplan; ~68% from 2016; Trust retained 21.1%)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2016-06", "end": null, "pct": null, "sources": ["[https://www.bbc.com/sport/football/36443990](https://www.bbc.com/sport/football/36443990)", "[https://www.bbc.com/sport/football/36084316](https://www.bbc.com/sport/football/36084316)"], "confidence": "B", "note": "Current control structure (post any later changes) not established in the sources found." }
+      ],
+      "deals": [
+        { "date": "2016-06-03", "buyer": "US consortium (Levien/Kaplan)", "seller": "Local shareholders", "stake_pct": 68, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/36443990](https://www.bbc.com/sport/football/36443990)"], "confidence": "B", "note": "Price not disclosed (~£100m reported elsewhere)." }
+      ]
+    },
+    {
+      "id": "wba",
+      "name": "West Bromwich Albion",
+      "history": [
+        { "owner_name": "Paul Thompson (chairman; quit September 2002 after rift with Megson)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2002-09", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C](https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "Jeremy Peace (chairman from 2002; 50.56% by 2007; 88% at sale)", "owner_type": "individual", "ubo_country": "GBR", "start": "2002-09", "end": "2016-09-15", "pct": 88, "sources": ["[https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C](https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C).", "[https://www.business-live.co.uk/economic-development/rich-list-2018-no26-jeremy-14162633](https://www.business-live.co.uk/economic-development/rich-list-2018-no26-jeremy-14162633)"], "confidence": "B", "note": "" },
+        { "owner_name": "Guochuan Lai (Chinese investment group; Shanghai-based Sports Development Ltd)", "owner_type": "individual", "ubo_country": "CHN", "start": "2016-09-15", "end": "2024", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C](https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C)."], "confidence": "B", "note": "Peace netted over £175m for his 88%." },
+        { "owner_name": "Current owners (post-2024; reported US-led group)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2024", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C](https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C)."], "confidence": "C", "note": "Current ownership details not established in the sources found." }
+      ],
+      "deals": [
+        { "date": "2016-09-15", "buyer": "Guochuan Lai group", "seller": "Jeremy Peace", "stake_pct": 88, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.business-live.co.uk/economic-development/rich-list-2018-no26-jeremy-14162633](https://www.business-live.co.uk/economic-development/rich-list-2018-no26-jeremy-14162633)"], "confidence": "B", "note": "Peace netted over £175m; headline price not stated." }
+      ]
+    },
+    {
+      "id": "wolves",
+      "name": "Wolverhampton Wanderers",
+      "history": [
+        { "owner_name": "Sir Jack Hayward (owner/chairman 1990-2007)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2007-08-09", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C](https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C).", "[https://www.wolves.co.uk/news/features/20230614-remembering-sir-jack-he-made-the-club-what-it-is-today/](https://www.wolves.co.uk/news/features/20230614-remembering-sir-jack-he-made-the-club-what-it-is-today/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Steve Morgan (Bridgemere Group)", "owner_type": "individual", "ubo_country": "GBR", "start": "2007-08-09", "end": "2016-07-21", "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Steve_Morgan_](https://en.wikipedia.org/wiki/Steve_Morgan_)(businessman)", "[https://www.bbc.com/sport/football/36852323](https://www.bbc.com/sport/football/36852323)"], "confidence": "B", "note": "Bought for a nominal £10 with a £30m investment pledge." },
+        { "owner_name": "Fosun International (Guo Guangchang)", "owner_type": "corporate", "ubo_country": "CHN", "start": "2016-07-21", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C](https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C).", "[https://www.bbc.com/sport/football/36852323](https://www.bbc.com/sport/football/36852323)"], "confidence": "B", "note": "Bought parent company W.W. (1990) Ltd for a reported £45m." }
+      ],
+      "deals": [
+        { "date": "2007-08-09", "buyer": "Steve Morgan", "seller": "Sir Jack Hayward", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 10, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Steve_Morgan_](https://en.wikipedia.org/wiki/Steve_Morgan_)(businessman)"], "confidence": "B", "note": "Nominal £10 plus £30m investment commitment." },
+        { "date": "2016-07-21", "buyer": "Fosun International", "seller": "Steve Morgan", "stake_pct": 100, "price_eur": null, "price_original": { "amount": 45000000, "currency": "GBP" }, "includes_debt": null, "sources": ["[https://www.bbc.com/sport/football/36852323](https://www.bbc.com/sport/football/36852323)"], "confidence": "B", "note": "Reported £45m." }
+      ]
+    },
+    {
+      "id": "wrexham",
+      "name": "Wrexham AFC",
+      "history": [
+        { "owner_name": "Alex Hamilton (Hong Kong-based businessman; bought 1999)", "owner_type": "individual", "ubo_country": null, "start": "1999", "end": "2004", "pct": null, "sources": ["[https://firstsportz.com/football-wrexham-afc-owners/](https://firstsportz.com/football-wrexham-afc-owners/)", "[https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679](https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679)"], "confidence": "C", "note": "Tumultuous period; club entered administration in 2004." },
+        { "owner_name": "Neville Dickens & Geoff Moss (local businessmen; from 2004; Ian Roberts later joined)", "owner_type": "individual", "ubo_country": "GBR", "start": "2004", "end": "2011", "pct": null, "sources": ["[https://firstsportz.com/football-wrexham-afc-owners/](https://firstsportz.com/football-wrexham-afc-owners/)", "[https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679](https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679)"], "confidence": "C", "note": "" },
+        { "owner_name": "Wrexham Supporters Trust (fan-owned)", "owner_type": "members", "ubo_country": "GBR", "start": "2011", "end": "2021-02", "pct": null, "sources": ["[https://firstsportz.com/football-wrexham-afc-owners/](https://firstsportz.com/football-wrexham-afc-owners/)", "[https://en.wikipedia.org/wiki/Wrexham_A.F.C](https://en.wikipedia.org/wiki/Wrexham_A.F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "RR McReynolds Company LLC (Ryan Reynolds & Rob McElhenney)", "owner_type": "individual", "ubo_country": "USA", "start": "2021-02", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Wrexham_A.F.C](https://en.wikipedia.org/wiki/Wrexham_A.F.C)."], "confidence": "B", "note": "Agreed November 2020, completed February 2021." }
+      ],
+      "deals": [
+        { "date": "2021-02-01", "buyer": "RR McReynolds Company LLC (Reynolds/McElhenney)", "seller": "Wrexham Supporters Trust", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Wrexham_A.F.C](https://en.wikipedia.org/wiki/Wrexham_A.F.C)."], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "hearts",
+      "name": "Heart of Midlothian",
+      "history": [
+        { "owner_name": "Chris Robinson (chief executive/major shareholder)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2005-01", "pct": null, "sources": ["[https://news.stv.tv/sport/broken-hearts-ten-years-since-tynecastle-club-entered-administration](https://news.stv.tv/sport/broken-hearts-ten-years-since-tynecastle-club-entered-administration)"], "confidence": "B", "note": "" },
+        { "owner_name": "Vladimir Romanov (UBIG, Lithuania)", "owner_type": "individual", "ubo_country": "LTU", "start": "2005-01", "end": "2014-05-12", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Vladimir_Romanov](https://en.wikipedia.org/wiki/Vladimir_Romanov)'s_ownership_of_Heart_of_Midlothian_F.C.", "[https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C](https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C)."], "confidence": "B", "note": "Took control January 2005; UBIG's collapse led to administration in 2013." },
+        { "owner_name": "Ann Budge (Bidco 1874)", "owner_type": "individual", "ubo_country": "GBR", "start": "2014-05-12", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C](https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C)."], "confidence": "B", "note": "Took the club out of administration; pledged to hand it to fan ownership." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "motherwell",
+      "name": "Motherwell FC",
+      "history": [
+        { "owner_name": "John Chapman (pre-1998 owner)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "1998-08", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Motherwell_F.C](https://en.wikipedia.org/wiki/Motherwell_F.C)."], "confidence": "B", "note": "" },
+        { "owner_name": "John Boyle (travel entrepreneur; >70% of shares)", "owner_type": "individual", "ubo_country": "GBR", "start": "1998-08", "end": "2011-02-23", "pct": 70, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/m/motherwell/9406049.stm"], "confidence": "B", "note": "Invested £10m; club in administration in 2002 under his ownership." },
+        { "owner_name": "Wider board/community ownership (shares handed over free; later fan-share schemes)", "owner_type": "other", "ubo_country": "GBR", "start": "2011-02-23", "end": null, "pct": null, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/m/motherwell/9406049.stm"], "confidence": "B", "note": "Boyle gave his shares to the board for free in 2011 to enable wider ownership." }
+      ],
+      "deals": [
+        { "date": "2011-02-23", "buyer": "Motherwell board (wider ownership)", "seller": "John Boyle", "stake_pct": 70, "price_eur": 0, "price_original": { "amount": 0, "currency": "GBP" }, "includes_debt": null, "sources": ["http://news.bbc.co.uk/sport1/hi/football/teams/m/motherwell/9406049.stm"], "confidence": "B", "note": "Shares given away for free." }
+      ]
+    },
+    {
+      "id": "rangers",
+      "name": "Rangers FC",
+      "history": [
+        { "owner_name": "David Murray (Murray International Holdings; 85.3%)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": "2011-05-06", "pct": 85.3, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C](https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C).", "[https://en.wikipedia.org/wiki/David_Murray_](https://en.wikipedia.org/wiki/David_Murray_)(Scottish_businessman)"], "confidence": "A", "note": "Owner since 1988 (bought for £6m)." },
+        { "owner_name": "Craig Whyte (Wavetower Limited)", "owner_type": "individual", "ubo_country": "GBR", "start": "2011-05-06", "end": "2012-02-14", "pct": 85.3, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C](https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C).", "[https://www.independent.co.uk/sport/football/scottish/just-what-is-going-on-at-rangers-9985573.html](https://www.independent.co.uk/sport/football/scottish/just-what-is-going-on-at-rangers-9985573.html)"], "confidence": "B", "note": "Bought for £1 conditional on clearing debts; club entered administration February 2012 and was liquidated." },
+        { "owner_name": "Sevco / Charles Green consortium (new company, 2012)", "owner_type": "individual", "ubo_country": null, "start": "2012-06", "end": "2015-03", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C](https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C)."], "confidence": "B", "note": "New company bought the assets; Green departed 2013; dates approximate." },
+        { "owner_name": "Dave King-led board (from EGM 2015)", "owner_type": "individual", "ubo_country": "RSA", "start": "2015-03", "end": null, "pct": null, "sources": ["[https://www.nytimes.com/athletic/2371889/2021/05/14/how-dave-king-and-the-fans-won-control-of-rangers-to-set-them-on-route-for-title-no-55/](https://www.nytimes.com/athletic/2371889/2021/05/14/how-dave-king-and-the-fans-won-control-of-rangers-to-set-them-on-route-for-title-no-55/)"], "confidence": "B", "note": "King and fan-backed investors won control in 2015; current controlling structure (post-King) not established in the sources found." }
+      ],
+      "deals": [
+        { "date": "2011-05-06", "buyer": "Craig Whyte (Wavetower)", "seller": "David Murray", "stake_pct": 85.3, "price_eur": null, "price_original": { "amount": 1, "currency": "GBP" }, "includes_debt": true, "sources": ["[https://en.wikipedia.org/wiki/David_Murray_](https://en.wikipedia.org/wiki/David_Murray_)(Scottish_businessman)"], "confidence": "A", "note": "£1 nominal, conditional on repaying £18m overdraft plus other commitments." }
+      ]
+    },
+    {
+      "id": "st-johnstone",
+      "name": "St Johnstone",
+      "history": [
+        { "owner_name": "Geoff Brown (GS Brown Construction; majority shareholder from 1986)", "owner_type": "individual", "ubo_country": "GBR", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://scottishfootballhistory.scot/clubs/st-johnstone/geoff-brown-and-alex-totten/](https://scottishfootballhistory.scot/clubs/st-johnstone/geoff-brown-and-alex-totten/)", "[https://en.wikipedia.org/wiki/Geoff_Brown_](https://en.wikipedia.org/wiki/Geoff_Brown_)(businessman)"], "confidence": "B", "note": "Held a majority shareholding for 38 years (i.e. to ~2024) without taking a wage; whether and to whom control passed after that is not established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "leipzig",
+      "name": "RB Leipzig",
+      "history": [
+        { "owner_name": "SSV Markranstädt (fifth-tier club whose playing licence was bought)", "owner_type": "members", "ubo_country": "DEU", "start": "pre-2000", "end": "2009-05-19", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/RB_Leipzig](https://en.wikipedia.org/wiki/RB_Leipzig)", "[https://www.bundesliga.com/en/bundesliga/news/history-of-rb-leipzig-from-fifth-division-to-champions-league-nagelsmann-rangnick-12466](https://www.bundesliga.com/en/bundesliga/news/history-of-rb-leipzig-from-fifth-division-to-champions-league-nagelsmann-rangnick-12466)"], "confidence": "B", "note": "Red Bull bought the licence for a reported €350,000; RB Leipzig founded 19 May 2009." },
+        { "owner_name": "Red Bull GmbH (99% of the GmbH; RB Leipzig e.V. 1%)", "owner_type": "corporate", "ubo_country": "AUT", "start": "2009-05-19", "end": null, "pct": 99, "sources": ["[https://en.wikipedia.org/wiki/RB_Leipzig](https://en.wikipedia.org/wiki/RB_Leipzig)", "[https://it.wikipedia.org/wiki/RasenBallsport_Leipzig](https://it.wikipedia.org/wiki/RasenBallsport_Leipzig)"], "confidence": "A", "note": "No change of control since foundation." }
+      ],
+      "deals": [
+        { "date": "2009-05-19", "buyer": "Red Bull GmbH", "seller": "SSV Markranstädt", "stake_pct": null, "price_eur": 350000, "price_original": { "amount": 350000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/?curid=4779645](https://fr.wikipedia.org/?curid=4779645)"], "confidence": "C", "note": "Reported €350,000 for the licence (single source)." }
+      ]
+    },
+    {
+      "id": "hamburg",
+      "name": "Hamburger SV",
+      "history": [
+        { "owner_name": "Hamburger Sport-Verein e.V. (members' club; professional football run by the association until 2014)", "owner_type": "members", "ubo_country": "DEU", "start": "pre-2000", "end": "2014-05", "pct": null, "sources": ["[https://www.hsv.de/unser-hsv/historie/die-geschichte-des-hsv](https://www.hsv.de/unser-hsv/historie/die-geschichte-des-hsv)"], "confidence": "B", "note": "Members voted 86.9% in May 2014 to spin off the professional department into HSV Fußball AG (later AG & Co. KGaA)." },
+        { "owner_name": "HSV Fußball AG & Co. KGaA: HSV e.V. 68.2%, Kühne Holding 9.4%, Sparda-Bank Hamburg 7.5%, HanseMerkur 6.7%, Hanse & Raute 6.0%, small shareholders 2.2%", "owner_type": "members", "ubo_country": "DEU", "start": "2014-05", "end": null, "pct": 68.2, "sources": ["[https://de.wikipedia.org/wiki/Hamburger_SV](https://de.wikipedia.org/wiki/Hamburger_SV)", "[https://de.wikipedia.org/wiki/HSV_Fu%C3%9Fball_AG](https://de.wikipedia.org/wiki/HSV_Fu%C3%9Fball_AG)"], "confidence": "B", "note": "Klaus-Michael Kühne bought 7.5% for €18.75m in January 2015 (later 9.4% per the current structure); no controlling private owner." }
+      ],
+      "deals": [
+        { "date": "2015-01-22", "buyer": "Klaus-Michael Kühne", "seller": "HSV Fußball AG (capital increase)", "stake_pct": 7.5, "price_eur": 18750000, "price_original": { "amount": 18750000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://de.wikipedia.org/wiki/HSV_Fu%C3%9Fball_AG](https://de.wikipedia.org/wiki/HSV_Fu%C3%9Fball_AG)"], "confidence": "B", "note": "Minority investment, not a control change." }
+      ]
+    },
+    {
+      "id": "hoffenheim",
+      "name": "TSG 1899 Hoffenheim",
+      "history": [
+        { "owner_name": "TSG 1899 Hoffenheim (association; supported financially by Dietmar Hopp from 1989)", "owner_type": "members", "ubo_country": "DEU", "start": "pre-2000", "end": "2005", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/TSG_1899_Hoffenheim](https://de.wikipedia.org/wiki/TSG_1899_Hoffenheim)", "[https://millernton.de/2024/11/01/tsg-hoffenheim-verein-und-fanszene/](https://millernton.de/2024/11/01/tsg-hoffenheim-verein-und-fanszene/)"], "confidence": "B", "note": "Hopp's funding (1990-2008) took the club from Kreisliga A to the Bundesliga." },
+        { "owner_name": "Dietmar Hopp (96% of TSG Hoffenheim Fußball-Spielbetriebs GmbH)", "owner_type": "individual", "ubo_country": "DEU", "start": "2005", "end": null, "pct": 96, "sources": ["[https://de.wikipedia.org/wiki/TSG_1899_Hoffenheim](https://de.wikipedia.org/wiki/TSG_1899_Hoffenheim)", "[https://de.wikipedia.org/wiki/Dietmar_Hopp](https://de.wikipedia.org/wiki/Dietmar_Hopp)"], "confidence": "B", "note": "Hopp held 96% of capital from 2006 (via Golf Club St. Leon-Rot vehicle until 2012) and majority voting rights from 2015; in 2023 he returned the voting-rights majority to the club (capital stake unchanged)." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "stuttgart",
+      "name": "VfB Stuttgart",
+      "history": [
+        { "owner_name": "VfB Stuttgart 1893 e.V. (members' association; professional football within the association until 2014)", "owner_type": "members", "ubo_country": "DEU", "start": "pre-2000", "end": "2014-11", "pct": null, "sources": ["[https://de.wikipedia.org/wiki/VfB_Stuttgart_1893_AG](https://de.wikipedia.org/wiki/VfB_Stuttgart_1893_AG)", "[https://www.wikiwand.com/de/articles/VfB_Stuttgart](https://www.wikiwand.com/de/articles/VfB_Stuttgart)"], "confidence": "B", "note": "Outsourcing structure (VfB Stuttgart Marketing GmbH) created in 2000 under president Manfred Haas; full AG formed November 2014." },
+        { "owner_name": "VfB Stuttgart 1893 AG: VfB e.V. 78.2%, Mercedes-Benz Group 10.4% (2017), Porsche AG 10.4% (2024), Jako AG 1% (2022)", "owner_type": "members", "ubo_country": "DEU", "start": "2014-11", "end": null, "pct": 78.2, "sources": ["[https://de.wikipedia.org/wiki/VfB_Stuttgart_1893_AG](https://de.wikipedia.org/wiki/VfB_Stuttgart_1893_AG)"], "confidence": "B", "note": "Association retains control; corporate minorities joined via capital increases (Jako ~€4m for 1.16% in 2022)." }
+      ],
+      "deals": []
+    }
+  ],
+  "open_questions": [
+    "Como 1900-2017: ownership between the 2004 bankruptcy refoundation and the 2017 auction not established.",
+    "Genoa 2000-2003: owner before Preziosi not established; 777 Partners' current status after its insolvency unclear.",
+    "Sassuolo: owners before 2003 not identified.",
+    "Arezzo: chain between Bovini (2000-01) and Manzo (2020), including the 2010 and 2018 bankruptcies, not established.",
+    "Ascoli: control 2000-2013 and the chain since the 2014 refoundation not established.",
+    "Carrarese: chain 2000-2016 (incl. the reported 2013 involvement of Gianluigi Buffon, from a single source) not established.",
+    "Catanzaro: ownership 2000-2011 not established.",
+    "Cesena: names of the US co-presidents who took 60% (2020-22) and 100% (2022) not established.",
+    "Cremonese: full control chain 2000-2007 (Mastagni 50% plus other shareholders) not established.",
+    "Hellas Verona: chain 2000-2009 (Mazzi, Pastorello, Arvedi d'Emilei, Previdi) not fully established.",
+    "Juve Stabia: start dates of the Langella brothers' and Brera Holdings' stakes not established.",
+    "Mantova: chain 2010-2014 and current ownership not established.",
+    "Modena: chain of the refounded Modena FC 2018 (incl. Rivetti's entry) not fully established.",
+    "Padova and Pisa: ownership chains not established (both clubs went through bankruptcies/refoundations).",
+    "Sampdoria: the 2023 Manfredi/Radrizzani deal price (via capital increase) not disclosed.",
+    "Virtus Entella: owners before Gozzi (2007) not identified.",
+    "Bournemouth: ownership 2000-2009 not established.",
+    "Charlton: controlling shareholders of the PLC era (2000-2014) not established; current owners (post-2023) not identified.",
+    "Southampton: Wilde's exact stake and the administration-era details not established.",
+    "Swansea: current control structure after the 2016 US takeover not established.",
+    "WBA: current owners (post-2024) not identified.",
+    "Rangers: current controlling structure after the Dave King era not established.",
+    "St Johnstone: whether and to whom Geoff Brown's majority passed (around 2024) not established.",
+    "RB Leipzig: the €350,000 licence price rests on a single source.",
+    "Deal prices not disclosed for: Como (2019), Fiorentina (2019, reported only), Genoa (2021, reported only), Monza (2025), Hellas Verona (2012), Sampdoria (2023), Coventry (2023), Swansea (2016), WBA (2016), Wrexham (2021), Hearts (2005, 2014), Rangers (2012, 2015)."
+  ]
+}
+
+Clubs fully covered since 2000: atalanta, fiorentina, monza, napoli, sassuolo, catanzaro, cremonese, hellas-verona, sampdoria, virtus-entella, coventry, bristolcity, southampton, wba, wolves, wrexham, hearts, motherwell, rangers, leipzig, hamburg, hoffenheim, stuttgart (con lagune minori segnalate).
+Clubs with gaps: como (2000-17), genoa (2000-03), arezzo, ascoli, carrarese, cesena (nomi proprietari USA), juve-stabia, mantova, modena, padova, pisa, bournemouth (2000-09), charlton, swansea (attuale), wba (attuale), rangers (attuale), st-johnstone (fine era Brown).
+Changes of control found: about 45.
+Prices found: 12 (Fiorentina n.d., Genoa ~€150m reported, Monza €3m, Napoli ~€30m, Sassuolo €35k, Hellas Verona n.d., Sampdoria €0/2014, Coventry n.d., Southampton £210m, Wolves £10 + £45m, Charlton £14m, Rangers £1, Leipzig €350k reported, HSV €18.75m).

@@ -64,7 +64,7 @@ def main(path, apply):
         cid = c["id"]
         ctl = lambda: [s for s in S if s["target"] == cid and s["target_type"] == "club" and s["control"]]
         for h in c.get("history", []):
-            if not h.get("sources"): continue
+            if not h.get("sources") or re.match(r"(previous|post-|not established|current owners|unknown)", h["owner_name"], re.I): continue
             pre = h.get("start") == "pre-2000"
             start = None if pre else (h.get("start") if yr(h.get("start")) else None)
             if not h.get("end"):
@@ -77,7 +77,17 @@ def main(path, apply):
                     elif start: s["start"] = start
                     if pre or start: log.append(f"{cid}: current {ob[s['owner']]['name'][:35]} start := {h['start']}")
                 if not same_owner:
-                    log.append(f"{cid}: CHECK current is '{ob[s['owner']]['name'][:40]}', research says '{h['owner_name'][:50]}'")
+                    # Research is out of date: its "current" owner was replaced by ours. Keep it as a closed period
+                    # ending when our controller took over, if that leaves no overlap.
+                    cy, ry = yr(s["start"]), yr(h.get("start"))
+                    if cy and (ry is None or ry < cy) and not any(x is not s and x["end"] and yr(x["end"]) and yr(x["end"]) > (ry or cy) for x in ctl()):
+                        h = dict(h, end=s["start"])
+                    else:
+                        log.append(f"{cid}: CHECK current is '{ob[s['owner']]['name'][:40]}', research says '{h['owner_name'][:50]}'")
+                        continue
+                else:
+                    continue
+            if not h.get("end"):
                 continue
             ey, sy = yr(h["end"]), yr(h.get("start"))
             same = [s for s in ctl() if s["end"] and yr(s["end"]) == ey]

@@ -380,11 +380,12 @@
   "target": "stoke",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2006",
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs",
+   "https://en.wikipedia.org/wiki/John_Coates_(businessman)"
   ],
   "confidence": "B",
   "verification": "verified",
@@ -414,11 +415,13 @@
   "target": "watford",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2012-06",
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs"
+   "https://en.wikipedia.org/wiki/List_of_owners_of_English_football_clubs",
+   "https://www.bbc.com/sport/football/articles/cq98z9p66g0xo",
+   "https://sites.google.com/view/raffaele-riva-watford/gino-pozzo-raffaele-riva-e-il-watford"
   ],
   "confidence": "B",
   "verification": "verified",
@@ -1364,12 +1367,13 @@
   "target": "lecce",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2015",
   "end": null,
   "vehicle": null,
   "sources": [
    "https://www.tuttomercatoweb.com/altre-notizie/ufficiale-lecce-sticchi-damiani-acquisisce-le-quote-di-de-picciotto-la-nota-del-club-1692614",
-   "https://www.tuttomercatoweb.com/serie-a/lecce-sono-passati-ormai-10-anni-sticchi-damiani-racconta-la-sua-storia-tra-bilanci-e-futuro-2077118"
+   "https://www.tuttomercatoweb.com/serie-a/lecce-sono-passati-ormai-10-anni-sticchi-damiani-racconta-la-sua-storia-tra-bilanci-e-futuro-2077118",
+   "https://it.wikipedia.org/wiki/Unione_Sportiva_Lecce"
   ],
   "confidence": "C",
   "verification": "to_verify",
@@ -2399,12 +2403,14 @@
   "target": "brest",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2016",
   "end": null,
   "vehicle": null,
   "sources": [
    "https://www.soccerscene.com.au/much-needed-funding-boost-for-stade-brestois-29-in-the-pursuit-of-new-stadium/",
-   "https://www.sportbusiness.club/?p=200072"
+   "https://www.sportbusiness.club/?p=200072",
+   "https://www.ici.fr/bretagne/finistere-29/brest/le-president-du-stade-brestois-ouvre-la-porte-a-des-investisseurs-8606795",
+   "https://fr.wikipedia.org/wiki/Denis_Le_Saint"
   ],
   "confidence": "C",
   "verification": "to_verify",
@@ -2471,7 +2477,7 @@
   "target": "le-mans",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2018",
   "end": "2026-06",
   "vehicle": null,
   "sources": [
@@ -4288,7 +4294,7 @@
   "target": "alaves",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2007-03",
   "end": "2011-04",
   "vehicle": null,
   "sources": [
@@ -4794,7 +4800,7 @@
   "target": "troyes",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2009-07",
   "end": "2020-09",
   "vehicle": null,
   "sources": [
@@ -5769,7 +5775,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-02"
+  "last_checked": "2026-12-02",
+  "pre2000": true
  },
  {
   "id": "auxerre-james-zhou-2016-10",
@@ -6295,11 +6302,13 @@
   "target": "avellino",
   "pct": 100,
   "control": true,
-  "start": "",
+  "start": "2020-02-29",
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://www.usavellino1912.com/club/governance-e-organigramma/"
+   "https://www.usavellino1912.com/club/governance-e-organigramma/",
+   "https://www.retesei.com/dagostino-ha-il-90-delle-quote-dellu-s-avellino/",
+   "https://sport.virgilio.it/avellino-la-cura-d-agostino-chi-e-l-uomo-della-rinascita-biancoverde-925614"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -6415,7 +6424,7 @@
   "target": "cremonese",
   "pct": null,
   "control": true,
-  "start": "2018-07-31",
+  "start": "2007-06-27",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -6801,11 +6810,13 @@
   "target": "vicenza",
   "pct": null,
   "control": true,
-  "start": "",
+  "start": "2018-05-29",
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://www.gazzetta.it/Calcio/Serie-B/26-03-2026/renzo-rosso-intervista-vicenza_amp.shtml"
+   "https://www.gazzetta.it/Calcio/Serie-B/26-03-2026/renzo-rosso-intervista-vicenza_amp.shtml",
+   "https://it.wikipedia.org/wiki/L.R._Vicenza",
+   "https://www.affaritaliani.it/economia/renzo-rosso-mister-diesel-non-fa-goal-con-il-vicenza-calcio-perdite-per-oltre-7-mln-scaroni-esce-dal-libro-soci-994175.html"
   ],
   "confidence": "B",
   "verification": "to_verify",
@@ -7849,13 +7860,14 @@
   "target": "estoril-praia",
   "pct": 92.27,
   "control": true,
-  "start": null,
+  "start": "2019-05",
   "end": null,
   "vehicle": "Pitville Three Limited",
   "sources": [
    "https://sapo.pt/artigo/com-a-venda-da-sad-do-estrela-a-consorcio-internacional-metade-dos-clubes-da-i-liga-tem-donos-estrangeiros-6a940d6d9fcc649ecc262a45",
    "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
-   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense"
+   "https://www.dn.pt/desporto/fpf-confirma-mudanas-acionistas-em-estrela-da-amadora-estoril-praia-e-moreirense",
+   "https://en.wikipedia.org/wiki/G.D._Estoril_Praia"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -8358,12 +8370,13 @@
   "target": "santa-clara",
   "pct": 55.8,
   "control": true,
-  "start": null,
+  "start": "2022-07-14",
   "end": null,
   "vehicle": "Ikarus Business Inc",
   "sources": [
    "https://sousaf.com.br/wp-content/uploads/2026/10/Transparencia-Informacao-comunicada-2026-27.pdf",
-   "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883"
+   "https://www.acorianooriental.pt/noticia/sad-do-santa-clara-suporta-obras-no-estadio-de-sao-miguel-361883",
+   "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/empresario-bruno-vicintin-anuncia-compra-de-558-da-sad-do-santa-clara"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -9928,11 +9941,13 @@
   "target": "sv-zulte-waregem",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2016-01",
   "end": null,
   "vehicle": null,
   "sources": [
-   "https://www.levif.be/sport/foot/zulte-waregem-saison-2025-2026-la-presentation"
+   "https://www.levif.be/sport/foot/zulte-waregem-saison-2025-2026-la-presentation",
+   "https://www.knack.be/sport/voetbal/aandeelhouders-anderlecht-vangen-bot-bij-eigenaar-zulte-waregem/",
+   "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?ondernemingsnummer=0416843345"
   ],
   "confidence": "B",
   "verification": "to_verify",
@@ -10825,12 +10840,14 @@
   "target": "fc-luzern",
   "pct": 71,
   "control": true,
-  "start": null,
+  "start": "2015-05",
   "end": null,
   "vehicle": "FC Luzern-Innerschweiz AG",
   "sources": [
    "https://en.wikipedia.org/wiki/FC_Luzern",
-   "https://www.northdata.com/FC%20Luzern-Innerschweiz%20AG,%20Luzern/CHE-112.620.948"
+   "https://www.northdata.com/FC%20Luzern-Innerschweiz%20AG,%20Luzern/CHE-112.620.948",
+   "https://www.luzernerzeitung.ch/sport/zentralschweiz/alpstaeg-affaere-drohungen-drama-und-ein-detektiv-so-kam-bernhard-alpstaeg-zur-aktienmehrheit-beim-fc-luzern-ld.2393058",
+   "https://www.swissinfo.ch/ger/vizepraesident-bieri-verkauft-fcl-aktien-fuer-breitere-abstuetzung/48537924"
   ],
   "confidence": "C",
   "verification": "to_verify",
@@ -11141,12 +11158,14 @@
   "target": "stade-reims",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2004-05",
   "end": null,
   "vehicle": null,
   "sources": [
    "https://en.wikipedia.org/wiki/Stade_de_Reims",
-   "https://sportune.20minutes.fr/football/equipe/stade-de-reims"
+   "https://sportune.20minutes.fr/football/equipe/stade-de-reims",
+   "https://www.stade-de-reims.com/organisation/",
+   "https://www.ici.fr/sports/football/interview-jean-pierre-caillot-j-ai-du-mettre-7-millions-d-euros-de-tresorerie-dans-les-caisses-du-stade-de-reims-2152268"
   ],
   "confidence": "C",
   "verification": "to_verify",
@@ -11187,7 +11206,8 @@
   ],
   "confidence": "C",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "pau-fc-bernard-laporte-fray-None",
@@ -11196,12 +11216,13 @@
   "target": "pau-fc",
   "pct": 100,
   "control": true,
-  "start": null,
+  "start": "1995",
   "end": null,
   "vehicle": "S.A.S. Pau Football Club",
   "sources": [
    "https://en.wikipedia.org/wiki/Pau_FC",
-   "https://www.paufc.fr/club"
+   "https://www.paufc.fr/club",
+   "https://www.larepubliquedespyrenees.fr/sport/football/avant-pau-fc-psg-les-confessions-de-bernard-laporte-fray-5240916.php"
   ],
   "confidence": "B",
   "verification": "to_verify",
@@ -11234,7 +11255,7 @@
   "target": "red-star-fc",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2008-01",
   "end": "2022-05",
   "vehicle": null,
   "sources": [
@@ -11309,12 +11330,14 @@
   "target": "dijon-fco",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2024-07-01",
   "end": null,
   "vehicle": null,
   "sources": [
    "https://contactout.com/company/Dijon-FCO-DFCO-69645",
-   "https://leagueday.app/football/ligue-2/2027/team/DIJO"
+   "https://leagueday.app/football/ligue-2/2027/team/DIJO",
+   "https://www.bienpublic.com/sport/2025/05/17/dfco-une-saison-dans-le-retro",
+   "https://sport.newstank.fr/article/view/330484/dijon-fco-absence-mesure-prise-dncg-permet-valider-vente-club-p-h-deballon.html"
   ],
   "confidence": "C",
   "verification": "to_verify",
@@ -11686,12 +11709,13 @@
   "target": "burgos-cf",
   "pct": 99.304,
   "control": true,
-  "start": "",
+  "start": "2024-01",
   "end": null,
   "vehicle": "Fénix Entertainment",
   "sources": [
    "https://www.burgoscf.es/noticias/comunicado-oficial-finalizado-el-proceso-de-adquisicion-de-acciones",
-   "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360"
+   "https://www.burgoscf.es/noticias/el-burgos-club-de-futbol-da-la-bienvenida-a-su-nuevo-companero-de-camino-grupo-360",
+   "https://www.2playbook.com/clubes/burgos-cf-cambia-manos-yucon-vende-mayoria-accionarial-argentino-marcelo-figoli_14249_102.html"
   ],
   "confidence": "A",
   "verification": "to_verify",
@@ -16389,6 +16413,1107 @@
    "https://de.wikipedia.org/wiki/FC_Z%C3%BCrich"
   ],
   "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "como-akosua-puni-essien-2017",
+  "owner": "akosua-puni-essien",
+  "target_type": "club",
+  "target": "como",
+  "pct": null,
+  "control": true,
+  "start": "2017",
+  "end": "2019-04-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.comofootball.com/storia/",
+   "https://www.ecodibergamo.it/stories/premium/corner/stories/dal-fallimento-al-red-carpet-storia-del-como-o_2785925_11/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fiorentina-vittorio-cecchi-gori-pre2000",
+  "owner": "vittorio-cecchi-gori",
+  "target_type": "club",
+  "target": "fiorentina",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/ACF_Fiorentina"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "monza-nicola-colombo-2015",
+  "owner": "nicola-colombo",
+  "target_type": "club",
+  "target": "monza",
+  "pct": null,
+  "control": true,
+  "start": "2015",
+  "end": "2018-09-28",
+  "vehicle": null,
+  "sources": [
+   "https://ilmonzasiamonoi.it/storia/chi-possiede-il-monza-beckett-layne-ventures/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "arezzo-giovanni-bovini-2000",
+  "owner": "giovanni-bovini",
+  "target_type": "club",
+  "target": "arezzo",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2010",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Storia_della_Societ%C3%A0_Sportiva_Arezzo"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "ascoli-local-industrialists-led-by-roberto-benigni-1995",
+  "owner": "local-industrialists-led-by-roberto-benigni",
+  "target_type": "club",
+  "target": "ascoli",
+  "pct": null,
+  "control": true,
+  "start": "1995",
+  "end": "2013-12-17",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Ascoli_Calcio_1898_FC"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "carrarese-marble-sector-entrepreneurs-luciano-grassi-gaspa-pre2000",
+  "owner": "marble-sector-entrepreneurs-luciano-grassi-gaspa",
+  "target_type": "club",
+  "target": "carrarese",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2016-03-11",
+  "vehicle": null,
+  "sources": [
+   "https://carraresecalcio1908.it/la-nostra-storia/",
+   "https://borsaefinanza.it/fabio-oppicelli-chi-e-presidente-carrarese/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "carrarese-sagevan-2016-12",
+  "owner": "sagevan",
+  "target_type": "club",
+  "target": "carrarese",
+  "pct": null,
+  "control": true,
+  "start": "2016-12",
+  "end": "2024-10-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.pianetaempoli.it/la-storia-degli-altri-carrarese/",
+   "https://it.wikipedia.org/wiki/Carrarese_Calcio_1908"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cesena-lugaresi-family-pre2000",
+  "owner": "lugaresi-family",
+  "target_type": "club",
+  "target": "cesena",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-12-21",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Cesena_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "cesena-igor-campedelli-2007-12-21",
+  "owner": "igor-campedelli",
+  "target_type": "club",
+  "target": "cesena",
+  "pct": null,
+  "control": true,
+  "start": "2007-12-21",
+  "end": "2018-07",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Cesena_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cremonese-gruppo-mastagni-2000-07-06",
+  "owner": "gruppo-mastagni",
+  "target_type": "club",
+  "target": "cremonese",
+  "pct": 50,
+  "control": true,
+  "start": "2000-07-06",
+  "end": "2007-06-27",
+  "vehicle": null,
+  "sources": [
+   "https://www.bustocco.it/LaProssimaAvversaria/2007-08/cremonese_andata.htm",
+   "https://it.wikipedia.org/wiki/Unione_Sportiva_Cremonese"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hellas-verona-nardino-previdi-pre2000",
+  "owner": "nardino-previdi",
+  "target_type": "club",
+  "target": "hellas-verona",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-01",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Storia_dell'Hellas_Verona_Football_Club",
+   "https://it.wikipedia.org/wiki/Giovanni_Martinelli_(imprenditore)"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "hellas-verona-giovanni-martinelli-2009-01",
+  "owner": "giovanni-martinelli",
+  "target_type": "club",
+  "target": "hellas-verona",
+  "pct": 80,
+  "control": true,
+  "start": "2009-01",
+  "end": "2013-03-07",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Giovanni_Martinelli_(imprenditore)"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "mantova-serafino-di-loreto-sandro-musso-pre2000",
+  "owner": "serafino-di-loreto-sandro-musso",
+  "target_type": "club",
+  "target": "mantova",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2010",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Mantova_1911"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "mantova-antonio-esposito-2014-08",
+  "owner": "antonio-esposito",
+  "target_type": "club",
+  "target": "mantova",
+  "pct": null,
+  "control": true,
+  "start": "2014-08",
+  "end": "2024-01-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.senato.it/show-doc?leg=17&tipodoc=Sindisp&id=801798&idoggetto=0"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "modena-heirs-of-gigi-montagnani-2001",
+  "owner": "heirs-of-gigi-montagnani",
+  "target_type": "club",
+  "target": "modena",
+  "pct": 50,
+  "control": true,
+  "start": "2001",
+  "end": "2017-11-28",
+  "vehicle": null,
+  "sources": [
+   "https://www.gazzettadimodena.it/sport/2026/08/03/news/ore-d-ansia-per-romano-amadei-e-ricoverato-in-rianimazione-1.100902364",
+   "https://modenacalcio.com/storia/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sampdoria-mantovani-heirs-pre2000",
+  "owner": "mantovani-heirs",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2002-01-11",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/UC_Sampdoria",
+   "https://www.sampstory.it/storia/uc-sampdoria/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "sampdoria-riccardo-garrone-2002-01-11",
+  "owner": "riccardo-garrone",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": "2002-01-11",
+  "end": "2014-06-12",
+  "vehicle": null,
+  "sources": [
+   "https://it.wikipedia.org/wiki/Storia_dell'Unione_Calcio_Sampdoria",
+   "https://www.corriere.it/sport/calcio/14_giugno_12/calcio-venduta-sampdoria-comprata-imprenditore-romano-2a0a6744-f216-11e3-9d0d-44dc1b5aab8c.shtml"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sampdoria-massimo-ferrero-previous-ownership-2014-06-12",
+  "owner": "massimo-ferrero-previous-ownership",
+  "target_type": "club",
+  "target": "sampdoria",
+  "pct": null,
+  "control": true,
+  "start": "2014-06-12",
+  "end": "2023-05-30",
+  "vehicle": null,
+  "sources": [
+   "https://www.ilpost.it/2023/05/31/investitori-matteo-manfredi-andrea-radrizzani-acquisto-sampdoria/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "coventry-plc-era-board-pre2000",
+  "owner": "plc-era-board",
+  "target_type": "club",
+  "target": "coventry",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-12-14",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Coventry_City_F.C.",
+   "https://www.bbc.com/news/articles/c754g41q9npo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "southampton-rupert-lowe-1996",
+  "owner": "rupert-lowe",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": null,
+  "control": true,
+  "start": "1996",
+  "end": "2006-06",
+  "vehicle": null,
+  "sources": [
+   "https://www.wikiwand.com/en/Southampton_F.C.",
+   "https://brandsownedby.com/who-owns-southampton-fc/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wba-paul-thompson-pre2000",
+  "owner": "paul-thompson",
+  "target_type": "club",
+  "target": "wba",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2002-09",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "wolves-sir-jack-hayward-pre2000",
+  "owner": "sir-jack-hayward",
+  "target_type": "club",
+  "target": "wolves",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2007-08-09",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+   "https://www.wolves.co.uk/news/features/20230614-remembering-sir-jack-he-made-the-club-what-it-is-today/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "wrexham-alex-hamilton-1999",
+  "owner": "alex-hamilton",
+  "target_type": "club",
+  "target": "wrexham",
+  "pct": null,
+  "control": true,
+  "start": "1999",
+  "end": "2004",
+  "vehicle": null,
+  "sources": [
+   "https://firstsportz.com/football-wrexham-afc-owners/",
+   "https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wrexham-neville-dickens-geoff-moss-2004",
+  "owner": "neville-dickens-geoff-moss",
+  "target_type": "club",
+  "target": "wrexham",
+  "pct": null,
+  "control": true,
+  "start": "2004",
+  "end": "2011",
+  "vehicle": null,
+  "sources": [
+   "https://firstsportz.com/football-wrexham-afc-owners/",
+   "https://www.nationalworld.com/sport/football/wrexham-fc-owners-ryan-reynolds-rob-mcelhenney-net-worth-5104679"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hearts-chris-robinson-pre2000",
+  "owner": "chris-robinson",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2005-01",
+  "vehicle": null,
+  "sources": [
+   "https://news.stv.tv/sport/broken-hearts-ten-years-since-tynecastle-club-entered-administration"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "hearts-vladimir-romanov-2005-01",
+  "owner": "vladimir-romanov",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": null,
+  "control": true,
+  "start": "2005-01",
+  "end": "2014-05-12",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Vladimir_Romanov's_ownership_of_Heart_of_Midlothian_F.C.",
+   "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "hearts-ann-budge-2014-05-12",
+  "owner": "ann-budge",
+  "target_type": "club",
+  "target": "hearts",
+  "pct": null,
+  "control": true,
+  "start": "2014-05-12",
+  "end": "2021-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Heart_of_Midlothian_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "motherwell-john-chapman-pre2000",
+  "owner": "john-chapman",
+  "target_type": "club",
+  "target": "motherwell",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "1998-08",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Motherwell_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "rangers-david-murray-pre2000",
+  "owner": "david-murray",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": 85.3,
+  "control": true,
+  "start": null,
+  "end": "2011-05-06",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C.",
+   "https://en.wikipedia.org/wiki/David_Murray_(Scottish_businessman)"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "rangers-craig-whyte-2011-05-06",
+  "owner": "craig-whyte",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": 85.3,
+  "control": true,
+  "start": "2011-05-06",
+  "end": "2012-02-14",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C.",
+   "https://www.independent.co.uk/sport/football/scottish/just-what-is-going-on-at-rangers-9985573.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rangers-sevco-charles-green-consortium-2012-06",
+  "owner": "sevco-charles-green-consortium",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": null,
+  "control": true,
+  "start": "2012-06",
+  "end": "2015-03",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ownership_of_Rangers_F.C."
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "rangers-dave-king-led-board-2015-03",
+  "owner": "dave-king-led-board",
+  "target_type": "club",
+  "target": "rangers",
+  "pct": null,
+  "control": true,
+  "start": "2015-03",
+  "end": "2025-05-30",
+  "vehicle": null,
+  "sources": [
+   "https://www.nytimes.com/athletic/2371889/2021/05/14/how-dave-king-and-the-fans-won-control-of-rangers-to-set-them-on-route-for-title-no-55/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "leipzig-ssv-markranstadt-pre2000",
+  "owner": "ssv-markranstadt",
+  "target_type": "club",
+  "target": "leipzig",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-05-19",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/RB_Leipzig",
+   "https://www.bundesliga.com/en/bundesliga/news/history-of-rb-leipzig-from-fifth-division-to-champions-league-nagelsmann-rangnick-12466"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "hamburg-hamburger-sport-verein-e-v-pre2000",
+  "owner": "hamburger-sport-verein-e-v",
+  "target_type": "club",
+  "target": "hamburg",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.hsv.de/unser-hsv/historie/die-geschichte-des-hsv"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "hoffenheim-tsg-1899-hoffenheim-pre2000",
+  "owner": "tsg-1899-hoffenheim",
+  "target_type": "club",
+  "target": "hoffenheim",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/TSG_1899_Hoffenheim",
+   "https://millernton.de/2024/11/01/tsg-hoffenheim-verein-und-fanszene/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "stuttgart-vfb-stuttgart-1893-e-v-pre2000",
+  "owner": "vfb-stuttgart-1893-e-v",
+  "target_type": "club",
+  "target": "stuttgart",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2014-11",
+  "vehicle": null,
+  "sources": [
+   "https://de.wikipedia.org/wiki/VfB_Stuttgart_1893_AG",
+   "https://www.wikiwand.com/de/articles/VfB_Stuttgart"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ac-horsens-horsens-fs-pre2000",
+  "owner": "horsens-fs",
+  "target_type": "club",
+  "target": "ac-horsens",
+  "pct": 100,
+  "control": true,
+  "start": null,
+  "end": "2023-11-30",
+  "vehicle": null,
+  "sources": [
+   "https://da.wikipedia.org/wiki/AC_Horsens",
+   "https://fodboldidanmark.dk/ac-horsens/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "willem-ii-stichting-beheer-betaald-voetbalorganisatie-will-2000",
+  "owner": "stichting-beheer-betaald-voetbalorganisatie-will",
+  "target_type": "club",
+  "target": "willem-ii",
+  "pct": 100,
+  "control": true,
+  "start": "2000",
+  "end": "2022-10",
+  "vehicle": null,
+  "sources": [
+   "https://www.willem-ii.nl/organisatie",
+   "https://publications.europa.eu/resource/cellar/8030a88a-dedd-11e6-ad7c-01aa75ed71a1.0006.03/DOC_1"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "girona-josep-guso-josep-rofes-pre2000",
+  "owner": "josep-guso-josep-rofes",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 72,
+  "control": true,
+  "start": null,
+  "end": "2010-07-22",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "girona-local-business-group-led-by-ramon-vilaro-joaquim-2010-07-22",
+  "owner": "local-business-group-led-by-ramon-vilaro-joaquim",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 72,
+  "control": true,
+  "start": "2010-07-22",
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "girona-tvse-futbol-2015",
+  "owner": "tvse-futbol",
+  "target_type": "club",
+  "target": "girona",
+  "pct": 88.5,
+  "control": true,
+  "start": "2015",
+  "end": "2017-08-23",
+  "vehicle": null,
+  "sources": [
+   "https://www.espn.com.ar/futbol/espana/nota/_/id/3483825/city-football-group-y-pere-guardiola-compran-mayoria-del-girona",
+   "https://sport.sky.it/calcio/liga/2018/03/15/liga-girona-favola-manchester-city"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "getafe-ayuntamiento-de-getafe-pre2000",
+  "owner": "ayuntamiento-de-getafe",
+  "target_type": "club",
+  "target": "getafe",
+  "pct": 47.7,
+  "control": true,
+  "start": null,
+  "end": "2002-04",
+  "vehicle": null,
+  "sources": [
+   "http://lafutbolteca.com/quienes-son-los-propietarios-de-los-clubs-profesionales-i/",
+   "https://ligasantanderfutbol.fandom.com/es/wiki/Getafe_CF"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "alaves-gonzalo-anton-pre2000",
+  "owner": "gonzalo-anton",
+  "target_type": "club",
+  "target": "alaves",
+  "pct": 71,
+  "control": true,
+  "start": null,
+  "end": "2004-07-12",
+  "vehicle": null,
+  "sources": [
+   "https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html",
+   "https://as.com/futbol/2004/07/12/mas_futbol/1089583206_850215.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "levante-pedro-villarroel-pre2000",
+  "owner": "pedro-villarroel",
+  "target_type": "club",
+  "target": "levante",
+  "pct": 70.3,
+  "control": true,
+  "start": null,
+  "end": "2009-12",
+  "vehicle": null,
+  "sources": [
+   "https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues",
+   "http://lafutbolteca.com/levante-union-deportiva-s-a-d/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "malaga-antonio-asensio-pre2000",
+  "owner": "antonio-asensio",
+  "target_type": "club",
+  "target": "malaga",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2006",
+  "vehicle": null,
+  "sources": [
+   "https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "ad-ceuta-pepe-gil-pre2000",
+  "owner": "pepe-gil",
+  "target_type": "club",
+  "target": "ad-ceuta",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2016-05-17",
+  "vehicle": null,
+  "sources": [
+   "https://as.com/futbol/segunda/10-anos-de-luhay-hamido-en-el-ceuta-fue-ascender-y-no-parar-f202605-n"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cd-leganes-ruben-fernandez-2005",
+  "owner": "ruben-fernandez",
+  "target_type": "club",
+  "target": "cd-leganes",
+  "pct": null,
+  "control": true,
+  "start": "2005",
+  "end": "2008-12-24",
+  "vehicle": null,
+  "sources": [
+   "https://www.elespanol.com/deportes/futbol/20181223/dia-cambio-historia-leganes/362714407_0.html",
+   "https://en.wikipedia.org/wiki/CD_Legan%C3%A9s"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "real-valladolid-fernandez-fermoselle-family-pre2000",
+  "owner": "fernandez-fermoselle-family",
+  "target_type": "club",
+  "target": "real-valladolid",
+  "pct": 70,
+  "control": true,
+  "start": null,
+  "end": "2000-04-28",
+  "vehicle": null,
+  "sources": [
+   "https://es.wikipedia.org/wiki/Historia_del_Real_Valladolid_Club_de_F%C3%BAtbol",
+   "https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "troyes-thierry-gomez-pre2000",
+  "owner": "thierry-gomez",
+  "target_type": "club",
+  "target": "troyes",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2009-07",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/ES_Troyes_AC",
+   "https://www.estac.fr/le-club/histoire/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "lille-ville-de-lille-saems-pre2000",
+  "owner": "ville-de-lille-saems",
+  "target_type": "club",
+  "target": "lille",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2000",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/LOSC_Lille"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "lille-luc-dayan-francis-graille-2000",
+  "owner": "luc-dayan-francis-graille",
+  "target_type": "club",
+  "target": "lille",
+  "pct": null,
+  "control": true,
+  "start": "2000",
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/LOSC_Lille",
+   "https://www.zoomsurlille.fr/decouvrir-lille/sports-de-haut-niveau/le-losc"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "strasbourg-pool-of-local-investors-2003",
+  "owner": "pool-of-local-investors",
+  "target_type": "club",
+  "target": "strasbourg",
+  "pct": null,
+  "control": true,
+  "start": "2003",
+  "end": "2012-06-21",
+  "vehicle": null,
+  "sources": [
+   "https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace",
+   "https://fr.wikipedia.org/wiki/Direction_du_Racing_Club_de_Strasbourg"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "le-mans-henri-legarda-2001",
+  "owner": "henri-legarda",
+  "target_type": "club",
+  "target": "le-mans",
+  "pct": null,
+  "control": true,
+  "start": "2001",
+  "end": "2013-10-15",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mans_Football_Club",
+   "https://www.ici.fr/pays-de-la-loire/sarthe-72/le-mans/de-la-division-d-honneur-a-la-ligue-1-comment-le-mans-fc-s-est-reconstruit-pour-retrouver-l-elite-du-foot-francais-3266897"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "le-mans-ville-du-mans-2013-10-15",
+  "owner": "ville-du-mans",
+  "target_type": "club",
+  "target": "le-mans",
+  "pct": null,
+  "control": true,
+  "start": "2013-10-15",
+  "end": "2018",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Le_Mans_Football_Club"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "le-havre-jean-pierre-louvel-pre2000",
+  "owner": "jean-pierre-louvel",
+  "target_type": "club",
+  "target": "le-havre",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2015",
+  "vehicle": null,
+  "sources": [
+   "https://areq.net/lang/fr/Le_Havre_Athletic_Club_(football).html"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "paris-fc-guy-cotret-pre2000",
+  "owner": "guy-cotret",
+  "target_type": "club",
+  "target": "paris-fc",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2012-06",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Paris_Football_Club",
+   "https://www.sofoot.com/breves/ligue-1-pierre-ferracci-quitte-la-presidence-du-paris-fc"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "as-saint-etienne-alain-bompard-era-pre2000",
+  "owner": "alain-bompard-era",
+  "target_type": "club",
+  "target": "as-saint-etienne",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2004-06-04",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne",
+   "https://fr.wikipedia.org/wiki/Bernard_Ca%C3%AFazzo"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "as-nancy-lorraine-jacques-rousselot-pre2000",
+  "owner": "jacques-rousselot",
+  "target_type": "club",
+  "target": "as-nancy-lorraine",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2020-12",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "red-star-fc-eric-charrier-2003-06",
+  "owner": "eric-charrier",
+  "target_type": "club",
+  "target": "red-star-fc",
+  "pct": null,
+  "control": true,
+  "start": "2003-06",
+  "end": "2008-01",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Red_Star_Football_Club"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "fc-nantes-ville-de-nantes-association-pre2000",
+  "owner": "ville-de-nantes-association",
+  "target_type": "club",
+  "target": "fc-nantes",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2000-07-06",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Football_Club_de_Nantes",
+   "https://fr.wikipedia.org/wiki/Administration_du_FC_Nantes"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "fc-nantes-socpresse-2000-07-06",
+  "owner": "socpresse",
+  "target_type": "club",
+  "target": "fc-nantes",
+  "pct": null,
+  "control": true,
+  "start": "2000-07-06",
+  "end": "2007-08-02",
+  "vehicle": null,
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Football_Club_de_Nantes",
+   "https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368"
+  ],
+  "confidence": "B",
   "verification": "to_verify",
   "last_checked": "2026-12-03"
  }

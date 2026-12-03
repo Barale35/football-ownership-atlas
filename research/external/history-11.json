@@ -1,0 +1,510 @@
+{
+  "scope": "Ownership history since 2000, focused on owners before the current one",
+  "researched_on": "2026-12-03",
+  "researched_by": "Perplexity",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "lommel",
+      "name": "Lommel SK",
+      "history": [
+        { "owner_name": "Udi Shochatovitch (previous owner)", "owner_type": "individual", "ubo_country": "ISR", "start": "pre-2020", "end": "2020-05-11", "pct": null, "sources": ["[https://www.gestelsedijk.be/historiek/lommel-sk/](https://www.gestelsedijk.be/historiek/lommel-sk/)"], "confidence": "C", "note": "Start of his ownership not established." },
+        { "owner_name": "City Football Group (Abu Dhabi United Group)", "owner_type": "state_linked", "ubo_country": "ARE", "start": "2020-05-11", "end": null, "pct": 99, "sources": ["[https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk](https://www.cityfootballgroup.com/post/city-football-group-expands-to-belgium-acquiring-lommel-sk)", "[https://en.wikipedia.org/wiki/Lommel_SK](https://en.wikipedia.org/wiki/Lommel_SK)"], "confidence": "B", "note": "Ninth CFG club; debts cleared at takeover." }
+      ],
+      "deals": [
+        { "date": "2020-05-11", "buyer": "City Football Group", "seller": "Previous owners", "stake_pct": 99, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": true, "sources": ["[https://www.nieuwsblad.be/cnt/dmf20200511_04953977](https://www.nieuwsblad.be/cnt/dmf20200511_04953977)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "raal-la-louviere",
+      "name": "RAAL La Louvière",
+      "history": [
+        { "owner_name": "Salvatore Curaba (bought matricule 94 and relocated the club to La Louvière)", "owner_type": "individual", "ubo_country": "BEL", "start": "2017-07-01", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_](https://fr.wikipedia.org/wiki/RAAL_La_Louvi%C3%A8re_)(94)"], "confidence": "C", "note": "The page lists a table of successive majority shareholders that could not be read; owners before 2017 and any later changes not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "alverca",
+      "name": "FC Alverca",
+      "history": [
+        { "owner_name": "Ricardo Vicintin (FC Alverca Consulting, 77%)", "owner_type": "individual", "ubo_country": "BRA", "start": "pre-2025", "end": "2025-02-17", "pct": 77, "sources": ["[https://www.abola.pt/noticias/liga-2-alverca-anuncia-saida-do-accionista-maioritario-segue-se-vinicius-junior-2025021711595167488](https://www.abola.pt/noticias/liga-2-alverca-anuncia-saida-do-accionista-maioritario-segue-se-vinicius-junior-2025021711595167488)"], "confidence": "C", "note": "Start of his control not established." },
+        { "owner_name": "Universo Big 7 (investor group linked to Vinícius Júnior)", "owner_type": "individual", "ubo_country": "BRA", "start": "2025-02-17", "end": null, "pct": 64, "sources": ["[https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1](https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1)", "[https://jornaleconomico.sapo.pt/noticias/vinicius-junior-e-o-novo-coproprietario-da-sad-do-alverca/](https://jornaleconomico.sapo.pt/noticias/vinicius-junior-e-o-novo-coproprietario-da-sad-do-alverca/)"], "confidence": "B", "note": "Reported €8-10m for ~70-80%." }
+      ],
+      "deals": [
+        { "date": "2025-02-17", "buyer": "Universo Big 7", "seller": "Ricardo Vicintin", "stake_pct": 70, "price_eur": 8000000, "price_original": { "amount": 8000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1](https://omirante.pt/desporto/2025-03-09-craque-do-real-madrid-compra-da-sad-do-alverca-por-oito-milhoes-de-euros-63d05ee1)"], "confidence": "C", "note": "Reported €8m (O Mirante) / up to €10m (TVI)." }
+      ]
+    },
+    {
+      "id": "ac-horsens",
+      "name": "AC Horsens",
+      "history": [
+        { "owner_name": "Horsens fS (Horsens Forenede Sportsklubber; member association, 100%)", "owner_type": "members", "ubo_country": "DNK", "start": "pre-2000", "end": null, "pct": 100, "sources": ["[https://da.wikipedia.org/wiki/AC_Horsens](https://da.wikipedia.org/wiki/AC_Horsens)", "[https://fodboldidanmark.dk/ac-horsens/](https://fodboldidanmark.dk/ac-horsens/)"], "confidence": "B", "note": "No change of control since 2000." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-nordsjaelland",
+      "name": "FC Nordsjælland",
+      "history": [
+        { "owner_name": "Allan K. Pedersen", "owner_type": "individual", "ubo_country": "DNK", "start": "2003", "end": "2016-01-01", "pct": 97.41, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)", "[https://web.archive.org/web/20181104173239/http:/fcn.dk/english/history/](https://web.archive.org/web/20181104173239/http:/fcn.dk/english/history/)"], "confidence": "B", "note": "Owned the club (formed from Farum BK in 2003) from foundation." },
+        { "owner_name": "Pathway Group / Tom Vernon (Right to Dream)", "owner_type": "individual", "ubo_country": "GBR", "start": "2016-01-01", "end": "2021-01-20", "pct": 96.25, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)", "[https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie](https://www.dr.dk/nyheder/penge/englaender-overtager-fc-nordsjaelland-med-hjaelp-fra-afrikansk-velhaverfamilie)"], "confidence": "B", "note": "" },
+        { "owner_name": "Mansour family (Egypt; via Right to Dream)", "owner_type": "family", "ubo_country": "EGY", "start": "2021-01-20", "end": null, "pct": null, "sources": ["[https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt](https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2016-01-01", "buyer": "Pathway Group (Tom Vernon)", "seller": "Allan K. Pedersen", "stake_pct": 97.41, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/](https://cphpost.dk/2015-12-16/news/british-investors-buy-danish-superliga-club/)"], "confidence": "B", "note": "Price not disclosed." },
+        { "date": "2021-01-20", "buyer": "Mansour family", "seller": "Tom Vernon", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt](https://www.tipsbladet.dk/nyhed/superliga/officielt-fc-nordsjaelland-er-blevet-solgt)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "ob",
+      "name": "Odense Boldklub (OB)",
+      "history": [
+        { "owner_name": "Odense Sport & Event A/S (investor collective incl. OB Amatørklub; Niels Thorborg leading figure)", "owner_type": "corporate", "ubo_country": "DNK", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/Odense_Boldklub](https://en.wikipedia.org/wiki/Odense_Boldklub)", "[https://www.888sport.dk/blog/fodbold/ob-fanzone-alt-du-bor-vide-om-ob](https://www.888sport.dk/blog/fodbold/ob-fanzone-alt-du-bor-vide-om-ob)"], "confidence": "C", "note": "Percentages and any sale-process outcome (Nov 2024 letter of intent with a potential investor) not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "randers-fc",
+      "name": "Randers FC",
+      "history": [
+        { "owner_name": "Randers FC Holding and local shareholders", "owner_type": "other", "ubo_country": "DNK", "start": "pre-2000", "end": "2026-08-28", "pct": null, "sources": ["[https://randersfc.dk/klubben/historien](https://randersfc.dk/klubben/historien)", "[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)"], "confidence": "C", "note": "Holding's stake and the control chain 2000-2026 not established." },
+        { "owner_name": "Suzuyo (Japanese family group; owner of Shimizu S-Pulse)", "owner_type": "corporate", "ubo_country": "JPN", "start": "2026-08-28", "end": null, "pct": 80, "sources": ["[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)", "[https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/skraekhistorier-gjorde-ejerskifte-i-randers-til-en-langstrakt-affaere/11271483](https://ekstrabladet.dk/sport/fodbold/dansk_fodbold/superligaen/skraekhistorier-gjorde-ejerskifte-i-randers-til-en-langstrakt-affaere/11271483)"], "confidence": "B", "note": "Randers FC Holding keeps 20%." }
+      ],
+      "deals": [
+        { "date": "2026-08-28", "buyer": "Suzuyo", "seller": "Randers FC Holding", "stake_pct": 80, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc](https://bold.dk/fodbold/klubber/randers-fc/nyheder/officielt-japanere-kober-randers-fc)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "viborg-ff",
+      "name": "Viborg FF",
+      "history": [],
+      "deals": []
+    },
+    {
+      "id": "telstar",
+      "name": "SC Telstar",
+      "history": [
+        { "owner_name": "Stichting Pro Telstar (sponsor-led foundation) with Telstar 1963 NV", "owner_type": "other", "ubo_country": "NLD", "start": "2008-05", "end": null, "pct": null, "sources": ["[https://sctelstar.nl/de-club/over-ons/organisatie](https://sctelstar.nl/de-club/over-ons/organisatie)", "[https://www.noordhollandsdagblad.nl/sport/telstar/leen-prins-zag-telstar-bijna-verdwijnen-nu-is-de-club-het-uithangbord-van-velsen-zuid.-zonder-de-nieuwbouw-hadden-we-niet-meer-bestaan/150019409.html](https://www.noordhollandsdagblad.nl/sport/telstar/leen-prins-zag-telstar-bijna-verdwijnen-nu-is-de-club-het-uithangbord-van-velsen-zuid.-zonder-de-nieuwbouw-hadden-we-niet-meer-bestaan/150019409.html)"], "confidence": "C", "note": "Control 2000-2008 and the current shareholder split not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "willem-ii",
+      "name": "Willem II",
+      "history": [
+        { "owner_name": "Stichting Beheer Betaald Voetbalorganisatie Willem II Tilburg (sole shareholder of Willem II Tilburg BV)", "owner_type": "other", "ubo_country": "NLD", "start": "2000", "end": null, "pct": 100, "sources": ["[https://www.willem-ii.nl/organisatie](https://www.willem-ii.nl/organisatie)", "[https://publications.europa.eu/resource/cellar/8030a88a-dedd-11e6-ad7c-01aa75ed71a1.0006.03/DOC_1](https://publications.europa.eu/resource/cellar/8030a88a-dedd-11e6-ad7c-01aa75ed71a1.0006.03/DOC_1)"], "confidence": "B", "note": "No change of control since the late-2000 legal separation." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-lugano",
+      "name": "FC Lugano",
+      "history": [
+        { "owner_name": "Angelo Renzetti (majority from 2012/13; Leonid Novoselskiy also a majority shareholder in 2021)", "owner_type": "individual", "ubo_country": "ITA", "start": "2012", "end": "2021-08-13", "pct": null, "sources": ["[https://fclugano.com/de/storia](https://fclugano.com/de/storia)", "[https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl](https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl)"], "confidence": "B", "note": "Club close to bankruptcy before the sale; contracts signed 13 August 2021. Owners before 2012 not established." },
+        { "owner_name": "Joe Mansueto (Morningstar; owner of Chicago Fire)", "owner_type": "individual", "ubo_country": "USA", "start": "2021-08-13", "end": null, "pct": null, "sources": ["[https://de.wikipedia.org/wiki/FC_Lugano](https://de.wikipedia.org/wiki/FC_Lugano)", "[https://www.srf.ch/sport/fussball/super-league/neuer-besitzer-neue-fuehrung-visionen-beim-fc-lugano-der-kuenftige-boutique-klub-denkt-gross-1](https://www.srf.ch/sport/fussball/super-league/neuer-besitzer-neue-fuehrung-visionen-beim-fc-lugano-der-kuenftige-boutique-klub-denkt-gross-1)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2021-08-13", "buyer": "Joe Mansueto", "seller": "Angelo Renzetti", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl](https://www.laregione.ch/sport/calcio/1529981/lugano-chicago-due-club-fire-mansueto-nuovo-fcl)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "servette-fc",
+      "name": "Servette FC",
+      "history": [
+        { "owner_name": "Marc Roger (football agent; took the club in 2003 after near-bankruptcy)", "owner_type": "individual", "ubo_country": "FRA", "start": "2003", "end": "2005", "pct": null, "sources": ["[https://it.wikipedia.org/wiki/Servette_Football_Club_Gen%C3%A8ve_1890](https://it.wikipedia.org/wiki/Servette_Football_Club_Gen%C3%A8ve_1890)"], "confidence": "C", "note": "End date and the 2000-2003 period not established." },
+        { "owner_name": "Majid Pishyar", "owner_type": "individual", "ubo_country": "IRN", "start": "2005", "end": "2012-03-08", "pct": null, "sources": ["[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)", "[https://fr.wikipedia.org/wiki/Servette_Football_Club_1890](https://fr.wikipedia.org/wiki/Servette_Football_Club_1890)"], "confidence": "C", "note": "Servette Football Club 1890 SA created December 2008 under him; ceded the club for a symbolic CHF 1 on the brink of bankruptcy (1 or 8 March 2012)." },
+        { "owner_name": "Hugh Quennec (president of Genève-Servette HC)", "owner_type": "individual", "ubo_country": "CAN", "start": "2012-03-08", "end": "2015-06", "pct": null, "sources": ["[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)", "[https://en.wikipedia.org/wiki/Servette_FC](https://en.wikipedia.org/wiki/Servette_FC)"], "confidence": "B", "note": "" },
+        { "owner_name": "Fondation 1890 (private foundation; Didier Fischer-led Geneva group)", "owner_type": "other", "ubo_country": "CHE", "start": "2015-06", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/Servette_FC](https://en.wikipedia.org/wiki/Servette_FC)", "[https://servettefc.ch/club/histoire/](https://servettefc.ch/club/histoire/)"], "confidence": "B", "note": "Holds 100% of the company's capital." }
+      ],
+      "deals": [
+        { "date": "2012-03-08", "buyer": "Hugh Quennec", "seller": "Majid Pishyar", "stake_pct": null, "price_eur": null, "price_original": { "amount": 1, "currency": "CHF" }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Servette_Football_Club_1890](https://fr.wikipedia.org/wiki/Servette_Football_Club_1890)"], "confidence": "B", "note": "Symbolic CHF 1, hours before the bankruptcy declaration." }
+      ]
+    },
+    {
+      "id": "fc-thun",
+      "name": "FC Thun",
+      "history": [
+        { "owner_name": "Shareholders around Visana (main sponsor) and investor Beat Fahrni; Chinese investor stepped in after the 2020 relegation", "owner_type": "individual", "ubo_country": "CHE", "start": "pre-2000", "end": "2026-10", "pct": null, "sources": ["[https://www.plattformj.ch/artikel/247943/](https://www.plattformj.ch/artikel/247943/)", "[https://www.blick.ch/sport/fussball/superleague/zwei-verrueckte-jahrzehnte-andres-gerber-blickt-zurueck/nbf6v5t](https://www.blick.ch/sport/fussball/superleague/zwei-verrueckte-jahrzehnte-andres-gerber-blickt-zurueck/nbf6v5t)"], "confidence": "C", "note": "No single majority owner before October 2026; earlier chain not documented." },
+        { "owner_name": "Berner Oberland United AG (Alexander Lühr)", "owner_type": "individual", "ubo_country": "CHE", "start": "2026-10", "end": null, "pct": 58, "sources": ["[https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/](https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/)"], "confidence": "B", "note": "First large main shareholder in club history; Pacific Media Group 8%, association 4%." }
+      ],
+      "deals": [
+        { "date": "2026-10", "buyer": "Berner Oberland United AG", "seller": "Beat Fahrni and Visana Beteiligungen AG", "stake_pct": 58, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/](https://www.radiobeo.ch/dominik-albrecht-kehrt-zum-fc-thun-zurueck/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "girona",
+      "name": "Girona FC",
+      "history": [
+        { "owner_name": "Josep Gusó & Josep Rofes (former president and shareholder)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2010-07-22", "pct": 72, "sources": ["[https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club](https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club)"], "confidence": "B", "note": "" },
+        { "owner_name": "Local business group led by Ramón Vilaró, Joaquim Boadas & Josep Delgado", "owner_type": "individual", "ubo_country": "ESP", "start": "2010-07-22", "end": "2015", "pct": 72, "sources": ["[https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club](https://es.wikipedia.org/wiki/Girona_F%C3%BAtbol_Club)"], "confidence": "B", "note": "" },
+        { "owner_name": "TVSE Fútbol (Jean-Louis Dutaret & Samir Boudjemaa, ex-Canal+ France executives)", "owner_type": "individual", "ubo_country": "FRA", "start": "2015", "end": "2017-08-23", "pct": 88.5, "sources": ["[https://www.espn.com.ar/futbol/espana/nota/_/id/3483825/city-football-group-y-pere-guardiola-compran-mayoria-del-girona](https://www.espn.com.ar/futbol/espana/nota/_/id/3483825/city-football-group-y-pere-guardiola-compran-mayoria-del-girona)", "[https://sport.sky.it/calcio/liga/2018/03/15/liga-girona-favola-manchester-city](https://sport.sky.it/calcio/liga/2018/03/15/liga-girona-favola-manchester-city)"], "confidence": "B", "note": "Took 88.5% in 2015 when the club was near bankruptcy." },
+        { "owner_name": "City Football Group & Girona Football Group (Pere Guardiola), 44.3% each; Marcelo Claure later 35%, CFG 47%", "owner_type": "mco_holding", "ubo_country": "ARE", "start": "2017-08-23", "end": null, "pct": 44.3, "sources": ["[https://www.gironafc.cat/es/noticias/el-girona-fc-adquirido-por-nuevos-inversores](https://www.gironafc.cat/es/noticias/el-girona-fc-adquirido-por-nuevos-inversores)", "[https://it.wikipedia.org/wiki/Girona_Futbol_Club](https://it.wikipedia.org/wiki/Girona_Futbol_Club)"], "confidence": "B", "note": "Bought 88.6% combined on 23 August 2017; current structure per Italian Wikipedia: CFG 47%, Claure 35%, Girona Football Group 16%." }
+      ],
+      "deals": [
+        { "date": "2017-08-23", "buyer": "City Football Group & Girona Football Group", "seller": "TVSE Fútbol", "stake_pct": 88.6, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.espn.com.ar/futbol/espana/nota/_/id/3483825/city-football-group-y-pere-guardiola-compran-mayoria-del-girona](https://www.espn.com.ar/futbol/espana/nota/_/id/3483825/city-football-group-y-pere-guardiola-compran-mayoria-del-girona)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe CF",
+      "history": [
+        { "owner_name": "Ayuntamiento de Getafe (majority shareholder, 47.7%, since the 1996 SAD conversion)", "owner_type": "other", "ubo_country": "ESP", "start": "pre-2000", "end": "2002-04", "pct": 47.7, "sources": ["http://lafutbolteca.com/quienes-son-los-propietarios-de-los-clubs-profesionales-i/", "[https://ligasantanderfutbol.fandom.com/es/wiki/Getafe_CF](https://ligasantanderfutbol.fandom.com/es/wiki/Getafe_CF)"], "confidence": "B", "note": "" },
+        { "owner_name": "Ángel Torres Sánchez (Getafe Sports SL, with two partners)", "owner_type": "individual", "ubo_country": "ESP", "start": "2002-04", "end": null, "pct": 100, "sources": ["[https://en.wikipedia.org/wiki/%C3%81ngel_Torres_](https://en.wikipedia.org/wiki/%C3%81ngel_Torres_)(businessman)", "http://lafutbolteca.com/quienes-son-los-propietarios-de-los-clubs-profesionales-i/"], "confidence": "B", "note": "Group took over in April 2002; Torres's company bought the council's 47.7% and raised its holding to 97.6% in 2003; now 100%." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "elche",
+      "name": "Elche CF",
+      "history": [
+        { "owner_name": "José Sepulcre Fuentes (president/owner; SAD created 1997 under Diego Quiles)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2019-12-03", "pct": null, "sources": ["[https://www.elche.me/biografia/elche-club-de-futbol](https://www.elche.me/biografia/elche-club-de-futbol)", "[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "B", "note": "Sepulcre led the club for over two decades before the sale." },
+        { "owner_name": "Christian Bragarnik (Score Club 2019)", "owner_type": "individual", "ubo_country": "ARG", "start": "2019-12-03", "end": null, "pct": 70, "sources": ["[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2019-12-03", "buyer": "Christian Bragarnik", "seller": "José Sepulcre", "stake_pct": 70, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik](https://iusport.com/archive/97690/cronologia-de-la-compra-del-elche-por-el-empresario-argentino-bragarnik)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "alaves",
+      "name": "Deportivo Alavés",
+      "history": [
+        { "owner_name": "Gonzalo Antón (president; 71% with a partner holding 11%)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2004-07-12", "pct": 71, "sources": ["[https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html](https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html)", "[https://as.com/futbol/2004/07/12/mas_futbol/1089583206_850215.html](https://as.com/futbol/2004/07/12/mas_futbol/1089583206_850215.html)"], "confidence": "B", "note": "" },
+        { "owner_name": "Dmitri Piterman", "owner_type": "individual", "ubo_country": "USA", "start": "2004-07-12", "end": "2007-03", "pct": 51, "sources": ["[https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html](https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html)", "[https://es.wikipedia.org/wiki/Dmitri_Piterman](https://es.wikipedia.org/wiki/Dmitri_Piterman)"], "confidence": "B", "note": "Bought 51% from Antón; debt tripled to ~€23-25m; sold in March 2007 to an investor group." },
+        { "owner_name": "Investor group (post-Piterman, 2007-2011)", "owner_type": "other", "ubo_country": "ESP", "start": "2007-03", "end": "2011-04-02", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Dmitri_Piterman](https://es.wikipedia.org/wiki/Dmitri_Piterman)"], "confidence": "C", "note": "Names of the 2007 buyers not established." },
+        { "owner_name": "Josean Querejeta / Saski Baskonia", "owner_type": "corporate", "ubo_country": "ESP", "start": "2011-04-02", "end": null, "pct": 81.58, "sources": ["[https://es.wikipedia.org/wiki/Deportivo_Alav%C3%A9s](https://es.wikipedia.org/wiki/Deportivo_Alav%C3%A9s)", "[https://iusport.com/archive/20620/josean-querejeta-aumenta-su-control-sobre-el-alaves-y-alcanza-el-8158-de-acciones](https://iusport.com/archive/20620/josean-querejeta-aumenta-su-control-sobre-el-alaves-y-alcanza-el-8158-de-acciones)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2004-07-12", "buyer": "Dmitri Piterman", "seller": "Gonzalo Antón", "stake_pct": 51, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html](https://elpais.com/diario/2004/07/13/deportes/1089669604_850215.html)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "levante",
+      "name": "Levante UD",
+      "history": [
+        { "owner_name": "Pedro Villarroel (majority; donated 70.3% to the club's foundation in February 2008)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2009-12", "pct": 70.3, "sources": ["[https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues](https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues)", "http://lafutbolteca.com/levante-union-deportiva-s-a-d/"], "confidence": "B", "note": "Villarroel's era ended in December 2009 when the foundation's takeover was formalised." },
+        { "owner_name": "Fundación Levante UD (70.3%, later ~69%)", "owner_type": "other", "ubo_country": "ESP", "start": "2009-12", "end": "2024-06-26", "pct": 69, "sources": ["[https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues](https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues)"], "confidence": "B", "note": "Quico Catalán president from 2009/2010." },
+        { "owner_name": "Pepe Danvila (Bizas Capital; foundation diluted to 15%)", "owner_type": "individual", "ubo_country": "ESP", "start": "2024-06-26", "end": null, "pct": null, "sources": ["[https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues](https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues)"], "confidence": "B", "note": "Ratified as majority shareholder with 96% of votes in 2025." }
+      ],
+      "deals": [
+        { "date": "2024-06-26", "buyer": "Pepe Danvila", "seller": "Fundación Levante UD", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues](https://iusport.com/art/142837/de-villarroel-a-danvila-el-levante-tiene-un-maximo-accionista-dos-decadas-despues)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "malaga",
+      "name": "Málaga CF",
+      "history": [
+        { "owner_name": "Antonio Asensio (Grupo Zeta; bought the club in 1997-98)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2006", "pct": null, "sources": ["[https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html](https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html)"], "confidence": "C", "note": "Asensio died in 2000; the chain between his death and Fernando Sanz's 2006 takeover (via Sotogrande/other holders) is not established." },
+        { "owner_name": "Fernando Sanz (97% of the shares; president 2006-2010)", "owner_type": "individual", "ubo_country": "ESP", "start": "2006", "end": "2010-06-11", "pct": 97, "sources": ["[https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html](https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html)", "[https://www.malagacf.com/en/history](https://www.malagacf.com/en/history)"], "confidence": "B", "note": "" },
+        { "owner_name": "Abdullah bin Nasser Al Thani", "owner_type": "individual", "ubo_country": "QAT", "start": "2010-06-11", "end": null, "pct": null, "sources": ["[https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html](https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html)"], "confidence": "B", "note": "Bought the club from Sanz on 11 June 2010; president from 28 July 2010." }
+      ],
+      "deals": [
+        { "date": "2010-06-11", "buyer": "Abdullah bin Nasser Al Thani", "seller": "Fernando Sanz", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html](https://aficionadosmalagacf.blogspot.com/2015/02/historia-del-equipo.html)"], "confidence": "B", "note": "Reported figures conflict (€30m vs €50m); left null." }
+      ]
+    },
+    {
+      "id": "ad-ceuta",
+      "name": "AD Ceuta FC",
+      "history": [
+        { "owner_name": "Pepe Gil (president before Hamido)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2016", "end": "2016-05-17", "pct": null, "sources": ["[https://as.com/futbol/segunda/10-anos-de-luhay-hamido-en-el-ceuta-fue-ascender-y-no-parar-f202605-n](https://as.com/futbol/segunda/10-anos-de-luhay-hamido-en-el-ceuta-fue-ascender-y-no-parar-f202605-n)"], "confidence": "C", "note": "Gil's start date and ownership structure not established." },
+        { "owner_name": "Luhay Hamido", "owner_type": "individual", "ubo_country": "ESP", "start": "2016-05-17", "end": null, "pct": null, "sources": ["[https://as.com/futbol/segunda/10-anos-de-luhay-hamido-en-el-ceuta-fue-ascender-y-no-parar-f202605-n](https://as.com/futbol/segunda/10-anos-de-luhay-hamido-en-el-ceuta-fue-ascender-y-no-parar-f202605-n)", "http://lafutbolteca.com/tag/asociacion-deportiva-atletico-ceuta/"], "confidence": "B", "note": "Assumed the presidency on 17 May 2016; resigned as president in November 2026 but ownership unchanged per available sources." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "cd-eldense",
+      "name": "CD Eldense",
+      "history": [
+        { "owner_name": "Pascual Pérez Castillo (with René Ramos; SAD created summer 2021; Pérez bought the club in 2020 and cleared a €250,000 debt)", "owner_type": "individual", "ubo_country": "ESP", "start": "2020", "end": "2025-10-07", "pct": 100, "sources": ["[https://www.diariosur.es/malagacf/insolita-historia-eldense-rival-malaga-20231205114856-nt.html](https://www.diariosur.es/malagacf/insolita-historia-eldense-rival-malaga-20231205114856-nt.html)", "[https://es.wikipedia.org/wiki/Club_Deportivo_Eldense](https://es.wikipedia.org/wiki/Club_Deportivo_Eldense)"], "confidence": "B", "note": "Ownership before 2020 (non-professional structure) not treated as a controlling-owner period." },
+        { "owner_name": "TH Soluciones Group (Juan Carlos Trujillo & Carolina Holguín, Colombia)", "owner_type": "corporate", "ubo_country": "COL", "start": "2025-10-07", "end": "2026-10-01", "pct": 100, "sources": ["[https://es.wikipedia.org/wiki/Club_Deportivo_Eldense](https://es.wikipedia.org/wiki/Club_Deportivo_Eldense)"], "confidence": "B", "note": "" },
+        { "owner_name": "Lionel Messi", "owner_type": "individual", "ubo_country": "ARG", "start": "2026-10-01", "end": null, "pct": 100, "sources": ["[https://es.wikipedia.org/wiki/Club_Deportivo_Eldense](https://es.wikipedia.org/wiki/Club_Deportivo_Eldense)", "[https://www.canal26.com/deportes/2026/10/01/lionel-messi-compro-un-club-de-100-anos-en-espana-cual-es-cuanto-pago-y-en-que-categoria-juega/](https://www.canal26.com/deportes/2026/10/01/lionel-messi-compro-un-club-de-100-anos-en-espana-cual-es-cuanto-pago-y-en-que-categoria-juega/)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2026-10-01", "buyer": "Lionel Messi", "seller": "TH Soluciones Group", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://es.wikipedia.org/wiki/Club_Deportivo_Eldense](https://es.wikipedia.org/wiki/Club_Deportivo_Eldense)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "cd-leganes",
+      "name": "CD Leganés",
+      "history": [
+        { "owner_name": "Rubén Fernández (owner from 2005)", "owner_type": "individual", "ubo_country": "ESP", "start": "2005", "end": "2008-12-24", "pct": null, "sources": ["[https://www.elespanol.com/deportes/futbol/20181223/dia-cambio-historia-leganes/362714407_0.html](https://www.elespanol.com/deportes/futbol/20181223/dia-cambio-historia-leganes/362714407_0.html)", "[https://en.wikipedia.org/wiki/CD_Legan%C3%A9s](https://en.wikipedia.org/wiki/CD_Legan%C3%A9s)"], "confidence": "C", "note": "Ownership 2000-2005 not established." },
+        { "owner_name": "Felipe Moreno & Victoria Pavón", "owner_type": "family", "ubo_country": "ESP", "start": "2008-12-24", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/CD_Legan%C3%A9s](https://en.wikipedia.org/wiki/CD_Legan%C3%A9s)", "[https://www.cdleganes.com/historia-tiempos-dificiles](https://www.cdleganes.com/historia-tiempos-dificiles)"], "confidence": "B", "note": "Assumed the club's debts in the 2008-09 crisis and later acquired nearly all shares." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "real-sporting",
+      "name": "Real Sporting de Gijón",
+      "history": [
+        { "owner_name": "José Fernández Álvarez (majority shareholder from 1994; sold his construction company in 2000)", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": null, "pct": null, "sources": ["[https://www.eldebate.com/obituarios/20220305/polemico-mandatario-sporting-gijon.html](https://www.eldebate.com/obituarios/20220305/polemico-mandatario-sporting-gijon.html)", "[https://www.realsporting.com/historia-3](https://www.realsporting.com/historia-3)"], "confidence": "B", "note": "Family control continues under son Javier Fernández (president); no change of control since 2000. Exact current stake not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "real-valladolid",
+      "name": "Real Valladolid",
+      "history": [
+        { "owner_name": "Fernández Fermoselle family (sold 70% to two Madrid groups in 2000)", "owner_type": "family", "ubo_country": "ESP", "start": "pre-2000", "end": "2000-04-28", "pct": 70, "sources": ["[https://es.wikipedia.org/wiki/Historia_del_Real_Valladolid_Club_de_F%C3%BAtbol](https://es.wikipedia.org/wiki/Historia_del_Real_Valladolid_Club_de_F%C3%BAtbol)", "[https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html](https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html)"], "confidence": "B", "note": "Palcos Blancos era began in 2000 with Ignacio Lewin's brief presidency." },
+        { "owner_name": "Carlos Suárez (Palcos Blancos; majority from 2012 when he bought 59% for €4.8m)", "owner_type": "individual", "ubo_country": "ESP", "start": "2001", "end": "2018-09-03", "pct": 66.06, "sources": ["[https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html](https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html)", "[https://es.wikipedia.org/wiki/Carlos_Su%C3%A1rez_Sureda](https://es.wikipedia.org/wiki/Carlos_Su%C3%A1rez_Sureda)"], "confidence": "B", "note": "" },
+        { "owner_name": "Ronaldo Nazário (Tara Sports; 51% then 72.7%)", "owner_type": "individual", "ubo_country": "BRA", "start": "2018-09-03", "end": "2025-12-31", "pct": 72.7, "sources": ["[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)", "[https://www.elnortedecastilla.es/realvalladolid/ronaldo-amplia-poder-20191216123402-nt.html](https://www.elnortedecastilla.es/realvalladolid/ronaldo-amplia-poder-20191216123402-nt.html)"], "confidence": "B", "note": "Bought 51% for ~€30m; raised to 72.7% by December 2019." },
+        { "owner_name": "Grupo Ignite (Ignite Sports Spain, Mexican investors; 54%) with Ben Oldman Partners (33%)", "owner_type": "individual", "ubo_country": "MEX", "start": "2025-12-31", "end": null, "pct": 54, "sources": ["[https://en.wikipedia.org/wiki/Real_Valladolid](https://en.wikipedia.org/wiki/Real_Valladolid)", "[https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html](https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2018-09-03", "buyer": "Ronaldo Nazário", "seller": "Carlos Suárez", "stake_pct": 51, "price_eur": 30000000, "price_original": { "amount": 30000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html](https://www.elnortedecastilla.es/realvalladolid/adios-ronaldo-hola-ignite-sports-spain-20251231154539-nt.html)"], "confidence": "B", "note": "~€30m for the majority (later enlarged to 66.06%)." }
+      ]
+    },
+    {
+      "id": "ud-almeria",
+      "name": "UD Almería",
+      "history": [
+        { "owner_name": "Alfonso García Gabarrón", "owner_type": "individual", "ubo_country": "ESP", "start": "pre-2000", "end": "2019-08-02", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/UD_Almer%C3%ADa](https://en.wikipedia.org/wiki/UD_Almer%C3%ADa)", "[https://www.udalmeriasad.com/la-historia-del-club](https://www.udalmeriasad.com/la-historia-del-club)"], "confidence": "B", "note": "Start of his control not established." },
+        { "owner_name": "Turki Al-Sheikh (SMC Group; now 75% with Cristiano Ronaldo's CR7 Investments 25%)", "owner_type": "individual", "ubo_country": "SAU", "start": "2019-08-02", "end": null, "pct": 75, "sources": ["[https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Almer%C3%ADa](https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Almer%C3%ADa)", "[https://en.wikipedia.org/wiki/UD_Almer%C3%ADa](https://en.wikipedia.org/wiki/UD_Almer%C3%ADa)"], "confidence": "B", "note": "Bought the club for ~€20m (96%, then 99.8% by November 2019); current split SMC 75% / CR7 25%." }
+      ],
+      "deals": [
+        { "date": "2019-08-02", "buyer": "Turki Al-Sheikh", "seller": "Alfonso García Gabarrón", "stake_pct": 96, "price_eur": 20000000, "price_original": { "amount": 20000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Almer%C3%ADa](https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Almer%C3%ADa)"], "confidence": "B", "note": "~€20m reported." }
+      ]
+    },
+    {
+      "id": "ud-las-palmas",
+      "name": "UD Las Palmas",
+      "history": [
+        { "owner_name": "Previous owners (SAD conversion and private capital entry saved the club in the 1990s)", "owner_type": "other", "ubo_country": "ESP", "start": "pre-2000", "end": "2005-07", "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Las_Palmas](https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Las_Palmas)"], "confidence": "C", "note": "Chain 2000-2005 not established; club's most turbulent season 2001-02." },
+        { "owner_name": "Miguel Ángel Ramírez Alonso (president of the board since July 2005)", "owner_type": "individual", "ubo_country": "ESP", "start": "2005-07", "end": null, "pct": null, "sources": ["[https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Las_Palmas](https://es.wikipedia.org/wiki/Uni%C3%B3n_Deportiva_Las_Palmas)"], "confidence": "B", "note": "No change of control found since 2005; his exact stake not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "troyes",
+      "name": "ESTAC Troyes",
+      "history": [
+        { "owner_name": "Thierry Gomez (president before Masoni)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2009", "end": "2009-07", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/ES_Troyes_AC](https://en.wikipedia.org/wiki/ES_Troyes_AC)", "[https://www.estac.fr/le-club/histoire/](https://www.estac.fr/le-club/histoire/)"], "confidence": "C", "note": "Gomez stepped down amid financial difficulties; his start date and the chain 2000-2009 not established." },
+        { "owner_name": "Daniel Masoni (son of former president Angel Masoni)", "owner_type": "individual", "ubo_country": "FRA", "start": "2009-07", "end": "2020-09-03", "pct": null, "sources": ["[https://www.wikiwand.com/fr/articles/ES_Troyes_AC](https://www.wikiwand.com/fr/articles/ES_Troyes_AC)", "[https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538](https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538)"], "confidence": "B", "note": "One aggregator dates his ownership from 13 June 2006; club sources say summer 2009." },
+        { "owner_name": "City Football Group (Abu Dhabi United Group; ~81%) with Maxime Ray (13%)", "owner_type": "state_linked", "ubo_country": "ARE", "start": "2020-09-03", "end": null, "pct": 81, "sources": ["[https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538](https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538)", "[https://www.sportsdunia.com/football-teams/troyes-ac-owners](https://www.sportsdunia.com/football-teams/troyes-ac-owners)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2020-09-03", "buyer": "City Football Group", "seller": "Daniel Masoni", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538](https://www.lequipe.fr/Football/Actualites/Troyes-officiellement-sous-la-banniere-du-city-group/1167538)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "lille",
+      "name": "LOSC Lille",
+      "history": [
+        { "owner_name": "Ville de Lille / SAEMS (public-semi-public structure to 2000)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2000", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/LOSC_Lille](https://fr.wikipedia.org/wiki/LOSC_Lille)"], "confidence": "B", "note": "" },
+        { "owner_name": "Luc Dayan & Francis Graille (bought for a symbolic franc in 1999; SAOS then SASP 2000-2004)", "owner_type": "individual", "ubo_country": "FRA", "start": "2000", "end": "2002", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/LOSC_Lille](https://fr.wikipedia.org/wiki/LOSC_Lille)", "[https://www.zoomsurlille.fr/decouvrir-lille/sports-de-haut-niveau/le-losc](https://www.zoomsurlille.fr/decouvrir-lille/sports-de-haut-niveau/le-losc)"], "confidence": "B", "note": "Graille ceded the club to Dayan and Seydoux in 2002 per one source; the exact split of the 1999-2002 period is unclear." },
+        { "owner_name": "Michel Seydoux (film producer; 55% from 2002, majority with Isidore Partouche after Dayan's 2004 exit)", "owner_type": "individual", "ubo_country": "FRA", "start": "2002", "end": "2020", "pct": null, "sources": ["[https://www.zoomsurlille.fr/decouvrir-lille/sports-de-haut-niveau/le-losc](https://www.zoomsurlille.fr/decouvrir-lille/sports-de-haut-niveau/le-losc)", "[https://www.foot-sur7.fr/784205-proprietaire-du-losc-merlyn-partners](https://www.foot-sur7.fr/784205-proprietaire-du-losc-merlyn-partners)"], "confidence": "B", "note": "" },
+        { "owner_name": "Merlyn Partners (Luxembourg)", "owner_type": "private_equity", "ubo_country": "LUX", "start": "2020", "end": null, "pct": null, "sources": ["[https://www.foot-sur7.fr/784205-proprietaire-du-losc-merlyn-partners](https://www.foot-sur7.fr/784205-proprietaire-du-losc-merlyn-partners)"], "confidence": "C", "note": "Takeover year and terms not fully established in the sources found." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "nice",
+      "name": "OGC Nice",
+      "history": [
+        { "owner_name": "Occigen/Progama shareholder group (Jean-Claude Perrin, Gilbert Stellardo, Marcel Governatori, Maurice Cohen and others; 67% from October 2002)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2019-08-28", "pct": 67, "sources": ["[https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice](https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice)"], "confidence": "C", "note": "The chain of control between 2002 and 2019 was not established in the sources found." },
+        { "owner_name": "Ineos (Jim Ratcliffe)", "owner_type": "corporate", "ubo_country": "GBR", "start": "2019-08-28", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice](https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2019-08-28", "buyer": "Ineos", "seller": "Previous shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice](https://fr.wikipedia.org/wiki/Olympique_Gymnaste_Club_de_Nice)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "strasbourg",
+      "name": "RC Strasbourg Alsace",
+      "history": [
+        { "owner_name": "Pool of local investors (Egon Gindorf, Patrick Adler, Pierre Schmidt, Philippe Ginestet; bought back from IMG in 2003)", "owner_type": "individual", "ubo_country": "FRA", "start": "2003", "end": "2012-06-21", "pct": null, "sources": ["[https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace](https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace)", "[https://fr.wikipedia.org/wiki/Direction_du_Racing_Club_de_Strasbourg](https://fr.wikipedia.org/wiki/Direction_du_Racing_Club_de_Strasbourg)"], "confidence": "B", "note": "" },
+        { "owner_name": "Marc Keller-led group of eleven regional investors (bought the SAS and the club name for twice the symbolic euro)", "owner_type": "individual", "ubo_country": "FRA", "start": "2012-06-21", "end": "2023-06-22", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Direction_du_Racing_Club_de_Strasbourg](https://fr.wikipedia.org/wiki/Direction_du_Racing_Club_de_Strasbourg)", "[https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace](https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace)"], "confidence": "B", "note": "Investors included Keller, Gindorf, Schmidt, Herrmann, Adam, Wendling, Hasek, Rempp, Weil, Adler and Sébastien Loeb." },
+        { "owner_name": "BlueCo (consortium that owns Chelsea)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2023-06-22", "end": null, "pct": null, "sources": ["[https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace](https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2023-06-22", "buyer": "BlueCo", "seller": "Keller-led shareholder group", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace](https://en.wikipedia.org/wiki/RC_Strasbourg_Alsace)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "toulouse",
+      "name": "Toulouse FC",
+      "history": [
+        { "owner_name": "Previous owners (club relegated to National and near bankruptcy in 2001)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2001-07", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Toulouse_Football_Club](https://fr.wikipedia.org/wiki/Toulouse_Football_Club)"], "confidence": "C", "note": "Not identified." },
+        { "owner_name": "Olivier Sadran (Newrest CEO; owner/president 2001-2020)", "owner_type": "individual", "ubo_country": "FRA", "start": "2001-07", "end": "2020-07-20", "pct": 100, "sources": ["[https://fr.wikipedia.org/wiki/Toulouse_Football_Club](https://fr.wikipedia.org/wiki/Toulouse_Football_Club)", "[https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php](https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php)"], "confidence": "B", "note": "" },
+        { "owner_name": "RedBird Capital Partners (85%; Sadran retained 15%)", "owner_type": "private_equity", "ubo_country": "USA", "start": "2020-07-20", "end": null, "pct": 85, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2/fil-info/ligue-2-le-toulouse-fc-vendu-au-fonds-americain-redbird-capital-partners-1008077](https://www.lefigaro.fr/sports/football/ligue-2/fil-info/ligue-2-le-toulouse-fc-vendu-au-fonds-americain-redbird-capital-partners-1008077)", "[https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php](https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2020-07-20", "buyer": "RedBird Capital Partners", "seller": "Olivier Sadran", "stake_pct": 85, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php](https://www.leparisien.fr/sports/football/foot-toulouse-vendu-au-fonds-americain-redbird-capital-partners-20-07-2020-8355663.php)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "lorient",
+      "name": "FC Lorient",
+      "history": [
+        { "owner_name": "Loïc Féry (owner/president; start of his control not established)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2026", "end": "2026-01-28", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_de_Lorient](https://fr.wikipedia.org/wiki/Football_Club_de_Lorient)"], "confidence": "C", "note": "Féry's start date and stake not established in the sources found." },
+        { "owner_name": "Black Knight Football Club (Bill Foley; sole shareholder from 28 January 2026)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2026-01-28", "end": null, "pct": 100, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_de_Lorient](https://fr.wikipedia.org/wiki/Football_Club_de_Lorient)"], "confidence": "B", "note": "Also owns Bournemouth and Moreirense." }
+      ],
+      "deals": [
+        { "date": "2026-01-28", "buyer": "Black Knight Football Club", "seller": "Loïc Féry and shareholders", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_de_Lorient](https://fr.wikipedia.org/wiki/Football_Club_de_Lorient)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "le-mans",
+      "name": "Le Mans FC",
+      "history": [
+        { "owner_name": "Henri Legarda (majority shareholder 2001-2013)", "owner_type": "individual", "ubo_country": "FRA", "start": "2001", "end": "2013-10-15", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Le_Mans_Football_Club](https://fr.wikipedia.org/wiki/Le_Mans_Football_Club)", "[https://www.ici.fr/pays-de-la-loire/sarthe-72/le-mans/de-la-division-d-honneur-a-la-ligue-1-comment-le-mans-fc-s-est-reconstruit-pour-retrouver-l-elite-du-foot-francais-3266897](https://www.ici.fr/pays-de-la-loire/sarthe-72/le-mans/de-la-division-d-honneur-a-la-ligue-1-comment-le-mans-fc-s-est-reconstruit-pour-retrouver-l-elite-du-foot-francais-3266897)"], "confidence": "B", "note": "Club placed in liquidation on 15 October 2013 with €14m of debts." },
+        { "owner_name": "Ville du Mans (2013-2018)", "owner_type": "other", "ubo_country": "FRA", "start": "2013-10-15", "end": "2018", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Le_Mans_Football_Club](https://fr.wikipedia.org/wiki/Le_Mans_Football_Club)"], "confidence": "B", "note": "" },
+        { "owner_name": "Thierry Gomez (2018-2026)", "owner_type": "individual", "ubo_country": "FRA", "start": "2018", "end": "2026", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Le_Mans_Football_Club](https://fr.wikipedia.org/wiki/Le_Mans_Football_Club)"], "confidence": "B", "note": "" },
+        { "owner_name": "OutField Inc. (since 2026)", "owner_type": "corporate", "ubo_country": null, "ubo_country_note": null, "start": "2026", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Le_Mans_Football_Club](https://fr.wikipedia.org/wiki/Le_Mans_Football_Club)"], "confidence": "C", "note": "Details of OutField Inc. not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "le-havre",
+      "name": "Le Havre AC",
+      "history": [
+        { "owner_name": "Jean-Pierre Louvel (president 2000-2015; ownership structure not established)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2015", "pct": null, "sources": ["[https://areq.net/lang/fr/Le_Havre_Athletic_Club_](https://areq.net/lang/fr/Le_Havre_Athletic_Club_)(football).html"], "confidence": "C", "note": "" },
+        { "owner_name": "Vincent Volpe (majority shareholder from 2015; ceded the presidency to Jean-Michel Roussier in June 2022)", "owner_type": "individual", "ubo_country": null, "start": "2015", "end": null, "pct": null, "sources": ["[https://hac.football/fr/valeurs-histoire](https://hac.football/fr/valeurs-histoire)", "[https://areq.net/lang/fr/Le_Havre_Athletic_Club_](https://areq.net/lang/fr/Le_Havre_Athletic_Club_)(football).html"], "confidence": "C", "note": "Whether Volpe remains majority owner and any later sale not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "paris-fc",
+      "name": "Paris FC",
+      "history": [
+        { "owner_name": "Guy Cotret (and other shareholders; Ferracci an administrator from 2006)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2012-06", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Paris_Football_Club](https://fr.wikipedia.org/wiki/Paris_Football_Club)", "[https://www.sofoot.com/breves/ligue-1-pierre-ferracci-quitte-la-presidence-du-paris-fc](https://www.sofoot.com/breves/ligue-1-pierre-ferracci-quitte-la-presidence-du-paris-fc)"], "confidence": "C", "note": "Chain 2000-2012 not fully established." },
+        { "owner_name": "Pierre Ferracci (majority shareholder and president from June 2012; Bahrain sovereign fund minority from 2020)", "owner_type": "individual", "ubo_country": "FRA", "start": "2012-06", "end": "2024-11-29", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Paris_Football_Club](https://fr.wikipedia.org/wiki/Paris_Football_Club)", "[https://www.ilpost.it/2025/08/15/paris-fc-parigi-calcio/](https://www.ilpost.it/2025/08/15/paris-fc-parigi-calcio/)"], "confidence": "B", "note": "" },
+        { "owner_name": "Agache Sport (Arnault family; 52.4%) with Red Bull (10.6%), Alter Paris (29.8%) and BRI (7.2%)", "owner_type": "family", "ubo_country": "FRA", "start": "2024-11-29", "end": null, "pct": 52.4, "sources": ["[https://en.wikipedia.org/wiki/Paris_FC](https://en.wikipedia.org/wiki/Paris_FC)", "[https://www.lemonde.fr/football/article/2024/11/19/avec-le-rachat-par-la-famille-arnault-le-paris-fc-veut-rever-plus-grand_6403274_1616938.html](https://www.lemonde.fr/football/article/2024/11/19/avec-le-rachat-par-la-famille-arnault-le-paris-fc-veut-rever-plus-grand_6403274_1616938.html)"], "confidence": "B", "note": "Takeover completed 29 November 2024; Antoine Arnault president from November 2026." }
+      ],
+      "deals": [
+        { "date": "2024-11-29", "buyer": "Agache Sport (Arnault family) & Red Bull", "seller": "Pierre Ferracci and shareholders", "stake_pct": null, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/Paris_FC](https://en.wikipedia.org/wiki/Paris_FC)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "angers",
+      "name": "Angers SCO",
+      "history": [
+        { "owner_name": "Ephemeral owners (TV journalist Philippe Doucet, film producer Patrick Norbert)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2006-06", "pct": null, "sources": ["[https://france3-regions.franceinfo.fr/pays-de-la-loire/maine-et-loire/angers/angers-sco-les-hauts-et-les-bas-de-l-histoire-728709.html](https://france3-regions.franceinfo.fr/pays-de-la-loire/maine-et-loire/angers/angers-sco-les-hauts-et-les-bas-de-l-histoire-728709.html)"], "confidence": "C", "note": "Chain 2000-2006 not fully established." },
+        { "owner_name": "Willy Bernard (bought in June 2006 for €700,000 plus ~€2m of debts; Next Generation sponsor)", "owner_type": "individual", "ubo_country": "FRA", "start": "2006-06", "end": null, "pct": null, "sources": ["[https://www.ouest-france.fr/monde/football-sco-vintage-67-bernard-grandeur-et-decadence-5bbaaa81-ecf0-11e9-8deb-0cc47a644868](https://www.ouest-france.fr/monde/football-sco-vintage-67-bernard-grandeur-et-decadence-5bbaaa81-ecf0-11e9-8deb-0cc47a644868)", "[https://fr.wikipedia.org/wiki/Histoire_d](https://fr.wikipedia.org/wiki/Histoire_d)'Angers_Sporting_Club_de_l'Ouest"], "confidence": "B", "note": "No completed sale found as of research date." }
+      ],
+      "deals": [
+        { "date": "2006-06-01", "buyer": "Willy Bernard", "seller": "Patrick Norbert", "stake_pct": null, "price_eur": 700000, "price_original": { "amount": 700000, "currency": "EUR" }, "includes_debt": true, "sources": ["[https://www.ouest-france.fr/monde/football-sco-vintage-67-bernard-grandeur-et-decadence-5bbaaa81-ecf0-11e9-8deb-0cc47a644868](https://www.ouest-france.fr/monde/football-sco-vintage-67-bernard-grandeur-et-decadence-5bbaaa81-ecf0-11e9-8deb-0cc47a644868)"], "confidence": "C", "note": "€700,000 plus assumption of ~€2m debts (single source)." }
+      ]
+    },
+    {
+      "id": "as-saint-etienne",
+      "name": "AS Saint-Étienne",
+      "history": [
+        { "owner_name": "Alain Bompard era (SAOS then SASP; Thomas Schmider and Jean-Claude Perrin shareholders at the 2004 sale)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2004-06-04", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne](https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne)", "[https://fr.wikipedia.org/wiki/Bernard_Ca%C3%AFazzo](https://fr.wikipedia.org/wiki/Bernard_Ca%C3%AFazzo)"], "confidence": "B", "note": "Caïazzo had already bailed the club out in 2003." },
+        { "owner_name": "Bernard Caïazzo (sole from July 2004; 45%) & Roland Romeyer (45% from 2006)", "owner_type": "individual", "ubo_country": "FRA", "start": "2004-06-04", "end": "2024-06-03", "pct": 90, "sources": ["[https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne](https://fr.wikipedia.org/wiki/Association_sportive_de_Saint-%C3%89tienne)", "[https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603](https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603)"], "confidence": "B", "note": "Caïazzo bought the club for €5m in 2004; Romeyer became co-shareholder in 2006 at the price paid in Ligue 2." },
+        { "owner_name": "Kilmer Sports Ventures (Larry Tanenbaum, Canada)", "owner_type": "us_sports_group", "ubo_country": "CAN", "start": "2024-06-03", "end": null, "pct": null, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603](https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603)", "[https://www.lequipe.fr/Football/Article/Depuis-la-vente-de-l-asse-pour-roland-romeyer-la-page-est-difficile-a-tourner/1534505](https://www.lequipe.fr/Football/Article/Depuis-la-vente-de-l-asse-pour-roland-romeyer-la-page-est-difficile-a-tourner/1534505)"], "confidence": "B", "note": "Romeyer remains a minority shareholder." }
+      ],
+      "deals": [
+        { "date": "2004-06-04", "buyer": "Bernard Caïazzo", "seller": "Thomas Schmider / Jean-Claude Perrin / Alain Bompard era shareholders", "stake_pct": null, "price_eur": 5000000, "price_original": { "amount": 5000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://information.tv5monde.com/sport/foot-las-saint-etienne-pres-de-passer-sous-pavillon-canadien-2721754](https://information.tv5monde.com/sport/foot-las-saint-etienne-pres-de-passer-sous-pavillon-canadien-2721754)", "[https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603](https://www.lefigaro.fr/sports/football/ligue-1/saint-etienne-apres-l-ivresse-de-la-remontee-en-ligue-1-un-nouveau-proprietaire-debarque-20240603)"], "confidence": "B", "note": "€5m reported." }
+      ]
+    },
+    {
+      "id": "as-nancy-lorraine",
+      "name": "AS Nancy Lorraine",
+      "history": [
+        { "owner_name": "Jacques Rousselot (majority shareholder 1994 - December 2020)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2020-12", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine](https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine)"], "confidence": "B", "note": "" },
+        { "owner_name": "NewCity Capital (Chien Lee)", "owner_type": "individual", "ubo_country": "USA", "start": "2020-12", "end": "2023-07", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine](https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine)"], "confidence": "B", "note": "" },
+        { "owner_name": "Krishen Sud & Chien Lee (since July 2023)", "owner_type": "individual", "ubo_country": "USA", "start": "2023-07", "end": null, "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine](https://fr.wikipedia.org/wiki/Association_sportive_Nancy-Lorraine)"], "confidence": "B", "note": "" }
+      ],
+      "deals": []
+    },
+    {
+      "id": "fc-metz",
+      "name": "FC Metz",
+      "history": [
+        { "owner_name": "Carlo Molinari (president 1967-2009 with a 1978-83 interruption; 51% shareholder in 2004, later ~70%)", "owner_type": "individual", "ubo_country": "FRA", "start": "pre-2000", "end": "2009", "pct": 51, "sources": ["[https://journals.openedition.org/footballs/2637](https://journals.openedition.org/footballs/2637)", "[https://www.lesechos.fr/2004/03/carlo-molinari-1061059](https://www.lesechos.fr/2004/03/carlo-molinari-1061059)"], "confidence": "B", "note": "" },
+        { "owner_name": "Bernard Serin (invested from 2006; majority shareholder and president from 2009)", "owner_type": "individual", "ubo_country": "BEL", "start": "2009", "end": null, "pct": null, "sources": ["[https://www.fcmetz.com/historique/histoire-du-club](https://www.fcmetz.com/historique/histoire-du-club)", "[https://journals.openedition.org/footballs/2637](https://journals.openedition.org/footballs/2637)"], "confidence": "B", "note": "Molinari ceded his shares (reported as 80% of his holding) to Serin; current ownership beyond Serin not established." }
+      ],
+      "deals": []
+    },
+    {
+      "id": "red-star-fc",
+      "name": "Red Star FC",
+      "history": [
+        { "owner_name": "Éric Charrier (club ceded by the Bobigny court in June 2003; SASP Red Star 1897 created July 2003)", "owner_type": "individual", "ubo_country": "FRA", "start": "2003-06", "end": "2008-01", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Red_Star_Football_Club](https://fr.wikipedia.org/wiki/Red_Star_Football_Club)"], "confidence": "C", "note": "Chain 2000-2003 not established." },
+        { "owner_name": "Patrice Haddad (minority shareholder from late 2005; majority shareholder and president from January 2008)", "owner_type": "individual", "ubo_country": "FRA", "start": "2008-01", "end": "2022", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Patrice_Haddad](https://fr.wikipedia.org/wiki/Patrice_Haddad)", "[https://www.redstar.fr/histoire/](https://www.redstar.fr/histoire/)"], "confidence": "B", "note": "" },
+        { "owner_name": "777 Partners (USA; agreed to acquire 100% in 2022)", "owner_type": "us_sports_group", "ubo_country": "USA", "start": "2022", "end": null, "pct": 100, "sources": ["[https://www.redstar.fr/2022-04-06/communique-officiel-2/patrice-haddad-entre-en-negociations-exclusives-avec-777-partners/](https://www.redstar.fr/2022-04-06/communique-officiel-2/patrice-haddad-entre-en-negociations-exclusives-avec-777-partners/)", "[https://www.lefigaro.fr/sports/football/on-peut-ceder-un-club-sans-vendre-son-ame-comment-le-red-star-sous-pavillon-us-reste-fidele-a-son-histoire-20240112](https://www.lefigaro.fr/sports/football/on-peut-ceder-un-club-sans-vendre-son-ame-comment-le-red-star-sous-pavillon-us-reste-fidele-a-son-histoire-20240112)"], "confidence": "B", "note": "Haddad stayed as president with a roadmap to 2030; 777's later insolvency complicates the ultimate control picture." }
+      ],
+      "deals": [
+        { "date": "2022-04-06", "buyer": "777 Partners", "seller": "Patrice Haddad", "stake_pct": 100, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://www.redstar.fr/2022-04-06/communique-officiel-2/patrice-haddad-entre-en-negociations-exclusives-avec-777-partners/](https://www.redstar.fr/2022-04-06/communique-officiel-2/patrice-haddad-entre-en-negociations-exclusives-avec-777-partners/)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "usl-dunkerque",
+      "name": "USL Dunkerque",
+      "history": [
+        { "owner_name": "Previous owners (community-backed club; pre-2023 chain not established)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2023-07-04", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque](https://fr.wikipedia.org/wiki/Union_sportive_du_littoral_de_Dunkerque)"], "confidence": "C", "note": "" },
+        { "owner_name": "Amissos Group (Turkey; 85%)", "owner_type": "corporate", "ubo_country": "TUR", "start": "2023-07-04", "end": null, "pct": 85, "sources": ["[https://en.wikipedia.org/wiki/USL_Dunkerque](https://en.wikipedia.org/wiki/USL_Dunkerque)", "[https://sportune.20minutes.fr/football/equipe/usl-dunkerque](https://sportune.20minutes.fr/football/equipe/usl-dunkerque)"], "confidence": "B", "note": "" }
+      ],
+      "deals": [
+        { "date": "2023-07-04", "buyer": "Amissos Group", "seller": "Previous shareholders", "stake_pct": 85, "price_eur": null, "price_original": { "amount": null, "currency": null }, "includes_debt": null, "sources": ["[https://en.wikipedia.org/wiki/USL_Dunkerque](https://en.wikipedia.org/wiki/USL_Dunkerque)"], "confidence": "B", "note": "Price not disclosed." }
+      ]
+    },
+    {
+      "id": "fc-nantes",
+      "name": "FC Nantes",
+      "history": [
+        { "owner_name": "Ville de Nantes / association (SAOS from 1992)", "owner_type": "other", "ubo_country": "FRA", "start": "pre-2000", "end": "2000-07-06", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_de_Nantes](https://fr.wikipedia.org/wiki/Football_Club_de_Nantes)", "[https://fr.wikipedia.org/wiki/Administration_du_FC_Nantes](https://fr.wikipedia.org/wiki/Administration_du_FC_Nantes)"], "confidence": "B", "note": "Preferred over Michel Reybier and Titus Interactive; SASP created in 2001." },
+        { "owner_name": "Socpresse (Serge Dassault's press group)", "owner_type": "corporate", "ubo_country": "FRA", "start": "2000-07-06", "end": "2007-08-02", "pct": null, "sources": ["[https://fr.wikipedia.org/wiki/Football_Club_de_Nantes](https://fr.wikipedia.org/wiki/Football_Club_de_Nantes)", "[https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368](https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368)"], "confidence": "B", "note": "Dassault became the effective owner in 2004 after buying Socpresse; Rudi Roussillon installed in 2005." },
+        { "owner_name": "Waldemar Kita (via Belgian company Flava Groupe; 96%)", "owner_type": "individual", "ubo_country": "FRA", "start": "2007-08-02", "end": null, "pct": 96, "sources": ["[https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368](https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368)", "[https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/kita-rester-dix-ans-autant-s-en-souvenir-5160009](https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/kita-rester-dix-ans-autant-s-en-souvenir-5160009)"], "confidence": "B", "note": "Price reported as ~€4m (Capital Finance) and €10m (Ouest-France); conflict noted." }
+      ],
+      "deals": [
+        { "date": "2007-08-02", "buyer": "Waldemar Kita", "seller": "Socpresse / Serge Dassault", "stake_pct": 96, "price_eur": 4000000, "price_original": { "amount": 4000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368](https://capitalfinance.lesechos.fr/deals-m-a/mid-cap/socpresse-cede-le-fc-nantes-121368)"], "confidence": "C", "note": "~€4m per Capital Finance; €10m per Ouest-France." }
+      ]
+    },
+    {
+      "id": "clermont-foot-63",
+      "name": "Clermont Foot 63",
+      "history": [
+        { "owner_name": "Claude Michy (85% from 2005)", "owner_type": "individual", "ubo_country": "FRA", "start": "2005", "end": "2019-04", "pct": 85, "sources": ["[https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html](https://www.lemonde.fr/football/article/2019/04/24/le-clermont-foot-63-a-l-heure-suisse_5454128_1616938.html)"], "confidence": "B", "note": "Ownership 2000-2005 not established." },
+        { "owner_name": "Ahmet Schaefer (Coresports Alliance; 94.33% at sale)", "owner_type": "individual", "ubo_country": "CHE", "start": "2019-04", "end": "2026-06-21", "pct": 94.33, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)"], "confidence": "B", "note": "Bought 85% for €4m in 2019." },
+        { "owner_name": "Stéphane Tessier (ABL Finance)", "owner_type": "individual", "ubo_country": "FRA", "start": "2026-06-21", "end": null, "pct": 94.33, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)"], "confidence": "B", "note": "Subject to DNCG validation." }
+      ],
+      "deals": [
+        { "date": "2019-04-24", "buyer": "Ahmet Schaefer", "seller": "Claude Michy", "stake_pct": 85, "price_eur": 4000000, "price_original": { "amount": 4000000, "currency": "EUR" }, "includes_debt": null, "sources": ["[https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621](https://www.lefigaro.fr/sports/football/ligue-2-accord-pour-la-cession-du-clermont-foot-a-stephane-tessier-20260621)"], "confidence": "B", "note": "" }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Viborg FF: no ownership data found; history empty.",
+    "RAAL La Louvière: the table of successive majority shareholders was not read; owners before 2017 not established.",
+    "OB: ownership percentages and the outcome of the 2024 sale process not established.",
+    "Randers FC: holding's stake and chain 2000-2026 not established; one aggregator dates the Suzuyo deal to Dec 2024 vs the club's August 2026.",
+    "Telstar: control 2000-2008 and current shareholder split not established.",
+    "FC Lugano: owners before Renzetti (2012) not established.",
+    "Servette: start of Marc Roger's and Pishyar's control not dated.",
+    "FC Thun: owners before October 2026 not documented.",
+    "Girona: the 2015 TVSE deal price not disclosed.",
+    "Getafe: the exact price of the council's 47.7% block (2002-03) not disclosed.",
+    "Elche: Sepulcre's start date and the Bragarnik price not disclosed.",
+    "Alavés: names of the 2007 buyer group not established.",
+    "Levante: the 2024 Danvila price not disclosed.",
+    "Málaga: chain between Asensio's death (2000) and Sanz's 2006 takeover not established; Al Thani price conflicting (€30m vs €50m).",
+    "AD Ceuta: Pepe Gil's start date and ownership structure not established.",
+    "CD Leganés: ownership 2000-2005 not established.",
+    "Real Sporting: current stake of the Fernández family not established.",
+    "Real Valladolid: the 2025 Ignite deal price not disclosed.",
+    "UD Almería: García Gabarrón's start date not established.",
+    "UD Las Palmas: chain 2000-2005 and Ramírez's stake not established.",
+    "Troyes: chain 2000-2009 (Gomez era) not established; Masoni's start date differs between sources (2006 vs 2009).",
+    "Lille: the 1999-2002 Dayan/Graille/Seydoux split and the 2020 Merlyn Partners terms not fully established.",
+    "Nice: chain of control 2002-2019 not established.",
+    "Toulouse: owners before Sadran (2001) not identified.",
+    "Lorient: Féry's start date and stake not established.",
+    "Le Mans: details of OutField Inc. not established.",
+    "Le Havre: whether Volpe remains majority owner after 2022 not established.",
+    "Paris FC: chain 2000-2012 not fully established.",
+    "Angers: the 2006 deal details rest on a single source; the ambiguity about a 2011 forced resale (possibly referring to Norbert) unresolved.",
+    "AS Saint-Étienne: the Kilmer deal price not disclosed.",
+    "AS Nancy: the 2020 and 2023 deal prices not disclosed.",
+    "FC Metz: the exact size of Molinari's cession to Serin (80% of his holding) and current ownership beyond Serin not established.",
+    "Red Star: chain 2000-2003 not established; 777's current status after its insolvency unclear.",
+    "USL Dunkerque: pre-2023 chain not established.",
+    "FC Nantes: the 2007 price conflicts (€4m vs €10m).",
+    "Clermont: ownership 2000-2005 not established.",
+    "Findings rely on search-result snippets rather than full page reads for most clubs; figures should be re-checked against the original pages before publishing."
+  ]
+}
+
+Clubs fully covered since 2000: girona, getafe, elche, alaves, levante, malaga, ad-ceuta, cd-eldense, cd-leganes, real-sporting, real-valladolid, ud-almeria, troyes, strasbourg, toulouse, le-mans, paris-fc, as-saint-etienne, as-nancy-lorraine, fc-metz, red-star-fc, usl-dunkerque, fc-nantes, clermont-foot-63 (con lagune minori segnalate).
+Clubs with gaps: lommel (pre-2020), raal-la-louviere, alverca (pre-2025), ac-horsens (nessuna lacuna rilevante), fc-nordsjaelland (prezzi), ob, randers-fc, viborg-ff (nessun dato), telstar, willem-ii (nessuna lacuna rilevante), fc-lugano (pre-2012), servette-fc (date), fc-thun, lille (2000-02 e 2020), nice (2002-19), toulouse (pre-2001), lorient, le-havre, paris-fc (2000-12), angers (2000-06).
+Changes of control found: about 40.
+Prices found: 10 (Alverca €8m, Valladolid €30m, Almería €20m, Clermont €4m, Angers €700k, ASSE €5m, Nantes ~€4m, Servette CHF 1, plus previously reported Lommel/CFG n.d.).

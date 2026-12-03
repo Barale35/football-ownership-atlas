@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, indirectClubs, fmtPct, type Owner } from '@/lib/atlas'
+import { clubs, owners, stakes, deals, clubById, ownerById, leagueById, ultimate, chain, currentStakes, portfolio, indirectClubs, fmtPct, exposuresOfOwner, matches, type Owner } from '@/lib/atlas'
+import { useHolding, HoldingFilterBar, HoldingTags, holdingLabel } from '@/lib/holding'
 import { useLang, country, TYPE, TYPE_COLOR } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
 import { priceText } from '@/pages/Overview'
@@ -55,9 +56,10 @@ function OwnershipMix() {
 function Network({ root }: { root: Owner }) {
   const { lang } = useLang()
   const it = lang === 'it'
-  const direct = portfolio(root.id).filter((s) => s.target_type === 'club' && clubById[s.target]).map((s) => ({ s, via: [] as string[] }))
-  const ind = indirectClubs(root.id).filter((x) => clubById[x.club] && !direct.some((d) => d.s.target === x.club)).map((x) => ({ s: x.stake, via: x.via }))
-  const links = [...direct, ...ind]
+  const hf = useHolding()
+  const cur = exposuresOfOwner(root.id).filter((e) => matches(e, hf)).map((e) => ({ s: e.stake, via: e.via }))
+  const past = hf.mode === 'all' && hf.level === 'all' ? portfolio(root.id).filter((s) => s.target_type === 'club' && s.end && clubById[s.target] && !cur.some((c) => c.s.target === s.target)).map((s) => ({ s, via: [] as string[] })) : []
+  const links = [...cur, ...past]
   const W = 640, H = 360, cx = W / 2, cy = H / 2, R = 140
   if (!links.length) return <p className="px-5 py-6 text-sm text-muted">{it ? 'Nessun club collegato.' : 'No linked clubs.'}</p>
   return (
@@ -93,12 +95,14 @@ export function InvestorsPage() {
   const it = lang === 'it'
   const [q, setQ] = useState(''); const [type, setType] = useState(''); const [ubo, setUbo] = useState('')
   const [sort, setSort] = useState<{ k: 'name' | 'cur' | 'past'; dir: 1 | -1 }>({ k: 'cur', dir: -1 })
+  const hf = useHolding()
   const rows = useMemo(() => owners.map((o) => {
     const pf = portfolio(o.id).filter((s) => s.target_type === 'club')
-    const ind = indirectClubs(o.id).filter((x) => clubById[x.club]).map((x) => x.stake)
-    const cur = [...pf.filter((s) => !s.end), ...ind.filter((x) => !pf.some((p) => p.target === x.target))], past = pf.filter((s) => s.end)
-    return { o, cur, past, leagues: [...new Set(cur.map((s) => clubById[s.target]?.league).filter(Boolean))] }
-  }).filter((r) => r.cur.length || r.past.length), [])
+    const ex = exposuresOfOwner(o.id).filter((e) => matches(e, hf))
+    const cur = ex.map((e) => e.stake), past = pf.filter((s) => s.end)
+    const n = { dir: ex.filter((e) => e.mode === 'direct').length, ind: ex.filter((e) => e.mode === 'indirect').length, maj: ex.filter((e) => e.level === 'majority').length, min: ex.filter((e) => e.level === 'minority').length }
+    return { o, cur, past, n, leagues: [...new Set(cur.map((s) => clubById[s.target]?.league).filter(Boolean))] }
+  }).filter((r) => r.cur.length || (hf.mode === 'all' && hf.level === 'all' && r.past.length)), [hf])
   const shown = rows.filter((r) => (!q || r.o.name.toLowerCase().includes(q.toLowerCase())) && (!type || r.o.type === type) && (!ubo || r.o.ubo_country === ubo))
     .sort((a, b) => (sort.k === 'name' ? a.o.name.localeCompare(b.o.name) : sort.k === 'cur' ? a.cur.length - b.cur.length : a.past.length - b.past.length) * sort.dir)
   const mco = rows.filter((r) => r.cur.length >= 2 || r.o.type === 'mco_holding').sort((a, b) => b.cur.length - a.cur.length)
@@ -110,8 +114,8 @@ export function InvestorsPage() {
       <PageHeader title={it ? 'Investitori' : 'Investors'} sub={it ? 'Chi compra i club, con quale profilo, e quali reti multi-club costruisce.' : 'Who buys clubs, what kind of owner they are, and which multi-club networks they build.'} />
       <OwnershipMix />
       <div className="mt-6 grid grid-cols-12 gap-6">
-        <Panel title={it ? 'Reti multi-club' : 'Multi-club networks'} className="col-span-12 xl:col-span-8" action={
-          <select className={sel_} value={net} onChange={(e) => setNet(e.target.value)}>{mco.map((r) => <option key={r.o.id} value={r.o.id}>{r.o.name.split(' (')[0]} ({r.cur.length})</option>)}</select>
+        <Panel title={it ? 'Reti multi-club' : 'Multi-club networks'} className="col-span-12 xl:col-span-8" action={<div className="flex flex-wrap items-center gap-2"><HoldingFilterBar />
+          <select className={sel_} value={net} onChange={(e) => setNet(e.target.value)}>{mco.map((r) => <option key={r.o.id} value={r.o.id}>{r.o.name.split(' (')[0]} ({r.cur.length})</option>)}</select></div>
         }>{ownerById[net] && <Network root={ownerById[net]} />}</Panel>
         <Panel title={it ? 'Gruppi con più club' : 'Groups with several clubs'} className="col-span-12 xl:col-span-4">
           <ul className="px-4 py-2">{mco.slice(0, 12).map((r) => (
@@ -119,10 +123,10 @@ export function InvestorsPage() {
               <span className="flex items-center gap-2 truncate"><span className="h-2 w-2 shrink-0 rounded-full" style={{ background: TYPE_COLOR[r.o.type] }} /><span className="truncate">{r.o.name.split(' (')[0]}</span></span><span className="num text-[12px] text-muted">{r.cur.length}{r.past.length ? ` +${r.past.length}` : ''}</span>
             </button></li>
           ))}</ul>
-          <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? 'Club attuali, più quelli passati.' : 'Current clubs, plus former ones.'}</p>
+          <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? `Club attuali (${holdingLabel(hf, true)}), più quelli passati.` : `Current clubs (${holdingLabel(hf, false)}), plus former ones.`}</p>
         </Panel>
       </div>
-      <Panel title={it ? 'Elenco investitori' : 'Investor directory'} className="mt-6">
+      <Panel title={it ? 'Elenco investitori' : 'Investor directory'} className="mt-6" action={<HoldingFilterBar />}>
         <div className="flex flex-wrap gap-2 border-b border-line px-4 py-3">
           <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={it ? 'Cerca investitore' : 'Search investor'} className={`${sel_} w-56`} />
           <select className={sel_} value={type} onChange={(e) => setType(e.target.value)}><option value="">{it ? 'Tipo' : 'Owner type'}</option>{Object.keys(TYPE).map((t) => <option key={t} value={t}>{TYPE[t][lang]}</option>)}</select>
@@ -131,7 +135,7 @@ export function InvestorsPage() {
         </div>
         <div className="max-h-[560px] overflow-auto">
           <table className="w-full whitespace-nowrap text-[13px]">
-            <thead className="sticky top-0 border-b border-line bg-white"><tr><Th k="name">{it ? 'Investitore' : 'Investor'}</Th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Tipo' : 'Owner type'}</th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">UBO</th><Th k="cur">{it ? 'Club attuali' : 'Current clubs'}</Th><Th k="past">{it ? 'Club passati' : 'Former clubs'}</Th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Campionati' : 'Leagues'}</th></tr></thead>
+            <thead className="sticky top-0 border-b border-line bg-white"><tr><Th k="name">{it ? 'Investitore' : 'Investor'}</Th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Tipo' : 'Owner type'}</th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">UBO</th><Th k="cur">{it ? 'Club attuali' : 'Current clubs'}</Th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Dir. / Ind.' : 'Dir. / Ind.'}</th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Magg. / Min.' : 'Maj. / Min.'}</th><Th k="past">{it ? 'Club passati' : 'Former clubs'}</Th><th className="px-4 py-2.5 text-left font-mono text-[11px] font-normal uppercase tracking-[0.04em] text-muted">{it ? 'Campionati' : 'Leagues'}</th></tr></thead>
             <tbody>
               {shown.map((r) => (
                 <tr key={r.o.id} className="border-b border-line hover:bg-canvas">
@@ -139,6 +143,8 @@ export function InvestorsPage() {
                   <td className="px-4 py-2.5"><span className="mr-1.5 inline-block h-2 w-2 rounded-full" style={{ background: TYPE_COLOR[r.o.type] }} />{TYPE[r.o.type]?.[lang] ?? r.o.type}</td>
                   <td className="px-4 py-2.5"><span className="num text-[12px]">{r.o.ubo_country ?? '—'}</span></td>
                   <td className="max-w-[260px] truncate px-4 py-2.5">{r.cur.map((s) => clubById[s.target]?.name).join(', ') || '—'}</td>
+                  <td className="num px-4 py-2.5 text-[12px]">{r.n.dir} / {r.n.ind}</td>
+                  <td className="num px-4 py-2.5 text-[12px]">{r.n.maj} / {r.n.min}</td>
                   <td className="max-w-[220px] truncate px-4 py-2.5 text-muted">{r.past.map((s) => clubById[s.target]?.name).join(', ') || '—'}</td>
                   <td className="px-4 py-2.5 text-muted">{r.leagues.map((l) => leagueById[l!]?.name).join(', ') || '—'}</td>
                 </tr>
@@ -148,6 +154,36 @@ export function InvestorsPage() {
         </div>
       </Panel>
     </div>
+  )
+}
+
+function ClubHoldings({ ownerId }: { ownerId: string }) {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const hf = useHolding()
+  const all = exposuresOfOwner(ownerId)
+  const xs = all.filter((e) => matches(e, hf)).sort((a, b) => Number(a.mode === 'indirect') - Number(b.mode === 'indirect') || Number(a.level === 'minority') - Number(b.level === 'minority'))
+  const cnt = (f: (e: (typeof all)[number]) => boolean) => all.filter(f).length
+  return (
+    <Panel title={`${it ? 'Club in portafoglio' : 'Clubs held'} (${xs.length}/${all.length})`} action={<HoldingFilterBar />}>
+      <div className="grid grid-cols-4 border-b border-line text-center">
+        {[[it ? 'Dirette' : 'Direct', cnt((e) => e.mode === 'direct')], [it ? 'Indirette' : 'Indirect', cnt((e) => e.mode === 'indirect')], [it ? 'Maggioranza' : 'Majority', cnt((e) => e.level === 'majority')], [it ? 'Minoranza' : 'Minority', cnt((e) => e.level === 'minority')]].map(([l, n], i) => (
+          <div key={String(l)} className={`px-3 py-3 ${i ? 'border-l border-line' : ''}`}><div className="text-[11px] text-muted">{l}</div><div className="text-[22px] font-medium">{n}</div></div>
+        ))}
+      </div>
+      {xs.length === 0 ? <p className="px-4 py-5 text-sm text-muted">{it ? 'Nessun club con questo filtro.' : 'No clubs with this filter.'}</p> : (
+        <table className="w-full whitespace-nowrap text-[13px]"><tbody>
+          {xs.map((e) => (
+            <tr key={e.club} className="border-b border-line last:border-0">
+              <td className="px-4 py-2.5"><EntityLink href={`#/club/${e.club}`}>{clubById[e.club]?.name}</EntityLink><span className="ml-2 text-[12px] text-muted">{leagueById[clubById[e.club]?.league]?.name}</span>{e.via.length > 0 && <div className="text-[11px] text-muted">via {e.via.map((v) => ownerById[v]?.name.split(' (')[0]).join(' → ')}</div>}</td>
+              <td className="px-4 py-2.5"><HoldingTags e={e} /></td>
+              <td className="num px-4 py-2.5 text-right">{e.mode === 'direct' ? fmtPct(e.pct) : e.effPct != null ? `≈${fmtPct(e.effPct)}` : fmtPct(null)}</td>
+              <td className="px-4 py-2.5 text-right"><Provenance title={clubById[e.club]?.name ?? ''} sources={e.stake.sources} confidence={e.stake.confidence} verification={e.stake.verification} /></td>
+            </tr>
+          ))}
+        </tbody></table>
+      )}
+    </Panel>
   )
 }
 
@@ -189,20 +225,8 @@ export function InvestorPage({ id }: { id: string }) {
       </div>
       <div className="grid grid-cols-12 gap-6">
         <div className="col-span-12 space-y-6 xl:col-span-8">
-          <Table rows={cur} title={it ? 'Portafoglio attuale' : 'Current portfolio'} />
-          {indirectClubs(o.id).length > 0 && (
-            <Panel title={`${it ? 'Partecipazioni indirette' : 'Indirect holdings'} (${indirectClubs(o.id).length})`}>
-              <table className="w-full whitespace-nowrap text-[13px]"><tbody>
-                {indirectClubs(o.id).map((x) => (
-                  <tr key={x.club + x.via.join()} className="border-b border-line last:border-0">
-                    <td className="px-4 py-2.5"><EntityLink href={`#/club/${x.club}`}>{clubById[x.club]?.name}</EntityLink><span className="ml-2 text-[12px] text-muted">{leagueById[clubById[x.club]?.league]?.name}</span></td>
-                    <td className="px-4 py-2.5 text-[12px] text-muted">via {x.via.map((v) => ownerById[v]?.name.split(' (')[0]).join(' → ')}</td>
-                    <td className="px-4 py-2.5 text-right"><Provenance title={clubById[x.club]?.name ?? ''} sources={x.stake.sources} confidence={x.stake.confidence} verification={x.stake.verification} /></td>
-                  </tr>
-                ))}
-              </tbody></table>
-            </Panel>
-          )}
+          <ClubHoldings ownerId={o.id} />
+          <Table rows={cur} title={it ? 'Partecipazioni dirette registrate (club e società)' : 'Recorded direct stakes (clubs and companies)'} />
           <Table rows={past} title={it ? 'Portafoglio passato' : 'Former portfolio'} />
           {cur.filter((s) => s.target_type === 'club').length + past.filter((s) => s.target_type === 'club').length + indirectClubs(o.id).length > 1 && <Panel title={it ? 'Rete' : 'Network'}><Network root={o} /></Panel>}
           <Panel title={`${it ? 'Operazioni' : 'Deals'} (${od.length})`}>

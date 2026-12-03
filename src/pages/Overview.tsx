@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight } from 'lucide-react'
-import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, eurValue, dealBuyer, type Deal } from '@/lib/atlas'
+import { clubs, owners, deals, clubById, ownerById, ultimate, nation, clubProfile, fmtEur, eurValue, dealBuyer, clubCountries, type Deal } from '@/lib/atlas'
+import { useHolding, HoldingFilterBar, holdingLabel } from '@/lib/holding'
 import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { Panel, Label, Provenance, EntityLink, DATASET_DATE } from '@/ui'
 
@@ -121,8 +122,9 @@ export default function Overview() {
   const it = lang === 'it'
   const profiles = clubs.map((c) => ({ c, p: clubProfile(c) }))
   const leaguesN = new Set(clubs.filter((c) => c.league !== 'outside').map((c) => c.league)).size
+  const hf = useHolding()
   const originsMap = new Map<string, number>()
-  profiles.forEach(({ p }) => { if (p.origin) originsMap.set(p.origin, (originsMap.get(p.origin) ?? 0) + 1) })
+  clubs.forEach((c) => clubCountries(c.id, hf).forEach((o) => originsMap.set(o, (originsMap.get(o) ?? 0) + 1)))
   const origins = [...originsMap.entries()].sort((a, b) => b[1] - a[1])
   const typeMap = new Map<string, number>()
   profiles.forEach(({ p }) => { if (p.top) typeMap.set(p.top.type, (typeMap.get(p.top.type) ?? 0) + 1) })
@@ -167,7 +169,7 @@ export default function Overview() {
       </div>
       {/* Lower workspace */}
       <div className="mt-6 grid grid-cols-12 gap-6">
-        <Panel title={it ? 'Origine del capitale di controllo' : 'Capital origin'} className="col-span-12 lg:col-span-6" action={<a href="#/countries" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
+        <Panel title={it ? 'Origine del capitale' : 'Capital origin'} className="col-span-12 lg:col-span-6" action={<HoldingFilterBar />}>
           <ul className="px-4 py-2">
             {origins.slice(0, 10).map(([iso, n]) => (
               <li key={iso}>
@@ -179,7 +181,7 @@ export default function Overview() {
               </li>
             ))}
           </ul>
-          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? 'Club controllati, per paese del proprietario finale.' : 'Clubs controlled, by country of the ultimate owner.'}</p>
+          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? `Club in cui è presente capitale di ciascun paese (${holdingLabel(hf, true)}). Un club con soci di più paesi conta per ognuno.` : `Clubs with capital from each country (${holdingLabel(hf, false)}). A club with owners from several countries counts for each.`} <a href="#/countries" className="text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a></p>
         </Panel>
         <Panel title={it ? 'Proprietà per tipo' : 'Ownership by type'} className="col-span-12 lg:col-span-6" action={<a href="#/owners" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
           <div className="px-4 py-4">

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown, X, ExternalLink, Columns3 } from 'lucide-react'
-import { clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes, stakesOf, fmtPct, sourceHost, type Club, type Stake, type Deal } from '@/lib/atlas'
+import { clubs, clubById, ownerById, stadiumById, leagueById, deals, clubProfile, history, chain, currentStakes, stakesOf, fmtPct, sourceHost, clubCountries, exposuresOfClub, matches, capitalCountry, nation, type Club, type Stake, type Deal } from '@/lib/atlas'
+import { useHolding, HoldingFilterBar, HoldingTags, holdingLabel } from '@/lib/holding'
 import { useLang, country, TYPE, STADIUM, TYPE_COLOR } from '@/lib/i18n'
 import { PageHeader, Panel, Label, Provenance, EntityLink, Status, Confidence, useSourceDrawer } from '@/ui'
 import { priceText } from '@/pages/Overview'
@@ -11,7 +12,7 @@ const MODEL: Record<string, { en: string; it: string }> = {
 const verOf = (s?: { verification?: string }) => s?.verification ?? 'verified'
 
 /* ============================ Directory ============================ */
-type ColKey = 'league' | 'country' | 'controller' | 'ubo' | 'model' | 'stadium' | 'conf'
+type ColKey = 'league' | 'country' | 'controller' | 'ubo' | 'capital' | 'model' | 'stadium' | 'conf'
 export function ClubsPage() {
   const { lang } = useLang()
   const it = lang === 'it'
@@ -22,17 +23,20 @@ export function ClubsPage() {
   const [hidden, setHidden] = useState<Set<ColKey>>(new Set())
   const [showCols, setShowCols] = useState(false)
   const [sel, setSel] = useState<string | null>(null)
+  const hf = useHolding()
 
   const rows = useMemo(() => clubs.map((c) => {
     const p = clubProfile(c)
-    return { c, p, name: c.name, league: leagueById[c.league]?.name ?? '', country: country(c.country, lang), controller: p.direct?.name ?? '', ubo: p.origin ? country(p.origin, lang) : '', model: MODEL[c.ownership_model]?.[lang] ?? c.ownership_model, stadium: c.stadium ? (STADIUM[stadiumById[c.stadium]?.club_owned]?.[lang] ?? '') : '', conf: p.stake?.confidence ?? '' }
-  }), [lang])
+    const cs = clubCountries(c.id, hf)
+    const foreign = cs.filter((o) => o !== nation(c.country))
+    return { c, p, cs, capital: foreign.join(' '), name: c.name, league: leagueById[c.league]?.name ?? '', country: country(c.country, lang), controller: p.direct?.name ?? '', ubo: p.origin ? country(p.origin, lang) : '', model: MODEL[c.ownership_model]?.[lang] ?? c.ownership_model, stadium: c.stadium ? (STADIUM[stadiumById[c.stadium]?.club_owned]?.[lang] ?? '') : '', conf: p.stake?.confidence ?? '' }
+  }), [lang, hf])
   const shown = rows.filter((r) => (!q || `${r.name} ${r.controller}`.toLowerCase().includes(q.toLowerCase()))
-    && (!f.league || r.c.league === f.league) && (!f.origin || r.p.origin === f.origin) && (!f.type || r.p.top?.type === f.type)
+    && (!f.league || r.c.league === f.league) && (!f.origin || r.cs.includes(f.origin)) && (!f.type || r.p.top?.type === f.type)
     && (!f.conf || r.conf === f.conf) && (!f.toverify || verOf(r.p.stake) !== 'verified'))
     .sort((a, b) => String((a as never)[sort.k]).localeCompare(String((b as never)[sort.k])) * sort.dir)
   const tokens = Object.entries(f).filter(([, v]) => v)
-  const cols: [ColKey, string][] = [['league', it ? 'Campionato' : 'League'], ['country', it ? 'Paese' : 'Country'], ['controller', it ? 'Controllante' : 'Controller'], ['ubo', it ? 'Paese UBO' : 'UBO country'], ['model', it ? 'Modello' : 'Ownership model'], ['stadium', it ? 'Stadio di proprietà' : 'Stadium owned'], ['conf', it ? 'Affidabilità' : 'Confidence']]
+  const cols: [ColKey, string][] = [['league', it ? 'Campionato' : 'League'], ['country', it ? 'Paese' : 'Country'], ['controller', it ? 'Controllante' : 'Controller'], ['ubo', it ? 'Paese UBO' : 'UBO country'], ['capital', it ? 'Capitale estero' : 'Foreign capital'], ['model', it ? 'Modello' : 'Ownership model'], ['stadium', it ? 'Stadio di proprietà' : 'Stadium owned'], ['conf', it ? 'Affidabilità' : 'Confidence']]
   const sel_ = 'h-8 w-auto max-w-[200px] rounded-md border border-line bg-surface px-2 text-[13px] text-navy'
   const py = compact ? 'py-1.5' : 'py-2.5'
   const Th = ({ k, children, sticky = false }: { k: string; children: React.ReactNode; sticky?: boolean }) => (
@@ -47,10 +51,11 @@ export function ClubsPage() {
       <div className="mb-3 flex flex-wrap items-center gap-2">
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={it ? 'Cerca club o controllante' : 'Search club or controller'} className={`${sel_} w-60`} />
         <select className={sel_} value={f.league} onChange={(e) => setF({ ...f, league: e.target.value })}><option value="">{it ? 'Campionato' : 'League'}</option>{[...new Set(clubs.map((c) => c.league))].map((l) => <option key={l} value={l}>{leagueById[l]?.name}</option>)}</select>
-        <select className={sel_} value={f.origin} onChange={(e) => setF({ ...f, origin: e.target.value })}><option value="">{it ? 'Origine capitale' : 'Capital origin'}</option>{[...new Set(rows.map((r) => r.p.origin).filter(Boolean))].sort().map((o) => <option key={o!} value={o!}>{country(o!, lang)}</option>)}</select>
+        <select className={sel_} value={f.origin} onChange={(e) => setF({ ...f, origin: e.target.value })}><option value="">{it ? 'Origine capitale' : 'Capital origin'}</option>{[...new Set(rows.flatMap((r) => r.cs))].sort().map((o) => <option key={o} value={o}>{country(o, lang)}</option>)}</select>
         <select className={sel_} value={f.type} onChange={(e) => setF({ ...f, type: e.target.value })}><option value="">{it ? 'Tipo investitore' : 'Investor type'}</option>{Object.keys(TYPE).map((t) => <option key={t} value={t}>{TYPE[t][lang]}</option>)}</select>
         <select className={sel_} value={f.conf} onChange={(e) => setF({ ...f, conf: e.target.value })}><option value="">{it ? 'Affidabilità' : 'Confidence'}</option>{['A', 'B', 'C'].map((c) => <option key={c}>{c}</option>)}</select>
         <label className="flex h-8 items-center gap-1.5 rounded-md border border-line bg-surface px-2.5 text-[13px]"><input type="checkbox" checked={f.toverify} onChange={(e) => setF({ ...f, toverify: e.target.checked })} />{it ? 'Da verificare' : 'To verify'}</label>
+        <HoldingFilterBar />
         <div className="ml-auto flex items-center gap-2">
           <div className="relative">
             <button onClick={() => setShowCols(!showCols)} className={`${sel_} inline-flex items-center gap-1.5`}><Columns3 size={14} />{it ? 'Colonne' : 'Columns'}</button>
@@ -82,6 +87,7 @@ export function ClubsPage() {
                   {!hidden.has('country') && <td className={`px-3 ${py}`}><span className="num mr-1.5 text-[11px] text-muted">{r.c.country}</span>{r.country}</td>}
                   {!hidden.has('controller') && <td className={`max-w-[280px] truncate px-3 ${py}`}>{r.p.top && <span className="mr-2 inline-block h-2 w-2 rounded-full align-middle" style={{ background: TYPE_COLOR[r.p.top.type] }} title={TYPE[r.p.top.type]?.[lang]} />}{r.p.direct ? <EntityLink href={`#/owner/${r.p.direct.id}`}>{r.controller}</EntityLink> : <span className="text-muted">—</span>}</td>}
                   {!hidden.has('ubo') && <td className={`px-3 ${py}`}>{r.p.origin ? <><span className="num mr-1.5 text-[11px] text-muted">{r.p.origin}</span>{r.ubo}</> : <span className="text-muted">{it ? 'non stabilito' : 'not established'}</span>}</td>}
+                  {!hidden.has('capital') && <td className={`px-3 ${py}`}>{r.capital ? r.capital.split(' ').map((o) => <span key={o} className="num mr-1 rounded bg-canvas px-1 text-[11px]">{o}</span>) : <span className="text-muted">—</span>}</td>}
                   {!hidden.has('model') && <td className={`px-3 ${py} text-muted`}>{r.model}</td>}
                   {!hidden.has('stadium') && <td className={`px-3 ${py} text-muted`}>{r.stadium || '—'}</td>}
                   {!hidden.has('conf') && <td className={`px-3 ${py}`}>{r.p.stake ? <Provenance title={`${r.name}: ${it ? 'controllo' : 'control'}`} sources={r.p.stake.sources} confidence={r.p.stake.confidence} verification={verOf(r.p.stake)} /> : '—'}</td>}
@@ -92,7 +98,7 @@ export function ClubsPage() {
         </div>
         {selected && <ClubPreview r={selected} onClose={() => setSel(null)} />}
       </div>
-      <div className="mt-2 text-[12px] text-muted">{shown.length} / {rows.length} clubs</div>
+      <div className="mt-2 text-[12px] text-muted">{shown.length} / {rows.length} clubs · {it ? 'Origine e capitale estero' : 'Origin and foreign capital'}: {holdingLabel(hf, it)}</div>
     </div>
   )
 }
@@ -194,6 +200,35 @@ function Timeline({ c, onPick }: { c: Club; onPick: (from: string, to: string) =
   )
 }
 
+/** Every owner whose capital reaches the club today, directly or through other companies. */
+function CapitalBehind({ c }: { c: Club }) {
+  const { lang } = useLang()
+  const it = lang === 'it'
+  const hf = useHolding()
+  const all = exposuresOfClub(c.id)
+  const xs = all.filter((e) => matches(e, hf)).sort((a, b) => Number(a.mode === 'indirect') - Number(b.mode === 'indirect') || Number(a.level === 'minority') - Number(b.level === 'minority') || (b.effPct ?? 0) - (a.effPct ?? 0))
+  return (
+    <Panel title={`${it ? 'Capitale dietro il club' : 'Capital behind the club'} (${xs.length}/${all.length})`} action={<HoldingFilterBar />}>
+      {xs.length === 0 ? <p className="px-4 py-5 text-sm text-muted">{it ? 'Nessuna partecipazione con questo filtro.' : 'No holdings with this filter.'}</p> : (
+        <table className="w-full whitespace-nowrap text-[13px]"><tbody>
+          {xs.map((e) => {
+            const o = ownerById[e.owner], from = capitalCountry(e)
+            return (
+              <tr key={e.owner} className="border-b border-line last:border-0">
+                <td className="max-w-[320px] truncate px-4 py-2.5"><span className="mr-2 inline-block h-2 w-2 rounded-full" style={{ background: TYPE_COLOR[o?.type ?? 'other'] }} /><EntityLink href={`#/owner/${e.owner}`}>{o?.name.split(' (')[0]}</EntityLink>{e.via.length > 0 && <div className="pl-4 text-[11px] text-muted">via {e.via.map((v) => ownerById[v]?.name.split(' (')[0]).join(' → ')}</div>}</td>
+                <td className="px-4 py-2.5"><span className="num text-[12px]" style={{ color: from && from !== nation(c.country) ? '#0A0A0A' : '#8A8A8A' }}>{from ?? '—'}</span></td>
+                <td className="px-4 py-2.5"><HoldingTags e={e} /></td>
+                <td className="num px-4 py-2.5 text-right">{e.mode === 'direct' ? fmtPct(e.pct) : e.effPct != null ? `≈${fmtPct(e.effPct)}` : fmtPct(null)}</td>
+              </tr>
+            )
+          })}
+        </tbody></table>
+      )}
+      <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? 'Indiretta: il socio arriva al club attraverso altre società. Maggioranza: controllo del club e di ogni passaggio della catena. Per le indirette la quota è quella effettiva (prodotto delle quote lungo la catena), quando tutte sono note.' : 'Indirect: the owner reaches the club through other companies. Majority: control of the club and of every link in the chain. For indirect holdings the stake is the effective one (product of the stakes along the chain), when all are known.'}</p>
+    </Panel>
+  )
+}
+
 export function ClubPage({ id }: { id: string }) {
   const { lang } = useLang()
   const it = lang === 'it'
@@ -224,6 +259,7 @@ export function ClubPage({ id }: { id: string }) {
       <div className="grid grid-cols-12 gap-5">
         <div className="col-span-12 space-y-5 xl:col-span-8">
           <Panel title={it ? 'Albero della proprietà' : 'Ownership tree'}><OwnershipTree c={c} /></Panel>
+          <CapitalBehind c={c} />
           <Panel title={it ? 'Periodi di controllo' : 'Ownership timeline'} action={range && <button onClick={() => setRange(null)} className="text-[12px] text-blue hover:underline">{it ? 'Rimuovi filtro' : 'Clear filter'}</button>}><Timeline c={c} onPick={(a, b) => setRange([a, b])} /></Panel>
           <Panel title={it ? 'Operazioni' : 'Deals'}>
             {cd.length === 0 ? <p className="px-4 py-6 text-sm text-muted">{it ? 'Nessuna operazione registrata.' : 'No deals recorded.'}</p> : (

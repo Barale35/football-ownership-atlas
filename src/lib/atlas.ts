@@ -104,3 +104,52 @@ export function indirectClubs(ownerId: string, depth = 0, via: string[] = []): {
   })
   return out
 }
+
+/* ---------- Exposures: every current link between an owner and a club, direct or through other companies ---------- */
+export type Mode = 'direct' | 'indirect'
+export type Level = 'majority' | 'minority'
+export type Exposure = { club: string; owner: string; mode: Mode; level: Level; pct: number | null; effPct: number | null; via: string[]; stake: Stake }
+export const isMajority = (s: Stake) => s.control || (s.pct ?? 0) > 50
+
+let _exp: Exposure[] | null = null
+/** All current exposures. Indirect = the owner reaches the club through one or more companies it holds stakes in.
+ *  Majority = control of the club stake and of every link above it; otherwise minority.
+ *  Effective % = product of the percentages along the path, when all are known. */
+export function exposures(): Exposure[] {
+  if (_exp) return _exp
+  const out = new Map<string, Exposure>()
+  const add = (e: Exposure) => {
+    const k = `${e.owner}|${e.club}`, cur = out.get(k)
+    const rank = (x: Exposure) => (x.mode === 'direct' ? 2 : 0) + (x.level === 'majority' ? 1 : 0)
+    if (!cur || rank(e) > rank(cur)) out.set(k, e)
+  }
+  const up = (ownerId: string) => stakes.filter((s) => s.target_type === 'owner' && s.target === ownerId && !s.end)
+  stakes.filter((s) => s.target_type === 'club' && !s.end && clubById[s.target] && ownerById[s.owner]).forEach((s) => {
+    const maj = isMajority(s)
+    add({ club: s.target, owner: s.owner, mode: 'direct', level: maj ? 'majority' : 'minority', pct: s.pct, effPct: s.pct, via: [], stake: s })
+    const walk = (ownerId: string, via: string[], allCtl: boolean, eff: number | null, depth: number) => {
+      if (depth > 5) return
+      up(ownerId).forEach((l) => {
+        if (!ownerById[l.owner] || via.includes(l.owner) || l.owner === s.owner) return
+        const ctl = allCtl && (l.control || (l.pct ?? 0) > 50)
+        const e2 = eff != null && l.pct != null ? (eff * l.pct) / 100 : null
+        const path = [ownerId, ...via]
+        add({ club: s.target, owner: l.owner, mode: 'indirect', level: ctl ? 'majority' : 'minority', pct: s.pct, effPct: e2, via: path, stake: s })
+        walk(l.owner, path, ctl, e2, depth + 1)
+      })
+    }
+    walk(s.owner, [], maj, s.pct, 0)
+  })
+  _exp = [...out.values()]
+  return _exp
+}
+export type HoldingFilter = { mode: 'all' | Mode; level: 'all' | Level }
+export const matches = (e: Exposure, f: HoldingFilter) => (f.mode === 'all' || e.mode === f.mode) && (f.level === 'all' || e.level === f.level)
+export const exposuresOfClub = (clubId: string) => exposures().filter((e) => e.club === clubId)
+export const exposuresOfOwner = (ownerId: string) => exposures().filter((e) => e.owner === ownerId)
+/** Country of the capital behind an exposure. */
+export const capitalCountry = (e: Exposure) => { const c = ownerById[e.owner]?.ubo_country; return c ? nation(c) : null }
+/** Countries whose capital reaches a club under the filter. */
+export function clubCountries(clubId: string, f: HoldingFilter): string[] {
+  return [...new Set(exposuresOfClub(clubId).filter((e) => matches(e, f)).map(capitalCountry).filter(Boolean) as string[])]
+}

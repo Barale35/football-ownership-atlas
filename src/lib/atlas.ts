@@ -150,6 +150,22 @@ export const exposuresOfOwner = (ownerId: string) => exposures().filter((e) => e
 /** Country of the capital behind an exposure. */
 export const capitalCountry = (e: Exposure) => { const c = ownerById[e.owner]?.ubo_country; return c ? nation(c) : null }
 /** Countries whose capital reaches a club under the filter. */
+/** One class per group of exposures, so that counts add up across filters:
+ *  direct if any exposure in the group is direct, otherwise indirect;
+ *  majority if any exposure in the group is majority, otherwise minority. */
+export function classify(xs: Exposure[]): { mode: Mode; level: Level } | null {
+  if (!xs.length) return null
+  return { mode: xs.some((e) => e.mode === 'direct') ? 'direct' : 'indirect', level: xs.some((e) => e.level === 'majority') ? 'majority' : 'minority' }
+}
+const fits = (c: { mode: Mode; level: Level } | null, f: HoldingFilter) => !!c && (f.mode === 'all' || c.mode === f.mode) && (f.level === 'all' || c.level === f.level)
+/** Countries whose capital reaches a club under the filter (each club-country pair is classified once). */
 export function clubCountries(clubId: string, f: HoldingFilter): string[] {
-  return [...new Set(exposuresOfClub(clubId).filter((e) => matches(e, f)).map(capitalCountry).filter(Boolean) as string[])]
+  const by = new Map<string, Exposure[]>()
+  exposuresOfClub(clubId).forEach((e) => { const c = capitalCountry(e); if (c) { if (!by.has(c)) by.set(c, []); by.get(c)!.push(e) } })
+  return [...by].filter(([, xs]) => fits(classify(xs), f)).map(([c]) => c)
+}
+/** Whether a club has foreign capital under the filter (all foreign exposures classified together). */
+export function clubHasForeign(clubId: string, f: HoldingFilter): boolean {
+  const home = nation(clubById[clubId]?.country ?? '')
+  return fits(classify(exposuresOfClub(clubId).filter((e) => { const c = capitalCountry(e); return c && c !== home })), f)
 }

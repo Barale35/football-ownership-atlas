@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowUpDown } from 'lucide-react'
-import { clubs, deals, leagues, leagueById, clubById, ultimate, nation, clubProfile, fmtEur, fmtPct, eurValue, dealBuyer, clubCountries, exposuresOfClub, matches, capitalCountry, ownerById, type HoldingFilter } from '@/lib/atlas'
+import { clubs, deals, leagues, leagueById, clubById, ultimate, nation, clubProfile, fmtEur, fmtPct, eurValue, dealBuyer, clubCountries, clubHasForeign, exposuresOfClub, matches, capitalCountry, ownerById, type HoldingFilter } from '@/lib/atlas'
 import { useHolding, HoldingFilterBar, holdingLabel, HoldingTags } from '@/lib/holding'
 import { useLang, country, TYPE, TYPE_COLOR, FLOW_OUT, FLOW_IN } from '@/lib/i18n'
 import { PageHeader, Panel, Label, EntityLink, Provenance } from '@/ui'
@@ -9,17 +9,17 @@ type Row = { iso: string; out: number; inn: number; dom: number; outEur: number;
 
 function useCountryStats(hf: HoldingFilter) {
   return useMemo(() => {
-    const prof = clubs.map((c) => ({ c, p: clubProfile(c), home: nation(c.country), cs: clubCountries(c.id, hf) }))
+    const prof = clubs.map((c) => ({ c, p: clubProfile(c), home: nation(c.country), cs: clubCountries(c.id, hf), fx: clubHasForeign(c.id, hf) }))
     const m = new Map<string, Row>()
     const get = (iso: string) => { if (!m.has(iso)) m.set(iso, { iso, out: 0, inn: 0, dom: 0, outEur: 0, inEur: 0, leagues: 0 }); return m.get(iso)! }
     const lg = new Map<string, Set<string>>()
-    prof.forEach(({ c, home, cs }) => {
+    prof.forEach(({ c, home, cs, fx }) => {
       cs.forEach((o) => {
         if (o === home) get(home).dom++
         else get(o).out++
         if (!lg.has(o)) lg.set(o, new Set()); lg.get(o)!.add(c.league)
       })
-      if (cs.some((o) => o !== home)) get(home).inn++
+      if (fx) get(home).inn++
     })
     deals.forEach((d) => {
       if (d.club === 'bahia') return
@@ -176,7 +176,7 @@ export function CountriesPage() {
             </tbody>
           </table>
         </div>
-        <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? `Conteggi dei club: ${holdingLabel(hf, true)}; un club con soci di più paesi conta per ognuno. Valori in euro: operazioni transfrontaliere con prezzo pubblico, in euro dalle fonti o convertite al cambio medio annuo BCE.` : `Club counts: ${holdingLabel(hf, false)}; a club with owners from several countries counts for each. Euro values: cross-border deals with a disclosed price, in euros from sources or converted at the ECB annual average rate.`}</p>
+        <p className="border-t border-line px-4 py-2.5 text-[11px] text-muted">{it ? `Conteggi dei club: ${holdingLabel(hf, true)}; un club con soci di più paesi conta per ognuno, e per ogni paese una sola volta (diretta se un socio di quel paese ha quote direttamente, maggioranza se quel capitale controlla il club), così le somme tra i filtri tornano. Valori in euro: operazioni transfrontaliere con prezzo pubblico, in euro dalle fonti o convertite al cambio medio annuo BCE.` : `Club counts: ${holdingLabel(hf, false)}; a club with owners from several countries counts for each, and once per country (direct if a holder from that country owns shares directly, majority if that capital controls the club), so totals add up across filters. Euro values: cross-border deals with a disclosed price, in euros from sources or converted at the ECB annual average rate.`}</p>
       </Panel>
     </div>
   )
@@ -222,7 +222,7 @@ export function CountryPage({ iso }: { iso: string }) {
                     return (
                       <tr key={l.id} className="border-b border-line">
                         <td className="px-4 py-3">{l.name}</td><td className="num px-4 py-3">{xs.length}</td>
-                        <td className="px-4 py-3"><Bar v={share(xs, (x) => x.cs.some((o) => o !== x.home))} color="#0A0A0A" /></td>
+                        <td className="px-4 py-3"><Bar v={share(xs, (x) => x.fx)} color="#0A0A0A" /></td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.cs.includes('USA'))} color={TYPE_COLOR.us_sports_group} /></td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.p.top?.type === 'private_equity')} color={TYPE_COLOR.private_equity} /></td>
                         <td className="px-4 py-3"><Bar v={share(xs, (x) => x.p.top?.type === 'state_linked')} color={TYPE_COLOR.state_linked} /></td>

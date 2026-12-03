@@ -181,7 +181,7 @@ export default function Overview() {
               </li>
             ))}
           </ul>
-          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? `Club in cui è presente capitale di ciascun paese (${holdingLabel(hf, true)}). Un club con soci di più paesi conta per ognuno.` : `Clubs with capital from each country (${holdingLabel(hf, false)}). A club with owners from several countries counts for each.`} <a href="#/countries" className="text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a></p>
+          <p className="border-t border-line px-4 py-2 text-[11px] text-muted">{it ? `Club in cui è presente capitale di ciascun paese (${holdingLabel(hf, true)}). Un club con soci di più paesi conta per ognuno; per ogni paese il club conta una sola volta: diretta se un socio di quel paese ha quote direttamente, maggioranza se il capitale di quel paese controlla il club.` : `Clubs with capital from each country (${holdingLabel(hf, false)}). A club with owners from several countries counts for each; for each country a club counts once: direct if a holder from that country owns shares directly, majority if that country's capital controls the club.`} <a href="#/countries" className="text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a></p>
         </Panel>
         <Panel title={it ? 'Proprietà per tipo' : 'Ownership by type'} className="col-span-12 lg:col-span-6" action={<a href="#/owners" className="text-[12px] text-blue hover:underline">{it ? 'Esplora tutto' : 'Explore all'}</a>}>
           <div className="px-4 py-4">

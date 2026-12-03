@@ -363,7 +363,7 @@
   "target": "southampton",
   "pct": 80,
   "control": true,
-  "start": null,
+  "start": "2022-01-04",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -465,7 +465,7 @@
   "target": "wrexham",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2021-02-09",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -6936,7 +6936,7 @@
   "target": "aberdeen",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "1997",
   "end": "2019",
   "vehicle": null,
   "sources": [
@@ -7004,7 +7004,7 @@
   "target": "dundee",
   "pct": 74,
   "control": true,
-  "start": "",
+  "start": "2013",
   "end": null,
   "vehicle": null,
   "sources": [
@@ -7244,7 +7244,8 @@
   ],
   "confidence": "A",
   "verification": "to_verify",
-  "last_checked": "2026-12-03"
+  "last_checked": "2026-12-03",
+  "pre2000": true
  },
  {
   "id": "hibernian-ronald-gordon-2019-07-01",
@@ -7344,7 +7345,7 @@
   "target": "motherwell",
   "pct": null,
   "control": true,
-  "start": null,
+  "start": "2002",
   "end": "2015-01",
   "vehicle": null,
   "sources": [
@@ -12398,7 +12399,7 @@
   "pct": null,
   "control": true,
   "start": "2002",
-  "end": "2004-07-19",
+  "end": "2002",
   "vehicle": null,
   "sources": [
    "https://en.wikipedia.org/wiki/History_of_SS_Lazio"
@@ -13749,6 +13750,393 @@
   "vehicle": null,
   "sources": [
    "https://www.skysports.com/football/news/13539108/sheffield-wednesday-david-storch-and-arise-capital-partners-consortium-complete-takeover"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "sheffutd-kevin-mccabe-scarborough-group-pre2000",
+  "owner": "kevin-mccabe-scarborough-group",
+  "target_type": "club",
+  "target": "sheffutd",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.bailii.org/ew/cases/EWHC/Ch/2019/2322.html",
+   "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "southampton-administration-sport-6-2009-04",
+  "owner": "administration-sport-6",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": null,
+  "control": true,
+  "start": "2009-04",
+  "end": "2009-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "southampton-markus-liebherr-2009-07",
+  "owner": "markus-liebherr",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": 100,
+  "control": true,
+  "start": "2009-07",
+  "end": "2010-08",
+  "vehicle": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "southampton-katharina-liebherr-2010-08",
+  "owner": "katharina-liebherr",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": 100,
+  "control": true,
+  "start": "2010-08",
+  "end": "2017-08",
+  "vehicle": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history",
+   "https://www.bbc.co.uk/sport/football/59866024"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "southampton-gao-jisheng-lander-sports-development-2017-08",
+  "owner": "gao-jisheng-lander-sports-development",
+  "target_type": "club",
+  "target": "southampton",
+  "pct": 80,
+  "control": true,
+  "start": "2017-08",
+  "end": "2022-01-04",
+  "vehicle": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history",
+   "https://www.bbc.co.uk/sport/football/59866024"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "stoke-icelandic-consortium-1999",
+  "owner": "icelandic-consortium",
+  "target_type": "club",
+  "target": "stoke",
+  "pct": 66,
+  "control": true,
+  "start": "1999",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://www.staffs.ac.uk/about/honorary-graduates/peter-coates"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wba-jeremy-peace-2002",
+  "owner": "jeremy-peace",
+  "target_type": "club",
+  "target": "wba",
+  "pct": null,
+  "control": true,
+  "start": "2002",
+  "end": "2016-08",
+  "vehicle": null,
+  "sources": [
+   "https://www.wba.co.uk/club/history/club-history",
+   "https://find-and-update.company-information.service.gov.uk/company/05244584/filing-history/MTU5MjAwMTk4YWRpcXprY3g/document#page=9"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wolves-steve-morgan-bridgemere-group-2007",
+  "owner": "steve-morgan-bridgemere-group",
+  "target_type": "club",
+  "target": "wolves",
+  "pct": 100,
+  "control": true,
+  "start": "2007",
+  "end": "2016-07-21",
+  "vehicle": null,
+  "sources": [
+   "https://www.wolves.co.uk/news/club/2016072016-fosun-group-takes-over-wolves/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "wrexham-wrexham-supporters-trust-2011",
+  "owner": "wrexham-supporters-trust",
+  "target_type": "club",
+  "target": "wrexham",
+  "pct": 100,
+  "control": true,
+  "start": "2011",
+  "end": "2021-02-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dundee-jimmy-marr-and-peter-marr-pre2000",
+  "owner": "jimmy-marr-and-peter-marr",
+  "target_type": "club",
+  "target": "dundee",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2003-11-24",
+  "vehicle": null,
+  "sources": [
+   "https://www.uefa.com/news-media/news/0197-0e6a7804e8d8-819f7d62dff9-1000--dundee-in-administration/",
+   "https://dundeefc.co.uk/club/history/our-story/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "dundee-administration-sport-6-2003-11-24",
+  "owner": "administration-sport-6",
+  "target_type": "club",
+  "target": "dundee",
+  "pct": null,
+  "control": true,
+  "start": "2003-11-24",
+  "end": "2011-05",
+  "vehicle": null,
+  "sources": [
+   "https://www.uefa.com/news-media/news/0197-0e6a7804e8d8-819f7d62dff9-1000--dundee-in-administration/",
+   "https://dundeefc.co.uk/club/history/our-story/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "dundee-united-jim-mclean-pre2000",
+  "owner": "jim-mclean",
+  "target_type": "club",
+  "target": "dundee-united",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2002-09",
+  "vehicle": null,
+  "sources": [
+   "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "dundee-united-eddie-thompson-2002-09",
+  "owner": "eddie-thompson",
+  "target_type": "club",
+  "target": "dundee-united",
+  "pct": null,
+  "control": true,
+  "start": "2002-09",
+  "end": "2008",
+  "vehicle": null,
+  "sources": [
+   "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "falkirk-major-shareholders-group-pre2000",
+  "owner": "major-shareholders-group",
+  "target_type": "club",
+  "target": "falkirk",
+  "pct": 62,
+  "control": true,
+  "start": null,
+  "end": "2021",
+  "vehicle": null,
+  "sources": [
+   "https://www.falkirkfc.co.uk/wp-content/uploads/2019/01/FFC-Fan-Ownership-QA.pdf"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "kilmarnock-john-michael-johnston-pre2000",
+  "owner": "john-michael-johnston",
+  "target_type": "club",
+  "target": "kilmarnock",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2019-03-15",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "kilmarnock-billy-bowie-special-projects-limited-2019-06-26",
+  "owner": "billy-bowie-special-projects-limited",
+  "target_type": "club",
+  "target": "kilmarnock",
+  "pct": null,
+  "control": true,
+  "start": "2019-06-26",
+  "end": "2021-05-21",
+  "vehicle": null,
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "st-mirren-stewart-gilmour-and-consortium-pre2000",
+  "owner": "stewart-gilmour-and-consortium",
+  "target_type": "club",
+  "target": "st-mirren",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2016-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.stmirren.com/club/about"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "st-mirren-gordon-scott-2016-07",
+  "owner": "gordon-scott",
+  "target_type": "club",
+  "target": "st-mirren",
+  "pct": null,
+  "control": true,
+  "start": "2016-07",
+  "end": "2021-07",
+  "vehicle": null,
+  "sources": [
+   "https://www.stmirren.com/club/about",
+   "https://find-and-update.company-information.service.gov.uk/company/SC005773/persons-with-significant-control"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "bologna-giuseppe-gazzoni-frascara-1993",
+  "owner": "giuseppe-gazzoni-frascara",
+  "target_type": "club",
+  "target": "bologna",
+  "pct": null,
+  "control": true,
+  "start": "1993",
+  "end": "2005",
+  "vehicle": null,
+  "sources": [
+   "https://www.bolognafc.it/en/history-2/"
+  ],
+  "confidence": "C",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "cagliari-massimo-cellino-1992",
+  "owner": "massimo-cellino",
+  "target_type": "club",
+  "target": "cagliari",
+  "pct": 100,
+  "control": true,
+  "start": "1992",
+  "end": "2014-06-11",
+  "vehicle": null,
+  "sources": [
+   "https://www.ansa.it/sito/notizie/sport/calcio/2014/06/11/cagliari-firmata-la-cessione-a-giulini_bcb9a21d-bb35-40cb-82fa-be4eb8597fcd.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03"
+ },
+ {
+  "id": "frosinone-rosettano-navarra-pre2000",
+  "owner": "rosettano-navarra",
+  "target_type": "club",
+  "target": "frosinone",
+  "pct": null,
+  "control": true,
+  "start": null,
+  "end": "2003",
+  "vehicle": null,
+  "sources": [
+   "https://www.frosinonecalcio.com/la-storia/"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "last_checked": "2026-12-03",
+  "pre2000": true
+ },
+ {
+  "id": "lazio-sergio-cragnotti-cirio-group-1992",
+  "owner": "sergio-cragnotti-cirio-group",
+  "target_type": "club",
+  "target": "lazio",
+  "pct": null,
+  "control": true,
+  "start": "1992",
+  "end": "2002",
+  "vehicle": null,
+  "sources": [
+   "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
   ],
   "confidence": "B",
   "verification": "to_verify",

@@ -10034,5 +10034,311 @@
    "en": "Price not disclosed.",
    "it": ""
   }
+ },
+ {
+  "id": "sheffutd-2013-09-h0",
+  "date": "2013-09",
+  "club": "sheffutd",
+  "buyer": [],
+  "seller": [
+   "Kevin McCabe / Scarborough Group"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 10000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Initial investment in exchange for 50% ownership.",
+   "it": ""
+  }
+ },
+ {
+  "id": "sheffutd-2019-09-h1",
+  "date": "2019-09",
+  "club": "sheffutd",
+  "buyer": [],
+  "seller": [
+   "Kevin McCabe / Scarborough Group"
+  ],
+  "stake_pct": 50,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 5000000,
+   "currency": "GBP"
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle",
+   "https://www.judiciary.uk/wp-content/uploads/2023/05/Sheffield-United-v-SW-judgment-FINAL.pdf"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Court-ordered acquisition of McCabe's remaining shares.",
+   "it": ""
+  }
+ },
+ {
+  "id": "southampton-2009-07-h0",
+  "date": "2009-07",
+  "club": "southampton",
+  "buyer": [
+   "markus-liebherr"
+  ],
+  "seller": [
+   "Administration"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Acquisition out of administration.",
+   "it": ""
+  }
+ },
+ {
+  "id": "southampton-2017-08-h1",
+  "date": "2017-08",
+  "club": "southampton",
+  "buyer": [],
+  "seller": [
+   "Katharina Liebherr"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/history",
+   "https://www.bbc.co.uk/sport/football/59866024"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Acquisition of controlling interest.",
+   "it": ""
+  }
+ },
+ {
+  "id": "southampton-2022-01-04-h2",
+  "date": "2022-01-04",
+  "club": "southampton",
+  "buyer": [
+   "sportrepublic"
+  ],
+  "seller": [
+   "Gao Jisheng"
+  ],
+  "stake_pct": 80,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.southamptonfc.com/en/2010s-to-present-day",
+   "https://www.bbc.co.uk/sport/football/59866024"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Purchase of Gao's controlling shareholding.",
+   "it": ""
+  }
+ },
+ {
+  "id": "stoke-2005-h0",
+  "date": "2005",
+  "club": "stoke",
+  "buyer": [],
+  "seller": [
+   "Stoke Holding / Icelandic consortium"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": 1700000,
+   "currency": "GBP"
+  },
+  "includes_debt": true,
+  "structure": null,
+  "sources": [
+   "https://www.staffs.ac.uk/about/honorary-graduates/peter-coates"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Reported £1.7m purchase price plus £3.3m to cancel club debts. Exact shareholding acquired is not established by this source.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wba-2016-06-24-h0",
+  "date": "2016-06-24",
+  "club": "wba",
+  "buyer": [],
+  "seller": [
+   "Jeremy Peace"
+  ],
+  "stake_pct": 88,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.wba.co.uk/news/2016/august/full-statement-on-albion-takeover"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Agreement dated 24 June 2016, publicly announced on 5 August 2016. Financial terms confidential.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wolves-2016-07-21-h0",
+  "date": "2016-07-21",
+  "club": "wolves",
+  "buyer": [],
+  "seller": [
+   "Steve Morgan / Bridgemere Group"
+  ],
+  "stake_pct": 100,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.wolves.co.uk/news/club/2016072016-fosun-group-takes-over-wolves/"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Club statement confirms transfer of 100% ownership. Price confidential.",
+   "it": ""
+  }
+ },
+ {
+  "id": "wrexham-2021-02-09-h0",
+  "date": "2021-02-09",
+  "club": "wrexham",
+  "buyer": [],
+  "seller": [
+   "Wrexham Supporters Trust"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Formal completion of takeover.",
+   "it": ""
+  }
+ },
+ {
+  "id": "dundee-united-2002-09-h0",
+  "date": "2002-09",
+  "club": "dundee-united",
+  "buyer": [
+   "eddie-thompson"
+  ],
+  "seller": [
+   "Jim McLean"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+  ],
+  "confidence": "B",
+  "verification": "to_verify",
+  "note": {
+   "en": "Acquired McLean's shares and reached majority ownership during September 2002.",
+   "it": ""
+  }
+ },
+ {
+  "id": "st-mirren-2021-07-h0",
+  "date": "2021-07",
+  "club": "st-mirren",
+  "buyer": [],
+  "seller": [
+   "Gordon Scott"
+  ],
+  "stake_pct": null,
+  "price_eur": null,
+  "implied_value_eur": null,
+  "price_original": {
+   "amount": null,
+   "currency": null
+  },
+  "includes_debt": null,
+  "structure": null,
+  "sources": [
+   "https://www.stmirren.com/club/about"
+  ],
+  "confidence": "A",
+  "verification": "to_verify",
+  "note": {
+   "en": "Acquisition of the remaining shareholding, resulting in 51% fan ownership.",
+   "it": ""
+  }
  }
 ]

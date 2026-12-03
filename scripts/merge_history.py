@@ -25,7 +25,8 @@ def slug(s):
 def yr(d, pre=False):
     if not d: return None
     if d == "pre-2000": return 1999
-    return int(str(d)[:4])
+    m = re.match(r"\d{4}", str(d))
+    return int(m.group()) if m else None
 
 def clean(t):
     t = t[:t.rindex("}") + 1]
@@ -59,16 +60,17 @@ def main(path, apply):
         for h in c.get("history", []):
             if not h.get("sources"): continue
             pre = h.get("start") == "pre-2000"
-            start = None if pre else (h.get("start") or None)
+            start = None if pre else (h.get("start") if yr(h.get("start")) else None)
             if not h.get("end"):
                 cur = [s for s in ctl() if not s["end"]]
                 if not cur: log.append(f"{cid}: no current controller, research says {h['owner_name']}  -> review"); continue
                 s = cur[0]
-                if not s["start"] and not s.get("pre2000"):
+                same_owner = slug(re.split(r"[(,/]", h["owner_name"])[0])[:8] in slug(ob[s["owner"]]["name"])
+                if same_owner and not s["start"] and not s.get("pre2000"):
                     if pre: s["pre2000"] = True
                     elif start: s["start"] = start
                     if pre or start: log.append(f"{cid}: current {ob[s['owner']]['name'][:35]} start := {h['start']}")
-                if slug(re.split(r"[(,/]", h["owner_name"])[0])[:8] not in slug(ob[s["owner"]]["name"]):
+                if not same_owner:
                     log.append(f"{cid}: CHECK current is '{ob[s['owner']]['name'][:40]}', research says '{h['owner_name'][:50]}'")
                 continue
             ey, sy = yr(h["end"]), yr(h.get("start"))

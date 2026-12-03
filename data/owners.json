@@ -8332,5 +8332,221 @@
    "en": "",
    "it": ""
   }
+ },
+ {
+  "id": "kevin-mccabe-scarborough-group",
+  "name": "Kevin McCabe / Scarborough Group",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "markus-liebherr",
+  "name": "Markus Liebherr",
+  "type": "entrepreneur",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "katharina-liebherr",
+  "name": "Katharina Liebherr",
+  "type": "entrepreneur",
+  "hq_country": "CHE",
+  "ubo_country": "CHE",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gao-jisheng-lander-sports-development",
+  "name": "Gao Jisheng / Lander Sports Development",
+  "type": "entrepreneur",
+  "hq_country": "CHN",
+  "ubo_country": "CHN",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jeremy-peace",
+  "name": "Jeremy Peace",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "steve-morgan-bridgemere-group",
+  "name": "Steve Morgan / Bridgemere Group",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "wrexham-supporters-trust",
+  "name": "Wrexham Supporters Trust",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jimmy-marr-and-peter-marr",
+  "name": "Jimmy Marr and Peter Marr",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "jim-mclean",
+  "name": "Jim McLean",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "eddie-thompson",
+  "name": "Eddie Thompson",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "major-shareholders-group",
+  "name": "Major Shareholders Group",
+  "type": "members",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "john-michael-johnston",
+  "name": "John Michael Johnston",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "billy-bowie-special-projects-limited",
+  "name": "Billy Bowie Special Projects Limited",
+  "type": "corporate",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "stewart-gilmour-and-consortium",
+  "name": "Stewart Gilmour and consortium",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "gordon-scott",
+  "name": "Gordon Scott",
+  "type": "entrepreneur",
+  "hq_country": "GBR",
+  "ubo_country": "GBR",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "giuseppe-gazzoni-frascara",
+  "name": "Giuseppe Gazzoni Frascara",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "rosettano-navarra",
+  "name": "Rosettano Navarra",
+  "type": "entrepreneur",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
+ },
+ {
+  "id": "sergio-cragnotti-cirio-group",
+  "name": "Sergio Cragnotti / Cirio Group",
+  "type": "corporate",
+  "hq_country": "ITA",
+  "ubo_country": "ITA",
+  "state_link": null,
+  "note": {
+   "en": "",
+   "it": ""
+  }
  }
 ]

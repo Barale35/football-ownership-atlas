@@ -1,0 +1,1471 @@
+{
+  "scope": "Ownership history since 2000",
+  "researched_on": "2026-12-03",
+  "researched_by": "GPT-6",
+  "browsing": true,
+  "clubs": [
+    {
+      "id": "sheffutd",
+      "name": "Sheffield United FC",
+      "history": [
+        {
+          "owner_name": "Kevin McCabe / Scarborough Group",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2019-09",
+          "pct": null,
+          "sources": [
+            "https://www.bailii.org/ew/cases/EWHC/Ch/2019/2322.html",
+            "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+          ],
+          "confidence": "A",
+          "note": "McCabe had effective control through Scarborough Group by approximately 2003. Prince Abdullah acquired 50% in 2013, creating joint ownership. The High Court judgment ultimately required McCabe to sell his remaining stake."
+        },
+        {
+          "owner_name": "Prince Abdullah bin Mosaad bin Abdulaziz Al Saud / UTB LLC",
+          "owner_type": "individual",
+          "ubo_country": "SAU",
+          "start": "2019-09",
+          "end": null,
+          "pct": 100,
+          "sources": [
+            "https://www.judiciary.uk/wp-content/uploads/2023/05/Sheffield-United-v-SW-judgment-FINAL.pdf",
+            "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+          ],
+          "confidence": "A",
+          "note": "Acquired McCabe's remaining 50% following the 2019 High Court judgment. The judgment records Prince Abdullah as the club's owner."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2013-09",
+          "buyer": "Prince Abdullah bin Mosaad bin Abdulaziz Al Saud",
+          "seller": "Kevin McCabe / Scarborough Group",
+          "stake_pct": 50,
+          "price_eur": null,
+          "price_original": {
+            "amount": 10000000,
+            "currency": "GBP"
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle"
+          ],
+          "confidence": "B",
+          "note": "Initial investment in exchange for 50% ownership."
+        },
+        {
+          "date": "2019-09",
+          "buyer": "Prince Abdullah bin Mosaad bin Abdulaziz Al Saud",
+          "seller": "Kevin McCabe / Scarborough Group",
+          "stake_pct": 50,
+          "price_eur": null,
+          "price_original": {
+            "amount": 5000000,
+            "currency": "GBP"
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.theguardian.com/football/2020/feb/03/sheffield-united-prince-abdullah-kevin-mccabe-bitter-battle",
+            "https://www.judiciary.uk/wp-content/uploads/2023/05/Sheffield-United-v-SW-judgment-FINAL.pdf"
+          ],
+          "confidence": "A",
+          "note": "Court-ordered acquisition of McCabe's remaining shares."
+        }
+      ]
+    },
+    {
+      "id": "southampton",
+      "name": "Southampton FC",
+      "history": [
+        {
+          "owner_name": "Administration",
+          "owner_type": "other",
+          "ubo_country": "",
+          "start": "2009-04",
+          "end": "2009-07",
+          "pct": null,
+          "sources": [
+            "https://www.southamptonfc.com/en/history"
+          ],
+          "confidence": "B",
+          "note": "Club entered administration before Markus Liebherr's acquisition."
+        },
+        {
+          "owner_name": "Markus Liebherr",
+          "owner_type": "individual",
+          "ubo_country": "CHE",
+          "start": "2009-07",
+          "end": "2010-08",
+          "pct": 100,
+          "sources": [
+            "https://www.southamptonfc.com/en/history"
+          ],
+          "confidence": "A",
+          "note": "Purchased Southampton out of administration in summer 2009."
+        },
+        {
+          "owner_name": "Katharina Liebherr",
+          "owner_type": "individual",
+          "ubo_country": "CHE",
+          "start": "2010-08",
+          "end": "2017-08",
+          "pct": 100,
+          "sources": [
+            "https://www.southamptonfc.com/en/history",
+            "https://www.bbc.co.uk/sport/football/59866024"
+          ],
+          "confidence": "A",
+          "note": "Inherited control following the death of Markus Liebherr."
+        },
+        {
+          "owner_name": "Gao Jisheng / Lander Sports Development",
+          "owner_type": "individual",
+          "ubo_country": "CHN",
+          "start": "2017-08",
+          "end": "2022-01-04",
+          "pct": 80,
+          "sources": [
+            "https://www.southamptonfc.com/en/history",
+            "https://www.bbc.co.uk/sport/football/59866024"
+          ],
+          "confidence": "A",
+          "note": "Acquired controlling interest. Katharina Liebherr retained 20%."
+        },
+        {
+          "owner_name": "Sport Republic / Dragan Solak",
+          "owner_type": "corporate",
+          "ubo_country": "SRB",
+          "start": "2022-01-04",
+          "end": null,
+          "pct": 80,
+          "sources": [
+            "https://www.southamptonfc.com/en/2010s-to-present-day",
+            "https://www.bbc.co.uk/sport/football/59866024"
+          ],
+          "confidence": "A",
+          "note": "Sport Republic acquired Gao's 80% stake. Katharina Liebherr retained a minority shareholding."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2009-07",
+          "buyer": "Markus Liebherr",
+          "seller": "Administration",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.southamptonfc.com/en/history"
+          ],
+          "confidence": "A",
+          "note": "Acquisition out of administration."
+        },
+        {
+          "date": "2017-08",
+          "buyer": "Gao Jisheng",
+          "seller": "Katharina Liebherr",
+          "stake_pct": 80,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.southamptonfc.com/en/history",
+            "https://www.bbc.co.uk/sport/football/59866024"
+          ],
+          "confidence": "A",
+          "note": "Acquisition of controlling interest."
+        },
+        {
+          "date": "2022-01-04",
+          "buyer": "Sport Republic",
+          "seller": "Gao Jisheng",
+          "stake_pct": 80,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.southamptonfc.com/en/2010s-to-present-day",
+            "https://www.bbc.co.uk/sport/football/59866024"
+          ],
+          "confidence": "A",
+          "note": "Purchase of Gao's controlling shareholding."
+        }
+      ]
+    },
+    {
+      "id": "stoke",
+      "name": "Stoke City FC",
+      "history": [
+        {
+          "owner_name": "Icelandic consortium / Stoke Holding",
+          "owner_type": "corporate",
+          "ubo_country": "ISL",
+          "start": "1999",
+          "end": "2005",
+          "pct": 66,
+          "sources": [
+            "https://www.staffs.ac.uk/about/honorary-graduates/peter-coates"
+          ],
+          "confidence": "B",
+          "note": "Acquired 66% of the club in 1999. Exact ownership transition date requires verification."
+        },
+        {
+          "owner_name": "Peter Coates / bet365 Group",
+          "owner_type": "family",
+          "ubo_country": "GBR",
+          "start": "2005",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://www.staffs.ac.uk/about/honorary-graduates/peter-coates"
+          ],
+          "confidence": "B",
+          "note": "Coates returned as chairman in 2005, purchasing the club and settling outstanding debts. Exact shareholding percentage and transaction structure require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2005",
+          "buyer": "Peter Coates",
+          "seller": "Stoke Holding / Icelandic consortium",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": 1700000,
+            "currency": "GBP"
+          },
+          "includes_debt": true,
+          "sources": [
+            "https://www.staffs.ac.uk/about/honorary-graduates/peter-coates"
+          ],
+          "confidence": "B",
+          "note": "Reported £1.7m purchase price plus £3.3m to cancel club debts. Exact shareholding acquired is not established by this source."
+        }
+      ]
+    },
+    {
+      "id": "watford",
+      "name": "Watford FC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Ownership sequence from the pre-2000 Elton John / Laurence Bassini period through the Pozzo acquisition in 2012 requires primary-source verification.",
+        "Verify the precise acquisition date, stake and current ultimate controlling persons of the Pozzo ownership structure."
+      ]
+    },
+    {
+      "id": "wba",
+      "name": "West Bromwich Albion FC",
+      "history": [
+        {
+          "owner_name": "Jeremy Peace",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2002",
+          "end": "2016-08",
+          "pct": null,
+          "sources": [
+            "https://www.wba.co.uk/club/history/club-history",
+            "https://find-and-update.company-information.service.gov.uk/company/05244584/filing-history/MTU5MjAwMTk4YWRpcXprY3g/document#page=9"
+          ],
+          "confidence": "A",
+          "note": "Became chairman in June 2002. The exact date when he obtained effective control requires additional verification."
+        },
+        {
+          "owner_name": "Guochuan Lai / Yunyi Guokai (Shanghai) Sports Development",
+          "owner_type": "corporate",
+          "ubo_country": "CHN",
+          "start": "2016-08",
+          "end": null,
+          "pct": 88,
+          "sources": [
+            "https://www.wba.co.uk/news/2016/august/full-statement-on-albion-takeover"
+          ],
+          "confidence": "A",
+          "note": "Acquired the holding company owning approximately 88% of the club's parent entity. Subsequent financial distress and any later change of control require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-06-24",
+          "buyer": "Yunyi Guokai (Shanghai) Sports Development Limited / Guochuan Lai",
+          "seller": "Jeremy Peace",
+          "stake_pct": 88,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.wba.co.uk/news/2016/august/full-statement-on-albion-takeover"
+          ],
+          "confidence": "A",
+          "note": "Agreement dated 24 June 2016, publicly announced on 5 August 2016. Financial terms confidential."
+        }
+      ]
+    },
+    {
+      "id": "wolves",
+      "name": "Wolverhampton Wanderers FC",
+      "history": [
+        {
+          "owner_name": "Steve Morgan / Bridgemere Group",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2007",
+          "end": "2016-07-21",
+          "pct": 100,
+          "sources": [
+            "https://www.wolves.co.uk/news/club/2016072016-fosun-group-takes-over-wolves/"
+          ],
+          "confidence": "A",
+          "note": "Morgan owned Wolves for nine years before the transfer to Fosun."
+        },
+        {
+          "owner_name": "Fosun Group / Guo Guangchang",
+          "owner_type": "corporate",
+          "ubo_country": "CHN",
+          "start": "2016-07-21",
+          "end": null,
+          "pct": 100,
+          "sources": [
+            "https://www.wolves.co.uk/news/club/2016072016-fosun-group-takes-over-wolves/"
+          ],
+          "confidence": "A",
+          "note": "Acquired 100% of Wolves and its assets. Financial terms were confidential."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2016-07-21",
+          "buyer": "Fosun Group",
+          "seller": "Steve Morgan / Bridgemere Group",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.wolves.co.uk/news/club/2016072016-fosun-group-takes-over-wolves/"
+          ],
+          "confidence": "A",
+          "note": "Club statement confirms transfer of 100% ownership. Price confidential."
+        }
+      ]
+    },
+    {
+      "id": "wrexham",
+      "name": "Wrexham AFC",
+      "history": [
+        {
+          "owner_name": "Wrexham Supporters Trust",
+          "owner_type": "members",
+          "ubo_country": "GBR",
+          "start": "2011",
+          "end": "2021-02-09",
+          "pct": 100,
+          "sources": [
+            "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
+          ],
+          "confidence": "B",
+          "note": "Supporters Trust ownership period before the Reynolds and McElhenney acquisition. The exact beginning of the Trust's controlling ownership requires verification."
+        },
+        {
+          "owner_name": "Ryan Reynolds and Rob McElhenney / Wrexham AFC Holdings",
+          "owner_type": "individual",
+          "ubo_country": "USA",
+          "start": "2021-02-09",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
+          ],
+          "confidence": "B",
+          "note": "Takeover formally completed on 9 February 2021 following Supporters Trust approval in November 2020. Exact ownership split and subsequent investor dilution require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2021-02-09",
+          "buyer": "Ryan Reynolds and Rob McElhenney",
+          "seller": "Wrexham Supporters Trust",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.bbc.co.uk/sport/football/articles/cq84pyw2gv7o"
+          ],
+          "confidence": "B",
+          "note": "Formal completion of takeover."
+        }
+      ]
+    },
+    {
+      "id": "aberdeen",
+      "name": "Aberdeen FC",
+      "history": [
+        {
+          "owner_name": "Stewart Milne / Stewart Milne Group",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "1997",
+          "end": "2019-12-16",
+          "pct": null,
+          "sources": [
+            "https://www.afc.co.uk/en/news/changes-at-the-top-mark-new-chapter-for-the-dons",
+            "https://www.afc.co.uk/en/news/the-116th-aberdeen-fc-annual-general-meeting"
+          ],
+          "confidence": "B",
+          "note": "Milne led the club for 22 years and handed over the chairmanship to Dave Cormack in December 2019. The transfer of effective majority control and exact shareholding require verification."
+        },
+        {
+          "owner_name": "Dave Cormack",
+          "owner_type": "individual",
+          "ubo_country": "USA",
+          "start": "2019-12-16",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://www.afc.co.uk/en/news/changes-at-the-top-mark-new-chapter-for-the-dons",
+            "https://www.afc.co.uk/en/news/the-116th-aberdeen-fc-annual-general-meeting"
+          ],
+          "confidence": "B",
+          "note": "Became chairman following restructuring and new investment. Chairman succession alone does not establish majority share ownership; the exact controlling shareholder structure remains to be verified."
+        }
+      ],
+      "deals": [],
+      "open_questions": [
+        "Determine the precise date and percentage of Cormack's investment and whether control transferred from Milne at the December 2019 AGM."
+      ]
+    },
+    {
+      "id": "celtic",
+      "name": "Celtic FC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Verify the controlling shareholder structure since 2000, including the role and voting influence of Dermot Desmond.",
+        "Distinguish the largest shareholder from the ultimate controlling person and verify any changes in voting arrangements."
+      ]
+    },
+    {
+      "id": "dundee",
+      "name": "Dundee FC",
+      "history": [
+        {
+          "owner_name": "Jimmy Marr and Peter Marr",
+          "owner_type": "family",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2003-11-24",
+          "pct": null,
+          "sources": [
+            "https://www.uefa.com/news-media/news/0197-0e6a7804e8d8-819f7d62dff9-1000--dundee-in-administration/",
+            "https://dundeefc.co.uk/club/history/our-story/"
+          ],
+          "confidence": "A",
+          "note": "Marr family ownership before the club entered administration."
+        },
+        {
+          "owner_name": "Administration",
+          "owner_type": "other",
+          "ubo_country": "GBR",
+          "start": "2003-11-24",
+          "end": "2011-05",
+          "pct": null,
+          "sources": [
+            "https://www.uefa.com/news-media/news/0197-0e6a7804e8d8-819f7d62dff9-1000--dundee-in-administration/",
+            "https://dundeefc.co.uk/club/history/our-story/"
+          ],
+          "confidence": "A",
+          "note": "Joint administrators appointed from Ernst & Young. Exact date of the end of administration requires verification."
+        },
+        {
+          "owner_name": "Football Partners Scotland consortium / Tim Keyes and partners",
+          "owner_type": "corporate",
+          "ubo_country": "USA",
+          "start": "2013",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://dundeefc.co.uk/news/club-statement-11/"
+          ],
+          "confidence": "B",
+          "note": "Football Partners Scotland took control in 2013. Bill Colvin and other consortium members were involved. Tim Keyes subsequently joined the board. The 2011–2013 ownership transition is not fully reconstructed."
+        }
+      ],
+      "deals": [],
+      "open_questions": [
+        "The club's official statement says Colvin and his wife became shareholders in May 2011 to assist with exiting administration. The exact administrator exit date and ownership between 2011 and 2013 require verification.",
+        "Verify the current ultimate beneficial ownership of the Football Partners Scotland / Keyes structure."
+      ]
+    },
+    {
+      "id": "dundee-united",
+      "name": "Dundee United FC",
+      "history": [
+        {
+          "owner_name": "Jim McLean",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2002-09",
+          "pct": null,
+          "sources": [
+            "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+          ],
+          "confidence": "B",
+          "note": "Thompson acquired McLean's shares in September 2002."
+        },
+        {
+          "owner_name": "Eddie Thompson",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2002-09",
+          "end": "2008",
+          "pct": null,
+          "sources": [
+            "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+          ],
+          "confidence": "B",
+          "note": "Acquired a majority shareholding by the end of September 2002. End date and subsequent succession require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2002-09",
+          "buyer": "Eddie Thompson",
+          "seller": "Jim McLean",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.dundeeunitedfc.co.uk/news/2566/CHAIRMAN-LOSES-BATTLE.html"
+          ],
+          "confidence": "B",
+          "note": "Acquired McLean's shares and reached majority ownership during September 2002."
+        }
+      ],
+      "open_questions": [
+        "Reconstruct the succession after Eddie Thompson's death in 2008, including Stephen Thompson and subsequent fan ownership or investment arrangements."
+      ]
+    },
+    {
+      "id": "falkirk",
+      "name": "Falkirk FC",
+      "history": [
+        {
+          "owner_name": "Major Shareholders Group",
+          "owner_type": "members",
+          "ubo_country": "GBR",
+          "start": "pre-2019",
+          "end": "2021",
+          "pct": 62,
+          "sources": [
+            "https://www.falkirkfc.co.uk/wp-content/uploads/2019/01/FFC-Fan-Ownership-QA.pdf"
+          ],
+          "confidence": "B",
+          "note": "The Major Shareholders Group held approximately 62% before the ownership restructuring. Exact original control start date requires verification."
+        },
+        {
+          "owner_name": "Falkirk shareholders' consortium / Patrons Group / Falkirk Supporters' Society",
+          "owner_type": "members",
+          "ubo_country": "GBR",
+          "start": "2021",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://falkirkfc.co.uk/agm-update-october-2023/",
+            "https://find-and-update.company-information.service.gov.uk/company/SC005854/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "The club described itself as fan-owned and fan-run in October 2023. Ownership is distributed among large, medium and small shareholders. The Supporters' Society held 25% in the reported structure."
+        }
+      ],
+      "deals": [],
+      "open_questions": [
+        "Verify the exact date in 2021 when the new distributed ownership structure became effective.",
+        "The 2023 ownership distribution does not establish a single majority controller. The current structure requires checking against the latest accounts and Companies House filings."
+      ]
+    },
+    {
+      "id": "hearts",
+      "name": "Heart of Midlothian FC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Reconstruct Vladimir Romanov's control, the administration period and the subsequent Ann Budge / Foundation of Hearts transition.",
+        "Verify the date when the Foundation of Hearts became the controlling shareholder and the exact legal structure of the transfer."
+      ]
+    },
+    {
+      "id": "hibernian",
+      "name": "Hibernian FC",
+      "history": [
+        {
+          "owner_name": "Sir Tom Farmer",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2019",
+          "pct": null,
+          "sources": [
+            "https://hiberniandirect.co.uk/pages/about-us"
+          ],
+          "confidence": "B",
+          "note": "Farmer rescued the club in 1991 and retained ownership until the 2019 transaction. Exact ownership percentage and structure require verification."
+        },
+        {
+          "owner_name": "Ron Gordon / Gordon family",
+          "owner_type": "family",
+          "ubo_country": "USA",
+          "start": "2019",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://hiberniandirect.co.uk/pages/about-us"
+          ],
+          "confidence": "B",
+          "note": "Ron Gordon became majority shareholder in 2019 after purchasing shares from Sir Tom Farmer and Rod Petrie. Following his death in February 2023, his family retained control."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2019",
+          "buyer": "Ron Gordon",
+          "seller": "Sir Tom Farmer and Rod Petrie",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://hiberniandirect.co.uk/pages/about-us"
+          ],
+          "confidence": "B",
+          "note": "Acquisition of majority shareholding."
+        }
+      ]
+    },
+    {
+      "id": "kilmarnock",
+      "name": "Kilmarnock FC",
+      "history": [
+        {
+          "owner_name": "John Michael Johnston",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2019-03-15",
+          "pct": null,
+          "sources": [
+            "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Companies House records his significant control ending on 15 March 2019. The available record establishes a significant minority holding, not sole control."
+        },
+        {
+          "owner_name": "William Davidson Bowie",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2016-04-06",
+          "end": "2019-06-26",
+          "pct": null,
+          "sources": [
+            "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Companies House records Bowie as holding between 50% and 75% of shares and votes."
+        },
+        {
+          "owner_name": "Billy Bowie Special Projects Limited",
+          "owner_type": "corporate",
+          "ubo_country": "GBR",
+          "start": "2019-06-26",
+          "end": "2021-05-21",
+          "pct": null,
+          "sources": [
+            "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Companies House records more than 50% but less than 75% of shares and votes."
+        },
+        {
+          "owner_name": "Bowie Ventures Limited / Billy Bowie",
+          "owner_type": "corporate",
+          "ubo_country": "GBR",
+          "start": "2021-05-21",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://find-and-update.company-information.service.gov.uk/company/SC006219/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Active significant controller according to Companies House, holding more than 50% but less than 75% of shares and voting rights."
+        }
+      ],
+      "deals": [],
+      "open_questions": [
+        "The PSC history records overlapping significant control for Johnston and Bowie. The exact transfer of effective control cannot be inferred solely from these records."
+      ]
+    },
+    {
+      "id": "motherwell",
+      "name": "Motherwell FC",
+      "history": [
+        {
+          "owner_name": "John Boyle",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2002",
+          "end": "2015-01",
+          "pct": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "Boyle took control before the 2002 administration. He subsequently agreed to transfer his majority shareholding to supporters."
+        },
+        {
+          "owner_name": "Administration",
+          "owner_type": "other",
+          "ubo_country": "GBR",
+          "start": "2002-04",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "The club entered administration in April 2002. The precise start and end dates of administration and its relationship with Boyle's ownership require verification."
+        },
+        {
+          "owner_name": "Les Hutchison",
+          "owner_type": "individual",
+          "ubo_country": "BRB",
+          "start": "2015-01",
+          "end": "2016-10",
+          "pct": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "Bought Boyle's shares for £1 in January 2015 on the condition that he would transfer them to the Well Society once the club was stable."
+        },
+        {
+          "owner_name": "Well Society",
+          "owner_type": "members",
+          "ubo_country": "GBR",
+          "start": "2016-10",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "Completed the acquisition of the majority shareholding in October 2016, becoming the controlling supporters' organisation."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2015-01",
+          "buyer": "Les Hutchison",
+          "seller": "John Boyle",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": 1,
+            "currency": "GBP"
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "Acquisition of Boyle's shares for £1, with an undertaking to transfer them to the Well Society."
+        },
+        {
+          "date": "2016-10",
+          "buyer": "Well Society",
+          "seller": "Les Hutchison",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://scottishfootballhistory.scot/clubs/motherwell/the-well-society/"
+          ],
+          "confidence": "B",
+          "note": "Transfer of the majority shareholding to the supporters' society."
+        }
+      ],
+      "open_questions": [
+        "The administration and John Boyle ownership periods overlap in the available historical account. Exact legal ownership during administration needs confirmation."
+      ]
+    },
+    {
+      "id": "rangers",
+      "name": "Rangers FC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Full ownership sequence requires primary documentation: David Murray, Craig Whyte, administration and liquidation, Charles Green / Sevco, subsequent shareholder changes and current controlling shareholders.",
+        "Distinguish ownership of the old operating company from ownership of the successor company and football club.",
+        "Verify current voting control and any recent US investment or consortium transactions."
+      ]
+    },
+    {
+      "id": "st-johnstone",
+      "name": "St Johnstone FC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Verify the full Geoff Brown ownership period and the date and terms of the transition to Adam Webb.",
+        "Verify current controlling shareholding and the ultimate beneficial owner."
+      ]
+    },
+    {
+      "id": "st-mirren",
+      "name": "St Mirren FC",
+      "history": [
+        {
+          "owner_name": "Stewart Gilmour and consortium",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "pre-2000",
+          "end": "2016-07",
+          "pct": null,
+          "sources": [
+            "https://www.stmirren.com/club/about"
+          ],
+          "confidence": "B",
+          "note": "Gilmour was the long-standing chairman before the transition to Gordon Scott. Exact controlling shareholding history requires verification."
+        },
+        {
+          "owner_name": "Gordon Scott",
+          "owner_type": "individual",
+          "ubo_country": "GBR",
+          "start": "2016-07",
+          "end": "2021-07",
+          "pct": null,
+          "sources": [
+            "https://www.stmirren.com/club/about",
+            "https://find-and-update.company-information.service.gov.uk/company/SC005773/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Acquired control in 2016. SMiSA completed its majority acquisition in July 2021."
+        },
+        {
+          "owner_name": "SMiSA / St Mirren Independent Supporters Association",
+          "owner_type": "members",
+          "ubo_country": "GBR",
+          "start": "2021-07",
+          "end": null,
+          "pct": 51,
+          "sources": [
+            "https://www.stmirren.com/club/about",
+            "https://find-and-update.company-information.service.gov.uk/company/SC005773/persons-with-significant-control"
+          ],
+          "confidence": "A",
+          "note": "Supporters' association acquired the remaining shares from Gordon Scott and became the 51% majority owner. Kibble holds 27%."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2021-07",
+          "buyer": "SMiSA",
+          "seller": "Gordon Scott",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.stmirren.com/club/about"
+          ],
+          "confidence": "A",
+          "note": "Acquisition of the remaining shareholding, resulting in 51% fan ownership."
+        }
+      ],
+      "open_questions": [
+        "The 2024 Companies House PSC record identifies a significant controller in a different legal capacity. The current legal structure and relationship between SMiSA and the registered controlling entity require reconciliation."
+      ]
+    },
+    {
+      "id": "atalanta",
+      "name": "Atalanta BC",
+      "history": [
+        {
+          "owner_name": "Percassi family / Odissea Srl",
+          "owner_type": "family",
+          "ubo_country": "ITA",
+          "start": "2010",
+          "end": "2022-02",
+          "pct": null,
+          "sources": [
+            "https://ea.atalanta.it/news/atalanta-bc-press-release-19-february-2022/"
+          ],
+          "confidence": "B",
+          "note": "The Percassi family acquired control in 2010. The exact acquisition date and shareholding structure at the beginning of the period require verification."
+        },
+        {
+          "owner_name": "Stephen Pagliuca-led investor group and Percassi family",
+          "owner_type": "us_sports_group",
+          "ubo_country": "USA",
+          "start": "2022-02-19",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://ea.atalanta.it/news/atalanta-bc-press-release-19-february-2022/",
+            "https://www.calcioefinanza.it/2022/04/27/percassi-poteri-veto-atalanta-pagliuca/"
+          ],
+          "confidence": "A",
+          "note": "Pagliuca-led investors acquired 55% of La Dea Srl, which held approximately 86% of Atalanta. Percassi retained 45% of the subholding. The club announced an equal-partnership governance structure. Later restructuring and current exact percentages require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2022-02-19",
+          "buyer": "Stephen Pagliuca-led investor group",
+          "seller": "Percassi family",
+          "stake_pct": 55,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://ea.atalanta.it/news/atalanta-bc-press-release-19-february-2022/"
+          ],
+          "confidence": "A",
+          "note": "Acquisition of 55% of La Dea Srl, the subholding owning approximately 86% of Atalanta. The consideration is not disclosed in the official statement."
+        }
+      ],
+      "open_questions": [
+        "Verify the 2024 restructuring involving the Pagliuca-led group and additional investors, including the exact present-day UBO and percentages."
+      ]
+    },
+    {
+      "id": "bologna",
+      "name": "Bologna FC 1909",
+      "history": [
+        {
+          "owner_name": "Giuseppe Gazzoni Frascara",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "1993",
+          "end": "2005",
+          "pct": null,
+          "sources": [
+            "https://www.bolognafc.it/en/history-2/"
+          ],
+          "confidence": "C",
+          "note": "Historical ownership period requires confirmation from company and insolvency records."
+        },
+        {
+          "owner_name": "Administration / insolvency proceedings",
+          "owner_type": "other",
+          "ubo_country": "ITA",
+          "start": "2005",
+          "end": "2008",
+          "pct": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "The club underwent financial distress and ownership restructuring. Exact administration and liquidation dates need primary-source confirmation."
+        },
+        {
+          "owner_name": "Renato Cipollini / Menarini family",
+          "owner_type": "family",
+          "ubo_country": "ITA",
+          "start": "2008",
+          "end": "2010",
+          "pct": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "Historical ownership attribution and precise control dates require verification."
+        },
+        {
+          "owner_name": "Albano Guaraldi",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "2010",
+          "end": "2014-10-15",
+          "pct": null,
+          "sources": [
+            "https://www.bolognafc.it/en/history-2/"
+          ],
+          "confidence": "C",
+          "note": "Preceded the October 2014 acquisition by the North American investor group. Exact controlling shareholding requires verification."
+        },
+        {
+          "owner_name": "Joey Saputo / Saputo family",
+          "owner_type": "family",
+          "ubo_country": "CAN",
+          "start": "2014-10-15",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://www.bolognafc.it/en/history-2/",
+            "https://www.prnewswire.co.uk/news-releases/bologna-fc-1909-officially-announces-new-ownership-279455332.html"
+          ],
+          "confidence": "A",
+          "note": "Entered the club as part of a North American investor group in October 2014 and subsequently assumed complete control. The official club history identifies Saputo as the principal owner."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2014-10-15",
+          "buyer": "Joey Saputo and Joe Tacopina-led investor group",
+          "seller": "Albano Guaraldi / outgoing shareholders",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.prnewswire.co.uk/news-releases/bologna-fc-1909-officially-announces-new-ownership-279455332.html",
+            "https://www.bolognafc.it/en/history-2/"
+          ],
+          "confidence": "B",
+          "note": "Transaction officially completed on 15 October 2014. Saputo subsequently assumed complete control."
+        }
+      ],
+      "open_questions": [
+        "Reconstruct the 2005 insolvency and subsequent ownership changes from company filings and court records.",
+        "Determine the exact date when Saputo acquired complete control rather than simply entering the investor consortium."
+      ]
+    },
+    {
+      "id": "cagliari",
+      "name": "Cagliari Calcio",
+      "history": [
+        {
+          "owner_name": "Massimo Cellino",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "1992",
+          "end": "2014-06-11",
+          "pct": 100,
+          "sources": [
+            "https://www.ansa.it/sito/notizie/sport/calcio/2014/06/11/cagliari-firmata-la-cessione-a-giulini_bcb9a21d-bb35-40cb-82fa-be4eb8597fcd.html"
+          ],
+          "confidence": "B",
+          "note": "Cellino controlled the club from 1992 until the sale of all shares in June 2014."
+        },
+        {
+          "owner_name": "Tommaso Giulini / Fluorsid Group",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "2014-06-11",
+          "end": null,
+          "pct": 100,
+          "sources": [
+            "https://www.ansa.it/sito/notizie/sport/calcio/2014/06/11/cagliari-firmata-la-cessione-a-giulini_bcb9a21d-bb35-40cb-82fa-be4eb8597fcd.html"
+          ],
+          "confidence": "A",
+          "note": "Acquired 100% of the club through the Fluorsid Group. Current ownership requires verification against the latest company records."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2014-06-11",
+          "buyer": "Tommaso Giulini / Fluorsid Group",
+          "seller": "Massimo Cellino",
+          "stake_pct": 100,
+          "price_eur": 45000000,
+          "price_original": {
+            "amount": 45000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.ansa.it/english/news/2014/06/11/soccer-cagliari-sold-to-milan-businessman_bee2da79-b68d-4290-8c57-ff1e66b7fb6c.html"
+          ],
+          "confidence": "B",
+          "note": "ANSA reported an agreed price of €45 million. This is the reported preliminary agreement price, not independently verified final consideration."
+        }
+      ]
+    },
+    {
+      "id": "como",
+      "name": "Como 1907",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Reconstruct the club's administration and insolvency periods, the acquisition by SENT Entertainment in 2019 and the subsequent control by the Hartono family.",
+        "Verify the exact acquisition date, shareholding chain and UBOs of the Indonesian controlling family."
+      ]
+    },
+    {
+      "id": "fiorentina",
+      "name": "ACF Fiorentina",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Reconstruct Vittorio Cecchi Gori's control, insolvency and liquidation proceedings, the Della Valle acquisition in 2002 and the Rocco Commisso transaction in 2019.",
+        "Verify the exact dates, legal entities, transaction prices and stakes from official documentation."
+      ]
+    },
+    {
+      "id": "frosinone",
+      "name": "Frosinone Calcio",
+      "history": [
+        {
+          "owner_name": "Rosettano Navarra",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "pre-2000",
+          "end": "2003",
+          "pct": null,
+          "sources": [
+            "https://www.frosinonecalcio.com/la-storia/"
+          ],
+          "confidence": "B",
+          "note": "Navarra was president during the early 2000s before Maurizio Stirpe took over. Exact shareholding and transition date require verification."
+        },
+        {
+          "owner_name": "Maurizio Stirpe / Stirpe family",
+          "owner_type": "family",
+          "ubo_country": "ITA",
+          "start": "2003",
+          "end": null,
+          "pct": null,
+          "sources": [
+            "https://www.frosinonecalcio.com/la-storia/"
+          ],
+          "confidence": "B",
+          "note": "Maurizio Stirpe became president in summer 2003. His status as controlling shareholder and current ultimate ownership percentage require company-register verification."
+        }
+      ],
+      "deals": [],
+      "open_questions": [
+        "Confirm the exact shareholding transition from Navarra to Stirpe and whether the 2003 presidency coincided with the transfer of legal control."
+      ]
+    },
+    {
+      "id": "genoa",
+      "name": "Genoa CFC",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Reconstruct Enrico Preziosi's acquisition and control period, the 777 Partners acquisition in 2021 and the subsequent creditor / A-Cap situation.",
+        "Verify whether control changed to A-Cap or another entity following the 777 Partners financial collapse.",
+        "Determine the current ultimate controlling shareholder and exact effective-control date from corporate filings."
+      ]
+    },
+    {
+      "id": "lazio",
+      "name": "SS Lazio",
+      "history": [
+        {
+          "owner_name": "Sergio Cragnotti / Cirio Group",
+          "owner_type": "corporate",
+          "ubo_country": "ITA",
+          "start": "1992",
+          "end": "2003",
+          "pct": null,
+          "sources": [
+            "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
+          ],
+          "confidence": "B",
+          "note": "Cragnotti resigned during the financial crisis preceding the intervention by Lotito. Exact end date of effective control requires verification."
+        },
+        {
+          "owner_name": "Administration / Ugo Longo",
+          "owner_type": "other",
+          "ubo_country": "ITA",
+          "start": "2003",
+          "end": "2004-07-20",
+          "pct": null,
+          "sources": [
+            "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
+          ],
+          "confidence": "B",
+          "note": "Ugo Longo succeeded Cragnotti as president before Lotito's intervention. The club's precise legal administration status requires verification."
+        },
+        {
+          "owner_name": "Claudio Lotito",
+          "owner_type": "individual",
+          "ubo_country": "ITA",
+          "start": "2004-07-20",
+          "end": null,
+          "pct": 30,
+          "sources": [
+            "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
+          ],
+          "confidence": "A",
+          "note": "Lotito invested €21 million and acquired a 30% stake, becoming the majority shareholder according to UEFA. His effective control continues through the current period."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2004-07-20",
+          "buyer": "Claudio Lotito",
+          "seller": "Outgoing shareholders / club capital increase",
+          "stake_pct": 30,
+          "price_eur": 21000000,
+          "price_original": {
+            "amount": 21000000,
+            "currency": "EUR"
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.uefa.com/uefaeuropaleague/news/019f-0ea6d6070efe-94a17f8b5beb-1000--lotito-gives-lazio-a-lift/"
+          ],
+          "confidence": "A",
+          "note": "UEFA reported an investment of €21 million giving Lotito a 30% stake and majority shareholder status."
+        }
+      ],
+      "open_questions": [
+        "The 30% stake is reported as majority shareholder status by UEFA, but the exact voting structure and subsequent changes in Lotito's shareholding require verification."
+      ]
+    },
+    {
+      "id": "lecce",
+      "name": "US Lecce",
+      "history": [],
+      "deals": [],
+      "open_questions": [
+        "Reconstruct the Semeraro family ownership period, the 2015 transition to the Sticchi Damiani-led consortium and subsequent changes in the ownership structure.",
+        "Verify current ultimate beneficial ownership and whether control is individual, family or consortium-based."
+      ]
+    },
+    {
+      "id": "monza",
+      "name": "AC Monza",
+      "history": [
+        {
+          "owner_name": "Fininvest / Silvio Berlusconi family",
+          "owner_type": "family",
+          "ubo_country": "ITA",
+          "start": "2018-09-28",
+          "end": null,
+          "pct": 100,
+          "sources": [
+            "https://www.acmonza.com/storia/"
+          ],
+          "confidence": "A",
+          "note": "Fininvest completed the acquisition of 100% of the club on 28 September 2018. Any subsequent sale or restructuring after the death of Silvio Berlusconi requires verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2018-09-28",
+          "buyer": "Fininvest",
+          "seller": "Previous Monza shareholders",
+          "stake_pct": 100,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [
+            "https://www.acmonza.com/storia/"
+          ],
+          "confidence": "A",
+          "note": "The official club history confirms the acquisition of 100% by Fininvest."
+        }
+      ],
+      "open_questions": [
+        "Verify whether Fininvest remains the controlling shareholder as of 3 December 2026 and the current UBO following the Berlusconi succession."
+      ]
+    },
+    {
+      "id": "napoli",
+      "name": "SSC Napoli",
+      "history": [
+        {
+          "owner_name": "Administration / bankruptcy proceedings",
+          "owner_type": "other",
+          "ubo_country": "ITA",
+          "start": "2004-08",
+          "end": "2004-09",
+          "pct": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "The former Napoli entity entered bankruptcy in 2004. The successor club was established under Aurelio De Laurentiis."
+        },
+        {
+          "owner_name": "Aurelio De Laurentiis / Filmauro",
+          "owner_type": "family",
+          "ubo_country": "ITA",
+          "start": "2004-09",
+          "end": null,
+          "pct": null,
+          "sources": [],
+          "confidence": "B",
+          "note": "Acquired the sporting rights and established the successor club in 2004. The exact legal acquisition date, current holding structure and UBO require verification."
+        }
+      ],
+      "deals": [
+        {
+          "date": "2004-09",
+          "buyer": "Aurelio De Laurentiis / Filmauro",
+          "seller": "Bankruptcy administration / sporting rights allocation",
+          "stake_pct": null,
+          "price_eur": null,
+          "price_original": {
+            "amount": null,
+            "currency": null
+          },
+          "includes_debt": null,
+          "sources": [],
+          "confidence": "C",
+          "note": "Establishment of the successor club following the bankruptcy of the previous Napoli entity. This should not be represented as a conventional share purchase without primary documentation."
+        }
+      ],
+      "open_questions": [
+        "Obtain primary documentation for the bankruptcy and allocation of sporting rights.",
+        "Verify the current corporate ownership chain through Filmauro and the ultimate controlling person."
+      ]
+    }
+  ],
+  "open_questions": [
+    {
+      "club": "sheffutd",
+      "question": "Verify any subsequent ownership change after the 2019 acquisition by Prince Abdullah, including the latest legal shareholder and UBO."
+    },
+    {
+      "club": "southampton",
+      "question": "Verify whether Sport Republic remains the controlling owner as of 2026 and identify the current ultimate beneficial ownership."
+    },
+    {
+      "club": "stoke",
+      "question": "Verify the exact shareholding transition from the Icelandic consortium to Peter Coates in 2005."
+    },
+    {
+      "club": "watford",
+      "question": "Full ownership history and current Pozzo ownership structure not established."
+    },
+    {
+      "club": "wba",
+      "question": "Verify whether Guochuan Lai retains legal control or whether creditors, administrators or other investors have acquired effective control."
+    },
+    {
+      "club": "aberdeen",
+      "question": "Chairman succession is established, but the transfer of legal and effective shareholding control is not."
+    },
+    {
+      "club": "celtic",
+      "question": "Complete ownership history and voting control not established."
+    },
+    {
+      "club": "dundee",
+      "question": "Administration exit and current consortium ownership chain require verification."
+    },
+    {
+      "club": "dundee-united",
+      "question": "Ownership after Eddie Thompson's death in 2008 not established."
+    },
+    {
+      "club": "falkirk",
+      "question": "Current distributed shareholder structure and controlling rights require verification."
+    },
+    {
+      "club": "hearts",
+      "question": "Romanov, administration, Budge and Foundation of Hearts ownership periods not reconstructed."
+    },
+    {
+      "club": "motherwell",
+      "question": "Administration and John Boyle periods overlap; legal ownership dates require verification."
+    },
+    {
+      "club": "rangers",
+      "question": "Entire ownership sequence and successor-company structure require primary-source verification."
+    },
+    {
+      "club": "st-johnstone",
+      "question": "Brown-to-Webb transition and current ownership require verification."
+    },
+    {
+      "club": "st-mirren",
+      "question": "Reconcile SMiSA majority ownership with the current Companies House PSC structure."
+    },
+    {
+      "club": "atalanta",
+      "question": "Verify 2024 restructuring and current ownership percentages."
+    },
+    {
+      "club": "bologna",
+      "question": "Verify the 2005–2010 insolvency and ownership sequence and Saputo's precise control date."
+    },
+    {
+      "club": "cagliari",
+      "question": "Verify current shareholding and whether any ownership changes followed the Giulini acquisition."
+    },
+    {
+      "club": "como",
+      "question": "Administration, SENT Entertainment and Hartono acquisition chain not established."
+    },
+    {
+      "club": "fiorentina",
+      "question": "Cecchi Gori, Della Valle and Commisso periods not sufficiently established."
+    },
+    {
+      "club": "frosinone",
+      "question": "Verify the Navarra-to-Stirpe transfer of control."
+    },
+    {
+      "club": "genoa",
+      "question": "Verify 777 Partners and A-Cap succession and current UBO."
+    },
+    {
+      "club": "lecce",
+      "question": "Semeraro-to-Sticchi Damiani ownership transition and current control not established."
+    },
+    {
+      "club": "monza",
+      "question": "Verify post-Berlusconi succession and current Fininvest ownership."
+    },
+    {
+      "club": "napoli",
+      "question": "Verify bankruptcy proceedings, sporting rights allocation and present Filmauro ownership chain."
+    },
+    {
+      "club": "global",
+      "question": "This is a preliminary research extraction, not a fully reconciled 30-club ownership dataset. Several histories are incomplete and some historical periods require additional primary-source verification. Blank sources indicate that an opened source supporting the specific claim was not established."
+    }
+  ]
+}
+
+Clubs fully covered since 2000: none can be certified as fully covered from the sources opened in this session.
+
+Clubs with gaps: all 30 require at least some additional verification; particularly Watford, Celtic, Hearts, Rangers, St Johnstone, Como, Fiorentina, Genoa and Lecce.
+
+Changes of control found: 19 documented or partially documented transitions.
+
+Prices found: Sheffield United (£10m and £5m), Stoke City (£1.7m plus £3.3m debt settlement), Motherwell (£1), Lazio (€21m), Cagliari (€45m reported) and Atalanta (not disclosed in the official statement).
